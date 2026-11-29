@@ -4,7 +4,7 @@
 
 **DEZERNAT DIGITALISIERUNG UND IT**
 
-**21. NOVEMBER 2026**
+**28. NOVEMBER 2026**
 
 **KENNZEICHNUNG: ÖFFENTLICH**
 
@@ -54,7 +54,7 @@ Windows
 
 Linux Mac OS Windows Internet: avelios.com
 
-Seite 2 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 21. November 2026
+Seite 2 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 28. November 2026
 
 
 ---
@@ -80,7 +80,7 @@ Seite 2 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 21. November 2
 
 **CompuGroup Medical Dentalsysteme GmbH** Maria Trost 25 56070 Koblenz Internet: www.cgm-dentalsysteme.de
 
-Seite 3 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 21. November 2026
+Seite 3 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 28. November 2026
 
 Y/400/2601/36/078
 
@@ -126,7 +126,7 @@ Windows
 
 Softwarevariante(n): - CGM M1 PRO NEXT
 
-Seite 4 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 21. November 2026
+Seite 4 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 28. November 2026
 
 Y/400/2504/36/112
 
@@ -176,7 +176,7 @@ Softwarevariante(n): - CGM MEDISTAR - CGM MEDISTAR BLACK
 
 **Data-AL GmbH** Edisonallee 25 89231 Neu-Ulm Internet: www.data-al.de
 
-Seite 5 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 21. November 2026
+Seite 5 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 28. November 2026
 
 Y/400/2410/36/280
 
@@ -188,9 +188,9 @@ Y/400/2504/36/060 30.09.2027 ifap praxisCENTER
 
 31.12.2027 Rohdaten ABDAMED
 
-ifap praxisCENTER 31.03.2028 MMI data4doc
+MMI data4doc 31.03.2028 ifap praxisCENTER
 
-ifap praxisCENTER 31.03.2028 Rohdaten MMI
+Rohdaten MMI 31.03.2028 ifap praxisCENTER
 
 Windows
 
@@ -224,7 +224,7 @@ Windows
 
 **Doc Cirrus GmbH** Pohlstraße 20 10785 Berlin Internet: www.doc-cirrus.com
 
-Seite 6 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 21. November 2026
+Seite 6 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 28. November 2026
 
 Y/400/2504/36/238
 
@@ -274,7 +274,7 @@ Linux Mac OS Sonstige Windows
 
 **EDL Software Deutschland GmbH** Alte Bahnhofstraße 77 44892 Bochum Internet: [https://www.edl.gmbh/](https://www.edl.gmbh/)
 
-Seite 7 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 21. November 2026
+Seite 7 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 28. November 2026
 
 Y/400/2507/36/677
 
@@ -324,7 +324,7 @@ Windows
 
 **EVIDENT GmbH** Eberhard-Anheuser-Straße 3 55543 Bad Kreuznach Internet: www.evident.de
 
-Seite 8 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 21. November 2026
+Seite 8 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 28. November 2026
 
 Y/400/2604/36/295
 
@@ -380,7 +380,7 @@ Windows
 
 **Frey ADV GmbH** Chausseestraße 189 15712 Königs Wusterhausen Internet: www.frey.de
 
-Seite 9 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 21. November 2026
+Seite 9 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 28. November 2026
 
 Y/400/2410/36/403
 
@@ -430,7 +430,7 @@ iOS/Android Linux Mac OS Windows
 
 **ifa systems AG** Augustinusstraße 11b 50226 Frechen Internet: www.ifasystems.de
 
-Seite 10 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 21. November 2026
+Seite 10 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 28. November 2026
 
 Y/400/2601/36/195
 
@@ -476,7 +476,7 @@ Windows
 
 **INDAMED EDV-Entwicklung und Vertrieb** **GmbH** Ziegeleiweg 1 19057 Schwerin Internet: www.indamed.de
 
-Seite 11 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 21. November 2026
+Seite 11 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 28. November 2026
 
 Y/400/2401/36/451
 
@@ -526,7 +526,7 @@ Windows
 
 **KHP Kelm & Homberg** **Produktionsgesellschaft GmbH & Co.KG** Friedrich-Ebert-Str. 85 58454 Witten Internet: www.khp-informatik.de
 
-Seite 12 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 21. November 2026
+Seite 12 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 28. November 2026
 
 Y/400/2504/36/136
 
@@ -574,7 +574,7 @@ Softwarevariante(n): - psyx - xentro
 
 **Medical-Software Frank Savini** Kampenwandstr. 16 83229 Aschau i. Chiemgau Internet: www.medical-software.de
 
-Seite 13 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 21. November 2026
+Seite 13 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 28. November 2026
 
 Y/400/2504/36/135
 
@@ -616,7 +616,7 @@ Windows
 
 **MEDNET Service für Ärzte AG** Prälat-van-Acken-Straße 14 50935 Köln Internet: www.mednet.de
 
-Seite 14 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 21. November 2026
+Seite 14 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 28. November 2026
 
 Y/400/2410/36/030
 
@@ -654,7 +654,7 @@ Softwarevariante(n): - medvisionAMBULANZ - medvisionMVZ - medvisionPRAXIS - NEPH
 
 **Meierhofer AG** Einsteinring 30 85609 Aschheim Internet: www.meierhofer.com
 
-Seite 15 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 21. November 2026
+Seite 15 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 28. November 2026
 
 Y/400/2410/36/251
 
@@ -694,7 +694,7 @@ Windows
 
 **Neutz GmbH Systemhaus** Schwabstraße 22 74189 Weinsberg Internet: www.neutz.net
 
-Seite 16 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 21. November 2026
+Seite 16 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 28. November 2026
 
 Y/400/2510/36/387
 
@@ -740,7 +740,7 @@ Windows
 
 **NEXUS AG** Irmastraße 1 78166 Donaueschingen Internet: www.nexus-ag.de
 
-Seite 17 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 21. November 2026
+Seite 17 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 28. November 2026
 
 Y/400/2410/36/299
 
@@ -770,6 +770,10 @@ Windows
 | **Kontaktdaten** | **Prüfnummer(n)** |  | **zertifizierte Datenbasis** |  |
 |  |  | **gültig bis** |  | **Betriebssysteme** |
 
+**ClinicOS**
+
+**NoscAI GmbH** Jungfernstieg 34 20354 Hamburg Internet: www.clinicos.de
+
 **OMI Prescriptions**
 
 **OMI Systems** Nikolausstr. 151 50937 Köln Internet: omi-systems.com
@@ -782,33 +786,29 @@ Windows
 
 **Paul Albrechts Verlag GmbH** Hamburger Straße 6 22952 Lütjensee Internet: www.pav.de
 
-**PegaMed**
+Seite 18 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 28. November 2026
 
-**PEGA Elektronik GmbH** Felix-Dahn-Straße 15 70597 Stuttgart Internet: www.pegamed.de
-
-Seite 18 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 21. November 2026
+Y/400/2611/38/775
 
 Y/400/2609/37/779
 
-Y/400/2606/37/776
-
-|  | Y/400/2605/38/744 | 30.06.2029 | MMI PHARMINDEX |  |
+|  | Y/400/2606/37/776 | 30.06.2029 | MMI PHARMINDEX |  |
 |---|---|---|---|---|
-|  | Y/400/2504/36/083 | 31.03.2028 | Rohdaten ABDAMED |  |
+|  | Y/400/2605/38/744 | 30.06.2029 | MMI PHARMINDEX |  |
+
+31.12.2029
 
 30.09.2029
 
-30.06.2029
+Rohdaten MMI
 
 Rohdaten MMI
 
-MMI PHARMINDEX
+Linux Mac OS Windows
 
 Windows
 
 iOS/Android Linux Mac OS Sonstige Windows
-
-Windows
 
 Windows
 
@@ -819,6 +819,10 @@ Windows
 |---|---|---|---|---|
 | **Kontaktdaten** | **Prüfnummer(n)** |  | **zertifizierte Datenbasis** |  |
 |  |  | **gültig bis** |  | **Betriebssysteme** |
+
+**PegaMed**
+
+**PEGA Elektronik GmbH** Felix-Dahn-Straße 15 70597 Stuttgart Internet: www.pegamed.de
 
 **PROFIMED**
 
@@ -832,35 +836,31 @@ Windows
 
 **RED Medical Systems GmbH** Lutzstraße 2 80687 München Internet: www.REDMEDICAL.DE
 
-**RpDoc Klinik**
+Seite 19 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 28. November 2026
 
-**RpDoc Solutions GmbH** Heinrich-Barth-Str. 1-1 A 66115 Saarbrücken Internet: www.rpdoc.de
-
-Seite 19 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 21. November 2026
+Y/400/2504/36/083
 
 Y/400/2410/36/247
 
-Y/400/2510/36/348
-
-|  | Y/400/2504/36/456 | 31.03.2028 | Rohdaten ABDAMED |  |
+|  | Y/400/2510/36/348 | 30.09.2028 | ifap praxisCENTER |  |
 |---|---|---|---|---|
-|  | Y/400/2401/36/608 | 31.12.2026 | Rohdaten ABDAMED |  |
+|  | Y/400/2504/36/456 | 31.03.2028 | Rohdaten ABDAMED |  |
+
+31.03.2028
 
 30.09.2027
 
-30.09.2028
+Rohdaten ABDAMED
 
 MMI PHARMINDEX
 
-ifap praxisCENTER
+Windows
 
 Windows
 
 Windows
 
 iOS/Android Linux Mac OS Sonstige Windows
-
-Windows
 
 
 ---
@@ -869,6 +869,10 @@ Windows
 |---|---|---|---|---|
 | **Kontaktdaten** | **Prüfnummer(n)** |  | **zertifizierte Datenbasis** |  |
 |  |  | **gültig bis** |  | **Betriebssysteme** |
+
+**RpDoc Klinik**
+
+**RpDoc Solutions GmbH** Heinrich-Barth-Str. 1-1 A 66115 Saarbrücken Internet: www.rpdoc.de
 
 **RpDoc eMMa**
 
@@ -882,35 +886,31 @@ Windows
 
 **SAP SE** Dietmar-Hopp-Allee 16 69190 Walldorf Internet: www.sap.com/industries/healthcare
 
-**ARZT 2000**
+Seite 20 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 28. November 2026
 
-**Schmidt Computersysteme** Chrysanthemenweg 4 02827 Görlitz Internet: www.arzt2000.de
-
-Seite 20 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 21. November 2026
+Y/400/2401/36/608
 
 Y/400/2405/38/759
 
-Y/400/2504/36/261
-
-|  | Y/400/2510/36/343 | 30.09.2028 | Rohdaten ABDAMED |  |
+|  | Y/400/2504/36/261 | 31.03.2028 | Rohdaten MMI |  |
 |---|---|---|---|---|
-|  | Y/400/2410/36/171 | 30.09.2027 | Rohdaten ABDAMED |  |
+|  | Y/400/2510/36/343 | 30.09.2028 | Rohdaten ABDAMED |  |
+
+31.12.2026
 
 30.06.2027
 
-31.03.2028
+Rohdaten ABDAMED
 
 Rohdaten ABDAMED
 
-Rohdaten MMI
+Windows
 
 Linux Mac OS Sonstige Windows
 
 Sonstige Windows
 
 Sonstige Windows
-
-Windows
 
 
 ---
@@ -919,6 +919,12 @@ Windows
 |---|---|---|---|---|
 | **Kontaktdaten** | **Prüfnummer(n)** |  | **zertifizierte Datenbasis** |  |
 |  |  | **gültig bis** |  | **Betriebssysteme** |
+
+**ARZT 2000**
+
+**Schmidt Computersysteme** Chrysanthemenweg 4
+
+Y/400/2410/36/171 02827 Görlitz Internet: www.arzt2000.de
 
 **QMED.PRAXIS**
 
@@ -930,43 +936,25 @@ Y/400/2504/36/230 30175 Hannover Internet: www.q-med.de
 
 **SIEGELE Software GmbH**
 
-Y/400/2510/36/458 Wehrgasse 28/3+4 A-1050 Wien
+|  | Y/400/2510/36/458 | 30.09.2028 | Rohdaten MMI |  |
+|---|---|---|---|---|
+|  | Y/400/2604/36/498 | 31.03.2029 | Rohdaten MMI |  |
+
+Wehrgasse 28/3+4 A-1050 Wien
 
 **T2med**
 
-**T2med GmbH & Co. KG** Bismarckallee 15
+**T2med GmbH & Co. KG** Bismarckallee 15 24105 Kiel Internet: www.t2med.de 30.09.2027 Rohdaten ABDAMED
 
-Y/400/2604/36/498 24105 Kiel Internet: www.t2med.de
-
-**Medi10**
-
-**UfP Systemhaus GmbH** Heinz-Fangman-Str. 4
-
-|  | Y/400/2504/36/313 | 31.03.2028 | Rohdaten ABDAMED |  |
-|---|---|---|---|---|
-|  | X/400/2410/36/376 | 30.09.2027 | MMI PHARMINDEX |  |
-
-42287 Wuppertal Internet: www.ufpgmbh.de
-
-**AiDKlinik**
-
-**Universitätsklinikum Heidelberg** Im Neuenheimer Feld 410 31.03.2028 Rohdaten MMI
+Windows 31.03.2028 Rohdaten MMI
 
 Windows
 
-Linux 30.09.2028 Rohdaten MMI
+Linux Windows
 
-Windows
+iOS/Android Linux Mac OS Windows
 
-iOS/Android Linux 31.03.2029 Rohdaten MMI
-
-Mac OS Windows
-
-Windows
-
-Linux Windows 69120 Heidelberg
-
-Seite 21 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 21. November 2026
+Seite 21 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 28. November 2026
 
 
 ---
@@ -976,6 +964,14 @@ Seite 21 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 21. November 
 | **Kontaktdaten** | **Prüfnummer(n)** |  | **zertifizierte Datenbasis** |  |
 |  |  | **gültig bis** |  | **Betriebssysteme** |
 
+**Medi10**
+
+**UfP Systemhaus GmbH** Heinz-Fangman-Str. 4 42287 Wuppertal Internet: www.ufpgmbh.de
+
+**AiDKlinik**
+
+**Universitätsklinikum Heidelberg** Im Neuenheimer Feld 410 69120 Heidelberg
+
 **data4doc**
 
 **Vidal MMI Germany GmbH** Monzastraße 4 63225 Langen Internet: www.mmi.de
@@ -984,22 +980,53 @@ Seite 21 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 21. November 
 
 **Zollsoft GmbH** Ernst-Haeckel-Platz 5/6 07745 Jena Internet: www.zollsoft.de
 
-**tomedo.air**
+Seite 22 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 28. November 2026
 
-**Zollsoft GmbH** Ernst-Haeckel-Platz 5/6 07745 Jena Internet: www.zollsoft.de
+Y/400/2504/36/313
 
-Seite 22 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 21. November 2026
+X/400/2410/36/376
 
-Y/400/2401/36/672
-
-|  | Y/400/2604/36/457 | 31.03.2029 | Rohdaten MMI |  |
+|  | Y/400/2401/36/672 | 31.12.2026 | Rohdaten MMI |  |
 |---|---|---|---|---|
-|  | Y/400/2510/36/768 | 30.09.2028 | Rohdaten MMI |  |
+|  | Y/400/2604/36/457 | 31.03.2029 | Rohdaten MMI |  |
 
-31.12.2026 Rohdaten MMI
+31.03.2028
+
+30.09.2027
+
+Rohdaten ABDAMED
+
+MMI PHARMINDEX
+
+Windows
+
+Linux Windows
 
 Windows
 
 Mac OS
 
-Mac OS Windows
+
+---
+
+**Prüfnummer(n)**
+
+|  | Kontaktdaten |  |
+|---|---|---|
+|  | **tomedo.air** |  |
+| **Zollsoft** | **GmbH** |  |
+|  | Ernst-Haeckel-Platz | 5/6 |
+| 07745 | Jena |  |
+|  | Internet: | www.zollsoft.de |
+
+**Prüfnummer(n)**
+
+**zertifizierte Datenbasis** **gültig bis**
+
+Y/400/2510/36/768 30.09.2028 Rohdaten MMI
+
+Seite 23 / KBV / Verzeichnis zertifizierter Arzneimittelsoftware / 28. November 2026
+
+**unterstützte** **Betriebssysteme**
+
+Zollsoft GmbH Ernst-Haeckel-Platz 5/6 07745 Jena Internet: www.zollsoft.deMac OS Windows

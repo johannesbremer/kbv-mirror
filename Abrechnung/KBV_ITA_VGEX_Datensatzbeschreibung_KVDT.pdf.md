@@ -2,9 +2,9 @@
 
 **DEZERNAT DIGITALISIERUNG UND IT**  **IT IN DER ARZTPRAXIS**
 
-**13. NOVEMBER 2026**
+**27. NOVEMBER 2026**
 
-**VERSION: 6.09**
+**VERSION: 6.10**
 
 **DOKUMENTENSTATUS: IN KRAFT**
 
@@ -12,7 +12,7 @@
 
 ## [KBV_ITA_VGEX_DATENSATZBESCHREIBUNG_KVDT]
 
-Seite 1 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 1 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 ---
 
@@ -74,7 +74,7 @@ rvsa
 
 3.4.6 Satzart: Notfalldienst/Vertretung/Notfall  3.5 Anforderungen an die Datenqualität
 
-Seite 2 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 2 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 **5**
 
@@ -132,7 +132,7 @@ Kurarztschein
 
 6.1 Zielsetzung  6.2 Einsatzzwecke des Datenpaketes  6.3 Übersicht  6.4 Anordnung
 
-Seite 3 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 3 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 ) und / oder Progression
 
@@ -152,27 +152,21 @@ Erläuterung zu den Feldern 5000, 5001, 6001, 6003, 6004 und 6006
 
 ---
 
-6.5 Hybrid-DRG-Satztabellen
+6.5 Hybrid-DRG-Satztabellen  6.5.1 Satzart: HDRG-Datenpaket-Header hdrg0
 
-164  6.5.1 Satzart: HDRG-Datenpaket-Header hdrg0
+6.5.2 Satzart: HDRG-Datenpaket-Abschluss
 
-164  6.5.2 Satzart: HDRG-Datenpaket-Abschluss hdrg9 165  6.5.3 Satzart: HDRG hdrg1
-
-166  6.5.4 HDRG-Feldtabelle
-
-169  6.5.5 HDRG-Regeltabelle
-
-177
+6.5.3 Satzart: HDRG hdrg1  6.5.4 HDRG-Feldtabelle  6.5.5 HDRG-Regeltabelle
 
 **7** **FELDVERZEICHNIS**
 
-**186**
-
 **8** **REFERENZIERTE DOKUMENTE**
 
-**207**
+Seite 4 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026 164
 
-Seite 4 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+164  hdrg9
+
+165  166  169  177  **186**  **207**
 
 ---
 
@@ -208,7 +202,7 @@ ABKÜRZUNGSVERZEICHNIS
 | SL | Seitenlokalisation |
 | XML | Extensible Markup Language |
 
-Seite 5 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 5 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 leme, 10. Revision, German Modification Institutionskennzeichen für alle Einrichtungen im Bereich der deut- schen Sozialversicherung, z.B. Krankenkassen
 
@@ -216,41 +210,41 @@ leme, 10. Revision, German Modification Institutionskennzeichen für alle Einric
 
 # DOKUMENTENHISTORIE
 
-Die Änderungen vom 13.11.2026 (Version 6.09) treten zum 01.01.2027 zur Abrechnung des 1. Quartals  2027 u.ff. in Kraft.
+Die Änderungen vom 13.11.2026 (Version 6.09) und 27.11.2026 (Version 6.10) treten zum 01.01.2027 zur  Abrechnung des 1. Quartals 2027 u.ff. in Kraft.
 
 | Version | Datum | Autor | Änderung | Begründung | Seite |
 |---|---|---|---|---|---|
+| 6.10 | 27.11.2026 | KBV | **HDRG -Datenpaket  ** ›  › |  | 175  180 |
 | 6.09 | 13.11.2026 | KBV | **ADT-Datenpaket  ** ›  ›  ›  ›      › | Regel 828, | 37  81    112  114, 116 |
 |  |  |  | **HDRG -Datenpaket  ** ›  ›  › |  | 165  175  180 |
 | 6.08 | 24.08.2026 | KBV | › |  | 112 |
 | 6.07 | 14.08.2026 | KBV | **ADT-Datenpaket  ** ›  ›  ›  ›  ›  › |  | 37  78  102  108  113  120 |
 |  |  |  | **KADT-Datenpaket  ** ›  ›  › |  | 126  135  146 |
-|  |  |  | **HDRG -Datenpaket  ** ›  ›  › |  | 165  174  183 |
 
-Seite 6 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 6 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
-FK 9212 angepasst FK 4239 Korrektur unter erlaubte Inhalte SU 27 Regel 828 ergänzt Regel 843 und 854 gestrichen 843 und 854 zusammen- gelegt FK 5001, 6001, 6003, 6004 und 6006 in ADT-Satzarten 0101-0104 Hinweis auf Kapitel 4.5.1 gelöscht FK 9212 angepasst FK 5027 Feldlänge erweitert Regel 066 entsprechen Regel 828 ergänzt (grün markiert) FK 9212 angepasst FK 4132 Wertebereich angepasst Anpassung der Regel 536 Regel 770 Hinweis ergänzt  Regel 834 Hinweis ergänzt Klarstellung der Regel 901 FK 9212 angepasst FK 4132 Wertebereich angepasst Anpassung der Regel 536   FK 9212 angepasst FK 4132 Wertebereich angepasst Anpassung der Regel 536
+FK 5027 Feldlänge korrigiert (grün markiert) Regel 066 korrigiert (grün mar- kiert) FK 9212 angepasst FK 4239 Korrektur unter erlaubte Inhalte SU 27 Regel 828 ergänzt 843 und 854 Regel 843 und 854 gestrichen zusammen- gelegt FK 5001, 6001, 6003, 6004 und 6006 in ADT-Satzarten 0101-0104 Hinweis auf Kapitel 4.5.1 gelöscht FK 9212 angepasst FK 5027 Feldlänge erweitert Regel 066 entsprechen Regel 828 ergänzt (grün markiert) FK 9212 angepasst FK 4132 Wertebereich angepasst Anpassung der Regel 536 Regel 770 Hinweis ergänzt  Regel 834 Hinweis ergänzt Klarstellung der Regel 901 FK 9212 angepasst FK 4132 Wertebereich angepasst Anpassung der Regel 536
 
 ---
 
 | Version | Datum | Autor | Änderung | Begründung | Seite |
 |---|---|---|---|---|---|
-|  |  |  | ›  ›  › |  |  |
+|  |  |  | **HDRG -Datenpaket  ** ›  ›  ›  ›  ›  › |  | 165  174  183 |
 | 6.06 | 08.07.2026 | KBV |  | Anpassung an | 120 |
 | 6.05 | 27.05.2026 | KBV |  | Anpassungen | 108  113 |
 | 6.04 | 13.05.2026 | KBV | **ADT-Datenpaket  ** ›  ›  ›  ›  ›  ›  › |  | 37  80, 120  50  97, 114, 117  72, 98, 98  97, 109, 117  72, 39, 47,  57, 64, 191,  192, 192,  192, 41, 49,  59, 66, 129 |
 |  |  |  | **KADT-Datenpaket  ** ›  ›  ›  ›  › |  | 126   181  133, 144, 144  149  127, 129 |
-|  |  |  | **HDRG-Datenpaket  ** ›  ›  ›  ›  › |  | 165  181  170, 181, 181  181, 185  166, 168 |
+|  |  |  | **HDRG-Datenpaket  ** ›  ›  › |  | 165  181  170, 181, 181 |
 
-Seite 7 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 7 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
-Klarstellung der Regel 901 (grün markiert) die KVDT An- forderung KP2-565 AK 2 Anpassung der Regel 770 (grün markiert) der Human- genetik Anpassung der Regel 834 (grün markiert) FK 9212 angepasst Aufnahme der Regel 901 FK 4214 angepasst Anpassung der Regeln 308, 840 und 869 Aufnahme der Regeln 309 und 310 Redaktionelle Anpassung der Re- geln 307, 776, 876 Redaktionelle Anpassung der FK 3006, 3010, 3011, 3012, 3013, 4109  FK 9212 angepasst Anpassung der Regel 308  Aufnahme der Regeln 309 und 310 Redaktionelle Anpassung der Regel 876 Redaktionelle Anpassung der FK 3010, 4109 FK 9212 angepasst Anpassung der Regel 308  Aufnahme der Regeln 309 und 310 Redaktionelle Anpassung der Re- geln 307 und 876 Redaktionelle Anpassung der FK 3010, 4109
+FK 9212 angepasst FK 4132 Wertebereich angepasst Anpassung der Regel 536   Klarstellung der Regel 901 (grün markiert) Anpassung der Regel 770 (grün markiert) Anpassung der Regel 834 (grün markiert) FK 9212 angepasst Aufnahme der Regel 901 FK 4214 angepasst Anpassung der Regeln 308, 840 und 869 Aufnahme der Regeln 309 und 310 Redaktionelle Anpassung der Re- geln 307, 776, 876 Redaktionelle Anpassung der FK 3006, 3010, 3011, 3012, 3013, 4109  die KVDT An- forderung KP2-565 AK 2 der Human- genetik FK 9212 angepasst Anpassung der Regel 308  Aufnahme der Regeln 309 und 310 Redaktionelle Anpassung der Regel 876 Redaktionelle Anpassung der FK 3010, 4109 FK 9212 angepasst Anpassung der Regel 308  Aufnahme der Regeln 309 und 310
 
 ---
 
 | Version | Datum | Autor | Änderung | Begründung | Seite |
 |---|---|---|---|---|---|
-|  |  |  | ›  › |  |  |
+|  |  |  |  | ›  ›  ›  › | 181, 185  166, 168 |
 | 6.03 | 09.03.2026 | KBV |  | Rückmeldung | 119 |
 | 6.02 | 20.02.2026 | KBV |  |  |  |
 | 6.01 | 13.02.2026 | KBV | **ADT-Datenpaket  ** ›  ›  › |  | 37  80, 83, 119,  119  51, 120 |
@@ -259,13 +253,9 @@ Klarstellung der Regel 901 (grün markiert) die KVDT An- forderung KP2-565 AK 2 
 -
 ```
 
-Seite 8 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 8 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
-```
--
-```
-
-Anpassung der Regel 900 (Ände- rung grün markiert)  Fehlerhafte Regel 539 gestrichen FK 9212 angepasst Aufnahme der Regel 899 und 900 FK 4219  Konkretisierung der Er- läuterung  aus der In- dustrie/von Laboren
+Redaktionelle Anpassung der Re- geln 307 und 876 Redaktionelle Anpassung der FK 3010, 4109 Anpassung der Regel 900 (Ände- rung grün markiert)  aus der In- dustrie/von Laboren Fehlerhafte Regel 539 gestrichen FK 9212 angepasst Aufnahme der Regel 899 und 900 FK 4219  Konkretisierung der Er- läuterung
 
 ---
 
@@ -317,7 +307,7 @@ Ein **Datenpaket** ist in **Sätze** unterteilt. Folgende
 - SADT-Belegärztliche Behandlung
 - **HDRG-Datenpaket**
 
-Seite 9 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 9 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 Modell” hinzugefügt werden können.
 
@@ -394,7 +384,7 @@ Jedes **Feld** hat den folgenden Aufbau:
 \| Inhalt |
 \| Ende CR/LF |
 
-Seite 10 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 10 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 ---
 
@@ -434,7 +424,7 @@ Seite 10 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. Novembe
 | KADT-Datenpaket-Abschluss | „kad9“ |
 | SADT-Datenpaket-Header | „sad0“ |
 
-Seite 11 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 11 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 SADT-Abrechnung Header ”con0” KADT- und SADT-Abrechnung adt9
 
@@ -479,7 +469,7 @@ Die Satztabellen dienen der Prüfung des Satzaufbaus. Jede Satztabelle gibt die 
 
 **Hinweis**
 
-Seite 12 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 12 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 DRG-Abrechnung
 
@@ -494,7 +484,7 @@ Ausnahme ADT-Satzarten ”010x” und KADT Satzart ”0109”: Felder mit den Fe
 
 Zu jedem Feld ist ein Eintrag mit den folgenden Angaben vorhanden:
 
-Seite 13 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 13 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 ---
 
@@ -517,7 +507,7 @@ In der Spalte „**Feldart**“ wird angegeben, ob ein Feld in einem Satz vorhan
 
 **M = unbedingtes Mussfeld**
 
-Seite 14 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 14 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 denen die Bedingung für das Vor- handensein des Feldes formuliert ist) chend den Angaben in der Spalte ”Vorkommen” verdeutlichen: ” beschreibt die gibt außerdem die zulässige Häufigkeit eines Feldes zu dem in der Hierarchie übergeordneten Feld bzw. den Satz wieder. Hierarchie  der einzelnen Felder innerhalb eines Satzes und
 
@@ -563,7 +553,7 @@ Für die Längenberechnung eines Feldes gilt die Regel: **Feldinhalt + 9**
 
 In diesem Zusammenhang ist zu beachten, dass es nicht zulässig ist, ”leere” Felder, d. h. ohne Feldinhalt  (z.B. ”0094207“) bzw. nur Leerzeichen (z.B. ”0114207 ”) zu übertragen.
 
-Seite 15 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 15 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 ---
 
@@ -604,7 +594,7 @@ Bei **variablen** Feldlängen dürfen keine führenden Nullen übertragen werden
 
 Ein alphanumerisches Datenfeld der Länge ”≤ n” (Zeichen) ist durch ein Abrechnungssystem so zu realisieren, dass das betreffende Feld die Anzahl ”n” (Zeichen) aufnehmen kann. Werden weniger  Zeichen in ein derart definiertes Feld eingegeben, so ist die Übertragung führender bzw. nachfolgen-der Leerzeichen nicht erlaubt (Beispiel: FK 3101, Länge  45, Typ a).
 
-Seite 16 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026 -Spezifika-
+Seite 16 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026 -Spezifika-
 
 Zeichen mit nachfolgen-
 
@@ -638,7 +628,7 @@ Von den in der Norm enthaltenen Zeichen sind nur die explizit in der Zeichensatz
 
 Die Zeichen ”CR” und ”LF” (”Wagenrücklauf” = ASCII 13, ”Zeilenvorschub” = ASCII 10) dienen bei der Daten-übertragung als Feldende-Kennzeichnung. Sie dürfen auf keinen Fall als Feldinhalt übertragen werden.
 
-Seite 17 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 17 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 Existenz-, Kontextprüfungen, Be- sondere Hinweise) nung, F = Fehler, I = Info), vgl. Hin- weis 
 
@@ -678,7 +668,7 @@ Datenverarbeitungstechnisches Abrechnungsverfahren der „Richtlinien der Kassen
 
 -)Daten leitungsgebunden elektronisch zu erfol-
 
-Seite 18 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 18 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 ---
 
@@ -718,14 +708,14 @@ Hybrid-DRG-Datenpakete dürfen nicht mit anderen Datenpaketen gemischt werden.
 
 ________________  1 Der KVDT erlaubt keine Aufteilung eines Datenpaketes auf mehrere Dateien. Unter Berücksichtigung der Übertragungsmöglichkeit weiterer, noch  zu definierender Datenpakete können bei einer hexadezimalen Darstellung mehr Datenpakete (insgesamt 8) dargestellt werden als in dezimaler  Form (nur 6).
 
-Seite 19 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 19 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 ---
 
 \| **Beispiel:  ** |
 \|---|
 
-Seite 20 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 20 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 ---
 
@@ -769,7 +759,7 @@ Im Folgenden werden die Container-Sätze (con0, con9, besa, rvsa) beschrieben.
 
 ________________
 
-Seite 21 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 21 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 der ser Datei 
 
@@ -796,7 +786,7 @@ der ser Datei
 | 0219 |  |  | 1 | Titel des Arztes | k |  | Relevant bei bereichs- |
 | 0220 |  |  | 1 | Arztvorname | k |  | Relevant bei bereichs- |
 
-Seite 22 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 22 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 ### Satzart: Container-
 
@@ -829,7 +819,7 @@ Seite 22 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. Novembe
 | 0218 |  | 1 |  | E-Mail der Betriebs- | k |  |  |
 | 0224 |  | 1 |  | Produkttypversion des | m | Falls die In- | vgl. Kapitel 7 |
 
-Seite 23 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 23 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 hausärzte im Rahmen der ASV-Abrechnung kenhaus-Adresse haus-Adresse haus-Adresse stätte/Praxis/ Krankenhaus  Konnektors fremden LG-Mitglie- dern doarztnummer der Betriebsstätte/Pra- xis/Krankenhaus der Betriebsstätte/Pra- xis/Krankenhaus formation
 
@@ -854,7 +844,7 @@ hausärzte im Rahmen der ASV-Abrechnung kenhaus-Adresse haus-Adresse haus-Adress
 | 0211 |  |  | 1 | Arztname oder Erläuterung | m |  | Erläuterung bei Pseu- |
 | 0222 |  |  | n | ASV-Teamnummer | K |  |  |
 
-Seite 24 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 24 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 Konnektorzertifikats  tors ponente stattung der Praxis der ASV-Abrechnung) (LANR) ßenschnitt- stelle der Basisan- Dienstver- zeichnis- dienst er- fasst wer- den kann ASV-Abrechnung eines Krankenhauses verwen- det werden doarztnummer
 
@@ -878,7 +868,7 @@ Konnektorzertifikats  tors ponente stattung der Praxis der ASV-Abrechnung) (LANR
 | 0218 |  | 1 |  | E-Mail der Betriebs- | k |  |  |
 | 0224 |  | 1 |  | Produkttypversion des | m | Falls die In- | vgl. Kapitel 7 |
 
-Seite 25 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 25 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 hausärzte im Rahmen der ASV-Abrechnung kenhaus-Adresse haus-Adresse haus-Adresse stätte/Praxis/Krankenhaus Konnektors formation über die Au- ßenschnitt- stelle der Basisan- wendung Dienstver- zeichnis- dienst er- fasst wer- den kann der Betriebsstätte/Pra- xis/Krankenhaus der Betriebsstätte/Pra- xis/Krankenhaus
 
@@ -908,7 +898,7 @@ hausärzte im Rahmen der ASV-Abrechnung kenhaus-Adresse haus-Adresse haus-Adress
 | 0304 |  |  | n |  |  | Analyt-ID | m | Regel 740 |  |
 | 0305 |  |  |  | 1 |  | RV-Zertifikat | m |  |  |
 
-Seite 26 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 26 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 Konnektorzertifikats tors ponente stattung der Praxis pflichtigen) Laborleistungen suchszertifikate rechnung von Labor- leistungen innerhalb der Betriebsstätte use-Verwendung
 
@@ -934,7 +924,7 @@ Die Feldtabelle dient der Prüfung der Feldinhalte. Einige Prüfungen können so
 | 0211 | Arztname oder Erläu- |  | a |  |  | Hansen |
 | 0212 | Lebenslange Arzt- | 9 | n | 050 |  | 123456699 |
 
-Seite 27 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026 2.3.2
+Seite 27 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026 2.3.2
 
 -Spezifika-Stammdatei
 
@@ -949,7 +939,7 @@ Seite 27 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. Novembe
 | 0213 | Krankenhaus-IK (im | 9 | n | 857 |  | 261102323 |
 | 0214 | KV-Bereich | 2 | n | 532 | 01 = Schleswig-Holstein  02 = Hamburg  03 = Bremen  17 = Niedersachsen  18 = Dortmund  19 = Münster  20 = Dortmund  21 = Aachen  24 = Düsseldorf  25 = Duisburg  27 = Köln  28 = Linker Niederrhein  31 = Ruhr  37 = Bergisch-Land  39 = Darmstadt  40 = Frankfurt/Main  41 = Gießen  42 = Kassel  43 = Limburg  44 = Marburg  45 = Wiesbaden  47 = Koblenz  48 = Rheinhessen  49 = Pfalz  50 = Trier  51 = Rheinland-Pfalz  60 = Freiburg  61 = Stuttgart  63 = München Stadt u. Land  64 = Oberbayern  65 = Oberfranken  66 = Mittelfranken  67 = Unterfranken  68 = Oberpfalz |  |
 
-Seite 28 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 28 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 Rahmen der ASV-Ab- rechnung) 55 = Karlsruhe 62 = Reutlingen
 
@@ -970,7 +960,7 @@ Rahmen der ASV-Ab- rechnung) 55 = Karlsruhe 62 = Reutlingen
 
 ________________
 
-Seite 29 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 29 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 Krankenhaus-Adresse  60 Krankenhaus-Adresse  60 stätte/Praxis/Kran- kenhaus  100 Krankenhausärzte im  Die Prüfziffer wird mittels des Modulo 10 - Verfahrens der Stellen 3 bis 8 der ASV-Teamnummer ermittelt. Bei diesem Verfahren werden die Ziffern 3 bis 8 von links nach rechts abwechselnd mit 4 und 9 multipliziert. Die Prüfziffer ergibt sich aus der Differenz der Summe der Produkte zum nächs- ten Vielfachen von 10, das gleich oder größer als die Summe der Produkte ist. (Wenn die Summe der Produkte genau ein ganzes Vielfaches von 10 darstellt, dann ist die Differenz 0.) ter@med.de 00 = ASV-ID-Kürzel = Prüfziffer
 
@@ -993,7 +983,7 @@ Krankenhaus-Adresse  60 Krankenhaus-Adresse  60 stätte/Praxis/Kran- kenhaus  10
 
 ________________
 
-Seite 30 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 30 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 20 des Konnektors TI-Komponente / Ausstattung der Praxis Konnektorzertifikats  60 Konnektors tifikatspflichtigen) La- borleistungen  60  60  ePA4all  ausschließlich  teilweise S_NVV_RV_Zertifikat, OID 1.2.276.0.76.3.1.1.5.2.22,
 
@@ -1018,7 +1008,7 @@ Seite 30 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. Novembe
 
 ________________
 
-Seite 31 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 31 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 satz kete dieser Datei gel 162 nnnnn = Seriennummer ungleich „555555“ sein muss lage 35 des BAR-Schlüsselver- zeichnisses, tolerierter Ersatz- wert für die Ziffern 8  9: 00 Prüfziffer vgl.  Die Prüfziffer wird mittels des Modulo 10 - Verfahrens der Stellen 1 bis 6 der Arztnummer ermittelt. Bei diesem Verfahren werden die Ziffern 1 bis 6 von links nach rechts abwechselnd mit 4 und 9 multipliziert. Die Summe dieser Produkte wird Modulo 10 berechnet. Die Prüfziffer ergibt sich aus der Differenz dieser Zahl zu 10 (ist die Differenz 10, so ist die Prüfziffer 0). 
 
@@ -1039,7 +1029,7 @@ satz kete dieser Datei gel 162 nnnnn = Seriennummer ungleich „555555“ sein m
 
 ________________
 
-Seite 32 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 32 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 § 6 Absatz 3 der KBV Richtlinie nach § 75 Absatz 7 SGB V zur Vergabe der Arzt-, Betriebsstätten- sowie der Praxisnetznummern  Kapitel 4. Betriebsstätten-Nummer der Vereinbarung zwischen KBV und GKV-SV über die Vergabe von Betriebsstätten-Nummern und einer Arztnummer an Leistungserbringer der spezialisierten Palliativversorgung (SAPV) gemäß § 132 d Abs. 1 SGB V … (SAPV = ASV-ID-Kürzel = Prüfziffer gen im Rahmen von § 75 Absatz 1a SGB V erbringen gel 162 gel 162 für Krankenhausärzte im Rah- men der ASV-Abrechnung der jeweils gültigen Anlage 2 der Richtlinie der Kassenärztlichen Bundesvereinigung nach § 75 Abs. 7 SGB V zur Vergabe der Arzt-, Betriebsstätten- und Pra- xisnetznummern Prüfziffer vgl. Rahmen der Terminservicestelle erbringen (Anlage 28 BMV-Ä) ärzte im Rahmen der ASV-Ab- rechnung (ASV-AV Anlage 3 Fach- gruppencodierungen) -BSNR-Vereinbarung)
 
@@ -1061,9 +1051,9 @@ Seite 32 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. Novembe
 | 750 | Kontext | Der Wert in FK 0201 der SA | W |  |
 | 762 | Kontext | Der (Ersatz- | F |  |
 
-Seite 33 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 /
+Seite 33 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 /
 
-13. November 2026
+27. November 2026
 
 37-73, 78-81, 83, 85-88, 93-96, 98, 99 triebsstättennummer + Knapp- schaft tifikat, OID 1.2.276.0.76.3.1.1.5.2.22 27, 28, 31, 37, 39-45, 47-51, 55, 60-70, 72, 73, 78-81, 83, 85-87, 93-96, 99 1, dann muss Feld 0301 und mindestens ein Feld 0304 vor- handen sein. oder 2, dann muss Feld 0302 vorhanden sein. con0 und Feldinhalt von FK 9132 = 1 und wenn ein Feld 0201 in der SA „besa“ (Inhalt von FK 8000 = besa) vorhanden ist, dann muss ein Satz „rvsa“ (Inhalt von FK 8000 = rvsa) vorhanden sein. vorhanden ist, dann muss min- destens ein Feld 0302 vorhan- den sein  „rvsa“ muss mit einem der Werte aus FK 0201 der SA „besa“ übereinstimmen. )wert „888888800“ ist obsolet und als Feldinhalt von FK 0212, 4241, 4242, 5099 unzu- lässig. des ADT-Datenpaketes gekop- pelt, vgl.
 
@@ -1081,7 +1071,7 @@ Seite 33 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 /
 | 872 | Kontext | Wenn | F |  |
 | 874 | Kontext | Wenn | W |  |
 
-Seite 34 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 34 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 REGELTABELLE des Feldes 0201 = 35, dann gilt gel  für den Inhalt des Feldes 0201 die Formatregel 061. des Feldes 0201 = 74, dann gilt für den Inhalt des Feldes 0201 die Formatregel 062. des Feldes 0201 ≠ 35 oder ≠ 74, dann gilt für den Inhalt des Fel- des 0201 die Formatregel 049. 0212 oder ein Feld FK 0223 vor- handen sein. Es können auch beide Feldkennungen vorkom- men. das Feld 0213 muss mindestens einmal (im Satz) vorhanden sein. nungen vorkommen. dung / TI-Komponente) muss je- der erlaubte Wert der Feldken- nung 0225 gemäß der Regel genau einmal zu jeder (N)BSNR (FK 0201) bzw. Krankenhaus-IK (FK 0213) vorkommen. dung Fachanwendung / TI-Kom- ponente) darf jeder Wert der Feldkennung 0225 gemäß der Regel 177 maximal einmal zu je- der (N)BSNR (FK 0201) bzw. Krankenhaus-IK (FK 0213) vor- kommen.  Feld 0224 übertragen wird, dann muss auch das Feld 0227 übertragen werden.   Feld 0224 übertragen wird, dann muss auch das Feld 0228 übertragen werden.  
 
@@ -1094,7 +1084,7 @@ REGELTABELLE des Feldes 0201 = 35, dann gilt gel  für den Inhalt des Feldes 020
 | 875 | Kontext | Der Wert einer „LANR“ (FK 0212) | F | Eine LANR repräsentiert immer |
 | 878 | Kontext | Der Wert einer „(N)BSNR“ (FK | W | Eine BSNR darf nur einmal im |
 
-Seite 35 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 35 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 darf nur einmal unter einer „(N)BSNR“ (FK 0201) vorkom- men. 0201) darf nur einmal im Besa- Datensatz vorkommen. nur eine Person, daher darf sie pro BSNR nur einmal übertragen werden.  Besa-Datensatz übertragen wer- den.
 
@@ -1132,9 +1122,7 @@ Im Folgenden werden die bereits definierten Sätze beschrieben.
 
 Ein Datensatz der Satzarten ”0101 – 0104” besteht aus Feldern mit den Kennungen:
 
-##
-
-Seite 36 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 36 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 Satz ”adt0” ist einmal vorhanden. Er ist als erster Satz des ADT Sätze ”0101”, ”0102”, ”0103”, ”0104” folgen auf den Satz ”adt0” in beliebiger Anzahl und Reihenfolge. Satz ”adt9” ist pro ADT -Datenpaket einmal vorhanden. Er ist als letzter Satz des ADT- legen. ”8xxx” Satzglobale Felder ”3xxx” Patientenfelder ”4xxx” Satzartspezifische Felder ”5xxx” Leistungsfelder „367x“ Diagnosefelder ”6xxx” -Datenpaketes abzulegen. Datenpaketes abzu-
 
@@ -1165,7 +1153,7 @@ Satz ”adt0” ist einmal vorhanden. Er ist als erster Satz des ADT Sätze ”0
 | 0131 | 1 |  |  | Telefaxnummer des SB | K |  |  |
 | 0103 | 1 |  |  | Software | M |  | Name der zugelasse- |
 
-Seite 37 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 37 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 ### Satzart: ADT-Datenpaket-Header „adt0“
 
@@ -1194,7 +1182,7 @@ Seite 37 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. Novembe
 |  |  |  |  |  | 1 | 2 | 3 |
 | 8000 | 1 | Satzart | M |  | Satzart ADT-Datenpa- | | |
 
-Seite 38 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 38 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 ### Satzart: ADT-Datenpaket-Abschluss ”adt9”
 
@@ -1217,9 +1205,9 @@ paket variante ist deren Name zu hinterlegen. rechnungsteile einer Betriebsstät
 | 3012 |  | 1 |  |  | Error-Code | k |  | vgl. Kapitel 7 |
 | 3013 |  | 1 |  |  | Prüfziffer des Fachdienstes | k |  | vgl. Kapitel 7 |
 
-Seite 39 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 /
+Seite 39 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 /
 
-13. November 2026
+27. November 2026
 
 fung und -aktualisierung (Ti- mestamp) -aktualisierung eingelesen wurde und falls Daten- satz, der zum Nach- weis einer durchge- führten fung und - aktualisie- rung auf der eGK gespei- chert wurde, vorhanden oder falls die Versi- cherten- stammda- ten erfolg- reich vom VSDM 2.0 abgerufen wurden. handlung KVWL 
 
@@ -1253,9 +1241,9 @@ fung und -aktualisierung (Ti- mestamp) -aktualisierung eingelesen wurde und fall
 | 3110 | 1 |  |  |  | Geschlecht | M |  |  |
 | 4101 | 1 |  |  |  | Quartal | M |  | Quartal des Behand- |
 
-Seite 40 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 /
+Seite 40 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 /
 
-13. November 2026
+27. November 2026
 
 adresse entenadresse resse resse resse resse lungsfalles, QJJJJ 
 
@@ -1283,9 +1271,9 @@ adresse entenadresse resse resse resse resse lungsfalles, QJJJJ
 | 4123 | 1 |  |  |  | Personenkreis / Untersuchungska- | K |  |  |
 | 4124 | 1 |  |  |  | SKT-Zusatzangaben | K |  |  |
 
-Seite 41 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 /
+Seite 41 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 /
 
-13. November 2026
+27. November 2026
 
 (KTAB) tenkarte im Quartal tegorie cherten- karte ein- gelesen wurde oder falls die Versi- cherten- stammda- ten erfolg- reich vom Fachdienst VSDM 2.0 abgerufen wurden. (mobiles Lesegerät) 
 
@@ -1309,9 +1297,9 @@ Seite 41 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 /
 | 4251 |  |  |  | 1 | Durchführungsart der Kombinati- | m |  |  |
 | 4252 |  |  | 1 |  | Gesamtanzahl bewilligter Thera- | k | Regel 850  Regel 852  Regel 897 |  |
 
-Seite 42 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 /
+Seite 42 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 /
 
-13. November 2026
+27. November 2026
 
 spruch gemäß § 16 Abs. 3a SGB V  des Vertragspsychotherapeuten nungsbescheides) zel- und Gruppentherapie pieeinheiten für den Versicherten zeitraum” Datum des Anerken- nungsbescheids oder des Fristendes nach § 33 Abs. 1 der Psycho- therapie-Richtlinie ermöglicht die Zuord- nung der beantragten GOPen (im Rahmen der Psychotherapie) zu einem Arzt im Rahmen einer Kombinationsbe- handlung durch zwei Therapeuten in einer psychotherapeuti- schen Berufsaus- übungsgemeinschaft. 
 
@@ -1336,7 +1324,7 @@ spruch gemäß § 16 Abs. 3a SGB V  des Vertragspsychotherapeuten nungsbescheide
 | 5000 | n |  |  |  | Leistungstag | M |  | Datum der erbrachten |
 | 5001 |  | n |  |  | GNR | m |  | Gebührennummer,  4.5.1 |
 
-Seite 43 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 43 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 bewilligte GOP für den Versicherten. für den Versicherten Anzahl (quartalsüber- greifend für die bean- tragte Therapie) der für den Versicherten. pieeinheiten für die Bezugsperson son bewilligte GOP für die Bezugsperson. für die Bezugsperson (quartalsüber- greifend für die bean- tragte Therapie) für die Bezugsperson.  vor Aufnahme einer Psychothera- pie vgl. Kapitel 
 
@@ -1369,9 +1357,9 @@ bewilligte GOP für den Versicherten. für den Versicherten Anzahl (quartalsübe
 | 5021 |  |  |  | 1 | Jahr der letzten Krebsfrüherken- | k |  |  |
 | 5023 |  |  | 1 |  | GO-Nummern-Zusatz | k |  |  |
 
-Seite 44 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 /
+Seite 44 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 /
 
-13. November 2026
+27. November 2026
 
 Cent rätes nungsuntersuchung chend P21-015 in KVDT-Anforderungska- talog chend P21-015 in KVDT-Anforderungska- talog 
 
@@ -1400,9 +1388,9 @@ Cent rätes nungsuntersuchung chend P21-015 in KVDT-Anforderungska- talog chend 
 | 5077 |  |  | n |  | HGNC-Gensymbol | m | Regel 770  Regel 816  Regel 828  Regel 829  Regel 830  Regel 834  Regel 843  Regel 854  Regel 892 |  |
 | 5078 |  |  |  | n | Gen-Name | m | Regel 816 |  |
 
-Seite 45 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 /
+Seite 45 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 /
 
-13. November 2026
+27. November 2026
 
 stationär erbrachte Leistungen tation Hautkrebs-Screening eingriff Screening  alphanumerische ID der Meldebestätigung 
 
@@ -1427,7 +1415,7 @@ stationär erbrachte Leistungen tation Hautkrebs-Screening eingriff Screening  a
 | 6008 |  | n |  |  | Diagnosenausnahmetatbestand | m | Regel 491 |  |
 | 3673 | n |  |  |  | Dauerdiagnose (ICD-Code) | m | Regel 486 |  |
 
-Seite 46 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 46 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 erbringung ASV-Abrechnung) des Vertragsarztes/Vertragspsy- chotherapeuten ärzte im Rahmen der ASV-Abrech- nung) des LE arztes
 
@@ -1454,7 +1442,7 @@ erbringung ASV-Abrechnung) des Vertragsarztes/Vertragspsy- chotherapeuten ärzte
 | 3006 | 1 |  |  |  | CDM Version | m | Regel 307 | vgl. Kapitel 7 |
 | 3010 | 1 |  |  |  | Datum und Uhrzeit der Onlineprü- | m | falls eGK | vgl. Kapitel 7 |
 
-Seite 47 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 47 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 Dauerdiagnosen fung und -aktualisierung (Ti- mestamp) eingelesen wurde und falls Daten- satz, der zum Nach- weis einer durchge- führten fung und - aktualisie- rung auf der eGK gespei- chert wurde, vorhanden oder falls KVWL
 
@@ -1483,9 +1471,9 @@ Dauerdiagnosen fung und -aktualisierung (Ti- mestamp) eingelesen wurde und falls
 | 3114 | 1 |  |  |  | Wohnsitzlaendercode | m | Regel 784 | vgl. Kapitel 7 |
 | 3113 | 1 |  |  |  | Ort | K |  | Ort der Patientenad- |
 
-Seite 48 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 /
+Seite 48 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 /
 
-13. November 2026
+27. November 2026
 
 -aktualisierung cherten- stammda- ten erfolg- reich vom VSDM 2.0 abgerufen wurden. adresse entenadresse resse resse 
 
@@ -1511,9 +1499,9 @@ Seite 48 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 /
 | 4109 | 1 |  |  |  | Letzter Einlesetag der Versicher- | m | falls Versi- Regel 876 |  |
 | 4112 | 1 |  |  |  | eEB vorhanden | K | Regel 895 |  |
 
-Seite 49 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 /
+Seite 49 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 /
 
-13. November 2026
+27. November 2026
 
 (KTAB) tenkarte im Quartal cherten- karte ein- gelesen wurde oder falls die Versi- cherten- stammda- ten erfolg- reich vom Fachdienst VSDM 2.0 abgerufen wurden. resse resse lungsfalles, QJJJJ (mobiles Lesegerät) 
 
@@ -1547,7 +1535,7 @@ Seite 49 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 /
 | 4217 | 1 |  |  |  | (N)BSNR des Erstveranlassers | k | Regel 431 |  |
 | 4241 |  | 1 |  |  | Lebenslange Arztnummer (LANR) | m |  |  |
 
-Seite 50 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 50 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 tegorie zeitraum” spruch gemäß § 16 Abs. 3a SGB V  chungen 
 
@@ -1573,9 +1561,9 @@ tegorie zeitraum” spruch gemäß § 16 Abs. 3a SGB V  chungen
 | 4234 | 1 |  |  |  | anerkannte Psychotherapie | K |  |  |
 | 4235 |  | n |  |  | Datum des Anerkennungsbeschei- | m |  | Das Feld enthält das |
 
-Seite 51 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 /
+Seite 51 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 /
 
-13. November 2026
+27. November 2026
 
 lassers des Erstveranlassers ärzte im Rahmen der ASV-Abrech- nung) des Erstveranlassers ärzte im Rahmen der ASV-Abrech- nung) des Überweisers kennzeichen oder tex- tuelle Bezeichnung des überweisenden Leis- tungserbringers, so- fern keine BSNR vor- liegt (z.B. Zahnärzten).  oder Name des Arztes  zur Kennzeichnung von Knappschaftsfäl- len Datum des Anerken- nungsbescheids oder 
 
@@ -1597,9 +1585,9 @@ lassers des Erstveranlassers ärzte im Rahmen der ASV-Abrech- nung) des Erstvera
 | 4255 |  |  | 1 |  | Gesamtanzahl bewilligter Thera- | k | Regel 851  Regel 852 |  |
 | 4256 |  |  | n |  | Bewilligte GOP für die Bezugsper- | k | Regel 851  Regel 853 | Das Feld enthält die |
 
-Seite 52 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 /
+Seite 52 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 /
 
-13. November 2026
+27. November 2026
 
 des Vertragspsychotherapeuten nungsbescheides) zel- und Gruppentherapie pieeinheiten für den Versicherten für den Versicherten pieeinheiten für die Bezugsperson son 33 Abs. 1 der Psycho- therapie-Richtlinie ermöglicht die Zuord- nung der beantragten GOPen (im Rahmen der Psychotherapie) zu einem Arzt im Rahmen einer Kombinationsbe- handlung durch zwei Therapeuten in einer psychotherapeuti- schen Berufsaus- übungsgemeinschaft. bewilligte GOP für den Versicherten. Anzahl (quartalsüber- greifend für die bean- tragte Therapie) der für den Versicherten. bewilligte GOP für die Bezugsperson. 
 
@@ -1628,7 +1616,7 @@ des Vertragspsychotherapeuten nungsbescheides) zel- und Gruppentherapie pieeinhe
 | 5012 |  |  | n |  | Sachkosten/Materialkosten in | k |  |  |
 | 5011 |  |  |  | n | Sachkosten-Bezeichnung | m |  |  |
 
-Seite 53 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 53 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 für die Bezugsperson tes Cent Anzahl (quartalsüber- greifend für die bean- tragte Therapie) der für die Bezugsperson. lungsfällen ist der Tag der durch den Haus- arzt festgestellten Be- handlungsnotwendig- keit zu übermitteln. vgl. Kapitel
 
@@ -1659,9 +1647,9 @@ für die Bezugsperson tes Cent Anzahl (quartalsüber- greifend für die bean- tr
 | 5036 |  |  | n |  | GNR als Begründung | k |  |  |
 | 5037 |  |  | 1 |  | Gesamt-Schnitt-Naht-Zeit (GSNZ) | m | Simultan- |  |
 
-Seite 54 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 /
+Seite 54 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 /
 
-13. November 2026
+27. November 2026
 
 rätes nungsuntersuchung stationär erbrachte Leistungen chend P21-015 in KVDT-Anforderungska- talog chend P21-015 in KVDT-Anforderungska- talog eingriff 
 
@@ -1685,9 +1673,9 @@ rätes nungsuntersuchung stationär erbrachte Leistungen chend P21-015 in KVDT-A
 | 5098 |  |  | 1 |  | (N)BSNR des Ortes der Leistungs- | m | Regel 859 |  |
 | 5102 |  |  | 1 |  | Krankenhaus-IK (im Rahmen der | m | Regel 859 |  |
 
-Seite 55 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 /
+Seite 55 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 /
 
-13. November 2026
+27. November 2026
 
 tation Hautkrebs-Screening erbringung ASV-Abrechnung)  Screening  alphanumerische ID der Meldebestätigung 
 
@@ -1712,7 +1700,7 @@ tation Hautkrebs-Screening erbringung ASV-Abrechnung)  Screening  alphanumerisch
 | 3676 |  | n |  |  | Diagnosenerläuterung Dauerdiag- | k |  |  |
 | 3677 |  | n |  |  | Diagnosenausnahmetatbestand | m | Regel 491 |  |
 
-Seite 56 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 56 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 des Vertragsarztes/Vertragspsy- chotherapeuten ärzte im Rahmen der ASV-Abrech- nung) des LE arztes Dauerdiagnosen 
 
@@ -1733,7 +1721,7 @@ des Vertragsarztes/Vertragspsy- chotherapeuten ärzte im Rahmen der ASV-Abrech- 
 | 3011 |  | 1 |  |  | Ergebnis der Onlineprüfung und | m |  | vgl. Kapitel 7 |
 | 3012 |  | 1 |  |  | Error-Code | k |  | vgl. Kapitel 7 |
 
-Seite 57 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 57 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 lineprüfung und -aktualisierung (Timestamp) -aktualisierung eingelesen wurde und falls Daten- satz, der zum Nach- weis einer durchge- führten Onlineprü- fung und - aktualisie- rung auf der eGK gespei- chert wurde, vorhan- den oder falls die Versicher- ten- stammda- ten erfolg- reich vom Fachdienst VSDM 2.0 abgerufen wurden. Behandlung KVWL
 
@@ -1766,9 +1754,9 @@ lineprüfung und -aktualisierung (Timestamp) -aktualisierung eingelesen wurde un
 | 3108 | 1 |  |  |  | Versichertenart | M |  |  |
 | 3110 | 1 |  |  |  | Geschlecht | M |  |  |
 
-Seite 58 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 /
+Seite 58 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 /
 
-13. November 2026
+27. November 2026
 
 adresse  tientenadresse resse resse resse resse 
 
@@ -1796,9 +1784,9 @@ adresse  tientenadresse resse resse resse resse
 | 4122 | 1 |  |  |  | Abrechnungsgebiet | M |  |  |
 | 4123 | 1 |  |  |  | Personenkreis / Untersuchungs- | K |  |  |
 
-Seite 59 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 /
+Seite 59 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 /
 
-13. November 2026
+27. November 2026
 
 reich (KTAB) tenkarte im Quartal kategorie cherten- karte ein- gelesen wurde oder falls die Versi- cherten- stammda- ten erfolg- reich vom Fachdienst VSDM 2.0 abgerufen wurden. lungsfalles, QJJJJ (mobiles Lesegerät) 
 
@@ -1829,7 +1817,7 @@ reich (KTAB) tenkarte im Quartal kategorie cherten- karte ein- gelesen wurde ode
 | 5001 |  | n |  |  | GNR | m |  | Gebührennummer,  4.5.1 |
 | 5002 |  |  | 1 |  | Art der Untersuchung | k |  |  |
 
-Seite 60 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 60 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 spruch gemäß § 16 Abs. 3a SGB dung (LANR) des Überweisers ten Leistung, 
 
@@ -1861,9 +1849,9 @@ spruch gemäß § 16 Abs. 3a SGB dung (LANR) des Überweisers ten Leistung,
 | 5023 |  |  | 1 |  | GO-Nummern-Zusatz | k |  |  |
 | 5024 |  |  | 1 |  | GNR-Zusatzkennzeichen für | k |  |  |
 
-Seite 61 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 /
+Seite 61 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 /
 
-13. November 2026
+27. November 2026
 
 arztes Cent rätes nungsuntersuchung poststationär erbrachte Leistun- chend P21-015 in KVDT-Anforderungs- katalog chend P21-015 in KVDT-Anforderungs- katalog 
 
@@ -1891,9 +1879,9 @@ arztes Cent rätes nungsuntersuchung poststationär erbrachte Leistun- chend P21
 | 5077 |  |  | n |  | HGNC-Gensymbol | m | Regel 770  Regel 816  Regel 828  Regel 829  Regel 830  Regel 834  Regel 843  Regel 854  Regel 892 |  |
 | 5078 |  |  |  | n | Gen-Name | m | Regel 816  Regel 891  Regel 893 |  |
 
-Seite 62 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 /
+Seite 62 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 /
 
-13. November 2026
+27. November 2026
 
 (GSNZ) mentation Hautkrebs-Screening eingriff Screening  alphanumerische ID der Meldebestäti-
 
@@ -1918,7 +1906,7 @@ Seite 62 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 /
 | 3676 |  | n |  |  | Diagnosenerläuterung Dauerdi- | k |  |  |
 | 3677 |  | n |  |  | Diagnosenausnahmetatbestand | m | Regel 491 |  |
 
-Seite 63 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 63 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 tungserbringung (LANR) des Vertragsarztes/Ver- tragspsychotherapeuten 
 
@@ -1938,7 +1926,7 @@ tungserbringung (LANR) des Vertragsarztes/Ver- tragspsychotherapeuten
 | 3010 | 1 |  |  |  | Datum und Uhrzeit der On- | m | falls eGK  Regel 876 | vgl. Kapitel 7 |
 | 3011 |  | 1 |  |  | Ergebnis der Onlineprüfung und | m |  | vgl. Kapitel 7 |
 
-Seite 64 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 64 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 lineprüfung und -aktualisierung (Timestamp) -aktualisierung eingelesen wurde und falls Daten- satz, der zum Nach- weis einer durchge- führten Onlineprü- fung und - aktualisie- rung auf der eGK gespei- chert wurde, vorhan- den oder falls die Versicher- ten- stammda- ten erfolg- reich vom Fachdienst VSDM 2.0 abgerufen wurden. dienst/Vertre- tung/Notfall KVWL
 
@@ -1972,9 +1960,9 @@ lineprüfung und -aktualisierung (Timestamp) -aktualisierung eingelesen wurde un
 | 3108 | 1 |  |  |  | Versichertenart | M |  |  |
 | 3110 | 1 |  |  |  | Geschlecht | M |  |  |
 
-Seite 65 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 /
+Seite 65 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 /
 
-13. November 2026
+27. November 2026
 
 adresse tientenadresse resse resse 
 
@@ -2002,9 +1990,9 @@ adresse tientenadresse resse resse
 | 4123 | 1 |  |  |  | Personenkreis / Untersuchungs- | K |  |  |
 | 4124 | 1 |  |  |  | SKT-Zusatzangaben | K |  |  |
 
-Seite 66 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 /
+Seite 66 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 /
 
-13. November 2026
+27. November 2026
 
 reich (KTAB) tenkarte im Quartal kategorie cherten- karte ein- gelesen wurde oder falls die Versi- cherten- stammda- ten erfolg- reich vom Fachdienst VSDM 2.0 abgerufen wurden. lungsfalles, QJJJJ (mobiles Lesegerät) 
 
@@ -2036,7 +2024,7 @@ reich (KTAB) tenkarte im Quartal kategorie cherten- karte ein- gelesen wurde ode
 | 5012 |  |  | n |  | Sachkosten/Materialkosten in | k |  |  |
 | 5011 |  |  |  | n | Sachkosten-Bezeichnung | m |  |  |
 
-Seite 67 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 67 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 arztes Cent handelnden Arztes  ten Leistung vgl. Kapitel
 
@@ -2066,9 +2054,9 @@ arztes Cent handelnden Arztes  ten Leistung vgl. Kapitel
 | 5041 |  |  |  | 1 | Seitenlokalisation OPS | k | Regel 706 |  |
 | 5036 |  |  | n |  | GNR als Begründung | k |  |  |
 
-Seite 68 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 /
+Seite 68 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 /
 
-13. November 2026
+27. November 2026
 
 rätes nungsuntersuchung poststationär erbrachte Leistun- chend P21-015 in KVDT-Anforderungs- katalog chend P21-015 in KVDT-Anforderungs- katalog 
 
@@ -2091,9 +2079,9 @@ rätes nungsuntersuchung poststationär erbrachte Leistun- chend P21-015 in KVDT
 | 5078 |  |  |  | n | Gen-Name | m | Regel 816  Regel 891  Regel 893 |  |
 | 5079 |  |  | n |  | Art der Erkrankung | m | Regel 770  Regel 816  Regel 828  Regel 834  Regel 843  Regel 847  Regel 848  Regel 854 |  |
 
-Seite 69 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 /
+Seite 69 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 /
 
-13. November 2026
+27. November 2026
 
 (GSNZ) mentation Hautkrebs-Screening eingriff Screening  alphanumerische ID der Meldebestäti-
 
@@ -2120,7 +2108,7 @@ Seite 69 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 /
 | 3676 |  | n |  |  | Diagnosenerläuterung Dauerdi- | k |  |  |
 | 3677 |  | n |  |  | Diagnosenausnahmetatbestand | m | Regel 491 |  |
 
-Seite 70 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 70 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 tungserbringung ASV-Abrechnung) (LANR) des Vertragsarztes/Ver- tragspsychotherapeuten ärzte im Rahmen der ASV-Ab- rechnung) des LE arztes Dauerdiagnosen 
 
@@ -2153,7 +2141,7 @@ Die Feldtabelle dient der Prüfung der Feldinhalte. Einige Prüfungen können so
 | 0129 | Ort des SB |  | a |  |  | Köln |
 | 0130 | Telefonnummer des |  | a |  |  | 0221/10002 |
 
-Seite 71 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026 0
+Seite 71 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026 0
 
 -Spezifika-Stammdatei
 
@@ -2176,7 +2164,7 @@ wortlicher (SV) betreuer (SB) tung GmbH
 | 3100 | Namenszusatz |  | a |  |  | Herzogin |
 | 3101 | Name |  | a |  |  | Schmitz |
 
-Seite 72 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 72 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 SB der Software der Onlineprüfung -aktualisierung (Ti- mestamp) lineprüfung und -ak-  128  dienstes  45 tung durchgeführt erforderlich nisch  nicht möglich ungültig rungszertifikats technisch nicht möglich nisch  nicht möglich und maximaler Off- line- Zeitraum überschritten
 
@@ -2201,7 +2189,7 @@ SB der Software der Onlineprüfung -aktualisierung (Ti- mestamp) lineprüfung un
 
 Seite 73 von 207 / KBV / Datensatzbeschreibung KVDT
 
-/ Version 6.08 / 13. November 2026
+/ Version 6.10 / 27. November 2026
 
 code tung  20  46  40  40 3 = Familienversicherter 5 = Rentner 02 = Hamburg 03 = Bremen 17 = Niedersachsen 20 = Westfalen-Lippe 38 = Nordrhein 46 = Hessen (47 = Koblenz) (48 = Rheinhessen) (49 = Pfalz) (50 = Trier) 51 = Rheinland-Pfalz 52 = Baden-Württemberg weise aber noch in Gebrauch (bspw. KVK-WOP) 
 
@@ -2221,7 +2209,7 @@ code tung  20  46  40  40 3 = Familienversicherter 5 = Rentner 02 = Hamburg 03 =
 | 3673 | Dauerdiagnose (ICD- | 3,5,6 | a | 022  486  489  490  491  492  728  729  761  817  860 |  |  |
 | 3674 | Diagnosensicher- | 1 | a | 109  860 | G = gesicherte Diagnose  A = Ausschluss  V = Verdacht auf  Z = Zustand nach |  |
 
-Seite 74 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 74 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 40 endercode  Code) heit Dauerdiagnose tung (60 = Südbaden) (61 = Nordwürttemberg) (62 = Südwürttemberg) 71 = Bayern 72 = Berlin 73 = Saarland 78 = Mecklenburg-Vorpommern 83 = Brandenburg 88 = Sachsen-Anhalt 93 = Thüringen 98 = Sachsen
 
@@ -2240,7 +2228,7 @@ Seite 74 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. Novembe
 | 4105 | Ergänzende Infor- | ≤ 60 | a |  |  |  |
 | 4106 | Kostenträger-Ab- | 2 | n | 174  778  779  780  818  827  kvx2 | 00 = Primärabrechnung  01 = Sozialversicherungsabkommen  02 = Bundesversorgungsgesetz (BVG)  03 = Bundesentschädigungsgesetz  04 = Grenzgänger (GG)  05 = Rheinschiffer (RHS) | 00 |
 
-Seite 75 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 75 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 Dauerdiagnose rung Dauerdiag- metatbestand Dau- erdiagnosen taktart   mationen zur Ver- mittlungs-/Kontakt- rechnungsbereich (KTAB) tung L = links B = beidseitig (SVA) (BEG) schlechtsumwand-
 
@@ -2260,7 +2248,7 @@ Dauerdiagnose rung Dauerdiag- metatbestand Dau- erdiagnosen taktart   mationen z
 | 4121 | Gebührenordnung | 1 | n | 113  210 | 0 = EBM  1 = BMÄ  2 = E-GO  3 = GOÄ | 1 |
 | 4122 | Abrechnungsgebiet | 2 | n | 131  kvx2 | 00 = kein besonderes Abrechnungs- 01 = Dialyse-Arztkosten | 00 |
 
-Seite 76 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 76 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 (mobiles Lesegerät) der Versicherten- karte im Quartal Ende tung len (SHT) (BVFG) gebiet (Defaultwert)  ORGA930M;4.9.0: 1.0.0 duktKürzel;Pro- duktversion (=Firmwarever- sion: Hardwarever- sion)) bspw.
 
@@ -2276,7 +2264,7 @@ Seite 76 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. Novembe
 | 4126 | SKT-Bemerkungen |  | a | kvx3 |  |  |
 | 4131 | BesonderePerso- | 2 | a | 534  778  779  780  818  827 | 00 = keine Besondere Personen- 04 = BSHG (Bundessozialhilfegesetz) |  |
 
-Seite 77 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 77 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 tersuchungskatego- von ... bis ...    nengruppe handlung tungen durch ermächtigte Kran- kenhausärzte ermächtigte Krankenhausärzte  60  60 gruppe (Defaultwert) § 264 SGB V
 
@@ -2290,7 +2278,7 @@ tersuchungskatego- von ... bis ...    nengruppe handlung tungen durch ermächtig
 
 ________________
 
-Seite 78 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 78 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 tung recht) schenstaatliches Krankenversi- cherungsrecht: - Personen mit Wohnsitz im Inland, Abrechnung nach Aufwand tungen nach den §§ 4 und 6 des Asylbe- werberleistungsgesetzes (AsylbLG)  ehemals BVG 
 
@@ -2307,7 +2295,7 @@ tung recht) schenstaatliches Krankenversi- cherungsrecht: - Personen mit Wohnsit
 | 4204 | eingeschränkter | 1 | n | 142 | 1 = ja |  |
 | 4205 | Auftrag |  | a | 744  746  755 |  |  |
 
-Seite 79 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 79 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 schutzBeginn Leistungsanspruch gemäß §16 Abs. 3a SGB V  60 tung 2 und KHK Typ 2 und KHK
 
@@ -2329,7 +2317,7 @@ schutzBeginn Leistungsanspruch gemäß §16 Abs. 3a SGB V  60 tung 2 und KHK Typ
 | 4225 | ASV-Teamnummer | 9 | n | 059  431 |  |  |
 | 4226 | ASV-Teamnummer | 9 | n | 059  328  838 |  |  |
 
-Seite 80 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 80 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 bindung  60 Verdachtsdiagnose  60  60 zu Untersuchungen IVD-Leistungen veranlassers weisers   60 anderen Ärzten  60 ESS / bei belegärztli- cher Behandlung des Erstveranlassers des Überweisers tung tion, Schwangerschaftsabbruch patitis
 
@@ -2345,7 +2333,7 @@ bindung  60 Verdachtsdiagnose  60  60 zu Untersuchungen IVD-Leistungen veranlass
 | 4236 | Abklärung somati- | 1 | n | 142 | 1 = ja |  |
 | 4239 | Scheinuntergruppe | 2 | n | 331  354  356  426  427  754  755  kvx2 | erlaubte Inhalte bei Satzart 0101  00 =    erlaubte Inhalte bei Satzart 0102  20 =  21 = Auftragsleistungen (Defaultwert  23 = Konsiliaruntersuchung  24 = Mit-/Weiterbehandlung  26 = Stationäre Mitbehandlung, Ver- 27 = Überweisungsschein für Labora- 28 = Anforderungsschein für Labora-   erlaubte Inhalte bei Satzart 0103  30 = Belegärztliche Behandlung  31 = Belegärztliche Mitbehandlung | 24 |
 
-Seite 81 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 81 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 lung von... bis... therapie nungsbescheides scher Ursachen vor Aufnahme einer Psychotherapie Ambulante Behandlung (Defaultwert) Selbstausstellung bei Einsendepraxen) (Defaultwert; außer bei Einsen- depraxen) gütung nach ambulanten Grundsätzen toriumsuntersuchungen als Auf- tragsleistung (Muster 10 und 10C) toriumsuntersuchungen bei La- borgemeinschaften (Muster 10a) (Defaultwert)
 
@@ -2363,7 +2351,7 @@ lung von... bis... therapie nungsbescheides scher Ursachen vor Aufnahme einer Ps
 | 4249 | Pseudo-LANR (für | 9 | n | 064  845 |  |  |
 | 4250 | Kombinationsbe- | 1 | n | 142 | 1 = ja |  |
 
-Seite 82 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 82 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 nummer (LANR) des Erstveranlassers nummer des Über- weisers  60 der Arzt Anerkennungse- scheides) Krankenhausärzte im Rahmen der ASV- Abrechnung) des Erstveranlassers Krankenhausärzte im Rahmen der ASV- Abrechnung) des Überweisers handlung aus Einzel- und Gruppenthera- tung bei belegärztlicher Behand- lung (Defaultwert) tungsdienst)
 
@@ -2382,7 +2370,7 @@ nummer (LANR) des Erstveranlassers nummer des Über- weisers  60 der Arzt Anerke
 | 4299 | Lebenslange Arzt- | 9 | n | 050  762 |  |  |
 | 5000 | Leistungstag | 8 | d | 304  315 |  | 20191001 |
 
-Seite 83 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 83 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 der Kombinations- behandlung willigter Therapie- einheiten für den Versicherten den Versicherten rechneten GOPen für den Versicher- ten willigter Therapie- einheiten für die Be- zugsperson die Bezugsperson rechneten GOPen für die Bezugsper- son nummer (LANR) des Vertragspsychothe- rapeuten wiegend Einzeltherapie wiegend Gruppentherapie führung durch zwei Psychotherapeu- ten Durchführung durch zwei Psychothe- rapeuten
 
@@ -2401,7 +2389,7 @@ der Kombinations- behandlung willigter Therapie- einheiten für den Versicherten
 | 5009 | freier Begrün- |  | a |  |  | Neuerkrankung |
 | 5010 | Chargennummer |  | a | 868 |  | R3J404Y |
 
-Seite 84 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 84 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 tung (GNR) bzw. Untersu- chung telten Facharztes dungstext kvx2  60  60  60
 
@@ -2428,7 +2416,7 @@ tung (GNR) bzw. Untersu- chung telten Facharztes dungstext kvx2  60  60  60
 | 5035 | OP-Schlüssel |  | a | 223  702  703  705 |  | 5-301.1 |
 | 5036 | GNR als Begründung | 5, 6 | a | 042  702 |  | 02300 |
 
-Seite 85 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 85 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 60 rialkosten in Cent  60  60  60 bei Hausbesuchen  60 Standort des Gerä- tersuchung Krebsfrüherken- nungs-untersuchung chen für poststatio- när erbrachte Leis- tungen
 
@@ -2452,7 +2440,7 @@ Seite 85 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. Novembe
 | 5076 | Rechnungsnummer |  | a |  |  |  |
 | 5077 | HGNC-Gensymbol |  | a | 222  770  816  828  829  830 | Werte gemäß Element /key/@DN |  |
 
-Seite 86 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 86 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 Naht-Zeit (Minuten) der eDokumenta- tion Hautkrebs- Screening OPS Kontrast-/Arznei- mittel trast-/Arzneimittel teregister tate-register tateregister Lieferant  20  20 tal Q4/2025) der HGNC-Schlüsseltabelle
 
@@ -2468,7 +2456,7 @@ Naht-Zeit (Minuten) der eDokumenta- tion Hautkrebs- Screening OPS Kontrast-/Arzn
 | 5099 | Lebenslange Arzt- | 9 | n | (050)  (056)  715  721  723  725  762  837 |  |  |
 | 5100 | ASV-Teamnummer | 9 | n | 059  789  838 |  | 001234566 |
 
-Seite 87 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 87 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 tung  60  60 der Leistungserbrin- gung nummer (LANR) des Vertragsarztes/Ver- tragspsychothera- peuten des Vertragsarztes
 
@@ -2486,7 +2474,7 @@ tung  60  60 der Leistungserbrin- gung nummer (LANR) des Vertragsarztes/Ver- tra
 | 6008 | Diagnosenausnah- |  | a | 491 |  | Zustand nach Ge- |
 | 8000 | Satzart | 4 | a | 175  331  426  427 | adt0 = ADT-Datenpaket-Header  adt9 = ADT-Datenpaket-Abschluss  0101 = Ambulante Behandlung  0102 = Überweisung | 0102 |
 
-Seite 88 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 88 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 Krankenhausärzte im Rahmen der ASV- Abrechnung) des LE Rahmen der ASV- Abrechnung) rung metatbestand tung schlechtsumwand-
 
@@ -2498,7 +2486,7 @@ Krankenhausärzte im Rahmen der ASV- Abrechnung) des LE Rahmen der ASV- Abrechnu
 |  |  |  |  |  | 356  870  kvx2  kvx3 | 0103 = Belegärztliche Behandlung  0104 = Notfalldienst/Vertre- |
 | 9102 | Empfänger | 2 | n | 532  kvx0 | 01 = Schleswig-Holstein  02 = Hamburg  03 = Bremen  17 = Niedersachsen  18 = Dortmund  19 = Münster  20 = Dortmund  21 = Aachen  24 = Düsseldorf  25 = Duisburg  27 = Köln  28 = Linker Niederrhein  31 = Ruhr  37 = Bergisch-Land  39 = Darmstadt  40 = Frankfurt/Main  41 = Gießen  42 = Kassel  43 = Limburg  44 = Marburg  45 = Wiesbaden  47 = Koblenz  48 = Rheinhessen  49 = Pfalz  50 = Trier  51 = Rheinland-Pfalz  60 = Freiburg  61 = Stuttgart  63 = München Stadt u. Land  64 = Oberbayern  65 = Oberfranken  66 = Mittelfranken  67 = Unterfranken  68 = Oberpfalz  69 = Niederbayern | 27 |
 
-Seite 89 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 89 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 tung tung/Notfall 55 = Karlsruhe 62 = Reutlingen 
 
@@ -2522,7 +2510,7 @@ tung tung/Notfall 55 = Karlsruhe 62 = Reutlingen
 
 Die mit Sternchen (*) gekennzeichneten Regeln sind nur für die Fallaufbereitungs-lichen Vereinigungen, nicht für die Abrechnungssoftware relevant.
 
-Seite 90 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 90 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 Software der Kassenärzt-
 
@@ -2539,7 +2527,7 @@ ADT-Datenpaket der Satzbeschrei- bung der AVS nungen von y Parameter tung
 
 Seite 91 von 207 / KBV / Datensatzbeschreibung KVDT
 
-Version 6.08 / 13. November 2026
+Version 6.10 / 27. November 2026
 
 Wertebereich: 0000-2359 
 
@@ -2553,7 +2541,7 @@ Wertebereich: 0000-2359
 
 Seite 92 von 207 / KBV / Datensatzbeschreibung KVDT
 
-Version 6.08 / 13. November 2026
+Version 6.10 / 27. November 2026
 
 mern 
 
@@ -2575,7 +2563,7 @@ mern
 
 Seite 93 von 207 / KBV /
 
-Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 pha[aerw]]][/Lkz] pha[aerw]][/Lkz] mäß Regel 162 reich: JJJJMM00, JJJJ0000, 00000000 = Monat, JJ = Jahr, nn = Unter- versionsnummer Menge ”G alpha” oder mindes- tens ein Zeichen aus der Menge ”n” muss in einer GNR vorhan- den sein. bolklasse kann optional verwen- det werden, d.h. es kommt ge- nau einmal oder keinmal vor. Prüfziffer vgl. 
 
@@ -2594,7 +2582,7 @@ pha[aerw]]][/Lkz] pha[aerw]][/Lkz] mäß Regel 162 reich: JJJJMM00, JJJJ0000, 00
 | 058 | Format | JJJJMMTTJJJJMMTT | F | TT = Tag, MM = Monat,  JJJJ = Jahr |
 | 059 | Format | 00nnnnnnP  mit  00   nnnnnn = eindeutige  P | I | Verfahren zur Bestimmung der  3 |
 
-Seite 94 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 94 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 nnn“ ungleich „555555“ sein muss mäß Anlage 35 des BAR- Schlüsselverzeichnisses, tolerierter Ersatzwert für die Ziffern 8 - 9: 00 nnn“ ungleich „555555“ sein muss mäß Anlage 35 des BAR- Schlüsselverzeichnisses, tolerierter Ersatzwert für die Ziffern 8 - 9: 00 = ASV-ID-Kürzel Nummer Prüfziffer vgl. Erläuterung auf Seite Prüfziffer vgl. Prüfziffer vgl.
 
@@ -2609,7 +2597,7 @@ nnn“ ungleich „555555“ sein muss mäß Anlage 35 des BAR- Schlüsselverzei
 | 063 | Format | 555555nff  mit   555555= Pseudo-Arzt- n = Ordnungsnummer   ff = Fachgruppencode ge- | F | Pseudo-LANR für Krankenhaus-   Wertevorrat:   n ::= 0 |
 | 064 | Format | 555555nff  mit   555555= Pseudo-Arzt- n = Ordnungsnummer   ff = Fachgruppencode ge- | W | Pseudo-LANR für Krankenhaus-   Wertevorrat:   n ::= 0 |
 
-Seite 95 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 95 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 Leistungen im Rahmen von § 75 Absatz 1a SGB V erbringen mäß Regel 162 mäß Regel 162 nummer für Krankenhaus- ärzte im Rahmen der ASV- Abrechnung mäß der jeweils gültigen Anlage 2 der Richtlinie der Kassenärztlichen Bundes- vereinigung nach § 75 Abs. 7 SGB V zur Vergabe der Arzt-, Betriebsstätten- und Praxisnetznummern nummer für Krankenhaus- ärzte im Rahmen der ASV- Abrechnung mäß der jeweils gültigen Tag, hh = Stunde, mm = Minute, ss = Sekunde Rahmen der Terminservicestelle erbringen (Anlage 28 BMV-Ä) ärzte im Rahmen der ASV-Ab- rechnung (ASV-AV Anlage 3 Fachgruppencodierungen) ... 9 ärzte im Rahmen der ASV-Ab- rechnung (ASV-AV Anlage 3 Fachgruppencodierungen) ... 9
 
@@ -2639,7 +2627,7 @@ Leistungen im Rahmen von § 75 Absatz 1a SGB V erbringen mäß Regel 162 mäß R
 | 178 | erlaubter Inhalt | L, R | F |  |
 | 201 | Existenzprüfung | Kassendatei | I | Abrechnungs-VKNR vorhanden |
 
-Seite 96 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 96 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 Kassenärztlichen Bundes- vereinigung nach § 75 Abs. 7 SGB V zur Vergabe der Arzt-, Betriebsstätten- und Praxisnetznummern 07, 08, 09, 10, 14, 15 08, 09, 10, 11,12 28, 31, 37-73, 78-81, 83, 85-88, 93-96, 98, 99 07, 08, 09 0103, 0104 kategorie Betriebsstättennummern + Knappschaft und 5-stellig
 
@@ -2661,9 +2649,9 @@ Kassenärztlichen Bundes- vereinigung nach § 75 Abs. 7 SGB V zur Vergabe der Ar
 | 307 | Kontext | Wenn FK 4109 und FK | W | Diese Regel gilt sowohl für das |
 | 308 | Kontext | Feldinhalt von FK 3006 <= | W | Diese Regel gilt sowohl für das |
 
-Seite 97 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08
+Seite 97 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10
 
-/ 13. November 2026
+/ 27. November 2026
 
 von FK 4122 < 80  74799 elle  Maschinenda- 3119 vorhanden sind und Inhalt von FK 4239  21, 27, 28, muss FK 3006 vor- handen sein. 5.2.0 handen und 9-stellig prüfen, wenn kein Selektivver- trag vorliegt. 74799 darf in der Abrechnung nicht an die KVen übermittelt werden in Anbieterstammdatei, dann gilt:  (/JJMM/)+ Gültigkeitsdauer in Monaten (/MM/) + 12 Monate) > = Angabe in Feld „Abrech- nungsquartal“ (FK 9204) 5077) in Element /key/@DN  Element ../opscode_liste/opscode/@V Einlesen einer eGK als auch für den erfolgreichen Abruf der Versichertenstammdaten vom Fachdienst VSDM 2.0. Einlesen einer eGK als auch für den erfolgreichen Abruf der Versichertenstammdaten vom Fachdienst VSDM 2.0. 
 
@@ -2682,7 +2670,7 @@ von FK 4122 < 80  74799 elle  Maschinenda- 3119 vorhanden sind und Inhalt von FK
 | 324 | Kontext | Der Inhalt des Feldes 5000 | F |  |
 | 328 | Kontext | Wenn Feldinhalt von 8000  Es darf nur eins der Felder | F |  |
 
-Seite 98 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 98 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 3006 = 5.2.0 und FK 3012 vorhanden ist, dann darf FK 3012 nicht den Wert 99999 haben. 3006  5.2.0 und FK 3012 vorhanden ist, dann muss FK 3012 den Wert 99999 haben.  Leis- ist, dann gilt:  Versicherungsschutz Ende (FK 4110) identisch sein mit Inhalt Feld 4217 8000 = 0102, dann gilt: FK 4220 muss nur dann vor- handen sein, wenn Feldin- halt von FK 4239  27, 28 muss in dem umschriebe- nen Zeitraum liegen, wel- cher durch die Angabe des Quartals (4101) definiert = 0102, dann muss entwe- der Feld 4218 oder Feld 4219 oder Feld 4226 vor- handen sein. (XOR) 4218, 4219 oder 4226 in einem Satz 0102 vorhan- den sein.
 
@@ -2703,7 +2691,7 @@ Seite 98 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. Novembe
 
 Seite 99 von 207 / KBV /
 
-Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 = 0101, dann ist als Inhalt von FK 4239 00 erlaubt. = 30, dann muss das Feld 4233 vorhanden sein  0102, dann sind als Inhalte von 4239 20, 21, 23, 24, 26, 27, 28 erlaubt (Leistungstag) muss in dem Zeitraum liegen, wel- cher durch die Angabe in Feld 4125 (Gültigkeitszeit- raum von ... bis ...) defi- niert ist  4239 = 27, 28, dann muss das Feld 4221 vorhanden sein. handen sein, wenn Feldin- halt von FK 4239 27, 28. FK 4239 = 27 oder FK 4239 = 28 ist, dann muss das Feld 4102 vorhanden sein ist, dann gilt: 4102)  Erstellungsdatum (FK 9103, SA „con0“) 0103, dann sind als Inhalte von 4239 30, 31, 32 er- laubt 0104, dann sind als Inhalte oder gleich dem Erstellungsda- <= 20190202 (02.02.2019) 20190202 
 
@@ -2720,7 +2708,7 @@ Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
 | 479 | Kontext | Das Feld 3112 und/oder **Ausnahmen** Nur wenn FK 3114 vor- Ist ein Einlesedatum (FK    Ist ein Einlesedatum (FK | F |  |
 | 480 | Kontext | Der Inhalt des Feldes 4109 | W | Diese Regel gilt sowohl für das |
 
-Seite 100 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 100 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 45, 46 erlaubt kann entweder FK 4217 oder FK 4225 vorhanden sein. oder 28, darf FK 4229 vor- handen sein ist, dann gilt: 00 und ist kein  vorhanden, dann muss die PLZ in FK 3112 in der SDPLZ vorhanden sein. 3121 muss (je Satz 0101 0104) vorhanden sein. handen und der Feldinhalt ungleich „D“ ist, dann gilt: 4109) vorhanden, dann muss die FK 3112 nicht vorhanden sein. Nur wenn FK 3124 vor- handen und der Feldinhalt ungleich „D“ ist, dann gilt: 4109) vorhanden, dann muss die FK 3121 nicht vorhanden sein. (Einlesedatum) muss in dem Zeitraum liegen, wel- cher durch die Angabe in Feld 4101 (Quartal) defi- niert ist. Einlesen einer eGK als auch für den erfolgreichen Abruf der Versichertenstammdaten vom Fachdienst VSDM 2.0.
 
@@ -2734,7 +2722,7 @@ Seite 100 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. Novemb
 | 490 | Kontext | Wenn zu dem ICD-Code | W | SDICD |
 | 491 | Kontext | Wenn zu dem ICD-Code | W | SDICD |
 
-Seite 101 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 101 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 der 6001 oder 3673 muss vorhanden sein. (FK 6001/3673) in der SDICD die Elemente „ un- tere_altersgrenze und/oder „ obere_alters- grenze “ existieren, dann muss das aus dem Ge- burtsdatum FK 3103 be- rechnete Alter  oberhalb der „ unteren_alters- grenze “ und unterhalb der obere_altersgrenze “ lie- gen. altersbezug_fehlerart “ ist „m“.  das Höchstalter wird prüfmodulseitig zu Quar- talsbeginn und Mindestal- ter zu Quartalsende be- rechnet (FK 6001/3673) in der SDICD das Element krankheit_in_mitteleu- ropa_sehr_selten “ mit In- halt V=“j“ existiert, dann Warnhinweis „ Bitte Kodie- rung überprüfen: Diagno- sen dieses Kodes sind in Mitteleuropa sehr selten (FK 6001 / 3673) in der SDICD das Element „ ge- schlechtsbezug “ existiert und der Inhalt von „ ge- schlechtsbezug_fehlerart mit V=“m“ definiert ist und diese Bedingung nicht mit dem Geschlecht des Patienten (FK 3110) über- einstimmt, muss FK 6008 bzw. 3677 vorhanden sein 
 
@@ -2757,9 +2745,9 @@ der 6001 oder 3673 muss vorhanden sein. (FK 6001/3673) in der SDICD die Elemente
 | 536 | erlaubter Inhalt | 00, 01, 02, 03, 04, 05, 06, | F |  |
 | 537 | erlaubter Inhalt | ≠ T555558879 | F |  |
 
-Seite 102 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08
+Seite 102 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10
 
-/ 13. November 2026
+/ 27. November 2026
 
 (FK 6001 /3673) in der SDICD das Element „schlüsselnum- mer_mit_inhalt_belegt“ mit Inhalt „n“ existiert, darf diese nicht übertra- gen werden = 3, dann gilt für den In- halt des Feldes 5001 Regel 035. = 0 oder 1 oder 2, dann gilt für den Inhalt des Fel- des 5001 die Regel 042. 24, 25, 27, 28, 31, 37, 39- 45, 47-51, 55, 60-70, 72, 73, 78-81, 83, 85-87, 93- 96, 99 07, 08, 09, 10, 11, 12, 13, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, noch in Gebrauch (bspw. KVK- WOP) Abrechnungsempfänger 
 
@@ -2773,9 +2761,9 @@ Seite 102 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08
 | 702 | Kontext | Wenn FK 4121 ≠ 3: Wenn für die GOP in Feld  Wenn für die GOP in Feld | W |  |
 | 703 | Kontext | Wenn FK 4121 ≠ 3:  Wenn für die GOP in Feld | W |  |
 
-Seite 103 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 /
+Seite 103 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 /
 
-13. November 2026
+27. November 2026
 
 FK 5001 gemäß SDEBM die Zusatzangabe “5034” definiert ist, muss FK 5034 vorhanden sein. FK 5001 in der EBM- Stammdatei ausschließlich das XML-Element ../gnr_zusatzan- gabe/@V=“5035“ bzw. ../gnr_zusatzan- gabe /@V=“5036“ inner- halb einer GNR-Zusatzan- gabenliste vorhanden ist, muss mindestens ein Feld FK 5035 bzw. ein Feld FK 5036 vorhanden sein. FK 5001 in der EBM- Stammdatei die XML-Ele- mente ../gnr_zusatzan- gabe/@V=“5035“ und ../gnr_zusatzan- gabe/@V=“5036“ inner- halb einer GNR-Zusatzan- gabenliste vorhanden sind, muss mindestens entweder ein Feld FK 5035 oder ein Feld FK 5036 vor- handen sein. FK 5001 gemäß Regel 702 mindestens ein Feld FK 5035 vorhanden sein muss und min. das XML- Element .. /begruendun- gen_liste/ops_liste/  vor- handen ist, dann sollte mindestens ein Inhalt des Feldes FK 5035 einem In- halt des Attributs /@V des XML-Elements ../begruen-
 
@@ -2792,7 +2780,7 @@ FK 5001 gemäß SDEBM die Zusatzangabe “5034” definiert ist, muss FK 5034 vo
 | 707 | Kontext | Wenn FK 5042 existiert, | W | Kein Multiplikator zulässig |
 | 710 | Kontext | Inhalt von FK 5012 ≤ | W | Prüfung auf realistische Sach- |
 
-Seite 104 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 104 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 gen_liste/ops_liste/kate- gorie/ops entsprechen. FK 5001 gemäß Regel 702 mindestens ein Feld FK 5036 vorhanden sein muss und min. das XML- Element ..  /begruendun- gen_liste/gnr_liste/  vor- handen ist, dann sollte mindestens ein Inhalt des Feldes FK 5036 einem In- halt des Attributs /@V des XML-Elements ../begruen- gen_liste/gnr_liste/gnr entsprechen. 5035 gemäß SDOPS- Stammdatei mit “kzseite=J” definiert ist, muss zu dieser FK 5035 ein Feld FK 5041 existie- ren. 4101 < „12026“ ist, dann ist der erlaubte Wertebe- reich der FK 5041 gleich Regel 4101 >= „12026“ ist, dann ist der erlaubte Wertebe- reich der FK 5041 gleich Regel darf keine FK 5005 vor- handen sein 999999 schließlich Q4/2025 kann der Wertebereich der Seitenlokali- sation von OPS-Kodes L, R und B sein.  Q1/2026 kann der Wertebe- reich der Seitenlokalisation von OPS-Kodes L und R sein. kosten
 
@@ -2808,7 +2796,7 @@ gen_liste/ops_liste/kate- gorie/ops entsprechen. FK 5001 gemäß Regel 702 minde
 | 723 | Kontext | Wenn Inhalt von 4239 = | W |  |
 | 724 | Kontext | Wenn Inhalt von 4239 = | W |  |
 
-Seite 105 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 105 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 28: Der Wert in FK 5099 muss mit einem der Werte aus FK 0212 (SA „besa“) übereinstimmen, sofern der Wert in FK 5099 ungleich „999999900“ (Inhalt von FK 4101 = FK 9204 (adt0)) 28:  mit einem der Werte aus FK 0201 (SA „besa“) über- einstimmen, sofern kein Vorquartalsfall vorliegt (Inhalt von FK 4101 = FK 9204 (adt0)). wenn Feld 4218 vorhan- den ist, dann müssen die Inhalte von FK 4218 und 5098 identisch sein. wenn Feld 4242 vorhan- den ist, dann müssen die Inhalte von FK 4242 und 5099 identisch sein. 28: Der Wert in FK 5099 muss mit einem der Werte aus FK 0212 (SA „besa“) übereinstimmen, sofern der Wert in FK 5099 ungleich „999999900“ 28: Der Wert in FK 5098 muss mit einem der Werte aus FK 0201 (SA „besa“) übereinstimmen, sofern kein Vorquartalsfall vorliegt (Inhalt von FK 4101 = FK 9204 (adt0)). tuellen Quartalsfällen (analog Regel 716) tuellen Quartalsfällen gelung: Einweisender Arzt ist auch „durchführender“ Arzt gelung: Einweisender Arzt ist auch „durchführender“ Arzt
 
@@ -2825,7 +2813,7 @@ Seite 105 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. Novemb
 | 744 | Kontext | Wenn Feldinhalt von 4239 | F |  |
 | 746 | Kontext | Wenn Feldinhalt von 4239 | F |  |
 
-Seite 106 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 106 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 = 28, dann gilt für den In- halt des Feldes 5099 die Formatregel 056. bei SUG 28, wenn aus Überwei- ser-LANR stammend ≠ 28, dann gilt für den In- halt des Feldes 5099 die Formatregel 050. 6001/3673 muss als Ele- ment „ icd_code “ und dem Kindelement „ abrechen- bar “ mit dem Inhalt V=“j“ in der SDICD vorhanden sein. (FK 6001 /3673) das Ele- ment „ notationskennzei- chen “ (SDICD) mit Inhalt  „*“ oder „!“ existiert (=Se- kundärcode), muss mind. ein ICD-Code FK 6001/3673 ohne „ notati- onskennzeichen “ (SDICD) oder  wenn vorhanden, mit Inhalt „+“  (=Primär- code) vorhanden sein. 0101, 0102, 0103, 0104 nenkennziffer bei dem bundes- und der Kostenträger der weiten SKT Bundeswehr KT-Gruppe 75 entspricht (Element /kostentraeger- gruppe (kts)), dann muss der Inhalt des Feldes 4124 dem Format „TTMMJJann- nnn“ entsprechen. muss <= dem Inhalt von FK 9260 sein. = 21, dann muss das Feld 4205 vorhanden sein. = 31, dann muss das Feld 
 
@@ -2842,7 +2830,7 @@ Seite 106 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. Novemb
 | 756 | Kontext | Wenn Feldinhalt von 4239  Ansonsten darf es nicht | W |  |
 | 761 | Kontext | Wenn zu dem ICD-Code | W | SDICD |
 
-Seite 107 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 107 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 nes der Felder 4205, 4207 oder 4208 vorhanden sein.  des 5001 dem Inhalt des Attributs  /@gop  eines Ele- ments /key  der Schlüs- seltabelle S_NVV_RV_Zer- tifikat entspricht und der Inhalt des Feldes 9204 (adt0) innerhalb von /key/@gueltigkeit liegt, dann gilt: Feld 0304 (SA „rvsa“) mit dem Inhalt aus Attribut /@V des jeweiligen Ele- ments /key mit Feld 0305 = „1“ oder „2“ vorhanden sein. = 28, dann muss Inhalt von 4221 ungleich 3 sein. = 27, dann muss das Feld 4205 vorhanden sein. = 28, dann kann das Feld 4209 vorhanden sein. vorhanden sein. (FK 6001/3673) in der SDICD die Elemente „ un- tere_altersgrenze und/oder „ obere_alters- grenze “ existieren, dann muss das aus dem Ge- burtsdatum FK 3103 be- rechnete Alter  oberhalb der „ unteren_alters- grenze “ und unterhalb der obere_altersgrenze “ lie- gen. RVSA-Satz unter Verwendung der Schlüsseltabelle S_NVV_RV_Zertifikat (OID 1.2.276.0.76.3.1.1.5.2.22)
 
@@ -2856,7 +2844,7 @@ nes der Felder 4205, 4207 oder 4208 vorhanden sein.  des 5001 dem Inhalt des Att
 | 763 | Kontext | Der, aus dem Inhalt der | W | Prüfung gegen Kostenträger- (vgl. Anforderungskatalog  SDKT |
 | 770 | Kontext | Wenn Feldinhalt von 5001 | W | G-alpha ::= AB...Z  [ ] - optional  Dokumentationspflicht besteht **Hinweis: ** In der 87. Sitzung des erweiter- |
 
-Seite 108 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 108 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 altersbezug_fehlerart “ ist „k“.  das Höchstalter wird prüfmodulseitig zu Quar- talsbeginn und Mindestal- ter zu Quartalsende be- rechnet „888888800“ ist obsolet und als Feldinhalt von FK 0212, 4241, 4242, 5099 und 4299 unzulässig. Stellen 1-2 der FK 0201 abgeleitete, KV-Bereich darf nicht dem Inhalt des Attributs @V des Ele- ments /kostentrae- ger/unz_kv_geltungsbe- reich_liste/unz_kv_gel- tungsbereich der Kosten- trägerstammdatei (SDKT) entsprechen. = 11511[G-alpha], 11512[G-alpha], 11516[G- alpha], 11517[G-alpha], 11518[G-alpha], 11521[G- alpha], 11721 [G-alpha], 11722 [G-alpha], 11723 [G- alpha], 11728 [G-alpha], 11730 [G-alpha] oder 11731 [G-alpha], dann müssen die Felder 5077 und 5079 genau einmal vorhanden sein. Stammdatei KVDT, P2-265) auch bei den genannten GOPen mit Buchstabensuffix ten Bewertungsausschusses vom 9. Juni 2026 wurden die GOPen 11511, 11512, 11516 bis 11518 und 11521 im Abschnitt 11.4.2 EBM für Behandlungs- fälle ab dem 01.10.2026 gestri- chen. Da die Abrechnung von sogenannten Nachzüglerfäl- len/Vorquartalsfällen möglich ist und die ursprünglichen Rege- lungen für diese gelten, werden die gestrichen GOPen bis zum vierten Quartal 2028 in der Ta- belle aufgeführt.
 
@@ -2874,7 +2862,7 @@ altersbezug_fehlerart “ ist „k“.  das Höchstalter wird prüfmodulseitig z
 | 780 | Kontext | Wenn Feldinhalt von FK | F |  |
 | 783 | Kontext | Wenn FK 3121 vorhanden  Wenn Inhalt von FK 4106  Einlesedatum (FK 4109) | F |  |
 
-Seite 109 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 109 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 des 3006 > = 5.2.0, dann muss das Feld 3116 vor- handen sein. 3006 vorhanden sind, dann muss das Feld 4133 vorhanden sein. ist und der Inhalt der Stel- len 3 - 5 des Feldes 4104 < 800, dann muss das Feld 3119 vorhanden sein. ist und der Inhalt der Stel- len 3 - 5 des Feldes 4104 >= 800, dann muss entwe- der das Feld 3105 oder 3119 vorhanden sein. ist und Feldinhalt von FK 4239  21, 27, 28, muss das Feld 4134 vorhanden sein. 4131 ="07” oder "08", dann muss Feldinhalt von FK 4106 = "01" oder „09“ sein. 4131 ="06”, dann muss Feldinhalt von FK 4106 = "02" oder „09“ sein. 4131 ="04”, dann muss Feldinhalt von FK 4106 = "00" oder „09“ sein. ist, dann gilt: = 00 und ist kein  vorhanden, dann muss die Einlesen einer eGK als auch für den erfolgreichen Abruf der Versichertenstammdaten vom Fachdienst VSDM 2.0. beim Einlesen einer Versicher- tenkarte immer - unabhängig von der Scheinuntergruppe - übertragen werden.
 
@@ -2891,7 +2879,7 @@ des 3006 > = 5.2.0, dann muss das Feld 3116 vor- handen sein. 3006 vorhanden sin
 | 816 | Kontext | Wenn Feldinhalt von 5001  Zusätzlich gilt:  Die Felder 5077 und 5078  sein. | W | G-alpha ::= AB...Z  [ ] - optional  Dokumentationspflicht besteht |
 | 817 | Kontext | Wenn zu einem ICD-Code | W | Stimmt das Geschlecht des Pati-   SDICD |
 
-Seite 110 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 110 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 SDPLZ vorhanden sein. 3006 vorhanden sind, muss das Feld 3114 und/oder Feld 3124 vor- handen sein.  den ist, dann gilt: Der Wert in FK 5100 muss mit einem der Werte aus FK 0222 (SA „besa“) über- einstimmen, sofern kein Vorquartalsfall vorliegt (Inhalt von FK 4101 = FK 9204 (adt0)) ist und FK 3006 nicht vor- handen, dann muss der In- halt der Stellen 3 - 5 der FK 4104 >= 800 sein. des 8000 = adt0 ist, dann muss der Inhalt des Feldes 9212 der aktuellen onsangabe = 11233[G-alpha], dann muss das Feld 5079 vor- handen sein. dürfen nicht vorhanden (Feldinhalt FK 6001 bzw. 3673) in der SDICD das Element „geschlechtsbe- zug“ existiert und der In- halt von Element „ge- schlechtsbezug_fehlerart“ = „k“ ist und kein Feld 6008 / 3677 vorhanden tuellen Quartalsfällen bei „originären“ SKT auch bei der genannten GOP mit Buchstabensuffix enten nicht mit der Angabe im Element „geschlechtsbezug“ überein, ist vom PVS darauf hin- zuweisen (vgl. KBV_ITA_VGEX_Anforderungs- katalog_ICD-10, P10-470)
 
@@ -2905,7 +2893,7 @@ SDPLZ vorhanden sein. 3006 vorhanden sind, muss das Feld 3114 und/oder Feld 3124
 | 820 | Kontext | Wenn der Inhalt des Fel- Wenn Inhalt des Feldes | siehe Regel  049  061 | (N)BSNR des Erstveranlassers |
 | 821 | Kontext | Wenn der Inhalt des Fel- Wenn Inhalt des Feldes  Wenn Inhalt des Feldes | siehe Regel  049  061 | (N)BSNR des Überweisers |
 
-Seite 111 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 111 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 schlecht in FK 3110 (so- fern 3110  U, X, D) zu der Angabe unter Element „geschlechtsbezug“ (SDICD) passen. 4131 ="09”, dann soll Fel- dinhalt von FK 4106 = "00" oder „09“ sein. des 8000 = 0102 und wenn Feld 4217 vorhan- den ist und der Inhalt der Stellen 1-2 des Feldes 4217 = 35, dann gilt für den Inhalt des Feldes 4217 die Formatregel 061. 8000 = 0102 und wenn Feld 4217 vorhanden ist und der Inhalt der Stellen 1- 2 des Feldes 4217 ≠ 35, dann gilt für den Inhalt des Feldes 4217 die For- matregel 049. des 8000 = 0102 und wenn Feld 4218 vorhan- den ist und der Inhalt der Stellen 1-2 des Feldes 4218 = 35, dann gilt für den Inhalt des Feldes 4218 die Formatregel 061. 8000 = 0102 und wenn Feld 4218 vorhanden ist und der Inhalt der Stellen 1- 2 des Feldes 4218 ≠ 35 und ≠ 77, dann gilt für den Inhalt des Feldes 4218 die Formatregel 049. 8000 = 0102 und wenn Feld 4218 vorhanden ist und der Inhalt der Stellen
 
@@ -2920,7 +2908,7 @@ schlecht in FK 3110 (so- fern 3110  U, X, D) zu der Angabe unter Element „gesc
 | 827 | Kontext | Falls Feld 4109 vorhanden | W |  |
 | 828 | Kontext | Wenn Feldinhalt des Fel- | W | G-alpha ::= AB...Z  [ ] - optional  Dokumentationspflicht besteht |
 
-Seite 112 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 112 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 dann gilt für den Inhalt des Feldes 4218 gleich 777777700. 8000 = 0103 und wenn Feld 4218 vorhanden ist, dann gilt für den Inhalt des Feldes 4218 die For- matregel 049. len 1-2 des Feldes 5098 = 35, dann gilt für den Inhalt des Feldes 5098 die For- matregel 061. len 1-2 des Feldes 5098 = 74, dann gilt für den Inhalt des Feldes 5098 die For- matregel 062. len 1- 2 des Feldes 5098 ≠ 35 und ≠ 74, dann gilt für den Inhalt des Feldes 5098 die Formatregel 049. ist und Feld 4131 = 00, dann muss der Feldinhalt von Feld 4106 = 00 oder 09 sein. des 5001 = 11302[G-al- pha], 11303[G-alpha], 11305[G-alpha], oder 19402[G-alpha], 32901[G- alpha], 32902[G-alpha], 32904[G-alpha], 32906[G- alpha], 32908[G-alpha], 32910[G-alpha], 32911[G- alpha], 32915[G-al- pha],32916[G-alpha], 32917[G-alpha] oder 32918[G-alpha] ist, dann muss mindestens ein Feld 6001 mit einem Inhalt un- gleich „Z01.7“ vorhanden tungserbringung auch bei der genannten GOP mit Buchstabensuffix
 
@@ -2934,7 +2922,7 @@ dann gilt für den Inhalt des Feldes 4218 gleich 777777700. 8000 = 0103 und wenn
 | 830 | Kontext | Wenn Feldinhalt von Feld | W | G-alpha ::= AB...Z  [ ] - optional  Dokumentationspflicht besteht |
 | 834 | Kontext | Wenn der Feldinhalt des | W | G-alpha ::= AB...Z  [ ] - optional  Dokumentationspflicht besteht **Hinweis: ** In der 87. Sitzung des erweiter- |
 
-Seite 113 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 113 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 und 5079 dürfen nicht übertragen werden. 5001 = 19421[G-alpha], 19451[G-alpha] oder 19452[G-alpha], dann muss das Feld 5077 genau einmal je Feld 5001 vor- handen sein  es muss mindestens ein Feld 6001 mit einem Inhalt ungleich „Z01.7“ vorhanden sein. 5001 = 19424[G-alpha], 19453[G-alpha], oder 19456[G-alpha], dann muss das Feld 5077 mindestens einmal je Feld 5001 vorhanden sein es muss mindestens ein Feld 6001 mit einem In- halt ungleich „Z01.7“ vor- handen sein. Feldes 5001 = 11522[G-al- pha], 11513[G-alpha], 11724 [G-alpha], 11725 [G- alpha], 11726 [G-alpha], 11727 [G-alpha] oder 11732 [G-alpha], müssen die Felder FK 5077 und FK 5079 mindestens einmal je Feld 5001 vorhanden sein. auch bei der genannten GOP mit Buchstabensuffix auch bei der genannten GOP mit Buchstabensuffix auch bei der genannten GOP mit Buchstabensuffix ten Bewertungsausschusses vom 9. Juni 2026 wurden die GOPen 11513 11522  im Ab- schnitt 11.4.2 EBM für Behand- lungsfälle ab dem 01.10.2026 gestrichen. Da die Abrechnung von sogenannten Nachzüglerfäl- len/Vorquartalsfällen möglich ist und die ursprünglichen Rege- lungen für diese gelten, werden die gestrichen GOPen bis zum vierten Quartal 2028 in der Ta- belle aufgeführt.
 
@@ -2951,9 +2939,9 @@ und 5079 dürfen nicht übertragen werden. 5001 = 19421[G-alpha], 19451[G-alpha]
 
 ________________
 
-Seite 114 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 /
+Seite 114 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 /
 
-13. November 2026
+27. November 2026
 
 des 8000 = 0101, 0102 oder 0104, dann gilt: Feld 5099 oder das Feld 5101 vorhanden sein. wenn Feld 4226 vorhan- den ist, dann müssen die Inhalte der Felder 4226 und 5100 identisch sein. den ist, dann gilt:  der Wert in Feld 5101 muss mit einem der Werte aus Feld 0223 (SA „besa“) übereinstimmen, sofern kein Vorquartalsfall vorliegt (Inhalt von Feld 4101 = Feld 9204 (adt0)). „94“ oder „95“ oder „96“ ist, dann muss der Feldin- halt des Feldes 0132 dem regulären Ausdruck „(.{1,23})|(.{1,23} \|([0- 9][0-9][0-9][0-9])?([a-ku- x][a-z][1-9])*([a-ku-x][A- Z][1- 9])*)“ des 5001 = 32901[G-al- pha], 32902[G-alpha], 32904[G-alpha], 32906[G- alpha], 32908[G-alpha], 32910[G-alpha] oder 32911[G-alpha], dann muss mindestens ein Feld 6001 mit einem Inhalt un- „|“ = Senkrechter Strich, im Programmiererjargon „Pipe” genannt. Auf PCs mit dem Betriebssystem Windows wird er über die Tast „Alt Gr“ und „<“ erzeugt. gleich „Z01.7“ vorhanden sein und die Felder 5077 und 5079 dürfen nicht übertragen werden. „durchführender“ Arzt tuellen Quartalsfällen fixes Trennzeichen „|“ sonstige Informatio- nen auch bei der genannten GOP mit Buchstabensuffix enkombination 
 
@@ -2971,7 +2959,7 @@ des 8000 = 0101, 0102 oder 0104, dann gilt: Feld 5099 oder das Feld 5101 vorhand
 | 851 | Kontext | Die Felder 4255 und 4256 | F |  |
 | 852 | Kontext | Wenn das Feld 4255 be- | F |  |
 
-Seite 115 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 115 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 handen ist, dann muss entweder ein Feld 4241 oder ein Feld 4248 vor- handen sein.  ≠ 28 und wenn ein Feld 4226 vorhanden ist, dann muss entweder ein Feld 4242 oder ein Feld 4249 vorhanden sein. = 28 und wenn ein Feld 4226 vorhanden ist, dann muss ein Feld 4242 vor- handen sein. Das Feld 4249 darf nicht vorhanden sein. 5001 = 19421[G-alpha], 19451[G-alpha] oder 19452[G-alpha], dann sollte das Feld 5079 genau einmal je Feld 5001 vor- handen sein. 5001 = 19424[G-alpha], 19453[G-alpha]  oder 19456[G-alpha], dann sollte das Feld 5079 mindestens einmal je Feld 5001 vorhanden sein.  dürfen nur gemeinsam übertragen werden. dürfen nur gemeinsam übertragen werden. füllt ist, muss auch das Feld 4252 befüllt sein. auch bei der genannten GOP mit Buchstabensuffix auch bei der genannten GOP mit Buchstabensuffix
 
@@ -2986,7 +2974,7 @@ handen ist, dann muss entweder ein Feld 4241 oder ein Feld 4248 vor- handen sein
 | 859 | Kontext | Wenn der Inhalt des Fel- Es muss entweder das | F |  |
 | 860 | Kontext | Der Inhalt des Feldes 3673 | W |  |
 
-Seite 116 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 116 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 nicht mehrfach übertra- gen werden. nicht mehrfach übertra- gen werden. des 5001 = 32915[G-al- pha],32916[G-alpha], 32917[G-alpha] oder 32918[G-alpha], dann muss mindestens ein Feld 6001 mit einem Inhalt un- gleich „Z01.7“ vorhanden sein und die Felder 5077 und 5079 dürfen nicht übertragen werden. FK 6001 = “Z01.7“, dann muss der Feldinhalt von FK 6003 = „G“ sein. des 8000 = 0101, 0102 oder 0104, dann gilt: Feld FK 5098 oder das Feld FK 5102 vorhanden sein. darf nicht „Z01.7“ sein. Die Übertragung der Ziffer 35401 in der FK 4253 und die erneute Übertragung der Zif- fer 35401 in der FK 4256 ist zulässig. Die Übertragung der Ziffer 35401 in der FK 4253 und 35401B in der FK 4256 ist zu- Die Übertragung der Ziffer 35401 in der FK 4253 und die erneute Übertragung der Zif- fer 35401 in der FK 4253 ist nicht zulässig. Die Übertragung der Ziffer 35401 in der FK 4256 und die Übertragung der Ziffer 35401B in der FK 4256 ist zu- auch bei der genannten GOP mit Buchstabensuffix
 
@@ -3002,7 +2990,7 @@ nicht mehrfach übertra- gen werden. nicht mehrfach übertra- gen werden. des 50
 | 876 | Kontext | Wenn die FK 3010 vorhan- | W | Diese Regel gilt sowohl für das |
 | 877 | Kontext | Wenn der Feldinhalt von | W | Bei Hausarzt-Vermittlungsfällen |
 
-Seite 117 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 117 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 muss in dem umschriebe- nen Zeitraum liegen, wel- cher durch die Angabe des Quartals (4101) definiert ist 5001 in der EBM-Stamm- datei das XML-Element ../gnr_zusatzanga- ben/gnr_zusatzanga- ben_liste/gnr_zusatzan- gabe/@V=“5010“ vorhan- den ist, dann muss das Feld 5010 einmal je Feld 5001 vorhanden sein. vorliegt (Inhalt von FK 4101 = FK 9204 (adt0)) gilt: die FK 3010 vorhanden und FK 3006 = 5.2.0 ist, dann muss für min. eine der unter FK 5098 angege- benen (N)BSNR in der SA „besa“ zu dieser (N)BSNR (FK 5098 gleich FK 0201) das Feld 0224 (Produkt- typversion des Konnek- tors) vorhanden sein.  die FK 4103 vorhanden ist und den Wert 3 besitzt, muss der Inhalt des Feldes 8000 = 0102 sein. den ist, dann muss auch die FK 4109 vorhanden sein.  FK 4103 = 3, dann muss die FK 4115 vorhanden sein. Einlesen einer eGK als auch für den erfolgreichen Abruf der Versichertenstammdaten vom Fachdienst VSDM 2.0. Einlesen einer eGK als auch für den erfolgreichen Abruf der Versichertenstammdaten vom Fachdienst VSDM 2.0. ist der Tag der durch den Haus- arzt festgestellten Behandlungs- notwendigkeit anzugeben.
 
@@ -3019,7 +3007,7 @@ muss in dem umschriebe- nen Zeitraum liegen, wel- cher durch die Angabe des Quar
 | 891 | Kontext | Wenn der Inhalt des Fel- | W |  |
 | 892 | Kontext | Wenn für die GOP in Feld | W |  |
 
-Seite 118 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 118 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 nicht mehr als 60 Tage vor dem Datum in FK 5000 lie- gen.  troffenen Satzart mehr als eine FK 5000 enthalten ist, dann erfolgt die Prüfung gegen den ältesten Feldin- halt der FK 5000.  4115 darf nicht größer als das Systemdatum sein.  FK 5001 in der EBM- Stammdatei das XML-Ele- ment ../gnr_zusatzan- gabe /@V=“5050“ vorhan- den ist, muss das Feld FK 5050 vorhanden sein. FK 5001 in der EBM- Stammdatei das XML-Ele- ment ../gnr_zusatzan- gabe/@V=“5051“ vorhan- den ist, muss das Feld FK 5051 vorhanden sein. FK 5001 in der EBM- Stammdatei das XML-Ele- ment ../gnr_zusatzan- gabe/@V=“5052“ vorhan- den ist, muss das Feld FK 5052 vorhanden sein. des 5077 = “999999”, dann muss mindestens ein Feld 5078 vorhanden sein. FK 5001 in der EBM- weis erhalten, dass für den Tag der Terminvermittlung ein rela- tives altes Datum eingegeben wurde.
 
@@ -3038,7 +3026,7 @@ nicht mehr als 60 Tage vor dem Datum in FK 5000 lie- gen.  troffenen Satzart meh
 
 Seite 119 von 207 / KBV /
 
-Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 ment ../gnr_zusatzan- gabe/@V=“5077“ vorhan- den ist, muss das Feld FK 5077 mindestens einmal vorhanden sein. des 5077 ungleich “999999”, dann darf das Feld 5078 nicht vorhan- den sein. FK 5005 vorhanden sind, dann muss die Anzahl der vorhandenen FK 5050 gleich dem Wert der FK 5005 entsprechen. den ist, dann dürfen die FK 4109 und FK 3010 und FK 4108 und FK 3006 nicht vorhanden sein.  den ist, dann sollte auch die FK 4252 und FK 4253 vorhanden sein darf nicht größer dem Da- tum der FK 5000 sein. darf nicht mehr als 60 den und die FK 5005 ist nicht vorhanden. handen und die FK 5005 ist vor- handen, dann muss die FK 5005 den Wert 002 besitzen.  handen und die FK 5005 ist nicht vorhanden.  Die FK 5005 kann nur mit einem Wert mindestens 002 vorkommen. 20260424 
 
@@ -3072,7 +3060,7 @@ Das Feld FK 4219 dient der eindeutigen Abgrenzung zu den Feldern FK 4218 und Fel
 
 Zusätzlich zur (N)BSNR ist jeweils die „Lebenslange Arztnummer (LANR)“ bzw. zur ASV weils die „Lebenslange Arztnummer (LANR)“ oder die „Pseudo
 
-Seite 120 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 120 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 -vitro-diagnostische Auftragsleistungen) verwenden.
 
@@ -3120,7 +3108,7 @@ Stellt ein Vertragsarzt in seiner Funktion als Knappschaftsarzt für einen Patie
 
 ________________
 
-Seite 121 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 121 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 ---
 
@@ -3154,7 +3142,7 @@ Ansonsten werden bestehende Felder des ADT-Datenpakets gemäß der nachfolgenden
 | 5011 | Sachkosten-Bezeichnung | von Sachkosten-Bezeichnungen bzw.  3.6.5.1 | 5489 |
 | 5012 | Sachkosten/Materialkosten in | von Sach-/Materialkosten in Cent bzw.  3.6.5.1 | 52458 |
 
-Seite 122 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 122 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 rechnung zur Übertragung … bzw. „Pseudoziffern für ASV-Leistungen außerhalb des EBM“ gemäß Kapitel der GOÄ-Nummer der erbrachten Leis- tung gemäß Kapitel des Preises in Cent zur GOÄ-Nummer gemäß Kapitel 
 
@@ -3198,7 +3186,7 @@ Pseudo-GOP: 88500
 
 GOÄ-Nummer: 5489
 
-Seite 123 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 123 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 und Anlage 5 zur Vereinbarung gemäß § 116b
 
@@ -3252,7 +3240,7 @@ Hinweis: Sowohl die Angabe des TNM-Status als auch die Angabe der Progression k�
 
 Beispiele:  Angabe TNM-Status ohne Progression: rT1N2M1G2R1  Angabe TNM-Status mit Progression: rT1N2M1G2R1+1  Angabe Progression ohne TNM-Status: 1
 
-Seite 124 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 124 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 KBV_ASV_AV_Anlage 6
 
@@ -3302,7 +3290,7 @@ Ein Datensatz der Satzart ”0109” besteht aus Feldern mit den Kennungen:
 - ”5xxx” Leistungsfelder
 - ”6xxx” Diagnosefelder
 
-Seite 125 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 125 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 - -Datenpaketes abzulegen.
 
@@ -3334,7 +3322,7 @@ Seite 125 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. Novemb
 | 0131 | 1 |  |  | Telefaxnummer des SB | K |  |  |
 | 0103 | 1 |  |  | Software | M |  | Name der zugelasse- |
 
-Seite 126 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 126 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 ### Satzart: KADT-Datenpaket-Header „kad0“
 
@@ -3372,7 +3360,7 @@ Seite 126 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. Novemb
 | 3006 | 1 |  |  | CDM Version | m | Regel 791 | vgl. Kapitel 7 |
 | 3010 | 1 |  |  | Datum und Uhrzeit der On- | m | falls eGK ein- | vgl. Kapitel 7 |
 
-Seite 127 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 127 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 ### Satzart: KADT-Datenpaket-
 
@@ -3404,7 +3392,7 @@ paket neimittelverordnungs- software, sofern vor- handen lineprüfung und  Aktua
 | 3115 | 1 |  |  | Anschriftenzusatz | K |  |  |
 | 3112 | 1 |  |  | PLZ | K |  | PLZ der Patientenad- |
 
-Seite 128 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 128 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 und -aktualisierung führten On- und -aktuali- sierung auf der eGK ge- speichert wurde, vor- handen oder falls die Versi- cherten- stammdaten erfolgreich vom Fach- dienst VSDM 2.0 abgerufen wurden. resse resse
 
@@ -3433,7 +3421,7 @@ und -aktualisierung führten On- und -aktuali- sierung auf der eGK ge- speichert
 | 4134 | 1 |  |  | Kostentraegername | m | Regel 791 |  |
 | 4131 | 1 |  |  | BesonderePersonengruppe | M |  |  |
 
-Seite 129 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 129 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 chertenkarte im Quartal chertenkarte eingelesen wurde oder falls die Versi- cherten- stammdaten erfolgreich vom Fach- dienst VSDM 2.0 abgerufen wurden. kasse biles Lesegerät)
 
@@ -3463,7 +3451,7 @@ chertenkarte im Quartal chertenkarte eingelesen wurde oder falls die Versi- cher
 | 5000 | n |  |  | Leistungstag | M |  | Datum der erbrachten |
 | 5001 |  | n |  | GNR | m |  | Gebührennummer |
 
-Seite 130 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 130 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 mit Refresher chen Kuraufenthaltes Refresher Refresher Refresher Wochen nahmen angeregt nahmen durchgeführt
 
@@ -3501,7 +3489,7 @@ Um die ordnungsgemäße Weiterleitung der Abrechnungsdatei in der Abrechnungsste
 
 Die Feldtabelle dient der Prüfung der Feldinhalte. Einige Prüfungen können sofort anhand der Eintragung in  dieser Tabelle durchgeführt werden, während zu weiteren Prüfungen in die Regeltabelle (vgl. Kapitel  bzw. in untergeordnete Tabellen verzweigt werden muss. In der Feldtabelle ist jeder Eintrag eindeutig ei-nem Feld zugeordnet. Die Einträge „kvxn“ (n= 0,1,2,3) sind ein Verweis auf die KV (vgl. Kapitel 1.6.2
 
-Seite 131 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 131 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 sind sowohl 4.7.2
 
@@ -3535,7 +3523,7 @@ tungserbringung (LANR) des Vertragsarz- tes/Vertragspsychotherapeu- stand
 | 3006 | CDM Version | 5-11 | a | 055  308  791 |  |  |
 | 3010 | Datum und Uhrzeit der | 14 | n | 060  865 |  | 20191024101010 |
 
-Seite 132 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 132 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 cher (SV) 17 treuer (SB) Onlineprüfung und AG
 
@@ -3558,7 +3546,7 @@ cher (SV) 17 treuer (SB) Onlineprüfung und AG
 | 3109 | Hausnummer |  | a |  |  |  |
 | 3110 | Geschlecht | 1 | a | 533 | M = männlich |  |
 
-Seite 133 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 133 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 mestamp) lineprüfung und - aktu- dienstes  128  20  45  45 durchgeführt eGK erforderlich technisch nicht möglich ungültig rungszertifikats technisch nicht möglich technisch nicht möglich und ma- ximaler Offline-Zeitraum über- schritten  20  46
 
@@ -3583,7 +3571,7 @@ mestamp) lineprüfung und - aktu- dienstes  128  20  45  45 durchgeführt eGK er
 | 4108 | Zulassungsnummer | ≤ 40 | a |  |  | INGHC;  (Hersteller-ID; |
 | 4109 | letzter Einlesetag der | 8 | d | 791  876 |  |  |
 
-Seite 134 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 134 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 (mobiles Lesegerät) Versichertenkarte im Quartal ORGA930M; 4.9.0:1.0.0 ProduktKürzel; Produktversion (=Firmwarever- sion: Hardware- version))
 
@@ -3598,7 +3586,7 @@ Seite 134 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. Novemb
 | 4131 | BesonderePersonen- | 2 | a | 530 | 00 = keine Besondere Personen- 04 = BSHG (Bundessozialhilfegesetz) |  |
 | 4132 | DMP_Kennzeichnung | 2 | a | 536 | 00 = kein DMP-Kennzeichnen          (Defaultwert)  01 = Diabetes mellitus Typ 2  02 = Brustkrebs  03 = Koronare Herzkrankheit  04 = Diabetes mellitus Typ 1  05 = Asthma bronchiale   06 = COPD (chronic obstructive pul- monary          disease)  07 = Chronische Herzinsuffizienz  08 = Depression  09 = Rückenschmerz  10 = Rheuma  11 = Osteoporose  12 = Adipositas Erwachsene  13 = Adipositas Kinder und Jugendli- 30 = Diabetes Typ 2 und KHK  31 = Asthma und Diabetes Typ 2  32 = COPD und Diabetes Typ 2  33 = COPD und KHK  34 = COPD, Diabetes Typ 2 und KHK  35 = Asthma und KHK  36 = Asthma, Diabetes Typ 2 und  37 = Brustkrebs und Diabetes Typ 2  38 = Diabetes Typ 1 und KHK  39 = Asthma und Diabetes Typ 1  40 = Asthma und Brustkrebs  41 = Brustkrebs und KHK |  |
 
-Seite 135 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 135 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 zEnde gruppe gruppe (Defaultwert)       § 264 SGB V
 
@@ -3613,7 +3601,7 @@ zEnde gruppe gruppe (Defaultwert)       § 264 SGB V
 | 4261 | Kurart | 1 | n | 106  382 | 1 = Ambulante Vorsorgeleistung zur   2 = Ambulante Vorsorgeleistung bei   3 = Ambulante Vorsorgeleistung für | 1 |
 | 4262 | Durchführung   als Kompaktkur | 1 | n | 101  382  383  881 |  | 1 |
 
-Seite 136 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 136 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 Beginn Typ 2 und KHK Typ 2 und KHK  Krankheitsverhütung  bestehenden Krankheiten Kinder
 
@@ -3633,7 +3621,7 @@ Beginn Typ 2 und KHK Typ 2 und KHK  Krankheitsverhütung  bestehenden Krankheite
 | 4271 | Kompaktkur nicht   möglich | 1 | n | 101  383 |  | 1 |
 | 4272 | Durchführung als Kom- | 1 | n | 101  317  318  382  383  866  881  882  883 |  |  |
 
-Seite 137 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 137 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 in Wochen rung in Wochen Maßnahmen durchge- führt paktkur mit Refresher
 
@@ -3651,7 +3639,7 @@ in Wochen rung in Wochen Maßnahmen durchge- führt paktkur mit Refresher
 | 5001 | Gebührennummer | 5, 6 | a | 042  203  kvx1 |  | 00001U |
 | 5098 | (N)BSNR des Ortes der | 9 | n | 049  730 |  |  |
 
-Seite 138 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 138 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 tung des Kuraufenthal- bei Refresher bei Refresher 2 bei Refresher (GNR) Leistungserbringung
 
@@ -3675,7 +3663,7 @@ tung des Kuraufenthal- bei Refresher bei Refresher 2 bei Refresher (GNR) Leistun
 
 Seite 139 von 207 / KBV / Datensatzbeschreibung KVDT /
 
-Version 6.08 / 13. November 2026
+Version 6.10 / 27. November 2026
 
 mer (LANR) des Ver- tragsarztes/Vertrags- psychotherapeuten tatbestand der Satzbeschreibung der AVS kvx3 
 
@@ -3698,7 +3686,7 @@ Die mit Sternchen (*) gekennzeichneten Regeln sind nur für die Fallaufbereitung
 | 016 | Format | QJJJJ | F | Q = Quartal, JJJJ = Jahr |
 | 017 | Format | nnmmm | F | nn = KV-Kennung  mmm = Seriennummer  Wertebereich nn:  01 = KV Schleswig-Holstein  02 = KV Hamburg  03 = KV Bremen  06 = Aurich  07 = Braunschweig  08 = Göttingen  09 = Hannover  10 = Hildesheim  11 = Lüneburg  12 = Oldenburg  13 = Osnabrück  14 = Stade  15 = Verden  16 = Wilhelmshaven  17 = KV Niedersachsen  18 = Dortmund  19 = Münster  20 = KV Westfalen-Lippe  21 = Aachen  24 = Düsseldorf  25 = Duisburg  27 = Köln  28 = LinkerNiederrhein  31 = Ruhr |
 
-Seite 140 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026 60 Parameter status
+Seite 140 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026 60 Parameter status
 
 ---
 
@@ -3709,7 +3697,7 @@ Seite 140 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. Novemb
 
 Seite 141 von 207 / KBV / Datensatzbeschreibung KVDT
 
-/ Version 6.08 / 13. November 2026
+/ Version 6.10 / 27. November 2026
 
 status 51 = KV Rheinland-Pfalz mern 
 
@@ -3728,7 +3716,7 @@ status 51 = KV Rheinland-Pfalz mern
 | 050 | Format | Nnnnnnmff  mit  m = Prüfziffer, wobei „nnnnnn“ un- ff = erlaubter Inhalt gemäß Anlage | F | Verfahren zur Bestimmung der |
 | 052 | Format | a/n[n][n]/JJMM/nn/aaa | F | a = [V, X, Y, Z]  n = numerisch |
 
-Seite 142 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 142 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 162 gleich „555555“ sein muss 35 des BAR-Schlüsselverzeichnisses, tolerierter Ersatzwert für die Ziffern  9: 00 status reich: JJJJMM00, JJJJ0000, 00000000 = Monat, JJ = Jahr, nn = Unter- versionsnummer Prüfziffer vgl.
 
@@ -3753,7 +3741,7 @@ Seite 142 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. Novemb
 | 168 | erlaubter In- | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 | F |  |
 | 174 | erlaubter In- | 00, 01, 02, 03, 04, 05, 06, 07, 08, 09 | F |  |
 
-Seite 143 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 143 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 halt halt halt halt halt halt  halt 73, 78-81, 83, 85-88, 93-96, 98, 99 halt halt halt halt status Tag, hh = Stunde, mm = Minute, ss = Sekunde triebsstättennummern + Knapp- schaft
 
@@ -3777,7 +3765,7 @@ halt halt halt halt halt halt  halt 73, 78-81, 83, 85-88, 93-96, 98, 99 halt hal
 
 Seite 144 von 207 / KBV /
 
-Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 74799  Maschinendatum 5.2.0 und FK 3012 vorhanden ist, dann darf FK 3012 nicht den Wert 99999 haben. 5.2.0 und FK 3012 vorhanden ist, dann muss FK 3012 den Wert 99999 haben. gilt:  Versi- cherungsschutz Ende (FK 4110) status und 5-stellig handen und 9-stellig 74799 darf in der Abrechnung nicht an die KVen übermittelt in Anbieterstammdatei, dann gilt:  (/JJMM/) + Gültigkeitsdauer in Monaten (/MM/) + 12 Monate) > = Angabe in Feld „Abrech- nungsquartal“ (FK 9204)
 
@@ -3796,7 +3784,7 @@ Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
 | 490 | Kontext | Wenn zu dem ICD-Code (FK | W | SDICD |
 | 491 | Kontext | Wenn zu dem ICD-Code (FK 6001 / | W | SDICD |
 
-Seite 145 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 145 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 status Anrei- setag (FK 4264) ist, dann gilt:   Abrei- setag (FK 4265) ist und die FK 4266 vorhanden ist, dann gilt:  Kurab- bruch am (FK 4266) 2, darf das Feld 4262 oder 4272 vorhanden sein handen ist, darf das Feld 4271 vor- handen sein 6001/3673) in der SDICD die Ele- mente „ untere_altersgrenze und/oder „ obere_altersgrenze existieren, dann muss das aus dem Geburtsdatum FK 3103 berechnete Alter oberhalb der „ unteren_al- tersgrenze “ und unterhalb der obere_altersgrenze “ liegen. altersbe- zug_fehlerart “ ist „m“.  das Höchstalter wird prüfmodul- seitig zu Quartalsbeginn und Min- destalter zu Quartalsende berech- net 6001/3673) in der SDICD das Ele- krankheit_in_mitteleu- ropa_sehr_selten “ mit Inhalt V=“j“ existiert, dann Warnhinweis „ Bitte Kodierung überprüfen: Diagnosen dieses Kodes sind in Mitteleuropa sehr selten 3673) in der SDICD das Element 
 
@@ -3816,7 +3804,7 @@ status Anrei- setag (FK 4264) ist, dann gilt:   Abrei- setag (FK 4265) ist und d
 | 728 | Kontext | Der Inhalt von FK 6001/3673 muss | F | SDICD |
 | 729 | Kontext | Wenn zu einer Diagnose (FK 6001 | F | SDICD |
 
-Seite 146 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 146 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 geschlechtsbezug “ existiert und der Inhalt von „ geschlechtsbe- zug_fehlerart “ mit V=“m“ definiert ist , und diese Bedingung nicht mit dem Geschlecht des Patienten (FK 3110) übereinstimmt, muss FK 6008 bzw. 3677 vorhanden sein /3673) in der SDICD das Element „schlüsselnummer_mit_inhalt_be- legt“ mit Inhalt „n“ existiert, darf diese nicht übertragen werden 10, 11, 12, 13, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58 als Element „ icd_code “ und dem In- halt V=“j“ von Kindelement „ abre- chenbar “  in der SDICD vorhanden sein. /3673) das Element „ notations- kennzeichen “ (SDICD) mit Inhalt  „*“ oder „!“ existiert (=Sekundärcode), muss mind. ein ICD-Code FK 6001/3673 ohne „ notationskennzei- chen “ (SDICD) oder  wenn vorhan- den, mit Inhalt „+“  (=Primärcode) vorhanden sein. status
 
@@ -3833,7 +3821,7 @@ geschlechtsbezug “ existiert und der Inhalt von „ geschlechtsbe- zug_fehlera
 | 814 | Kontext | Wenn der Inhalt des Feldes 8000 =  Versions- entsprechen. | W |  |
 | 817 | Kontext | Wenn zu einem ICD-Code (Feldin- | W | SDICD |
 
-Seite 147 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 147 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 status nem der Werte aus FK 0201 (SA tuellen Quartalsfällen (nicht bei „besa“) übereinstimmen, sofern Vorquartalsfällen) kein Vorquartalsfall vorliegt (Inhalt von FK 5000 liegt innerhalb von FK 9204 (kadt0)). nem der Werte aus FK 0212 (SA tuellen Quartalsfällen (nicht bei „besa“) übereinstimmen, sofern der Vorquartalsfällen) Wert in FK 5099 ungleich „999999900“ ist (wenn Inhalt von FK 5000 innerhalb von FK 9204 (kadt0)). 6001/3673) in der SDICD die Ele- mente „ untere_altersgrenze und/oder „ obere_altersgrenze existieren, dann muss das aus dem Geburtsdatum FK 3103 berechnete Alter oberhalb der „ unteren_al- tersgrenze “ und unterhalb der obere_altersgrenze “ liegen. altersbe- zug_fehlerart “ ist „k“.  das Höchstalter wird prüfmodul- seitig zu Quartalsbeginn und Min- destalter zu Quartalsende berech- net )wert „888888800“ ist obsolet und als Feldinhalt von FK 0212, 4241, 4242, 5099 unzulässig. müssen die Felder 3006, 3119, 4133 lässig ab 01.01.2015 und 4134 vorhanden sein.  kad0 ist, dann muss der Inhalt des Feldes 9212 der aktuellen angabe halt FK 6001 bzw. 3673) in der SDICD das Element „ geschlechtsbe- zug “ existiert und der Inhalt von 
 
@@ -3849,7 +3837,7 @@ status nem der Werte aus FK 0201 (SA tuellen Quartalsfällen (nicht bei „besa�
 | 866 | Kontext | Wenn die FK 4272 nicht vorhanden  Datum und Uhrzeit der Onlineprü-   Wenn die FK 4272 vorhanden ist,  Datum und Uhrzeit der Onlineprü- | W |  |
 | 867 | Kontext | Wenn die Feldkennung 4266 vor- dann muss die Feldkennung Datum    Wenn die Feldkennung 4278 vor- dann muss die Feldkennung Datum | W |  |
 
-Seite 148 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 148 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 status geschlechtsbezug_fehler- art “ = „k“ ist und kein Feld 6008 / 3677 vorhanden ist, dann muss das Geschlecht in FK 3110 (sofern 3110  U, X, D) zu der Angabe unter Ele- ment „geschlechtsbezug“ (SDICD) passen. “Z01.7“ ist, dann muss der Feldin- halt von FK 6003 = „G“ sein. fung und -aktualisierung (Ti- mestamp) (FK 3010) Anreisetag (FK 4264) ist, dann gilt:  fung und -aktualisierung (Ti- mestamp) (FK 3010)  Abreisetag (FK 4265) dann gilt:  fung und -aktualisierung (Ti- mestamp) (FK 3010)  Abreisetag (FK 4277) und Uhrzeit der Onlineprüfung und -aktualisierung (Timestamp) (FK 3010) <= Kurabbruch am (FK 4266) sein und Uhrzeit der Onlineprüfung und -aktualisierung (Timestamp) (FK 3010) <= Kurabbruch am als Teil 2 bei Refresher (FK 4278) sein 
 
@@ -3869,7 +3857,7 @@ status geschlechtsbezug_fehler- art “ = „k“ ist und kein Feld 6008 / 3677 
 
 Seite 149 von 207 / KBV /
 
-Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 dann muss auch die FK 4109 vor- handen sein.  müssen dann dürfen die Felder 4276 und 4277 vorhanden sein. das Feld 4278 vorhanden sein. die FK 4272 oder keine gesetzt sein. dann gilt:  in den folgenden Zeiträumen lie- gen:  <= 4265  4277 vorhanden sind, dann gilt: in den folgenden Zeiträumen lie- gen:  <= 4265        und <= 4266  4277 sein vorhanden sind, dann gilt in den folgenden Zeiträumen lie- gen:  <= 4265  4277 und        <= 4278 status Einlesen einer eGK als auch für den erfolgreichen Abruf der Ver- sichertenstammdaten vom Fach- dienst VSDM 2.0. als Refresher ab.  ten sowie zum zweiten Teil der Kur als Refresher ab.  ten sowie zum zweiten Teil der Kur. Allerdings wird der erste Teil vorzeitig abgebrochen. als Refresher ab.  ten sowie zum zweiten Teil der Kur. Allerdings wird der zweite Teil vorzeitig abgebrochen. 
 
@@ -3887,7 +3875,7 @@ dann muss auch die FK 4109 vor- handen sein.  müssen dann dürfen die Felder 42
 
 Vorderseite Kurarztschein:
 
-Seite 150 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 150 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 die FK 4278 vorhanden sind, dann gilt in den folgenden Zeiträumen lie- gen:  <= 4265        und <= 4266  4277 und         <= 4278 dann dürfen die FK 4109 und FK 3010 und FK 4108 und FK 3006 nicht vorhanden sein.  Hinweise der Satzart mehrfach vorkommen status als Refresher ab.  ten sowie zum zweiten Teil der Kur. Allerdings werden der erste und zweite Teil abgebrochen. dung
 
@@ -3920,7 +3908,7 @@ Reihenfolge, Anzahl und Position der Satzarten innerhalb des SADT-Datenpaketes s
 
 - Satz ”sad0” ist einmal vorhanden. Er ist als erster Satz des SADT-Datenpaketes abzulegen.
 
-Seite 151 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 151 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 
 ---
@@ -3957,7 +3945,7 @@ Im Folgenden werden die bereits definierten Sätze beschrieben:
 
 ### Satzart: SADT-Datenpaket-
 
-Seite 152 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 152 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 - -Datenpaket einmal vorhanden. Er ist als letzter Satz des SADT Datenpaketes
 
@@ -3999,7 +3987,7 @@ Seite 152 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. Novemb
 | 4101 | 1 |  |  |  | Quartal | M |  | Quartal des Behand- |
 | 4104 | 1 |  |  |  | Abrechnungs-VKNR | M |  |  |
 
-Seite 153 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 153 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 ### Satzart: SADT-Datenpaket-
 
@@ -4041,11 +4029,11 @@ paket nen Software oder Softwarevariante. Bei Einsatz einer Software- variante i
 
 ________________
 
-Seite 154 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 /
+Seite 154 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 /
 
 ### Überweisung ”sad2”
 
-13. November 2026
+27. November 2026
 
 CONCAT-Methode Cent tungserbringung (LANR) des Vertragsarztes/Ver- tragspsychotherapeuten len 9  15 aus FK 3005) Kapitel lungsfalles, QJJJJ len 9  15 aus FK 3005) 
 
@@ -4079,7 +4067,7 @@ CONCAT-Methode Cent tungserbringung (LANR) des Vertragsarztes/Ver- tragspsychoth
 | 3005 | 1 |  |  |  | Kennziffer SA | M |  |  |
 | 4101 | 1 |  |  |  | Quartal | M |  | Quartal des Behand- |
 
-Seite 155 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 155 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 Cent tungserbringung (LANR) des Vertragsarztes/Ver- tragspsychotherapeuten Nummer des überwei- senden Vertragsarztes  oder Name des Arztes  Kapitel lungsfalles, QJJJJ
 
@@ -4114,7 +4102,7 @@ Die Feldtabelle dient der Prüfung der Feldinhalte. Einige Prüfungen können so
 | 0102 | Softwareverantwort- |  | a |  |  | KBV Arztsoft- |
 | 0103 | Software |  | a |  |  | DOCSFUN |
 
-Seite 156 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 156 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 15 aus FK 3005) Kapitel Cent erbringung des Vertragsarztes/Vertragspsy- chotherapeuten licher (SV)  60 ware GmbH  60 
 
@@ -4144,9 +4132,9 @@ Seite 156 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. Novemb
 | 4111 | Kostentraegerken- | 9 | n | 202 |  | 101568008 |
 | 4205 | Auftrag |  | a |  |  |  |
 
-Seite 157 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 /
+Seite 157 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 /
 
-13. November 2026
+27. November 2026
 
 betreuer (SB) der Software id9 322 
 
@@ -4170,7 +4158,7 @@ betreuer (SB) der Software id9 322
 | 8000 | Satzart | 4 | a | 523 | sad0 = SADT-Datenpaket-Header  sad9 = SADT-Datenpaket-Abschluss  sad1 = SADT-ambulante Behandlung  sad2 = SADT-Überweisung  sad3 = SADT-belegärztliche Behand- |  |
 | 9102 | Empfänger | 2 | n | 524  kvx0 | 18 = Dortmund  19 = Münster  21 = Aachen  24 = Düsseldorf  25 = Duisburg  27 = Köln  28 = Linker Niederrhein | 27 |
 
-Seite 158 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 158 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 weisers nummer des Über- weisers  60 (GNR)  60 dungstext  60 alkosten in Cent der Leistungserbrin- gung nummer (LANR) des Vertragsarztes/Ver- tragspsychothera- peuten 20 = Dortmund kung stift
 
@@ -4197,7 +4185,7 @@ Die mit Sternchen (*) gekennzeichneten Regeln sind nur für die Fallaufbereitung
 | 016 | Format | QJJJJ | F | Q = Quartal, JJJJ = Jahr |
 | 017 | Format | nnmmm | F | nn = KV-Kennung  mmm = Seriennummer  Wertebereich nn:  01 = KV Schleswig-Holstein  02 = KV Hamburg  03 = KV Bremen  06 = Aurich  07 = Braunschweig  08 = Göttingen  09 = Hannover  10 = Hildesheim  11 = Lüneburg  12 = Oldenburg  13 = Osnabrück  14 = Stade  15 = Verden |
 
-Seite 159 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 159 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 SADT-Datenpaket der Satzbeschrei- bung  11 der AVS id9 xxx Parameter  60 status 
 
@@ -4211,7 +4199,7 @@ SADT-Datenpaket der Satzbeschrei- bung  11 der AVS id9 xxx Parameter  60 status
 
 Seite 160 von 207 / KBV / Datensatzbeschreibung KVDT
 
-/ Version 6.08 / 13. November 2026
+/ Version 6.10 / 27. November 2026
 
 status 
 
@@ -4226,7 +4214,7 @@ status
 | 048 | Format | nddddddnnnnnnnnnnnnna[a][a][a][a ][a][a]    erlaubte Inhalte:    Stellen 2-7  Stellen 8-20  Stellen 21-27 | F |  |
 | 049 | Format | kknnnnnmm  mit  kk = erlaubter Inhalt gemäß Regel | F |  |
 
-Seite 161 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 161 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 Stelle 1 0, 1 TTMMJJ numerisch alphanumerisch 162 status Monat, JJ = Jahr, nn = Unterversi- onsnummer
 
@@ -4248,7 +4236,7 @@ Stelle 1 0, 1 TTMMJJ numerisch alphanumerisch 162 status Monat, JJ = Jahr, nn = 
 | 304 | Kontext | Datum | F | Vermeidung von Fehleingaben |
 | 324 | Kontext | Der Inhalt des Feldes 5000 muss in | F |  |
 
-Seite 162 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 162 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 gleich „555555“ sein muss des BAR-Schlüsselverzeichnisses, to- lerierter Ersatzwert für die Ziffern 8 9: 00 73, 78-81, 83, 85-88, 93-96, 98, 99  74799  Maschinendatum dem umschriebenen Zeitraum liegen, welcher durch die Angabe des Quar- tals (4101) definiert ist status Prüfziffer vgl. den Betriebsstättennummern + Knappschaft 5-stellig 74799 darf in der Abrechnung nicht Anbieterstammdatei, dann gilt:  (/JJMM/) + Gültigkeitsdauer in Mo- naten (/MM/) + 12 Monate) > = An- gabe in Feld „Abrechnungsquartal“ (FK 9204)
 
@@ -4267,7 +4255,7 @@ gleich „555555“ sein muss des BAR-Schlüsselverzeichnisses, to- lerierter Er
 | 815 | Kontext | Wenn der Inhalt des Feldes 8000 =  Versions- entsprechen. | W |  |
 | 999* | besondere Hin- | wird von KV überlesen, kann in jeder |  | Für Praxiscomp. Bei Rücksendung |
 
-Seite 163 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 163 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 dann keine Abrechnung über SADT möglich. der Werte aus FK 0201 (SA „besa“) übereinstimmen, sofern kein Vor- quartalsfall vorliegt (Inhalt von FK 4101 = FK 9204 (sad0)). der Werte aus FK 0212 (SA „besa“) übereinstimmen, sofern der Wert in FK 5099 ungleich „999999900“ (In- halt von FK 4101 = FK 9204 (sad0)) )wert „888888800“ ist obsolet und als Feldinhalt von FK 0212, 4241, 4242, 5099 unzulässig. sad0 ist, dann muss der Inhalt des Feldes 9212 der aktuellen angabe weise Satzart mehrfach vorkommen Prüf- Kostenträger abzurechnen. Nachzüglerfällen. Nachzüglerfällen.
 
@@ -4313,7 +4301,7 @@ Im Folgenden werden die bereits definierten Sätze beschrieben.
 |  |  |  |  |  | 1 | 2 | 3 |
 | 8000 | 1 |  |  | Satzart | M |  | Satzart HDRG-Daten- |
 
-Seite 164 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 164 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 HDRG_Ver-
 
@@ -4340,7 +4328,7 @@ Satz ”con0” ist pro Datei einmal vorhanden. Er ist als erster Satz abzulegen
 |  |  |  |  |  | 1 | 2 | 3 |
 | 8000 | 1 |  |  | Satzart | M |  | Satzart HDRG-Daten- |
 
-Seite 165 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 165 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 ### Satzart: HDRG-Datenpaket-Abschluss ”hdrg9”
 
@@ -4363,7 +4351,7 @@ Datenpaket die bei der Systemprü- fung von der KBV ver- geben wird der HDRG-Sat
 | 3013 |  | 1 |  | Prüfziffer des Fachdienstes | k |  | vgl. Kapitel 7 |
 | 3100 | 1 |  |  | Namenszusatz | K |  | vgl. Kapitel 7 |
 
-Seite 166 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 166 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 lineprüfung und -aktualisie- rung (Timestamp) und -aktualisierung eingelesen wurde und falls Daten- satz, der zum Nach- weis einer durchge- führten Onlineprü- fung und - aktualisie- rung auf der eGK gespei- chert wurde, vorhan- den oder falls die Versicher- ten- stammda- ten erfolg- reich vom Fach- VSDM 2.0 abgerufen wurden.
 
@@ -4395,7 +4383,7 @@ lineprüfung und -aktualisie- rung (Timestamp) und -aktualisierung eingelesen wu
 | 3110 | 1 |  |  | Geschlecht | M |  |  |
 | 3111 | 1 |  |  | Aufnahmegewicht | k |  | Aufnahmegewicht in |
 
-Seite 167 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 167 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 adresse tientenadresse resse resse resse resse Gramm bei Kleinkin- dern bis zu 1 Jahr
 
@@ -4421,7 +4409,7 @@ adresse tientenadresse resse resse resse resse Gramm bei Kleinkin- dern bis zu 1
 | 4242 |  | 1 |  | Lebenslange Arztnummer | m |  |  |
 | 5027 | 1 |  |  | Hybrid-DRG Leistung | M |  |  |
 
-Seite 168 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 168 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 bereich (KTAB) chertenkarte im Quartal bis ... cherten- karte ein- gelesen wurde oder falls die Versi- cherten- stammda- ten erfolg- reich vom Fach- dienst VSDM 2.0 abgerufen wurden. zeitraum”
 
@@ -4449,7 +4437,7 @@ bereich (KTAB) chertenkarte im Quartal bis ... cherten- karte ein- gelesen wurde
 
 Die Feldtabelle dient der Prüfung der Feldinhalte. Einige Prüfungen können sofort anhand der Eintragung in  dieser Tabelle durchgeführt werden, während zu weiteren Prüfungen in die HDRG-Regeltabelle bzw. in un-tergeordnete Tabellen verzweigt werden muss. In der Feldtabelle ist jeder Eintrag eindeutig einem Feld zu-geordnet.
 
-Seite 169 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 169 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 tungserbringung (LANR) des Vertragsarz- tes/Vertragspsychothera- peuten Kode) Kode) Abrechnungsbegrün-
 
@@ -4470,7 +4458,7 @@ tungserbringung (LANR) des Vertragsarz- tes/Vertragspsychothera- peuten Kode) Ko
 | 3013 | Prüfziffer des Fach- |  | a |  |  |  |
 | 3100 | Namenszusatz |  | a |  |  | Herzogin |
 
-Seite 170 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 170 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 der Software der Onlineprüfung -aktualisierung (Ti- mestamp) lineprüfung und -ak-  128  dienstes tung durchgeführt erforderlich technisch  nicht möglich ungültig zierungszertifikats technisch nicht möglich technisch  nicht möglich und maximaler Offline- Zeitraum überschritten
 
@@ -4497,7 +4485,7 @@ der Software der Onlineprüfung -aktualisierung (Ti- mestamp) lineprüfung und -
 
 Seite 171 von 207 / KBV / Datensatzbeschreibung KVDT
 
-/ Version 6.08 / 13. November 2026
+/ Version 6.10 / 27. November 2026
 
 46  40 code  40 tung 3 = Familienversicherter 5 = Rentner 02 = Hamburg 03 = Bremen 17 = Niedersachsen 20 = Westfalen-Lippe 38 = Nordrhein 46 = Hessen weise aber noch in Gebrauch (bspw. KVK-WOP) 
 
@@ -4517,7 +4505,7 @@ Seite 171 von 207 / KBV / Datensatzbeschreibung KVDT
 | 4104 | Abrechnungs-VKNR | 5 | n | 017  201  212  790 |  | 27106 |
 | 4106 | Kostenträger-Ab- | 2 | n | 174  778  779  780  818  827 | 00 = Primärabrechnung  01 = Sozialversicherungsabkommen  02 = Bundesversorgungsgesetz  03 = Bundesentschädigungsgesetz  04 = Grenzgänger (GG)  05 = Rheinschiffer (RHS) | 00 |
 
-Seite 172 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 172 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 40 endercode  rechnungsbereich (KTAB) tung (48 = Rheinhessen) (49 = Pfalz) (50 = Trier) 51 = Rheinland-Pfalz 52 = Baden-Württemberg (55 = Nordbaden) (60 = Südbaden) (61 = Nordwürttemberg) (62 = Südwürttemberg) 71 = Bayern 72 = Berlin 73 = Saarland 78 = Mecklenburg-Vorpommern 83 = Brandenburg 88 = Sachsen-Anhalt 93 = Thüringen 98 = Sachsen (SVA) (BVG) (BEG)
 
@@ -4538,7 +4526,7 @@ Seite 172 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. Novemb
 
 ________________
 
-Seite 173 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 173 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 der Versicherten- karte im Quartal zEnde  60 von ... bis ...     60 nengruppe  ehemals BVG tung stellen (SHT) (BVFG) gruppe (Defaultwert) setz) § 264 SGB V recht) schenstaatliches Krankenversi- cherungsrecht: - Personen mit Wohnsitz im Inland, Abrech- nung nach Aufwand leistungen
 
@@ -4550,7 +4538,7 @@ der Versicherten- karte im Quartal zEnde  60 von ... bis ...     60 nengruppe  e
 |  |  |  |  |  |  | nach den §§ 4 und 6 des Asyl- |
 | 4132 | DMP_Kennzeich- | 2 | a | 536 | 00 = kein DMP-Kennzeichnen           (Defaultwert)  01 = Diabetes mellitus Typ 2  02 = Brustkrebs  03 = Koronare Herzkrankheit  04 = Diabetes mellitus Typ 1  05 = Asthma bronchiale   06 = COPD (chronic obstructive pul- monary disease)  07 = Chronische Herzinsuffizienz  08 = Depression  09 = Rückenschmerz  10 = Rheuma  11 = Osteoporose  12 = Adipositas Erwachsene  liche  30 = Diabetes Typ 2 und KHK  31 = Asthma und Diabetes Typ 2  32 = COPD und Diabetes Typ 2  33 = COPD und KHK  34 = COPD, Diabetes Typ 2 und KHK  35 = Asthma und KHK  KHK  37 = Brustkrebs und Diabetes Typ 2  38 = Diabetes Typ 1 und KHK  39 = Asthma und Diabetes Typ 1  40 = Asthma und Brustkrebs  41 = Brustkrebs und KHK  42 = Brustkrebs und COPD  43 = COPD und Diabetes Typ 1  KHK  45 = Asthma, Brustkrebs und Diabe- 46 = Brustkrebs und Diabetes Typ 1  47 = COPD, Diabetes Typ 1 und KHK |  |
 
-Seite 174 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 174 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 tung bewerberleistungsgesetzes (AsylbLG) 13 = Adipositas Kinder und Jugend- 36 = Asthma, Diabetes Typ 2 und 44 = Brustkrebs, Diabetes Typ 2 und 
 
@@ -4565,12 +4553,12 @@ tung bewerberleistungsgesetzes (AsylbLG) 13 = Adipositas Kinder und Jugend- 36 =
 | 4218 | (N)BSNR des Über- | 9 | n | 049 |  |  |
 | 4242 | Lebenslange Arzt- | 9 | n | 056  764 |  |  |
 | 5009 | freier Begrün- |  | a |  |  | Dokumentation |
-| 5027 | Hybrid-DRG Leis- | 4,5 | a | 066  221 |  | G24M |
+| 5027 | Hybrid-DRG Leis- | 4,5 | a | 066  221 |  | G24M  oder   G241 |
 | 5028 | Datum Beginn der | 8 | d | 365  390  706 |  | 20240502 |
 | 5029 | Datum Ende der | 8 | d | 366 |  | 20240503 |
 | 5030 | Beatmungsstunden | ≤4 | n | 896 |  | 0 |
 
-Seite 175 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 175 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 schutzBeginn weisers  nummer des Über- weisers  60 dungstext tung Leistung Leistung tung tes Typ 2 Typ 2 und KHK Typ 2 und KHK Typ 1 und KHK Typ 1 und KHK der Abrechnungs- begründung
 
@@ -4589,7 +4577,7 @@ schutzBeginn weisers  nummer des Über- weisers  60 dungstext tung Leistung Leis
 | 6011 | Nebendiagnose | 3, 5, 6 | a | 024  493  494  498  499  735  737 |  |  |
 | 6012 | Seitenlokalisation | 1 | a | 110 | R = rechts  L = links  B = beidseitig |  |
 
-Seite 176 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 176 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 OPS der Leistungserbrin- gung nummer (LANR) des Vertragsarztes/Ver- tragspsychothera- peuten (ICD-10-GM-Kode) (ICD-10-GM-Kode) tung 31.12.2025)
 
@@ -4612,7 +4600,7 @@ Die mit Sternchen (*) gekennzeichneten Regeln sind nur für die Fallaufbereitung
 | **R-Nr** | Kategorie | Prüfung | Prüf- | Erläuterung |
 | 017 | Format | nnmmm | F | nn = KV-Kennung  mmm = Seriennummer  Wertebereich nn:  01 = KV Schleswig-Holstein  02 = KV Hamburg  03 = KV Bremen  06 = Aurich  07 = Braunschweig  08 = Göttingen  09 = Hannover  10 = Hildesheim  11 = Lüneburg  12 = Oldenburg  13 = Osnabrück  14 = Stade  15 = Verden  16 = Wilhelmshaven  17 = KV Niedersachsen  18 = Dortmund |
 
-Seite 177 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 177 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 Hybrid-DRG-Daten- paket der Satzbeschrei- bung  60 Parameter tung hdrg0 = Hybrid-DRG -Datenpa- ket-Header hdrg9 = Hybrid-DRG -Datenpa- ket-Abschluss hdrg1 = Hybrid-DRG status
 
@@ -4625,7 +4613,7 @@ Hybrid-DRG-Daten- paket der Satzbeschrei- bung  60 Parameter tung hdrg0 = Hybrid
 
 Seite 178 von 207 / KBV / Datensatzbeschreibung KVDT
 
-/ Version 6.08 / 13. November 2026
+/ Version 6.10 / 27. November 2026
 
 status 
 
@@ -4643,7 +4631,7 @@ status
 | 049 | Format | Kknnnnnmm  mit  kk = erlaubter Inhalt gemäß Regel 162  nnnnn = Seriennummer  mm = [undefiniert] | F |  |
 | 052 | Format | a/n[n][n]/JJMM/nn/aaaa | F | a = [V, X, Y, Z] |
 
-Seite 179 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 179 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 status mern reich: JJJJMM00, JJJJ0000, 00000000 = Monat, JJ = Jahr, nn = Unter- versionsnummer 
 
@@ -4659,24 +4647,24 @@ status mern reich: JJJJMM00, JJJJ0000, 00000000 = Monat, JJ = Jahr, nn = Unter- 
 | 056 | Format | nnnnnnmff  mit  nnnnnn = ID, wobei „nnnnnn“ ungleich  m = Prüfziffer  ff = erlaubter Inhalt gemäß Anlage 35 | W | Verfahren zur Bestimmung der  5 |
 | 058 | Format | JJJJMMTTJJJJMMTT | F | TT = Tag, MM = Monat,  JJJJ = Jahr |
 | 060 | Format | JJJJMMTThhmmss | F | JJJJ = Jahr, MM = Monat, TT = |
-| 066 | Format | anna  oder   annan  oder   annaa | F | a = A-Z (ohne Umlaute) [nur  n = numerisch (0-9) |
+| 066 | Format | anna  oder   annn  oder   annan  oder   annaa | F | a = A-Z (ohne Umlaute) [nur  n = numerisch (0-9) |
 | 110 | erlaubter Inhalt | R, L, B | F |  |
 | 116 | erlaubter Inhalt | 1, 3, 5 | F |  |
 | 142 | erlaubter Inhalt | 1 | F |  |
 | 162 | erlaubter Inhalt | 01-03, 06-21, 24, 25, 27, 28, 31, 37-73, | F | UKV/OKV-Kennung in der Be- |
 | 174 | erlaubter Inhalt | 00, 01, 02, 03, 04, 05, 06, 07, 08, 09 | F |  |
 | 178 | erlaubter Inhalt | R, L | F |  |
-| 201 | Existenzprüfung | Kassendatei | I | Abrechnungs-VKNR vorhanden |
 
-Seite 180 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 180 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
-„555555“ sein muss des BAR-Schlüsselverzeichnisses, tole- rierter Ersatzwert für die Ziffern 8 - 9: 00 78-81, 83, 85-88, 93-96, 98, 99 status Prüfziffer vgl. Tag, hh = Stunde, mm = Minute, ss = Sekunde Großbuchstaben] triebsstättennummer + Knapp- schaft und 5-stellig
+„555555“ sein muss des BAR-Schlüsselverzeichnisses, tole- rierter Ersatzwert für die Ziffern 8 - 9: 00 78-81, 83, 85-88, 93-96, 98, 99 status Prüfziffer vgl. Tag, hh = Stunde, mm = Minute, ss = Sekunde Großbuchstaben] triebsstättennummer + Knapp- schaft
 
 ---
 
 | HDRG-REGELTABELLE | | | | |
 |---|---|---|---|---|
-| **R-Nr** | Kategorie | Prüfung | status | Erläuterung |
+| **R-Nr** | Kategorie | Prüfung | Prüf- | Erläuterung |
+| 201 | Existenzprüfung | Kassendatei | I | Abrechnungs-VKNR vorhanden |
 | 202 | Existenzprüfung | Kassendatei | I | Krankenkassennummer (IK) vor- |
 | 212 | erlaubter Inhalt |  | F | Der Kostenträger mit der VKNR |
 | 221 | Existenzprüfung | Prüfung, ob der übermittelte Wert in | W |  |
@@ -4691,26 +4679,25 @@ Seite 180 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. Novemb
 | 322 | Kontext | Falls FK 4133 vorhanden ist, dann gilt:  OP-Datum (FK 5034) >= Versicherungs- | W | Vermeidung von Fehleingaben |
 | 364 | Kontext | Wenn das Feld 4125 vorhanden ist, | W | Vermeidung von Fehleingaben |
 
-Seite 181 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 181 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
-74799 der Stammdatei für Hybrid-DRGs (SDH- DRG) enthalten ist.   Maschinendatum sind, muss FK 3006 vorhanden sein. und FK 3012 vorhanden ist, dann darf FK 3012 nicht den Wert 99999 haben. und FK 3012 vorhanden ist, dann muss FK 3012 den Wert 99999 haben. schutz Ende (FK 4110) schutz Beginn (FK 4133) dann muss das Datum des Feldes 5034 (OP-Datum) in dem Zeitraum liegen, welcher durch die Angabe in Feld 4125 Prüf- handen und 9-stellig 74799 darf in der Abrechnung nicht an die KVen übermittelt werden Element ../opscode_liste/opscode/@V Einlesen einer eGK als auch für den erfolgreichen Abruf der Versichertenstammdaten vom Fachdienst VSDM 2.0.
+74799 der Stammdatei für Hybrid-DRGs (SDH- DRG) enthalten ist.   Maschinendatum sind, muss FK 3006 vorhanden sein. und FK 3012 vorhanden ist, dann darf FK 3012 nicht den Wert 99999 haben. und FK 3012 vorhanden ist, dann muss FK 3012 den Wert 99999 haben. schutz Ende (FK 4110) schutz Beginn (FK 4133) dann muss das Datum des Feldes 5034 status und 5-stellig handen und 9-stellig 74799 darf in der Abrechnung nicht an die KVen übermittelt werden Element ../opscode_liste/opscode/@V Einlesen einer eGK als auch für den erfolgreichen Abruf der Versichertenstammdaten vom Fachdienst VSDM 2.0.
 
 ---
 
 | HDRG-REGELTABELLE | | | | |
 |---|---|---|---|---|
 | **R-Nr** | Kategorie | Prüfung | Prüf- | Erläuterung |
-|  |  |  |  | (Gültigkeitszeitraum von ... bis ...) defi- |
+|  |  |  |  | (OP-Datum) in dem Zeitraum liegen, |
 | 365 | Kontext | Wenn das Feld 4125 vorhanden ist, | W | Vermeidung von Fehleingaben |
 | 366 | Kontext | Wenn das Feld 4125 vorhanden ist, | W | Vermeidung von Fehleingaben |
 | 390 | Kontext | Wenn das Alter des Versicherten ≤ 1 | W |  |
 | 493 | Kontext | Wenn zu dem ICD-Code (FK 6009/ 6011)  Der Inhalt von Element „ *) | W | SDICD |
 | 494 | Kontext | Wenn zu dem ICD-Code (FK 6009/ 6011) | W | SDICD |
-| 498 | Kontext | Wenn zu einer Diagnose (FK 6009/ | F | SDICD |
 
-Seite 182 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 182 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
-status niert ist.  dann muss das Datum des Feldes 5028 (Datum Beginn der Leistung) in dem Zeitraum liegen, welcher durch die An- gabe in Feld 4125 (Gültigkeitszeitraum von ... bis ...) definiert ist. dann muss das Datum des Feldes 5029 (Datum Ende der Leistung) in dem Zeit- raum liegen, welcher durch die Angabe in Feld 4125 (Gültigkeitszeitraum von ... bis ...) definiert ist. Jahr (FK 5028 (Datum Beginn der Leis- tung) - FK 3103 (Geburtsdatum)) ist, muss das Feld 3111 (Aufnahmegewicht) vorhanden sein. in der SDICD die Elemente „ untere_al- tersgrenze “ und/oder „ obere_alters- grenze “ existieren, dann muss das aus dem Geburtsdatum FK 3103 berechnete oberhalb der „ unteren_alters- grenze “ und unterhalb der „ obere_al- tersgrenze “ liegen. altersbe- zug_fehlerart “ ist „m“.  das Höchstalter wird prüfmodulseitig zum Datum Beginn der Leistung (5028) und das Mindestalter zum Datum Ende der Leistung (5029) berechnet in der SDICD das Element „ krank- heit_in_mitteleuropa_sehr_selten “ mit Inhalt V=“j“ existiert, dann Warnhinweis Bitte Kodierung überprüfen: Diagnosen dieses Kodes sind in Mitteleuropa sehr selten 6011) in der SDICD das Element „schlüs-
+status welcher durch die Angabe in Feld 4125 (Gültigkeitszeitraum von ... bis ...) defi- niert ist.  dann muss das Datum des Feldes 5028 (Datum Beginn der Leistung) in dem Zeitraum liegen, welcher durch die An- gabe in Feld 4125 (Gültigkeitszeitraum von ... bis ...) definiert ist. dann muss das Datum des Feldes 5029 (Datum Ende der Leistung) in dem Zeit- raum liegen, welcher durch die Angabe in Feld 4125 (Gültigkeitszeitraum von ... bis ...) definiert ist. Jahr (FK 5028 (Datum Beginn der Leis- tung) - FK 3103 (Geburtsdatum)) ist, muss das Feld 3111 (Aufnahmegewicht) vorhanden sein. in der SDICD die Elemente „ untere_al- tersgrenze “ und/oder „ obere_alters- grenze “ existieren, dann muss das aus dem Geburtsdatum FK 3103 berechnete oberhalb der „ unteren_alters- grenze “ und unterhalb der „ obere_al- tersgrenze “ liegen. altersbe- zug_fehlerart “ ist „m“.  das Höchstalter wird prüfmodulseitig zum Datum Beginn der Leistung (5028) und das Mindestalter zum Datum Ende der Leistung (5029) berechnet in der SDICD das Element „ krank- heit_in_mitteleuropa_sehr_selten “ mit Inhalt V=“j“ existiert, dann Warnhinweis Bitte Kodierung überprüfen: Diagnosen dieses Kodes sind in Mitteleuropa sehr selten
 
 
 ---
@@ -4718,7 +4705,7 @@ status niert ist.  dann muss das Datum des Feldes 5028 (Datum Beginn der Leistun
 | HDRG-REGELTABELLE | | | | |
 |---|---|---|---|---|
 | **R-Nr** | Kategorie | Prüfung | Prüf- | Erläuterung |
-|  |  |  |  | selnummer_mit_inhalt_belegt“ mit In- |
+| 498 | Kontext | Wenn zu einer Diagnose (FK 6009/ | F | SDICD |
 | 499 | Kontext | Der Inhalt von FK 6009/ 6011 muss als | F | SDICD |
 | 528 | erlaubter Inhalt | 1, 2, 3, 4, 5, 6 | F |  |
 | 534 | erlaubter Inhalt | 00, 04, 06, 07, 08, 09 | F |  |
@@ -4730,15 +4717,16 @@ status niert ist.  dann muss das Datum des Feldes 5028 (Datum Beginn der Leistun
 | 735 | Kontext | Wenn zu einer Diagnose (FK 6009/ | F | SDICD |
 | 734 | Kontext | Wenn der Kostenträger der KT-Gruppe | W | Plausibilitätsprüfung der Perso- |
 
-Seite 183 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 183 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
-status halt „n“ existiert, darf diese nicht über- tragen werden Element „icd_code“ und dem Kindele- ment „abrechenbar“ mit dem Inhalt V=“j“ in der SDICD vorhanden sein. 11, 12, 13, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58  „20260101“ ist, dann ist der erlaubte Wertebereich der FK 5041 gleich Regel „20260101“ ist, dann ist der erlaubte Wertebereich der FK 5041 gleich Regel 6011) das Element „ notationskennzei- chen “ (SDICD) mit Inhalt  „*“ oder „!“ existiert (=Sekundärcode), muss mind. ein ICD- Code FK 6009 / 6011 ohne „ no- tationskennzeichen “ (SDICD) oder  wenn vorhanden, mit Inhalt „+“  (=Primär- code) vorhanden sein  75 entspricht (Element /kostentraeger- gruppe (kts)), dann muss der Inhalt des Feldes 4124 dem Format „TTMMJJann- nnn“ entsprechen. schließlich 31.12.2025 kann der Wertebereich der Seitenlokali- sation von OPS-Kodes L, R und B sein.  01.01.2026 kann der Wertebe- reich der Seitenlokalisation von OPS-Kodes L und R sein. nenkennziffer bei dem bundes- weiten SKT Bundeswehr
+status 6011) in der SDICD das Element „schlüs- selnummer_mit_inhalt_belegt“ mit In- halt „n“ existiert, darf diese nicht über- tragen werden Element „icd_code“ und dem Kindele- ment „abrechenbar“ mit dem Inhalt V=“j“ in der SDICD vorhanden sein. 11, 12, 13, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58  „20260101“ ist, dann ist der erlaubte Wertebereich der FK 5041 gleich Regel „20260101“ ist, dann ist der erlaubte Wertebereich der FK 5041 gleich Regel 6011) das Element „ notationskennzei- chen “ (SDICD) mit Inhalt  „*“ oder „!“ existiert (=Sekundärcode), muss mind. ein ICD- Code FK 6009 / 6011 ohne „ no- tationskennzeichen “ (SDICD) oder  wenn vorhanden, mit Inhalt „+“  (=Primär- code) vorhanden sein  75 entspricht (Element /kostentraeger- gruppe (kts)), dann muss der Inhalt des schließlich 31.12.2025 kann der Wertebereich der Seitenlokali- sation von OPS-Kodes L, R und B sein.  01.01.2026 kann der Wertebe- reich der Seitenlokalisation von OPS-Kodes L und R sein. nenkennziffer bei dem bundes- weiten SKT Bundeswehr
 
 ---
 
 | HDRG-REGELTABELLE | | | | |
 |---|---|---|---|---|
 | **R-Nr** | Kategorie | Prüfung | Prüf- | Erläuterung |
+|  |  |  | Feldes 4124 dem Format „TTMMJJann- |  |
 | 764 | Kontext | Der (Ersatz- | F |  |
 | 775 | Kontext | Wenn FK 4109 und FK 3006 vorhanden | F |  |
 | 776 | Kontext | Falls FK 4109 vorhanden ist und der In- Falls FK 4109 vorhanden ist und der In- | F |  |
@@ -4750,9 +4738,11 @@ status halt „n“ existiert, darf diese nicht über- tragen werden Element „
 | 824 | Kontext | Wenn der Inhalt des Feldes 8000 =  Versionsangabe  entsprechen. | W |  |
 | 737 | Kontext | Wenn zu einem ICD-Code (Feldinhalt FK | W | Stimmt das Geschlecht des Pati- |
 
-Seite 184 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 184 von 207 / KBV /
 
-status )wert „888888800“ ist obso- let und als Feldinhalt von 4242 und 5099 unzulässig. sind, dann muss das Feld 4133 vorhan- den sein. halt der Stellen 3 - 5 des Feldes 4104 < 800, dann muss das Feld 3119 vorhan- den sein. halt der Stellen 3 - 5 des Feldes 4104 >= 800, dann muss entweder das Feld 3105 oder das Feld 3119 vorhanden sein. oder "08", dann muss Feldinhalt von FK 4106 = "01" oder „09“ sein. dann muss Feldinhalt von FK 4106 = "02" oder „09“ sein. dann muss Feldinhalt von FK 4106 = "00" oder „09“ sein. sind, muss das Feld 3114 und/oder Feld 3124 vorhanden sein.  3006 nicht vorhanden, dann muss der Inhalt der Stellen 3 - 5 der FK 4104 >= 800 sein. bei „originären“ SKT hdrg0 ist, dann muss der Inhalt des Fel- des 9212 der aktuellen 6009 bzw. 6011) in der SDICD das Ele- ment „geschlechtsbezug“ existiert und der Inhalt von Element „geschlechtsbe- zug_fehlerart“ =  „k“ ist, dann muss das Geschlecht in FK 3110 (sofern 3110  X, enten nicht mit der Angabe im Element „geschlechtsbezug“ überein, ist vom PVS darauf hin- zuweisen (vgl. 
+Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
+
+nnn“ entsprechen. )wert „888888800“ ist obso- let und als Feldinhalt von 4242 und 5099 unzulässig. sind, dann muss das Feld 4133 vorhan- den sein. halt der Stellen 3 - 5 des Feldes 4104 < 800, dann muss das Feld 3119 vorhan- den sein. halt der Stellen 3 - 5 des Feldes 4104 >= 800, dann muss entweder das Feld 3105 oder das Feld 3119 vorhanden sein. oder "08", dann muss Feldinhalt von FK 4106 = "01" oder „09“ sein. dann muss Feldinhalt von FK 4106 = "02" oder „09“ sein. dann muss Feldinhalt von FK 4106 = "00" oder „09“ sein. sind, muss das Feld 3114 und/oder Feld 3124 vorhanden sein.  3006 nicht vorhanden, dann muss der Inhalt der Stellen 3 - 5 der FK 4104 >= 800 sein. hdrg0 ist, dann muss der Inhalt des Fel- des 9212 der aktuellen 6009 bzw. 6011) in der SDICD das Ele- ment „geschlechtsbezug“ existiert und status bei „originären“ SKT enten nicht mit der Angabe im Element „geschlechtsbezug“ 
 
 
 ---
@@ -4760,7 +4750,7 @@ status )wert „888888800“ ist obso- let und als Feldinhalt von 4242 und 5099 
 | HDRG-REGELTABELLE | | | | |
 |---|---|---|---|---|
 | **R-Nr** | Kategorie | Prüfung | status | Erläuterung |
-|  |  |  | D) zu der Angabe unter Element „ge- | KBV_ITA_VGEX_Anforderungs-   SDICD |
+|  |  |  | der Inhalt von Element „geschlechtsbe- | überein, ist vom PVS darauf hin-   SDICD |
 | 818 | Kontext | Wenn Feldinhalt von FK 4131 ="09”, | W |  |
 | 827 | Kontext | Falls Feld 4109 vorhanden ist und Feld | W |  |
 | 876 | Kontext | Wenn die FK 3010 vorhanden ist, dann | W | Diese Regel gilt sowohl für das |
@@ -4769,9 +4759,9 @@ status )wert „888888800“ ist obso- let und als Feldinhalt von 4242 und 5099 
 | 898 | Kontext | Wenn die FK 4109 vorhanden ist, dann  Wenn die FK 4109 nicht vorhanden ist, | siehe  021  023 |  |
 | 999* | besondere Hin- | wird von KV überlesen, kann in jeder |  | Für Praxiscomp. bei Rücksen- |
 
-Seite 185 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 185 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
-schlechtsbezug“ (SDICD) passen. dann soll Feldinhalt von FK 4106 = "00" oder „09“ sein. 4131 = 00, dann muss der Feldinhalt von Feld 4106 = 00 oder 09 sein. muss auch die FK 4109 vorhanden sein.  dürfen die FK 4109 und FK 3010 und FK 3006 nicht vorhanden sein.  darf diese nicht mit einem Wert >0 be- füllt werden. gilt für den Inhalt des Feldes 3103 die Formatregel 021. dann gilt für den Inhalt des Feldes 3103 die Formatregel 023. weise Satzart mehrfach vorkommen Prüf- katalog_ICD-10, P10-470) Einlesen einer eGK als auch für den erfolgreichen Abruf der Versichertenstammdaten vom Fachdienst VSDM 2.0. ist, dann wird die Leistung zu DRG-Leistungen und nicht zu Hybrid-DRG-Leistungen grup- piert. dung
+zug_fehlerart“ =  „k“ ist, dann muss das Geschlecht in FK 3110 (sofern 3110  X, D) zu der Angabe unter Element „ge- schlechtsbezug“ (SDICD) passen. dann soll Feldinhalt von FK 4106 = "00" oder „09“ sein. 4131 = 00, dann muss der Feldinhalt von Feld 4106 = 00 oder 09 sein. muss auch die FK 4109 vorhanden sein.  dürfen die FK 4109 und FK 3010 und FK 3006 nicht vorhanden sein.  darf diese nicht mit einem Wert >0 be- füllt werden. gilt für den Inhalt des Feldes 3103 die Formatregel 021. dann gilt für den Inhalt des Feldes 3103 die Formatregel 023. weise Satzart mehrfach vorkommen Prüf- zuweisen (vgl. KBV_ITA_VGEX_Anforderungs- katalog_ICD-10, P10-470) Einlesen einer eGK als auch für den erfolgreichen Abruf der Versichertenstammdaten vom Fachdienst VSDM 2.0. ist, dann wird die Leistung zu DRG-Leistungen und nicht zu Hybrid-DRG-Leistungen grup- piert. dung
 
 ---
 
@@ -4797,7 +4787,7 @@ Dieses Feldverzeichnis beschreibt alle im KVDT definierten Felder. Zu jedem Feld
 | 0125 | Telefaxnummer des SV |  | a | adt0, kad0, sad0 |  |
 | 0126 | Regionaler Systembe- |  | a | adt0, kad0, sad0 | Regionaler Systembetreuer |
 
-Seite 186 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 186 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 Feldkennung (FK), Feldbezeichnung, evtl. Ersatzwert, Länge des Feldinhaltes,  Feldtyp, Vorkommen in Satzart, teilweise ergänzende Erläuterung. (SV)  17  7 treuer (SB) die juristische oder natürliche Person, die für die Einhaltung der Zulassungskriterien im rechtlichen Sinne gegenüber der KBV verantwortlich zeich- net. ware oder Softwarevariante. Bei Einsatz einer Softwareva- riante ist deren Name zu hin- terlegen. ist die juristische oder natür- liche Person, die im Auftrag
 
@@ -4820,7 +4810,7 @@ Feldkennung (FK), Feldbezeichnung, evtl. Ersatzwert, Länge des Feldinhaltes,  F
 
 ________________
 
-Seite 187 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 187 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 benbetriebsstättennum- mer (NBSNR) Bezeichnung /Krankenhaus-Adresse rung „|“ = Senkrechter Strich, im Programmiererjargon „Pipe” genannt. Auf PCs mit dem Betriebssystem Windows wird er über die Tast „Alt Gr“ und „<“ erzeugt chen Dienstleistungen bzgl. der zugelassenen Software vornimmt.  lich zur Übertragung des Re- lease-Stands der Software. im Rahmen von KV-spezifi- schen Verträgen zur Über- mittlung sonstiger Informati- onen verwendet werden. Das Feld muss entsprechend fol- gende Informationen enthal- ten können: Versionsnummer fixes Trennzeichen „|“ nen enkombination
 
@@ -4840,9 +4830,9 @@ benbetriebsstättennum- mer (NBSNR) Bezeichnung /Krankenhaus-Adresse rung „|�
 | 0223 | Pseudo-LANR für Kranken- | 9 | n | besa |  |
 | 0224 | Produkttypversion des |  | a | besa | Die Produkttypversion des |
 
-Seite 188 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 /
+Seite 188 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 /
 
-13. November 2026
+27. November 2026
 
 (LANR) : 999999900 men der ASV-Abrech- nung)  7 kenhaus-Adresse  60 kenhaus-Adresse  60 Praxis/Krankenhaus  100  45 hausärzte im Rahmen der ASV-Abrechnung Konnektors Konnektors kann über die Außenschnittstelle der Tele- matikinfrastruktur-Basisan- wendung Dienstverzeichnis- dienst erfasst werden. Im Antwortdokument dieses Dienstes ist die Produkt- typversion des Konnektors in der Produktinformation ent- halten, welche mittels des XML Schemas „ProductInfor- mation.xsd“ beschrieben wird. Weitere Informationen sind der aktuellen „Spezifika- tion Konnektor“ und dem ak- tuellen Dokument „Übergrei- fende Spezifikation Operati- ons und Maintenance“ der gematik zu entnehmen. 
 
@@ -4863,7 +4853,7 @@ Seite 188 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 /
 | 0305 | RV-Zertifikat | 1 | n | rvsa |  |
 | 3000 | Patientennummer |  | a | 0101, 0102, 0103, 0104, | Dieses Feld dient zur Über- |
 
-Seite 189 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 189 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 Komponente Ausstattung der Praxis Konnektorzertifikats  60 tors katspflichtigen) Laborleis- tungen  60  60  20  0109, hdrg1 durch den Anwender ist nicht zu ermöglichen. zeichnung der TI-Fachanwen- dung bzw. der TI-Kompo- nente, auf die sich die An- gabe in FK 0226 bezieht. weis, dass in einer Betriebs- stätte ein Primärsystem zur Verfügung steht, welches die Funktionsmerkmale der in FK 0225 angegebenen TI-Fach- anwendung unterstützt bzw. die in FK 0225 angegebene TI-Komponente unterstützt hat. tisch vorbelegt werden. Eine manuelle Erfassung durch den Anwender ist zu ermögli- chen. tragung der praxisinternen Patientennummer. Diese An- gabe kann im Rahmen der Fehlerprotokoll-Schnittstelle
 
@@ -4877,7 +4867,7 @@ Komponente Ausstattung der Praxis Konnektorzertifikats  60 tors katspflichtigen)
 
 ________________
 
-Seite 190 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 190 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 |  |  |  |  |  | **1.** **2.** |  |
 |---|---|---|---|---|---|---|
@@ -4895,7 +4885,7 @@ eGK-Versichertenstamm- daten-Schema-Version  VSDMBundle-Version  CDM = Abkürzun
 
 Seite 191 von 207 / KBV / Datensatzbeschreibung KVDT
 
-Version 6.08 / 13. November 2026
+Version 6.10 / 27. November 2026
 
 Auf der eGK wird der „Prüfungsnachweis“ in der Datei EF.PN abgelegt.  Bei Abrufversuch vom Fachdienst VSDM 2.0:  ruf vom Fachdienst VSDM 2.0 ist die Versionsnummer aus dem Element Bundle.meta.profile zu ent- nehmen (siehe Erläuterung in der [ ping_KVK Datum und Uhrzeit der alisierung (Timestamp) 0109, hdrg1 die folgenden Inhalte abge- bildet werden: aktualiserung (E) (EC) (PZ) sprechend in den Feldern FK  3013 unverändert übertragen werden.  Da als Zeitzone für den Ti- mestamp im Element /PN/TS UTC verwendet werden muss, gilt diese Festlegung auch für FK 3010. dem aktuellen „Implementie- rungsleitfaden Primärsys- teme  Telematikinfrastruk- tur (TI)“ und dem aktuellen Dokument „Systemspezifi- sches Konzept Versicherten- stammdatenmanagement (VSDM)“ der gematik zu ent- nehmen. /PN/TS KP2-168 des KVDT-Anforde- rungskataloges beschrieben.  
 
@@ -4911,7 +4901,7 @@ Auf der eGK wird der „Prüfungsnachweis“ in der Datei EF.PN abgelegt.  Bei A
 | 3102 | Vorname |  | a | 0101, 0102, 0103, 0104, |  |
 | 3103 | Geburtsdatum **Ersatzwert** | 8 | n | 0101, 0102, 0103, 0104, | Transformationsempfehlung  Das in Druckzeile 3, Position  Wenn JJ <= 3.-4.Stelle der ak- Systemdatum, dann JJJJ =    Geburtsdaten in der Form |
 
-Seite 192 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 192 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 fung und -aktualisierung 0109, hdrg1  5 0109, hdrg1  128  tes 0109, hdrg1  20 0109, hdrg1  45 0109, hdrg1  45 0109, hdrg1 : 00000000 0109, hdrg1 KP2-185 und KP2-186 KP2-185 und KP2-186 KP2-185 und KP2-186 lage 07 (Tabelle der gültigen Namenszusätze) unter tausch.de/arbeitge- ber/deuev/gemein- same_rundschreiben/ge- meinsame_rundschreiben.jsp bei Erfassung eines Geburts- datums im Ersatzverfahren ohne Arzt-Patienten-Kontakt: 23  30 ausgedruckte Ge- burtsdatum im Format „TT.MM.JJ“ muss in die Form „JJJJMMTT“ transformiert werden. tuellen vierstelligen Jahres- zahl und Datumsangabe < Verkettung (‘20‘,JJ), sonst JJJJ = Verkettung (‘19‘,JJ). JJJJMM00, JJJJ0000 und 00000000 sind gültige Da- tumsformate. Anlass ist die Ausgabe von Versicherten- karten mit unvollständigen Geburtsdaten, z. B. ohne An- gabe eines Geburtsmonats und/oder eines Geburtsta- ges.
 
@@ -4927,7 +4917,7 @@ fung und -aktualisierung 0109, hdrg1  5 0109, hdrg1  128  tes 0109, hdrg1  20 01
 
 Seite 193 von 207 / KBV /
 
-Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 20 0109, hdrg1 hdrg1  46 0109, hdrg1 0109, hdrg1 0109, hdrg1 0109, hdrg1 tragung der KVK-Versicher- tennummer. schiedliche Strukturen für die Aufnahme einer Straßenad- resse und/oder einer Post- fachadresse definiert. Falls beide Adresstyen auf einer eGK vorhanden sind, können sowohl die Straßenadresse (FK 3107, 3109, 3112, 3113, 3114, 3115) als auch die Postfachadresse (FK 3121 3124) in einem Datensatz 010x vorhanden sein. Die Straßenadresse hat im Rah- men der Bedruckung eines Personalienfeldes Priorität, vgl. „Mappingtabelle_KVK“ ping_KVK] Gemäß der Dokumentation zum eGK-Schema VSD 5.2.0 gilt zum Element ///Strasse folgendes: Gibt den Namen der Strasse an. Wenn die Hausnummer nicht separat abgelegt werden kann, ist es zulässig, die Hausnummer in das Feld Straße zu überneh- men. Anlage 9.4 (…) Straßenname und die Haus- nummer in einem Element ///Strasse abgelegt sind, sind diese unverändert in das Feld „Straße“ (FK 3107) zu über- nehmen.  
 
@@ -4945,7 +4935,7 @@ Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
 
 ________________
 
-Seite 194 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 194 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 40  40 0109, hdrg1 0109, hdrg1 0109, hdrg1 0109, hdrg1 0109, hdrg1 Verordnung über die Erfassung und Übermittlung von Daten für die Träger der Sozialversicherung (Datenerfassungs- und  -Übermittlungsverord- nung - DEÜV) Anlage 08 (Staatsangehörig- keit und Länderkennzeichen für Auslandsanschriften) un- ter austausch.de/arbeitge- ber/deuev/gemein- same_rundschreiben/ge- meinsame_rundschreiben.jsp Teil (Versicherten-ID) der eGK-Krankenversicherten- nummer der Versicherten-ID erfolgt nach dem Schema der Anlage 1 der Richtlinie „Organisatori- sche und technische Richtli- nien zur Nutzung der Versi- cherungsnummer nach §147 SGB VI bei Einführung einer neuen Krankenversicherten- nummer nach § 290 SGB V, Version 1.5“. Die Prüfziffer wird mit einem Modulo-10- Verfahren ermittelt. Der Buchstabe wird dabei durch zwei Ziffern ersetzt, das A mit 0 und 1, das B mit 0 und 2, …, und das Z mit 2 und 6. Die Ziffern werden von links nach rechts abwechselnd mit 1 und 2 multipliziert. Es erfolgt eine Quersummenbildung der einzelnen Produkte, mit
 
@@ -4962,7 +4952,7 @@ Seite 194 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. Novemb
 
 ________________
 
-Seite 195 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 195 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 Verordnung über die Erfassung und Übermittlung von Daten für die Träger der Sozialversicherung (Datenerfassungs- und  -übermittlungsverord- nung - DEÜV) code  0109, hdrg1 0109, hdrg1  40 0109, hdrg1  8 0109, hdrg1 0109, hdrg1 Summenbil- dung  der Quersummen. Die Prüfziffer ergibt sich aus dem Rest der ganzzahligen Divi- sion dieser Summe durch 10. beim Scannen von gedruck- ten Patientenstammdaten (z. B. Überweisungsschein im La- bor) kann  eine Überprüfung zur Vermeidung von Tipp- bzw. Lesefehlern (OCR) erfol- gen. lage 06 (Tabelle der gültigen Vorsatzworte) unter tausch.de/arbeitge- ber/deuev/gemein- same_rundschreiben/ge- meinsame_rundschreiben.jsp nummer ohne beschreibendes Schlüs- selwort.  nummer "12345" Anlage 08 (Staatsangehörig- keit und Länderkennzeichen für Auslandsanschriften) un- ter austausch.de/arbeitge- ber/deuev/gemein- same_rundschreiben/ge- meinsame_rundschreiben.jsp
 
@@ -4986,7 +4976,7 @@ Verordnung über die Erfassung und Übermittlung von Daten für die Träger der 
 
 Seite 196 von 207 / KBV / Datensatzbeschreibung KVDT
 
-/ Version 6.08 / 13. November 2026
+/ Version 6.10 / 27. November 2026
 
 erdiagnose erdiagnose Dauerdiagnose bestand Dauerdiagnosen nen zur Vermittlungs- nungsbereich (KTAB) biles Lesegerät) sichertenkarte im Quartal  60  60  60 sad1, sad2, sad3 0109, sad1, sad2, sad3, hdrg1 hdrg1 0109, hdrg1 0109, hdrg1 bspw.  des „Bis -Datum der Gültig- keit“ im Format „MMJJ“ in die Form „JJJJMMTT“ not- wendig, wobei TT = letzter möglicher Tag dieses Monats und JJJJ = Verkettung (’20‘,JJ), vgl. Mappingtabelle_KVK ping_KVK]
 
@@ -5008,7 +4998,7 @@ erdiagnose erdiagnose Dauerdiagnose bestand Dauerdiagnosen nen zur Vermittlungs-
 | 4133 | VersicherungsschutzBe- | 8 | d | 0101, 0102, 0103, 0104, |  |
 | 4134 | Kostentraegername |  | a | 0101, 0102, 0103, 0104, | KVK: Objekttag 80, „Kranken- eGK:   1. Priorität: |
 
-Seite 197 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 197 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 lung chungskategorie  60 bis …    60 gruppe ginn  45 0109, sad1, sad2, sad3, hdrg1 0109, hdrg1 hdrg1 hdrg1 hdrg1 0109, hdrg1 0109, hdrg1 0109, hdrg1 0109 KassenName“ Inhalt von Element UC_Allge- meineVersicherungsda- tenXML/Versicherter/ Versi- cherungsschutz/Kostentrae- ger/AbrechnenderKosten- traeger/Name 2. Priorität: Inhalt von Element UC_Allge- meineVersicherungsda- tenXML/Versicherter/ Versi- cherungsschutz /Kostentrae- ger/Name Das Feld muss übertragen
 
@@ -5021,7 +5011,7 @@ lung chungskategorie  60 bis …    60 gruppe ginn  45 0109, sad1, sad2, sad3, h
 
 Seite 198 von 207 / KBV /
 
-Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 tungsanspruch gemäß §16 Abs. 3a SGB V  chertenkarte eingelesen die Daten von einem mobilen Kartenterminal in ein PVS übernommen werden.  durch den Anwender im Er- satzverfahren ist nicht gefor- dert, da faktisch nicht mög- lich. datei abgeleitete "Kassen- name zur Bedruckung" darf nicht übertragen werden. zeichnung von Fällen mit „eingeschränktem Leistungs- anspruch gemäß § 16 Absatz 3a SGB V“. Anspruchsberechtigung bei Ruhen des Anspruchs gemäß § 16 Absatz 3a SGB V) wird von den Krankenkassen aus- gestellt und dient dem Ver- tragsarzt als Information über den Behandlungsan- spruch. Fällen die Versichertenkarte und der „Versicherte“ muss manuell im Ersatzverfahren aufgenommen werden. schein) wurde um ein ent- sprechendes Ankreuzfeld (eingeschränkter Leistungs- anspruch gemäß § 16 Absatz 3a SGB V) erweitert. Der überweisende Vertragsarzt muss dieses Feld ankreuzen, um den Arzt, der auf Über- weisung tätig wird, über den eingeschränkten Leistungsan- spruch zu informieren.  
 
@@ -5048,7 +5038,7 @@ tungsanspruch gemäß §16 Abs. 3a SGB V  chertenkarte eingelesen die Daten von 
 
 ________________
 
-Seite 199 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 199 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 kA = Abkürzung für „keine Angabe“  60 dung  60  60  60 Untersuchungen Leistungen  60 Ärzten : unbekannt  60 : kA. bei belegärztlicher Be- Erstveranlassers von … bis … diese Information im Rahmen seiner Abrechnung unter An- gabe des Feldes 4204 ent- sprechend übertragen.  Kennzeichnung von Knapp- schaftsfällen
 
@@ -5071,7 +5061,7 @@ kA = Abkürzung für „keine Angabe“  60 dung  60  60  60 Untersuchungen Leis
 | 4253 | Bewilligte GOP für den | 5, 6 | a | 0101, 0102 |  |
 | 4254 | Anzahl der abgerechneten |  | n | 0101, 0102 |  |
 
-Seite 200 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 200 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 pie nungsbescheides scheides des Kostenträgers Ursachen vor Aufnahme einer Psychotherapie (LANR) des Erstveranlas- sers  999999900 des Überweisers  999999900 : unbekannt  60 kennungsbescheides ) kenhausärzte im Rahmen der ASV-Abrechnung) des Erstveranlassers kenhausärzte im Rahmen der ASV-Abrechnung) des Überweisers aus Einzel- und Gruppen- therapie Therapieeinheiten für den Versicherten Versicherten GOPen für den Versicher-
 
@@ -5099,7 +5089,7 @@ pie nungsbescheides scheides des Kostenträgers Ursachen vor Aufnahme einer Psyc
 | 4277 | Abreisetag als Teil 2 bei | 8 | d | 0109 |  |
 | 4278 | Kurabbruch am als Teil 2 | 8 | d | 0109 |  |
 
-Seite 201 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 201 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 Therapieeinheiten für die Bezugsperson zugsperson GOPen für die Bezugsper- son Wochen rung in Wochen verlängerung Maßnahmen angeregt Maßnahmen durchge- führt paktkur mit Refresher des Kuraufenthaltes Refresher Refresher bei Refresher 
 
@@ -5124,7 +5114,7 @@ Therapieeinheiten für die Bezugsperson zugsperson GOPen für die Bezugsper- son
 
 Seite 202 von 207 / KBV / Datensatzbeschreibung KVDT
 
-/ Version 6.08 / 13. November 2026
+/ Version 6.10 / 27. November 2026
 
 Facharztes ten in Cent  60  60  60  60  60  60 0109, sad1, sad2, sad3 0109, sad1, sad2, sad3 sad1, sad2, sad3, hdrg1 sad1, sad2, sad3 sad1, sad2, sad3 mehrfaches Ansetzen der in FK 5001 erfassten Leistung zu kennzeichnen. zusätzlich ein mehrfaches An- setzen der in FK 5012 erfass- ten Sach- und Materialkosten kennzeichnen, falls dies von der zuständigen Kassenärztli- chen Vereinigung individuell je Gebührenordnungsposi- tion festgelegt wird. tragung von Arztnamen, die nach den Be-stimmungen des EBM als Begründung zu einer Gebührennummer anzuge- ben sind. Mögliche Inhalte des Feldes sind Empfänger 
 
@@ -5153,7 +5143,7 @@ Facharztes ten in Cent  60  60  60  60  60  60 0109, sad1, sad2, sad3 0109, sad1
 | 5038 | Komplikation |  | a | 0101, 0102, 0103, 0104 |  |
 | 5040 | Patientennummer der e- |  | a | 0101, 0102, 0103, 0104 |  |
 
-Seite 203 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 203 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 60  60 des Gerätes chung früherkennungsuntersu- chung poststationär erbrachte Leistungen (Minuten)  60 Dokumentation Haut- krebs-Screening liarpartners, Name des Anäs- thesisten.
 
@@ -5180,7 +5170,7 @@ Seite 203 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. Novemb
 
 Seite 204 von 207 / KBV / Datensatzbeschreibung KVDT /
 
-Version 6.08 / 13. November 2026
+Version 6.10 / 27. November 2026
 
 gister gister  60 rant  60  60  20  60  60 Leistungserbringung (LANR) des Vertragsarz- tes/Vertragspsychothera- peuten  999999900 Vertragsarztes kenhausärzte im Rahmen der ASV-Abrechnung) des LE men der ASV-Abrech- nung) hdrg1 sad1, sad2, sad3 0109, sad1, sad2, sad3, hdrg1 0109, sad1, sad2, sad3, hdrg1 
 
@@ -5207,7 +5197,7 @@ gister gister  60 rant  60  60  20  60  60 Leistungserbringung (LANR) des Vertra
 | 9122 | Erstellungsdatum SADT- | 8 | d | sad0 |  |
 | 9132 | enthaltene Datenpakete | 1 | n | con0 | Dieses Feld definiert die Da- sein. |
 
-Seite 205 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 205 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 bestand GM-Kode) GM-Kode) DRG-Datenpaket dieser Datei 0109 0109 0109 0109 0109 tenpakete, die in einer KVDT- Datei enthalten sind. Jedes Datenpaket darf nur genau einmal je Datei vorhanden
 
@@ -5223,7 +5213,7 @@ bestand GM-Kode) GM-Kode) DRG-Datenpaket dieser Datei 0109 0109 0109 0109 0109 t
 | 9261 | Abrechnungsteil x von y | 2 | n | adt0 |  |
 | 9901 | Systeminterner Parameter |  | a | alle Satzarten | Dieses Feld unterscheidet  einer Datei. |
 
-Seite 206 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 206 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 11 bung AVS einmal vorhanden sein.  ten Arzneimittelverordnungs- software, falls vorhanden sich von allen anderen Fel- dern dadurch, dass es von den Kassenärztlichen Vereini- gungen überlesen wird. Da- mit ist es möglich, Daten ab- zuspeichern, die nur system- intern relevant sind. Dieses Feld kann in jeder Satzart an beliebiger Stelle in beliebiger Anzahl übertragen werden, aber nicht als allererstes Feld
 
@@ -5257,7 +5247,7 @@ IT in der Arztpraxis  Tel.: 030 4005-2077, [ita@kbv.de](mailto:ita@kbv.de)
 
 Kassenärztliche Bundesvereinigung  Herbert-Lewin-Platz 2, 10623 Berlin  [ita@kbv.de,](http://www.kbv.de/)[www.kbv.de](http://www.kbv.de/)[](http://www.kbv.de/)
 
-Seite 207 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.08 / 13. November 2026
+Seite 207 von 207 / KBV / Datensatzbeschreibung KVDT / Version 6.10 / 27. November 2026
 
 Dokument
 

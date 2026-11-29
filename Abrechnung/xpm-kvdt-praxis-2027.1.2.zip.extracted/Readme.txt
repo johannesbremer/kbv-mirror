@@ -1,4 +1,4 @@
-Programm KBV-Prüfmodul für KVDT-Prüfung Version 2027.1.1 1/2027
+Programm KBV-Prüfmodul für KVDT-Prüfung Version 2027.1.2 1/2027
 
 Zu diesem Programm gehören folgende Dateien:
 

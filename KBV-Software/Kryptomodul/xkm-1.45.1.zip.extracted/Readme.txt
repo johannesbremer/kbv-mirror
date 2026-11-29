@@ -1,4 +1,4 @@
-Programm XKM Kryptomodul Version 1.45.0
+Programm XKM Kryptomodul Version 1.45.1
 
 Zu diesem Programm gehören folgende Dateien:
 

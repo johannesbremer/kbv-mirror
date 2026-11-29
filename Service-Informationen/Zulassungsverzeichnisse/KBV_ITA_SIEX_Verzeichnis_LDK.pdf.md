@@ -4,7 +4,7 @@
 
 **DEZERNAT DIGITALISIERUNG UND IT**
 
-**21. NOVEMBER 2026**
+**28. NOVEMBER 2026**
 
 **KENNZEICHNUNG: ÖFFENTLICH**
 
@@ -34,7 +34,7 @@
 
 **amedes Medizinische Dienstleistungen** **GmbH** Anna-Vandenhoeck-Ring 4-8 37081 Göttingen Internet: www.amedes-group.com
 
-Seite 2 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 21. November 2026
+Seite 2 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 28. November 2026
 
 Y/43/2501/24/395
 
@@ -44,7 +44,7 @@ Y/43/2609/37/786
 
 Y/43/2501/24/676
 
-Digitales Muster 10A - Export Digitales Muster 10A - Import Digitales Muster 10 - Export Digitales Muster 10 - Import 31.12.2026 LDT-Auftrag - Export LDT-Auftrag - Import LDT-Befund - Export LDT-Befund - Import 31.03.2027 LDT-Befund - Import
+Digitales Muster 10A - Export Digitales Muster 10 - Import LDT-Auftrag - Export Digitales Muster 10A - Import 31.12.2026 Digitales Muster 10 - Export LDT-Befund - Export LDT-Auftrag - Import LDT-Befund - Import 31.03.2027 LDT-Befund - Import
 
 30.09.2029 LDT-Befund-Zervix-Zytologie - Export
 
@@ -82,7 +82,7 @@ iOS/Android Mac OS Windows
 
 **CGM LAB International GmbH** Gesundheitscampus-Süd 17 44801 Bochum Internet: www.cgm.com
 
-Seite 3 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 21. November 2026
+Seite 3 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 28. November 2026
 
 Y/43/2604/21/081
 
@@ -92,11 +92,11 @@ Y/43/2607/18/466
 
 Z/43/2507/24/574 31.12.2027 LDT-Befund - Import
 
-Digitales Muster 10A - Export Digitales Muster 10 - Export 31.12.2027 LDT-Befund - Export Digitales Muster 39 - Export
+Digitales Muster 10A - Export Digitales Muster 39 - Export 31.12.2027 Digitales Muster 10 - Export LDT-Befund - Export
 
-LDT-Befund - Import LDT-Befund - Export 31.12.2027 LDT-Auftrag - Import Digitales Muster 10A - Import Digitales Muster 10 - Import
+LDT-Befund - Export Digitales Muster 10A - Import 31.12.2027 LDT-Auftrag - Import Digitales Muster 10 - Import LDT-Befund - Import
 
-Digitales Muster 10A - Export Digitales Muster 10 - Export 30.06.2027 LDT-Befund - Import LDT-Auftrag - Export
+Digitales Muster 10 - Export Digitales Muster 10A - Export 30.06.2027 LDT-Auftrag - Export LDT-Befund - Import
 
 Windows
 
@@ -138,15 +138,15 @@ Y/43/2501/24/549
 
 Y/43/2610/15/704
 
-Seite 4 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 21. November 2026
+Seite 4 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 28. November 2026
 
-LDT-Befund - Export LDT-Befund - Import 31.12.2027 LDT-Auftrag - Export LDT-Auftrag - Import
+LDT-Auftrag - Export LDT-Befund - Import 31.12.2027 LDT-Befund - Export LDT-Auftrag - Import
 
-LDT-Befund - Export LDT-Befund - Import Digitales Muster 10A - Import 30.06.2027 Digitales Muster 10 - Import LDT-Auftrag - Export Digitales Muster 10 - Export LDT-Auftrag - Import
+LDT-Befund - Export Digitales Muster 10A - Import Digitales Muster 10 - Import 30.06.2027 Digitales Muster 10 - Export LDT-Auftrag - Import LDT-Befund - Import LDT-Auftrag - Export
 
-Digitales Muster 10 - Export 31.12.2026 Digitales Muster 10A - Export
+Digitales Muster 10A - Export 31.12.2026 Digitales Muster 10 - Export
 
-LDT-Befund - Export 31.12.2027 LDT-Befund - Import LDT-Auftrag - Export
+LDT-Auftrag - Export 31.12.2027 LDT-Befund - Export LDT-Befund - Import
 
 Linux Windows
 
@@ -180,7 +180,7 @@ Linux Sonstige
 
 **CompuGroup Medical Deutschland AG** Maria Trost 21 56070 Koblenz Internet: www.albis.de
 
-Seite 5 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 21. November 2026
+Seite 5 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 28. November 2026
 
 Y/43/2610/15/729
 
@@ -192,7 +192,7 @@ Y/43/2601/24/629
 
 31.12.2027 LDT-Befund - Export
 
-LDT-Befund - Export LDT-Befund - Import 31.12.2027 Digitales Muster 10 - Export Digitales Muster 10 - Import
+LDT-Befund - Import Digitales Muster 10 - Export 31.12.2027 Digitales Muster 10 - Import LDT-Befund - Export
 
 Windows
 
@@ -226,7 +226,7 @@ Softwarevariante(n): - CGM M1 PRO NEXT
 
 Softwarevariante(n): - CGM MEDISTAR - CGM MEDISTAR BLACK
 
-Seite 6 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 21. November 2026
+Seite 6 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 28. November 2026
 
 Y/43/2501/24/023
 
@@ -266,7 +266,7 @@ Windows
 
 **DGN Deutsches Gesundheitsnetz Service** **GmbH** Hüngert 15 41564 Kaarst Internet: www.dgn.de
 
-Seite 7 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 21. November 2026
+Seite 7 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 28. November 2026
 
 Y/43/2501/24/060
 
@@ -278,7 +278,7 @@ X/43/2607/18/429 31.12.2026 LDT-Befund - Import
 
 31.12.2026 LDT-Befund - Export
 
-Digitales Muster 10A - Export Digitales Muster 10 - Export 31.12.2027 LDT-Befund - Import Digitales Muster 39 - Export
+Digitales Muster 10 - Export Digitales Muster 39 - Export 31.12.2027 Digitales Muster 10A - Export LDT-Befund - Import
 
 Digitales Muster 10A - Export 31.12.2027 Digitales Muster 10 - Export
 
@@ -322,9 +322,9 @@ Y/43/2604/21/673
 
 Y/43/2610/15/606
 
-Seite 8 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 21. November 2026
+Seite 8 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 28. November 2026
 
-LDT-Auftrag - Import 30.06.2027 LDT-Befund - Import 30.06.2028 LDT-Befund - Import
+LDT-Befund - Import 30.06.2027 LDT-Auftrag - Import 30.06.2028 LDT-Befund - Import
 
 LDT-Befund - Export 31.12.2027 LDT-Befund-Zervix-Zytologie - Export
 
@@ -370,11 +370,11 @@ Y/43/2501/24/295
 |---|---|---|---|---|
 |  | Y/43/2401/36/034 | 31.12.2026 | LDT-Befund - Import |  |
 
-Seite 9 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 21. November 2026
+Seite 9 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 28. November 2026
 
-Digitales Muster 10A - Export Digitales Muster 10 - Export 31.12.2026 Digitales Muster 10 - Import LDT-Befund - Import
+LDT-Befund - Import Digitales Muster 10A - Export 31.12.2026 Digitales Muster 10 - Import Digitales Muster 10 - Export
 
-Digitales Muster 10A - Export Digitales Muster 10 - Export 31.12.2026 LDT-Auftrag - Export LDT-Befund - Import
+LDT-Auftrag - Export LDT-Befund - Import 31.12.2026 Digitales Muster 10A - Export Digitales Muster 10 - Export
 
 Windows
 
@@ -408,7 +408,7 @@ Windows
 
 **HASOMED GmbH** Paul-Ecke-Str. 1 39114 Magdeburg Internet: www.hasomed.de
 
-Seite 10 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 21. November 2026
+Seite 10 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 28. November 2026
 
 Y/43/2604/21/630
 
@@ -466,15 +466,15 @@ Y/43/2504/24/210 Ziegeleiweg 1 19057 Schwerin Internet: www.indamed.de
 
 Windows
 
-Digitales Muster 10A - Export 31.03.2027 Digitales Muster 10 - Export
+Digitales Muster 10 - Export 31.03.2027 LDT-Befund - Import
 
-Windows LDT-Befund - Import
+Windows Digitales Muster 10A - Export
 
 Mac OS Windows
 
 Linux Mac OS Windows Internet: [https://itech-gmbh.de](https://itech-gmbh.de)
 
-Seite 11 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 21. November 2026
+Seite 11 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 28. November 2026
 
 
 ---
@@ -500,7 +500,7 @@ Seite 11 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunik
 
 **LABLIONS software & solutions GmbH** Franz-Beer-Straße 6 86459 Gessertshausen Internet: www.mdn.de
 
-Seite 12 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 21. November 2026
+Seite 12 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 28. November 2026
 
 Y/43/2504/24/320
 
@@ -510,9 +510,9 @@ Y/43/2504/24/065
 
 Y/43/2501/24/409 31.03.2027 LDT-Befund - Import
 
-LDT-Auftrag - Import LDT-Befund - Export 31.03.2027 LDT-Befund - Import Digitales Muster 10 - Export 31.03.2027 LDT-Befund - Export
+LDT-Befund - Export LDT-Befund - Import 31.03.2027 LDT-Auftrag - Import Digitales Muster 10 - Export 31.03.2027 LDT-Befund - Export
 
-LDT-Auftrag - Export LDT-Auftrag - Import 31.12.2026 LDT-Befund - Export LDT-Befund - Import
+LDT-Auftrag - Import LDT-Auftrag - Export 31.12.2026 LDT-Befund - Import LDT-Befund - Export
 
 Windows
 
@@ -546,7 +546,7 @@ Windows
 
 **Labor Dr. Heidrich & Kollegen MVZ GmbH** Klinikweg 23 22081 Hamburg Internet: www.labor-heidrich.de
 
-Seite 13 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 21. November 2026
+Seite 13 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 28. November 2026
 
 X/43/2607/18/537
 
@@ -556,7 +556,7 @@ Y/43/2501/24/716
 
 Y/43/2406/37/604
 
-Digitales Muster 6 - Export Digitales Muster 10A - Export Digitales Muster 10A - Import Digitales Muster 10 - Export 31.12.2027 Digitales Muster 10 - Import Digitales Muster 39 - Export LDT-Auftrag - Export LDT-Auftrag - Import
+Digitales Muster 10A - Export Digitales Muster 39 - Export Digitales Muster 10 - Export LDT-Auftrag - Export 31.12.2027 LDT-Auftrag - Import Digitales Muster 6 - Export Digitales Muster 10 - Import Digitales Muster 10A - Import
 
 Digitales Muster 10A - Export 31.12.2027 Digitales Muster 10 - Export
 
@@ -604,15 +604,15 @@ X/43/2501/24/492
 
 Y/43/2501/24/375
 
-Seite 14 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 21. November 2026
+Seite 14 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 28. November 2026
 
-Digitales Muster 10A - Import 31.12.2026 Digitales Muster 10 - Import LDT-Befund - Export
+Digitales Muster 10 - Import 31.12.2026 LDT-Befund - Export Digitales Muster 10A - Import
 
 LDT-Befund-Zervix-Zytologie - Export 30.06.2027 LDT-Befund - Export
 
 Digitales Muster 10A - Export 31.12.2026 Digitales Muster 10 - Export
 
-LDT-Befund - Export LDT-Auftrag - Export 31.12.2026 LDT-Auftrag - Import LDT-Befund - Import
+LDT-Auftrag - Import LDT-Befund - Import 31.12.2026 LDT-Befund - Export LDT-Auftrag - Export
 
 Linux
 
@@ -656,9 +656,9 @@ Y/43/2501/24/135
 
 **medatixx GmbH & Co. KG** Im Kappelhof 1 65343 Eltville Internet: www.medatixx.de
 
-Seite 15 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 21. November 2026
+Seite 15 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 28. November 2026
 
-Digitales Muster 10A - Export Digitales Muster 10A - Import 31.12.2027 Digitales Muster 10 - Export Digitales Muster 10 - Import LDT-Befund - Export 31.12.2026 LDT-Befund - Import
+Digitales Muster 10 - Export LDT-Befund - Export 31.12.2027 Digitales Muster 10A - Import Digitales Muster 10 - Import Digitales Muster 10A - Export 31.12.2026 LDT-Befund - Import
 
 Linux Sonstige Windows
 
@@ -688,8 +688,8 @@ Y/43/2501/24/266 65343 Eltville Internet: www.medatixx.de
 
 |  | Y/43/2501/24/462 | 31.12.2026 | LDT-Befund - Import |  |
 |---|---|---|---|---|
-|  |  |  | Digitales Muster 10A - Export |  |
-|  | Y/43/2508/38/751 | 30.09.2028 | Digitales Muster 10 - Export |  |
+|  |  |  | Digitales Muster 10 - Export |  |
+|  | Y/43/2508/38/751 | 30.09.2028 | Digitales Muster 10A - Export |  |
 |  |  |  | Digitales Muster 39 - Export |  |
 
 Internet: www.medatixx.de
@@ -706,7 +706,7 @@ Windows
 
 iOS/Android Linux Mac OS Sonstige Windows
 
-Seite 16 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 21. November 2026
+Seite 16 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 28. November 2026
 
 
 ---
@@ -730,7 +730,7 @@ Softwarevariante(n): - medvisionAMBULANZ - medvisionMVZ - medvisionPRAXIS - NEPH
 
 **Mesalvo Mannheim GmbH** Am Exerzierplatz 14 68167 Mannheim Internet: [https://mesalvo.com](https://mesalvo.com)
 
-Seite 17 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 21. November 2026
+Seite 17 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 28. November 2026
 
 Y/43/2610/15/251
 
@@ -740,7 +740,7 @@ Y/43/2504/24/740 31.12.2027 LDT-Befund - Import
 
 31.12.2026 LDT-Befund - Import
 
-LDT-Befund - Export LDT-Auftrag - Export LDT-Auftrag - Import LDT-Befund - Import 31.03.2027 LDT-Auftrag - Export LDT-Auftrag - Import LDT-Befund - Export LDT-Befund - Import
+LDT-Auftrag - Export LDT-Auftrag - Import LDT-Befund - Export LDT-Befund - Import 31.03.2027 LDT-Auftrag - Export LDT-Auftrag - Import LDT-Befund - Import LDT-Befund - Export
 
 Windows
 
@@ -794,7 +794,7 @@ Windows
 
 78166 Donaueschingen Internet: nexus-pathozyto.de
 
-Seite 18 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 21. November 2026
+Seite 18 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 28. November 2026
 
 
 ---
@@ -816,19 +816,17 @@ Y/43/2604/21/441 78166 Donaueschingen Internet: nexus-pathozyto.de
 
 Y/43/2501/24/692 78166 Donaueschingen Internet: nexus-pathozyto.de
 
+**ClinicOS**
+
+**NoscAI GmbH** Jungfernstieg 34
+
+Y/43/2611/38/775 20354 Hamburg Internet: www.clinicos.de
+
 **Scan2LDT**
 
 **Nowfal Obaid**
 
-|  | Y/43/2610/36/792 | 30.09.2029 | LDT-Auftrag - Export |  |
-|---|---|---|---|---|
-|  | Y/43/2501/24/083 | 31.12.2026 | LDT-Befund - Import |  |
-
-Hochstr. 70 58095 Hagen
-
-**PegaMed**
-
-**PEGA Elektronik GmbH** Felix-Dahn-Straße 15
+Y/43/2610/36/792 Hochstr. 70
 
 Sonstige 31.12.2027 LDT-Befund-Zervix-Zytologie - Export Windows
 
@@ -836,11 +834,15 @@ Linux 31.12.2026 Digitales Muster 39 - Export
 
 Mac OS Windows
 
-Windows
+Linux 31.12.2029 LDT-Befund - Import
 
-Windows 70597 Stuttgart Internet: www.pegamed.de
+Mac OS Windows
 
-Seite 19 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 21. November 2026
+LDT-Auftrag - Export 30.09.2029
+
+Windows LDT-Auftrag - Import 58095 Hagen
+
+Seite 19 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 28. November 2026
 
 
 ---
@@ -849,6 +851,10 @@ Seite 19 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunik
 |---|---|---|---|---|
 | **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Komponente(n)** |  |
 |  |  | **gültig bis** |  | **Betriebssysteme** |
+
+**PegaMed**
+
+**PEGA Elektronik GmbH** Felix-Dahn-Straße 15 70597 Stuttgart Internet: www.pegamed.de
 
 **Pegasus Software für Pathologie und Zytologie**
 
@@ -862,23 +868,21 @@ Seite 19 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunik
 
 **QS QualitySoft GmbH** Tempowerkring 21a 21079 Hamburg Internet: www.qualitysoft.de
 
-**RED medical classic**
+Seite 20 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 28. November 2026
 
-**RED Medical Systems GmbH** Lutzstraße 2 80687 München Internet: www.REDMEDICAL.DE
-
-Seite 20 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 21. November 2026
+Y/43/2501/24/083
 
 Y/43/2501/24/475
 
 Y/43/2507/24/247
 
-Z/43/2610/15/801
+Z/43/2610/15/801 31.12.2026 LDT-Befund - Import
 
-Y/43/2504/24/456 31.12.2026 LDT-Befund - Export
+31.12.2026 LDT-Befund - Export
 
 30.06.2027 LDT-Befund - Import
 
-Digitales Muster 10A - Export Digitales Muster 10A - Import Digitales Muster 10 - Export 31.12.2027 Digitales Muster 10 - Import LDT-Auftrag - Export LDT-Auftrag - Import LDT-Befund - Import 31.03.2027 LDT-Befund - Import
+LDT-Auftrag - Export Digitales Muster 10 - Export Digitales Muster 10A - Import 31.12.2027 LDT-Auftrag - Import LDT-Befund - Import Digitales Muster 10A - Export Digitales Muster 10 - Import
 
 Windows
 
@@ -886,7 +890,7 @@ Windows
 
 Windows
 
-iOS/Android Linux Mac OS Sonstige Windows
+Windows
 
 
 ---
@@ -895,6 +899,10 @@ iOS/Android Linux Mac OS Sonstige Windows
 |---|---|---|---|---|
 | **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Komponente(n)** |  |
 |  |  | **gültig bis** |  | **Betriebssysteme** |
+
+**RED medical classic**
+
+**RED Medical Systems GmbH** Lutzstraße 2 80687 München Internet: www.REDMEDICAL.DE
 
 **S3-Win**
 
@@ -908,33 +916,29 @@ iOS/Android Linux Mac OS Sonstige Windows
 
 **Sonic Healthcare Germany GmbH & Co. KG** Mecklenburgische Straße 28 14197 Berlin Internet: www.sonichealthcare.de
 
-**DOCNET**
+Seite 21 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 28. November 2026
 
-**Sonic Healthcare Germany GmbH & Co. KG** Mecklenburgische Straße 28 14197 Berlin Internet: www.sonichealthcare.de
-
-Seite 21 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 21. November 2026
+Y/43/2504/24/456
 
 Y/43/2510/24/261
 
 Y/43/2501/36/458
 
-Y/43/2610/15/412
+Y/43/2610/15/412 31.03.2027 LDT-Befund - Import
 
-Z/43/2610/15/804 30.09.2027 LDT-Befund - Import
+30.09.2027 LDT-Befund - Import
 
 31.12.2027 LDT-Befund - Import
 
-Digitales Muster 10A - Export Digitales Muster 10A - Import 31.12.2027 Digitales Muster 10 - Export Digitales Muster 10 - Import LDT-Auftrag - Export
+Digitales Muster 10A - Import Digitales Muster 10A - Export 31.12.2027 Digitales Muster 10 - Export Digitales Muster 10 - Import LDT-Auftrag - Export
 
-LDT-Befund - Export 31.12.2027 LDT-Befund-Zervix-Zytologie - Export
+iOS/Android Linux Mac OS Sonstige Windows
 
 Sonstige Windows
 
 Linux Windows
 
 Linux Mac OS Windows
-
-iOS/Android Linux Mac OS Windows
 
 
 ---
@@ -943,6 +947,10 @@ iOS/Android Linux Mac OS Windows
 |---|---|---|---|---|
 | **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Komponente(n)** |  |
 |  |  | **gültig bis** |  | **Betriebssysteme** |
+
+**DOCNET**
+
+**Sonic Healthcare Germany GmbH & Co. KG** Mecklenburgische Straße 28 14197 Berlin Internet: www.sonichealthcare.de
 
 **IOX-LS**
 
@@ -956,33 +964,27 @@ iOS/Android Linux Mac OS Windows
 
 **UfP Systemhaus GmbH** Heinz-Fangman-Str. 4 42287 Wuppertal Internet: www.ufpgmbh.de
 
-**labGate**
+Seite 22 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 28. November 2026
 
-**vireq software solutions GmbH** Carl-Reichstein-Straße 11 14770 Brandenburg an der Havel Internet: www.vireq.com
+Z/43/2610/15/804 31.12.2027
 
-X/43/2604/21/675
+X/43/2604/21/675 31.12.2027
 
-Y/43/2610/15/498
+|  | Y/43/2610/15/498 | 31.12.2027 | LDT-Befund - Import |  |
+|---|---|---|---|---|
+|  | Y/43/2610/15/313 | 31.12.2027 | LDT-Befund - Import |  |
 
-Y/43/2610/15/313
+LDT-Befund-Zervix-Zytologie - Export LDT-Befund - Export
 
-X/43/2610/15/529
+LDT-Auftrag - Export
 
-Seite 22 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 21. November 2026
-
-31.12.2027 LDT-Auftrag - Export 31.12.2027 LDT-Befund - Import
-
-31.12.2027 LDT-Befund - Import
-
-LDT-Auftrag - Export LDT-Befund - Export 31.12.2027 LDT-Befund - Import Digitales Muster 10A - Export Digitales Muster 10 - Export
+iOS/Android Linux Mac OS Windows
 
 Linux Windows
 
 iOS/Android Linux Mac OS Windows
 
 Windows
-
-Mac OS Windows
 
 
 ---
@@ -991,8 +993,12 @@ Mac OS Windows
 |---|---|---|---|---|
 | **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Komponente(n)** |  |
 |  |  | **gültig bis** |  | **Betriebssysteme** |
-|  | Y/43/2501/24/457 | 31.12.2026 | LDT-Befund - Import |  |
-|  | Y/43/2509/37/768 | 30.09.2028 | LDT-Befund - Import |  |
+
+**labGate**
+
+**vireq software solutions GmbH** Carl-Reichstein-Straße 11 14770 Brandenburg an der Havel Internet: www.vireq.com
+
+X/43/2610/15/529
 
 **tomedo**
 
@@ -1002,7 +1008,15 @@ Mac OS Windows
 
 **Zollsoft GmbH** Ernst-Haeckel-Platz 5/6 07745 Jena Internet: www.zollsoft.de
 
-Seite 23 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 21. November 2026
+|  | Y/43/2501/24/457 | 31.12.2026 | LDT-Befund - Import |  |
+|---|---|---|---|---|
+|  | Y/43/2509/37/768 | 30.09.2028 | LDT-Befund - Import |  |
+
+Seite 23 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 28. November 2026
+
+Digitales Muster 39 - Export LDT-Auftrag - Export Digitales Muster 10A - Export 31.12.2027 Digitales Muster 10 - Export LDT-Befund - Import LDT-Befund - Export
+
+Mac OS Windows
 
 Mac OS
 

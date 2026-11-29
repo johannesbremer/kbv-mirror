@@ -4,7 +4,7 @@
 
 **DEZERNAT DIGITALISIERUNG UND IT**
 
-**21. NOVEMBER 2026**
+**28. NOVEMBER 2026**
 
 **KENNZEICHNUNG: ÖFFENTLICH**
 
@@ -41,7 +41,7 @@ System ohne APK
 
 System mit APK
 
-Seite 2 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 21. November 2026
+Seite 2 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 28. November 2026
 
 Linux Windows
 
@@ -89,7 +89,7 @@ Mac OS Satzart: Notfall / Notfalldienst Windows SADT
 
 **BS software development GmbH &** **Co.KG** Blaubeurer Straße 71 89077 Ulm Internet: www.bs-sd.de
 
-Seite 3 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 21. November 2026
+Seite 3 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 28. November 2026
 
 System mit APK
 
@@ -141,7 +141,7 @@ Mac OS Windows
 
 **CGM LAB International GmbH** Gesundheitscampus-Süd 17 44801 Bochum Internet: www.cgm.com
 
-Seite 4 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 21. November 2026
+Seite 4 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 28. November 2026
 
 System mit APK
 
@@ -201,7 +201,7 @@ Windows
 
 **Clinisys Deutschland GmbH** Am Klingenweg 6 65396 Walluf Internet: www.clinisys.com
 
-Seite 5 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 21. November 2026
+Seite 5 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 28. November 2026
 
 System ohne APK
 
@@ -267,7 +267,7 @@ Windows
 
 **AG** Maria Trost 23 56070 Koblenz Internet: www.turbomed.de
 
-Seite 6 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 21. November 2026
+Seite 6 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 28. November 2026
 
 System ohne APK
 
@@ -323,7 +323,7 @@ Windows Satzart: Überweisung 31.12.2027 Satzart: Belegärztliche Behandlung Sat
 
 Softwarevariante(n): - CGM M1 PRO NEXT
 
-Seite 7 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 21. November 2026
+Seite 7 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 28. November 2026
 
 System mit APK
 
@@ -331,9 +331,9 @@ System mit APK
 
 System mit APK
 
-Y/500/2407/36/203 Y/1/2407/36/203
+Y/1/2407/36/203 Y/500/2407/36/203
 
-SADT Satzart: Ambulante Behandlung 30.06.2027 Satzart: Überweisung 30.06.2027 Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Satzart: Ambulante Behandlung Satzart: Überweisung 30.06.2027 Satzart: Belegärztliche Behandlung 30.06.2027 Satzart: Notfall / Notfalldienst SADT
 
 Windows
 
@@ -369,7 +369,7 @@ Softwarevariante(n): - CGM MEDISTAR - CGM MEDISTAR BLACK
 
 24105 Kiel Internet: www.crosssoft.de
 
-Seite 8 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 21. November 2026
+Seite 8 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 28. November 2026
 
 System mit APK Y/500/2412/36/280
 
@@ -425,7 +425,7 @@ Tieberg 7 31191 Algermissen Internet: www.dbi-informatik.de
 
 **Dedalus HealthCare GmbH** Konrad-Zuse-Platz 1 -3 53227 Bonn Internet: www.dedalusgroup.com
 
-Seite 9 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 21. November 2026
+Seite 9 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 28. November 2026
 
 System mit APK
 
@@ -485,7 +485,7 @@ System mit APK
 
 System mit APK
 
-Seite 10 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 21. November 2026
+Seite 10 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 28. November 2026
 
 Satzart: Überweisung Y/201/2607/36/347 30.06.2029 Satzart: Notfall/ Notfalldienst
 
@@ -528,7 +528,7 @@ Mac OS Satzart: Belegärztliche Behandlung Sonstige Satzart: Notfall / Notfalldi
 
 **EDL Software Deutschland GmbH** Alte Bahnhofstraße 77 44892 Bochum Internet: [https://www.edl.gmbh/](https://www.edl.gmbh/)
 
-Seite 11 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 21. November 2026
+Seite 11 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 28. November 2026
 
 System mit APK
 
@@ -578,7 +578,7 @@ Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
 
 **Epikur Software GmbH & Co. KG** Franklinstraße 26 a 10587 Berlin Internet: www.epikur.de
 
-Seite 12 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 21. November 2026
+Seite 12 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 28. November 2026
 
 System mit APK
 
@@ -642,7 +642,7 @@ Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
 
 **Examion GmbH** Erich-Herion-Straße 37 70736 Fellbach Internet: www.examion.com
 
-Seite 13 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 21. November 2026
+Seite 13 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 28. November 2026
 
 System mit APK
 
@@ -654,31 +654,25 @@ System mit APK
 
 Y/1/2501/36/253
 
+Satzart: Ambulante Behandlung Satzart: Überweisung 31.12.2027 Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+
+Windows
+
 Y/1/2407/36/223
 
-Y/1/2407/36/421 31.12.2027
+Y/1/2407/36/421
 
-30.06.2027
+Y/1/2407/36/034 Y/500/2407/36/034
 
-30.06.2027
+Satzart: Ambulante Behandlung Satzart: Überweisung 30.06.2027
 
-Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
 
-Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Satzart: Ambulante Behandlung Satzart: Überweisung 30.06.2027
 
-Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
 
-Windows
-
-Windows
-
-Windows
-
-Y/500/2407/36/034 Y/1/2407/36/034
-
-SADT Satzart: Ambulante Behandlung 30.06.2027 Satzart: Überweisung
-
-Windows 30.06.2027 Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Satzart: Ambulante Behandlung Satzart: Überweisung 30.06.2027 Satzart: Belegärztliche Behandlung Windows 30.06.2027 Satzart: Notfall / Notfalldienst SADT
 
 
 ---
@@ -704,7 +698,7 @@ Windows 30.06.2027 Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfal
 
 **Frey ADV GmbH** Chausseestraße 189 15712 Königs Wusterhausen Internet: www.frey.de
 
-Seite 14 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 21. November 2026
+Seite 14 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 28. November 2026
 
 System mit APK
 
@@ -762,7 +756,7 @@ Satzart: Ambulante Behandlung Satzart: Überweisung 31.12.2027 Satzart: Belegär
 
 **HASOMED GmbH** Paul-Ecke-Str. 1 39114 Magdeburg Internet: www.hasomed.de
 
-Seite 15 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 21. November 2026
+Seite 15 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 28. November 2026
 
 System mit APK
 
@@ -782,7 +776,7 @@ Y/1/2607/36/417
 
 Y/1/2407/36/195
 
-Y/500/2601/36/298 Y/1/2601/36/298
+Y/1/2601/36/298 Y/500/2601/36/298
 
 Satzart: Ambulante Behandlung Satzart: Überweisung 30.06.2029
 
@@ -792,9 +786,7 @@ Satzart: Ambulante Behandlung Satzart: Überweisung 30.06.2027
 
 Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
 
-SADT Satzart: Ambulante Behandlung 31.12.2028 Satzart: Überweisung
-
-Windows 31.12.2028 Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Satzart: Ambulante Behandlung Satzart: Überweisung 31.12.2028 Satzart: Belegärztliche Behandlung Windows 31.12.2028 Satzart: Notfall / Notfalldienst SADT
 
 
 ---
@@ -820,7 +812,7 @@ Windows 31.12.2028 Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfal
 
 **imassense Deutschland GmbH** Buckower Chaussee 106 - 107 12277 Berlin Internet: www.imassense.de
 
-Seite 16 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 21. November 2026
+Seite 16 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 28. November 2026
 
 System mit APK
 
@@ -872,7 +864,7 @@ Linux Sonstige Windows
 
 **IQVIA Commercial GmbH & Co OHG** Angela-Stadler-Str. 9 78224 Singen Internet: www.gradient.de
 
-Seite 17 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 21. November 2026
+Seite 17 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 28. November 2026
 
 System mit APK
 
@@ -888,15 +880,13 @@ Satzart: Ambulante Behandlung Satzart: Überweisung 31.03.2028 Satzart: Belegär
 
 Windows
 
-Y/500/2401/36/210 Y/1/2401/36/210
+Y/1/2401/36/210 Y/500/2401/36/210
+
+Satzart: Ambulante Behandlung Satzart: Überweisung 31.12.2026 Satzart: Belegärztliche Behandlung Windows 31.12.2026 Satzart: Notfall / Notfalldienst SADT
 
 Y/500/2501/36/136 Y/1/2501/36/136
 
 Y/1/2501/36/406
-
-SADT Satzart: Ambulante Behandlung 31.12.2026 Satzart: Überweisung
-
-Windows 31.12.2026 Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
 
 SADT Satzart: Ambulante Behandlung 31.12.2027
 
@@ -936,7 +926,7 @@ Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
 
 Helenenstieg 4 22765 Hamburg Internet: www.labdock.de
 
-Seite 18 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 21. November 2026
+Seite 18 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 28. November 2026
 
 System mit APK
 
@@ -1000,7 +990,7 @@ System ohne APK Franz-Beer-Straße 6 86459 Gessertshausen
 
 Internet: www.mdn.de
 
-Seite 19 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 21. November 2026
+Seite 19 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 28. November 2026
 
 Satzart: Überweisung Y/201/2407/36/703 30.06.2027
 
@@ -1049,7 +1039,7 @@ Windows
 
 **Medat Computersysteme GmbH** Albrechtstraße 14 80636 München Internet: www.medat.de
 
-Seite 20 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 21. November 2026
+Seite 20 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 28. November 2026
 
 System ohne APK
 
@@ -1111,11 +1101,11 @@ System mit APK
 
 System mit APK
 
-Seite 21 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 21. November 2026
+Seite 21 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 28. November 2026
 
-Y/2/2407/36/135 Y/500/2407/36/135 Y/1/2407/36/135
+Y/2/2407/36/135 Y/1/2407/36/135 Y/500/2407/36/135
 
-Y/500/2501/36/216 Y/1/2501/36/216
+Y/1/2501/36/216 Y/500/2501/36/216
 
 Y/1/2407/36/243 Y/500/2407/36/243 Y/2/2407/36/243 Y/7/2601/36/243
 
@@ -1127,9 +1117,9 @@ Y/2/2401/36/266 Y/1/2401/36/266 Y/500/2401/36/266
 
 31.12.2026 31.12.2026 31.12.2026
 
-Kurärztliche Behandlung SADT Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Kurärztliche Behandlung Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst SADT
 
-SADT Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst SADT
 
 Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst SADT Kurärztliche Behandlung NDT
 
@@ -1169,7 +1159,7 @@ Softwarevariante(n): - psyx - xentro
 
 **medigration GmbH** Dr.-Rudolf-Eberle-Straße 8 - 10 76534 Baden-Baden Internet: www.medigration.de
 
-Seite 22 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 21. November 2026
+Seite 22 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 28. November 2026
 
 System mit APK
 
@@ -1227,7 +1217,7 @@ Windows Satzart: Notfall/ Notfalldienst
 
 **Medizinisches Labor Ostsachsen** **MVZ eGbR** Flinzstraße 1 02625 Bautzen Internet: www.labor-ostsachsen.de
 
-Seite 23 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 21. November 2026
+Seite 23 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 28. November 2026
 
 System mit APK
 
@@ -1287,7 +1277,7 @@ Softwarevariante(n): - medvisionAMBULANZ - medvisionMVZ - medvisionPRAXIS - NEPH
 
 **MEDYS GmbH** Wilhelmstraße 96 42489 Wülfrath Internet: www.medys.de
 
-Seite 24 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 21. November 2026
+Seite 24 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 28. November 2026
 
 System mit APK
 
@@ -1341,7 +1331,7 @@ Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
 
 **MiraNext GmbH** Innsbrucker Bundesstraße 83a 5020 Salzburg Internet: www.miranext.ai
 
-Seite 25 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 21. November 2026
+Seite 25 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 28. November 2026
 
 System mit APK
 
@@ -1405,7 +1395,7 @@ Linux Mac OS Windows
 
 **NEXUS / CHILI GmbH** Friedrich-Ebert-Str. 2 69221 Dossenheim Internet: [https://www.nexus-](https://www.nexus-) chili.com
 
-Seite 26 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 21. November 2026
+Seite 26 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 28. November 2026
 
 System mit APK
 
@@ -1459,7 +1449,7 @@ Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
 
 **NEXUS AG** Irmastraße 1 78166 Donaueschingen Internet: www.nexus-ag.de
 
-Seite 27 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 21. November 2026
+Seite 27 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 28. November 2026
 
 System mit APK
 
@@ -1525,7 +1515,7 @@ System ohne APK
 
 System mit APK 35510 Butzbach Internet: [http://www.projodis.com](http://www.projodis.com)
 
-Seite 28 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 21. November 2026
+Seite 28 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 28. November 2026
 
 Satzart: Ambulante Behandlung Y/210/2507/36/725 30.06.2028 Satzart: Überweisung
 
@@ -1567,7 +1557,7 @@ Windows Satzart: Überweisung
 
 **RED Medical Systems GmbH** Lutzstraße 2 80687 München Internet: www.REDMEDICAL.DE
 
-Seite 29 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 21. November 2026
+Seite 29 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 28. November 2026
 
 System mit APK
 
@@ -1577,13 +1567,13 @@ System mit APK
 
 System mit APK
 
-Y/500/2407/36/247 Y/1/2407/36/247
+Y/1/2407/36/247 Y/500/2407/36/247
+
+Satzart: Ambulante Behandlung Satzart: Überweisung 30.06.2027 Satzart: Belegärztliche Behandlung 30.06.2027 Satzart: Notfall / Notfalldienst SADT
+
+Windows
 
 Y/1/2607/36/348 Y/500/2607/36/348
-
-SADT Satzart: Ambulante Behandlung 30.06.2027 Satzart: Überweisung
-
-Windows 30.06.2027 Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
 
 Satzart: Ambulante Behandlung Satzart: Überweisung 30.06.2029 Satzart: Belegärztliche Behandlung Windows 30.06.2029 Satzart: Notfall / Notfalldienst SADT
 
@@ -1619,7 +1609,7 @@ Mac OS Satzart: Belegärztliche Behandlung Sonstige Satzart: Notfall / Notfalldi
 
 **Schmidt Computersysteme** Chrysanthemenweg 4 02827 Görlitz Internet: www.arzt2000.de
 
-Seite 30 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 21. November 2026
+Seite 30 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 28. November 2026
 
 System mit APK
 
@@ -1635,21 +1625,19 @@ SADT Satzart: Ambulante Behandlung 30.06.2029 Satzart: Überweisung 30.06.2029 S
 
 Windows
 
-Y/500/2407/36/261 Y/1/2407/36/261 Y/2/2407/36/261
+Y/2/2407/36/261 Y/500/2407/36/261 Y/1/2407/36/261
 
-Y/203/2607/36/343
+Kurärztliche Behandlung
 
-Y/1/2501/36/171
+SADT 30.06.2027 Satzart: Ambulante Behandlung Sonstige 30.06.2027 Satzart: Überweisung
 
-SADT Satzart: Ambulante Behandlung 30.06.2027 Satzart: Überweisung
+Windows 30.06.2027 Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
 
-Sonstige 30.06.2027 Satzart: Belegärztliche Behandlung Windows 30.06.2027 Satzart: Notfall / Notfalldienst Kurärztliche Behandlung
-
-Satzart: Ambulante Behandlung Sonstige 30.06.2029 Satzart: Überweisung
+Satzart: Ambulante Behandlung Sonstige Y/203/2607/36/343 30.06.2029 Satzart: Überweisung
 
 Windows Satzart: Notfall/ Notfalldienst
 
-Satzart: Ambulante Behandlung Satzart: Überweisung 31.12.2027
+Satzart: Ambulante Behandlung Satzart: Überweisung Y/1/2501/36/171 31.12.2027
 
 Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
 
@@ -1677,7 +1665,7 @@ Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
 
 **Statconsult GmbH** Am Fuchsberg 11 39112 Magdeburg Internet: [http://www.pallidoc.de/](http://www.pallidoc.de/)
 
-Seite 31 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 21. November 2026
+Seite 31 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 28. November 2026
 
 System mit APK
 
@@ -1740,7 +1728,7 @@ Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
 
 **UNISOLO® GmbH** Gaußstr. 7 38106 Braunschweig Internet: www.unisolo.de
 
-Seite 32 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 21. November 2026
+Seite 32 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 28. November 2026
 
 System mit APK
 
@@ -1790,7 +1778,7 @@ Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
 
 **Zollsoft GmbH** Ernst-Haeckel-Platz 5/6 07745 Jena Internet: www.zollsoft.de
 
-Seite 33 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 21. November 2026
+Seite 33 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung / 28. November 2026
 
 System mit APK
 
