@@ -6,7 +6,7 @@
 
 **DEZERNAT DIGITALISIERUNG UND IT**
 
-**28. NOVEMBER 2026**
+**05. DEZEMBER 2026**
 
 **KENNZEICHNUNG: ÖFFENTLICH**
 
@@ -36,7 +36,7 @@
 
 **APW-Wiegand - Med. Software Entwicklung und Vertrieb GmbH** Draiser Straße 164 55128 Mainz Internet: www.apw-wiegand.de
 
-Seite 2 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 28. November 2026
+Seite 2 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 05. Dezember 2026
 
 Y/495/2401/36/062
 
@@ -90,7 +90,7 @@ Windows
 
 Windows 10785 Berlin Internet: www.clickvalid.com
 
-Seite 3 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 28. November 2026
+Seite 3 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 05. Dezember 2026
 
 
 ---
@@ -128,7 +128,7 @@ Windows
 
 Windows 56070 Koblenz Internet: www.albis.de
 
-Seite 4 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 28. November 2026
+Seite 4 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 05. Dezember 2026
 
 
 ---
@@ -170,7 +170,7 @@ Windows
 
 Windows 89231 Neu-Ulm Internet: www.data-al.de
 
-Seite 5 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 28. November 2026
+Seite 5 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 05. Dezember 2026
 
 
 ---
@@ -196,7 +196,7 @@ Seite 5 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnun
 
 **Doctolib GmbH** Friedrichstraße 111 10117 Berlin Internet: [https://www.doctolib.de](https://www.doctolib.de)
 
-Seite 6 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 28. November 2026
+Seite 6 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 05. Dezember 2026
 
 Y/495/2401/36/254
 
@@ -252,7 +252,7 @@ Windows
 
 Linux Mac OS Windows Internet: www.epikur.de
 
-Seite 7 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 28. November 2026
+Seite 7 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 05. Dezember 2026
 
 
 ---
@@ -290,7 +290,7 @@ Windows
 
 Windows 64291 Darmstadt Internet: www.fidus.de
 
-Seite 8 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 28. November 2026
+Seite 8 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 05. Dezember 2026
 
 
 ---
@@ -314,11 +314,9 @@ Seite 8 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnun
 
 **Skymed**
 
-**henova GmbH** Lilienthal Strasse 1 86830 Schwabmünchen
+**henova GmbH** Lilienthal Strasse 1 86830 Schwabmünchen Internet: www.henova.de
 
-Internet: www.henova.de
-
-Seite 9 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 28. November 2026
+Seite 9 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 05. Dezember 2026
 
 Y/495/2401/36/244
 
@@ -360,7 +358,7 @@ Linux Mac OS Windows
 
 **IQVIA Commercial GmbH & Co OHG** Angela-Stadler-Str. 9 78224 Singen Internet: www.gradient.de
 
-Seite 10 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 28. November 2026
+Seite 10 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 05. Dezember 2026
 
 Y/495/2401/36/451
 
@@ -414,7 +412,7 @@ Windows
 
 Windows 65343 Eltville Internet: www.medatixx.de
 
-Seite 11 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 28. November 2026
+Seite 11 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 05. Dezember 2026
 
 
 ---
@@ -454,7 +452,7 @@ Windows
 
 Windows 76185 Karlsruhe Internet: www.medavis.de
 
-Seite 12 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 28. November 2026
+Seite 12 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 05. Dezember 2026
 
 
 ---
@@ -488,7 +486,7 @@ Mac OS Windows
 
 Windows 50935 Köln Internet: www.mednet.de
 
-Seite 13 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 28. November 2026
+Seite 13 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 05. Dezember 2026
 
 
 ---
@@ -512,7 +510,7 @@ Softwarevariante(n): - medvisionAMBULANZ - medvisionMVZ - medvisionPRAXIS - NEPH
 
 **Meierhofer AG** Einsteinring 30 85609 Aschheim Internet: www.meierhofer.com
 
-Seite 14 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 28. November 2026
+Seite 14 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 05. Dezember 2026
 
 Y/495/2401/36/251
 
@@ -562,7 +560,7 @@ Windows
 
 Windows 69221 Dossenheim Internet: [https://www.nexus-chili.com](https://www.nexus-chili.com)
 
-Seite 15 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 28. November 2026
+Seite 15 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 05. Dezember 2026
 
 
 ---
@@ -602,7 +600,7 @@ Mac OS Windows
 
 Windows 70597 Stuttgart Internet: www.pegamed.de
 
-Seite 16 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 28. November 2026
+Seite 16 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 05. Dezember 2026
 
 
 ---
@@ -618,19 +616,17 @@ Seite 16 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnu
 
 **psyprax**
 
-**psyprax GmbH** Landsberger Straße 308
-
-80687 München Internet: www.psyprax.de
+**psyprax GmbH** Landsberger Straße 308 80687 München Internet: www.psyprax.de
 
 **RED medical classic**
 
 **RED Medical Systems GmbH** Lutzstraße 2 80687 München Internet: www.REDMEDICAL.DE
 
-**S3-Win**
+**RED Medical**
 
-**S3 Praxiscomputer GmbH / Maximilian Flender** Lorscher Straße 2 69469 Weinheim Internet: [http://www.praxiscomputer.de](http://www.praxiscomputer.de)
+**RED Medical Systems GmbH** Lutzstraße 2 80687 München Internet: www.REDMEDICAL.DE
 
-Seite 17 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 28. November 2026
+Seite 17 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 05. Dezember 2026
 
 Y/495/2401/36/247
 
@@ -638,7 +634,7 @@ Y/495/2401/36/348
 
 |  | Y/495/2401/36/456 | 31.12.2026 |  |
 |---|---|---|---|
-|  | Y/495/2401/36/261 | 31.12.2026 |  |
+|  | Y/495/2611/38/626 | 31.12.2029 |  |
 
 31.12.2026 Windows
 
@@ -648,7 +644,9 @@ iOS/Android
 
 Linux Mac OS Sonstige Windows
 
-Sonstige Windows
+iOS/Android
+
+Linux Mac OS Sonstige Windows
 
 
 ---
@@ -657,6 +655,10 @@ Sonstige Windows
 |---|---|---|---|
 | **Kontaktdaten** | **Prüfnummer** |  |  |
 |  |  | **gültig bis** | **Betriebssysteme** |
+
+**S3-Win**
+
+**S3 Praxiscomputer GmbH / Maximilian Flender** Lorscher Straße 2 69469 Weinheim Internet: [http://www.praxiscomputer.de](http://www.praxiscomputer.de)
 
 **SAP Ambulatory Care Management**
 
@@ -670,27 +672,23 @@ Sonstige Windows
 
 **Schwerdtner Medizin-Software GmbH** Loebensteinstraße 26 30175 Hannover Internet: www.q-med.de
 
-**principa**
+Seite 18 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 05. Dezember 2026
 
-**SIEGELE Software GmbH** Wehrgasse 28/3+4
-
-A-1050 Wien
-
-Seite 18 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 28. November 2026
+Y/495/2401/36/261
 
 Y/495/2401/36/343
 
-Y/495/2401/36/171
-
-|  | Y/495/2401/36/230 | 31.12.2026 |  |
+|  | Y/495/2401/36/171 | 31.12.2026 |  |
 |---|---|---|---|
-|  | Y/495/2401/36/458 | 31.12.2026 |  |
+|  | Y/495/2401/36/230 | 31.12.2026 |  |
 
-Sonstige 31.12.2026 Windows 31.12.2026 Windows
+Sonstige 31.12.2026 Windows
+
+Sonstige 31.12.2026 Windows
 
 Windows
 
-Linux Windows
+Windows
 
 
 ---
@@ -699,6 +697,10 @@ Linux Windows
 |---|---|---|---|
 | **Kontaktdaten** | **Prüfnummer** |  |  |
 |  |  | **gültig bis** | **Betriebssysteme** |
+
+**principa**
+
+**SIEGELE Software GmbH** Wehrgasse 28/3+4 A-1050 Wien
 
 **T2med**
 
@@ -712,25 +714,23 @@ Linux Windows
 
 **UNISOLO® GmbH** Gaußstr. 7 38106 Braunschweig Internet: www.unisolo.de
 
-**tomedo**
+Seite 19 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 05. Dezember 2026
 
-**Zollsoft GmbH** Ernst-Haeckel-Platz 5/6 07745 Jena Internet: www.zollsoft.de
-
-Seite 19 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 28. November 2026
+Y/495/2401/36/458
 
 Y/495/2401/36/498
 
-Y/495/2401/36/313
-
-|  | Y/495/2401/36/205 | 31.12.2026 |  |
+|  | Y/495/2401/36/313 | 31.12.2026 |  |
 |---|---|---|---|
-|  | Y/495/2401/36/457 | 31.12.2026 |  |
+|  | Y/495/2401/36/205 | 31.12.2026 |  |
 
-iOS/Android Linux 31.12.2026 Mac OS Windows 31.12.2026 Windows
+Linux 31.12.2026 Windows
+
+iOS/Android Linux 31.12.2026 Mac OS Windows
 
 Windows
 
-Mac OS
+Windows
 
 
 ---
@@ -739,12 +739,19 @@ Mac OS
 |---|---|---|---|
 | **Kontaktdaten** | **Prüfnummer** |  |  |
 |  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/495/2401/36/457 | 31.12.2026 |  |
 |  | Y/495/2603/37/768 | 31.03.2029 |  |
+
+**tomedo**
+
+**Zollsoft GmbH** Ernst-Haeckel-Platz 5/6 07745 Jena Internet: www.zollsoft.de
 
 **tomedo.air**
 
 **Zollsoft GmbH** Ernst-Haeckel-Platz 5/6 07745 Jena Internet: www.zollsoft.de
 
-Seite 20 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 28. November 2026
+Seite 20 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 05. Dezember 2026
+
+Mac OS
 
 Mac OS Windows

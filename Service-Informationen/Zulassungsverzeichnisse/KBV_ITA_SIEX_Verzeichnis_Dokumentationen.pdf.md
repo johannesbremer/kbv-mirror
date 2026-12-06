@@ -4,7 +4,7 @@
 
 **DEZERNAT DIGITALISIERUNG UND IT**
 
-**28. NOVEMBER 2026**
+**05. DEZEMBER 2026**
 
 **KENNZEICHNUNG: ÖFFENTLICH**
 
@@ -54,7 +54,7 @@ Windows
 
 55128 Mainz Internet: www.apw-wiegand.de
 
-Seite 2 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 28. November 2026
+Seite 2 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 05. Dezember 2026
 
 
 ---
@@ -103,7 +103,7 @@ Windows
 
 Windows
 
-Seite 3 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 28. November 2026
+Seite 3 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 05. Dezember 2026
 
 
 ---
@@ -139,7 +139,7 @@ Windows
 
 Softwarevariante(n): - CGM M1 PRO NEXT
 
-Seite 4 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 28. November 2026
+Seite 4 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 05. Dezember 2026
 
 
 ---
@@ -189,7 +189,7 @@ Windows
 
 Linux Mac OS Sonstige Windows
 
-Seite 5 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 28. November 2026
+Seite 5 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 05. Dezember 2026
 
 
 ---
@@ -215,7 +215,7 @@ Seite 5 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 28. N
 
 **Epikur Software GmbH & Co. KG** Franklinstraße 26 a 10587 Berlin Internet: www.epikur.de
 
-Seite 6 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 28. November 2026
+Seite 6 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 05. Dezember 2026
 
 Y/52/2403/36/673 28.02.2027 QS Zervix-Zytologie
 
@@ -280,7 +280,7 @@ iOS/Android Linux Mac OS Windows
 
 Windows 98693 Ilmenau Internet: www.gmc-systems.de
 
-Seite 7 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 28. November 2026
+Seite 7 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 05. Dezember 2026
 
 
 ---
@@ -327,7 +327,7 @@ Linux Mac OS Sonstige Windows
 
 Windows 86459 Gessertshausen Internet: www.mdn.de
 
-Seite 8 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 28. November 2026
+Seite 8 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 05. Dezember 2026
 
 
 ---
@@ -375,7 +375,7 @@ Windows
 
 Windows 65343 Eltville Internet: www.medatixx.de
 
-Seite 9 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 28. November 2026
+Seite 9 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 05. Dezember 2026
 
 
 ---
@@ -404,7 +404,7 @@ Seite 9 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 28. N
 
 **MEDNET Service für Ärzte AG** Prälat-van-Acken-Straße 14 50935 Köln Internet: www.mednet.de
 
-Seite 10 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 28. November 2026
+Seite 10 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 05. Dezember 2026
 
 Windows
 
@@ -448,7 +448,7 @@ Mac OS Windows
 
 Windows 74189 Weinsberg Internet: www.neutz.net
 
-Seite 11 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 28. November 2026
+Seite 11 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 05. Dezember 2026
 
 
 ---
@@ -470,21 +470,21 @@ Y/52/2407/36/345 Irmastraße 1 78166 Donaueschingen Internet: nexus-pathozyto.de
 
 Y/52/2407/36/441 78166 Donaueschingen Internet: nexus-pathozyto.de
 
-**PegaMed**
+**ClinicOS**
 
-**PEGA Elektronik GmbH**
+**NoscAI GmbH** Jungfernstieg 34
 
-|  | Y/53/2601/36/083 | 31.12.2028 | Hautkrebs-Screening |  |
+|  | Y/52/2611/38/775 | 31.12.2029 | QS Zervix-Zytologie |  |
 |---|---|---|---|---|
+|  | Y/53/2601/36/083 | 31.12.2028 | Hautkrebs-Screening |  |
 |  | Y/56/2401/36/083 | 31.12.2026 | QS Hörgeräteversorgung |  |
 |  | Y/58/2401/36/083 | 31.12.2026 | QS Hörgeräteversorgung Kinder |  |
-|  | Y/52/2407/36/475 | 30.06.2027 | QS Zervix-Zytologie |  |
 
-Felix-Dahn-Straße 15 70597 Stuttgart Internet: www.pegamed.de
+20354 Hamburg Internet: www.clinicos.de
 
-**Pegasus Software für Pathologie und Zytologie**
+**PegaMed**
 
-**Pegasus Datensysteme** Josephsburgstr. 75 30.06.2027 QS Zervix-Zytologie
+**PEGA Elektronik GmbH** Felix-Dahn-Straße 15 70597 Stuttgart 30.06.2027 QS Zervix-Zytologie
 
 Windows
 
@@ -492,11 +492,13 @@ Sonstige 30.06.2027 QS Zervix-Zytologie
 
 Windows
 
+Linux Mac OS Windows
+
 Windows
 
-Windows 81673 München Internet: www.pegasus-zytologie.de
+Internet: www.pegamed.de
 
-Seite 12 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 28. November 2026
+Seite 12 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 05. Dezember 2026
 
 
 ---
@@ -505,6 +507,12 @@ Seite 12 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 28. 
 |---|---|---|---|---|
 | **Kontaktdaten** | **Prüfnummer(n)** |  | **zertifizierte Komponente(n)** |  |
 |  |  | **gültig bis** |  | **Betriebssysteme** |
+
+**Pegasus Software für Pathologie und Zytologie**
+
+**Pegasus Datensysteme** Josephsburgstr. 75
+
+Y/52/2407/36/475 81673 München Internet: www.pegasus-zytologie.de
 
 **GenLAB8**
 
@@ -520,19 +528,14 @@ Y/55/2611/36/609 35510 Butzbach Internet: [http://www.projodis.com](http://www.p
 |---|---|---|---|---|
 |  | Y/56/2401/36/247 | 31.12.2026 | QS Hörgeräteversorgung |  |
 |  | Y/53/2504/36/456 | 31.03.2028 | Hautkrebs-Screening |  |
-|  | Y/53/2601/36/261 | 31.12.2028 | Hautkrebs-Screening |  |
-|  | Y/56/2401/36/261 | 31.12.2026 | QS Hörgeräteversorgung |  |
-|  | Y/58/2401/36/261 | 31.12.2026 | QS Hörgeräteversorgung Kinder |  |
 
 Besselstraße 25 68219 Mannheim Internet: www.pro-medisoft.de
 
 **RED medical classic**
 
-**RED Medical Systems GmbH** Lutzstraße 2 80687 München Internet: www.REDMEDICAL.DE
+**RED Medical Systems GmbH** Lutzstraße 2 80687 München Internet: www.REDMEDICAL.DE 30.06.2027 QS Zervix-Zytologie
 
-**S3-Win**
-
-**S3 Praxiscomputer GmbH / Maximilian** **Flender** Lorscher Straße 2 69469 Weinheim 31.10.2029 QS Molekulargenetik
+Windows 31.10.2029 QS Molekulargenetik
 
 Windows
 
@@ -540,11 +543,7 @@ Windows
 
 iOS/Android Linux Mac OS Sonstige Windows
 
-Sonstige Windows
-
-Internet: [http://www.praxiscomputer.de](http://www.praxiscomputer.de)
-
-Seite 13 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 28. November 2026
+Seite 13 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 05. Dezember 2026
 
 
 ---
@@ -553,6 +552,13 @@ Seite 13 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 28. 
 |---|---|---|---|---|
 | **Kontaktdaten** | **Prüfnummer(n)** |  | **zertifizierte Komponente(n)** |  |
 |  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/53/2601/36/261 | 31.12.2028 | Hautkrebs-Screening |  |
+|  | Y/56/2401/36/261 | 31.12.2026 | QS Hörgeräteversorgung |  |
+|  | Y/58/2401/36/261 | 31.12.2026 | QS Hörgeräteversorgung Kinder |  |
+
+**S3-Win**
+
+**S3 Praxiscomputer GmbH / Maximilian** **Flender** Lorscher Straße 2 69469 Weinheim Internet: [http://www.praxiscomputer.de](http://www.praxiscomputer.de)
 
 **ARZT 2000**
 
@@ -564,31 +570,25 @@ Y/53/2601/36/171 02827 Görlitz Internet: www.arzt2000.de
 
 **Schwerdtner Medizin-Software GmbH** Loebensteinstraße 26
 
-Y/53/2601/36/230 30175 Hannover Internet: www.q-med.de
+|  | Y/53/2601/36/230 | 31.12.2028 | Hautkrebs-Screening |  |
+|---|---|---|---|---|
+|  | Y/53/2510/36/458 | 30.09.2028 | Hautkrebs-Screening |  |
+
+30175 Hannover Internet: www.q-med.de
 
 **principa**
 
-**SIEGELE Software GmbH**
+**SIEGELE Software GmbH** Wehrgasse 28/3+4
 
-|  | Y/53/2510/36/458 | 30.09.2028 | Hautkrebs-Screening |  |
-|---|---|---|---|---|
-|  | Y/53/2504/36/498 | 31.03.2028 | Hautkrebs-Screening |  |
-
-Wehrgasse 28/3+4 A-1050 Wien
-
-**T2med**
-
-**T2med GmbH & Co. KG** Bismarckallee 15 24105 Kiel Internet: www.t2med.de 31.12.2028 Hautkrebs-Screening
-
-Windows 31.12.2028 Hautkrebs-Screening
+Sonstige Windows 31.12.2028 Hautkrebs-Screening
 
 Windows
 
-Linux Windows
+Windows
 
-iOS/Android Linux Mac OS Windows
+Linux Windows A-1050 Wien
 
-Seite 14 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 28. November 2026
+Seite 14 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 05. Dezember 2026
 
 
 ---
@@ -597,6 +597,12 @@ Seite 14 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 28. 
 |---|---|---|---|---|
 | **Kontaktdaten** | **Prüfnummer(n)** |  | **zertifizierte Komponente(n)** |  |
 |  |  | **gültig bis** |  | **Betriebssysteme** |
+
+**T2med**
+
+**T2med GmbH & Co. KG** Bismarckallee 15
+
+Y/53/2504/36/498 24105 Kiel Internet: www.t2med.de
 
 **Medi10**
 
@@ -617,7 +623,11 @@ Y/53/2501/36/313 42287 Wuppertal Internet: www.ufpgmbh.de
 
 **tomedo.air**
 
-**Zollsoft GmbH** Ernst-Haeckel-Platz 5/6 07745 Jena 31.12.2027 Hautkrebs-Screening
+**Zollsoft GmbH** Ernst-Haeckel-Platz 5/6 07745 Jena
+
+iOS/Android Linux 31.03.2028 Hautkrebs-Screening
+
+Mac OS Windows 31.12.2027 Hautkrebs-Screening
 
 Windows
 
@@ -627,4 +637,4 @@ Mac OS Windows
 
 Internet: www.zollsoft.de
 
-Seite 15 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 28. November 2026
+Seite 15 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 05. Dezember 2026
