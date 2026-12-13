@@ -4,7 +4,7 @@
 
 **DEZERNAT DIGITALISIERUNG UND IT**
 
-**05. DEZEMBER 2026**
+**13. DEZEMBER 2026**
 
 **KENNZEICHNUNG: ÖFFENTLICH**
 
@@ -54,7 +54,7 @@ Windows
 
 55128 Mainz Internet: www.apw-wiegand.de
 
-Seite 2 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 05. Dezember 2026
+Seite 2 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 13. Dezember 2026
 
 
 ---
@@ -103,7 +103,7 @@ Windows
 
 Windows
 
-Seite 3 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 05. Dezember 2026
+Seite 3 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 13. Dezember 2026
 
 
 ---
@@ -139,7 +139,7 @@ Windows
 
 Softwarevariante(n): - CGM M1 PRO NEXT
 
-Seite 4 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 05. Dezember 2026
+Seite 4 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 13. Dezember 2026
 
 
 ---
@@ -189,7 +189,7 @@ Windows
 
 Linux Mac OS Sonstige Windows
 
-Seite 5 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 05. Dezember 2026
+Seite 5 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 13. Dezember 2026
 
 
 ---
@@ -215,7 +215,7 @@ Seite 5 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 05. D
 
 **Epikur Software GmbH & Co. KG** Franklinstraße 26 a 10587 Berlin Internet: www.epikur.de
 
-Seite 6 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 05. Dezember 2026
+Seite 6 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 13. Dezember 2026
 
 Y/52/2403/36/673 28.02.2027 QS Zervix-Zytologie
 
@@ -280,7 +280,7 @@ iOS/Android Linux Mac OS Windows
 
 Windows 98693 Ilmenau Internet: www.gmc-systems.de
 
-Seite 7 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 05. Dezember 2026
+Seite 7 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 13. Dezember 2026
 
 
 ---
@@ -327,7 +327,7 @@ Linux Mac OS Sonstige Windows
 
 Windows 86459 Gessertshausen Internet: www.mdn.de
 
-Seite 8 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 05. Dezember 2026
+Seite 8 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 13. Dezember 2026
 
 
 ---
@@ -375,7 +375,7 @@ Windows
 
 Windows 65343 Eltville Internet: www.medatixx.de
 
-Seite 9 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 05. Dezember 2026
+Seite 9 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 13. Dezember 2026
 
 
 ---
@@ -404,7 +404,7 @@ Seite 9 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 05. D
 
 **MEDNET Service für Ärzte AG** Prälat-van-Acken-Straße 14 50935 Köln Internet: www.mednet.de
 
-Seite 10 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 05. Dezember 2026
+Seite 10 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 13. Dezember 2026
 
 Windows
 
@@ -448,7 +448,7 @@ Mac OS Windows
 
 Windows 74189 Weinsberg Internet: www.neutz.net
 
-Seite 11 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 05. Dezember 2026
+Seite 11 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 13. Dezember 2026
 
 
 ---
@@ -472,15 +472,16 @@ Y/52/2407/36/441 78166 Donaueschingen Internet: nexus-pathozyto.de
 
 **ClinicOS**
 
-**NoscAI GmbH** Jungfernstieg 34
+**NoscAI GmbH**
 
-|  | Y/52/2611/38/775 | 31.12.2029 | QS Zervix-Zytologie |  |
+|  | Y/55/2612/37/775 | 31.12.2029 | QS Molekulargenetik |  |
 |---|---|---|---|---|
+|  | Y/52/2611/38/775 | 31.12.2029 | QS Zervix-Zytologie |  |
 |  | Y/53/2601/36/083 | 31.12.2028 | Hautkrebs-Screening |  |
 |  | Y/56/2401/36/083 | 31.12.2026 | QS Hörgeräteversorgung |  |
 |  | Y/58/2401/36/083 | 31.12.2026 | QS Hörgeräteversorgung Kinder |  |
 
-20354 Hamburg Internet: www.clinicos.de
+Jungfernstieg 34 20354 Hamburg Internet: www.clinicos.de
 
 **PegaMed**
 
@@ -498,7 +499,7 @@ Windows
 
 Internet: www.pegamed.de
 
-Seite 12 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 05. Dezember 2026
+Seite 12 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 13. Dezember 2026
 
 
 ---
@@ -543,7 +544,7 @@ Windows
 
 iOS/Android Linux Mac OS Sonstige Windows
 
-Seite 13 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 05. Dezember 2026
+Seite 13 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 13. Dezember 2026
 
 
 ---
@@ -588,7 +589,7 @@ Windows
 
 Linux Windows A-1050 Wien
 
-Seite 14 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 05. Dezember 2026
+Seite 14 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 13. Dezember 2026
 
 
 ---
@@ -637,4 +638,4 @@ Mac OS Windows
 
 Internet: www.zollsoft.de
 
-Seite 15 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 05. Dezember 2026
+Seite 15 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 13. Dezember 2026

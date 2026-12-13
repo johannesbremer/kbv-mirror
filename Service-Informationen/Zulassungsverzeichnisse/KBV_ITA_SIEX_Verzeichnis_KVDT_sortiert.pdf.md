@@ -4,7 +4,7 @@
 
 **DEZERNAT DIGITALISIERUNG UND IT**
 
-**05. DEZEMBER 2026**
+**13. DEZEMBER 2026**
 
 **KENNZEICHNUNG: ÖFFENTLICH**
 
@@ -40,7 +40,7 @@ Internet: one.cgm.com
 
 **Sonic Healthcare Germany GmbH &** **Co. KG** Mecklenburgische Straße 28 14197 Berlin Internet: www.sonichealthcare.de
 
-Seite 2 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 05. Dezember 2026
+Seite 2 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 13. Dezember 2026
 
 System mit APK
 
@@ -106,7 +106,7 @@ System mit APK
 
 System mit APK
 
-Seite 3 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 05. Dezember 2026
+Seite 3 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 13. Dezember 2026
 
 Y/1/2509/36/768
 
@@ -164,7 +164,7 @@ System mit APK
 
 System mit APK Römerstraße 2 A-6900 Bregenz Internet: www.ima-systems.com
 
-Seite 4 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 05. Dezember 2026
+Seite 4 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 13. Dezember 2026
 
 Y/1/2404/36/701
 
@@ -221,7 +221,7 @@ Internet: www.labdock.de
 
 System mit APK 35510 Butzbach Internet: [http://www.projodis.com](http://www.projodis.com)
 
-Seite 5 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 05. Dezember 2026
+Seite 5 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 13. Dezember 2026
 
 Y/1/2409/36/616
 
@@ -267,7 +267,7 @@ Windows Satzart: Überweisung
 
 **BS software development GmbH &** **Co.KG** Blaubeurer Straße 71 89077 Ulm Internet: www.bs-sd.de
 
-Seite 6 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 05. Dezember 2026
+Seite 6 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 13. Dezember 2026
 
 System mit APK
 
@@ -325,7 +325,7 @@ Mac OS Windows
 
 Klosteranger 15 83629 Weyarn
 
-Seite 7 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 05. Dezember 2026
+Seite 7 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 13. Dezember 2026
 
 System mit APK
 
@@ -395,7 +395,7 @@ Internet: [https://www.nexus-](https://www.nexus-) chili.com
 
 System ohne APK 44801 Bochum Internet: www.cgm.com
 
-Seite 8 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 05. Dezember 2026
+Seite 8 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 13. Dezember 2026
 
 Y/1/2407/36/488
 
@@ -457,7 +457,7 @@ Softwarevariante(n):
 
 **CGM Clinical Deutschland GmbH** Zur Lüre 44 37671 Höxter Internet: www.cgm-clinical.de
 
-Seite 9 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 05. Dezember 2026
+Seite 9 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 13. Dezember 2026
 
 System mit APK
 
@@ -519,7 +519,7 @@ System mit APK
 
 System mit APK
 
-Seite 10 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 05. Dezember 2026
+Seite 10 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 13. Dezember 2026
 
 Y/1/2601/36/457 Y/500/2601/36/457
 
@@ -575,7 +575,7 @@ System mit APK
 
 System mit APK Peter-Müller-Straße 24-26 40468 Düsseldorf Internet: www.gehealthcare.com
 
-Seite 11 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 05. Dezember 2026
+Seite 11 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 13. Dezember 2026
 
 Satzart: Ambulante Behandlung Y/203/2407/36/439 30.06.2027 Satzart: Überweisung
 
@@ -630,7 +630,7 @@ System mit APK
 
 Friedrich-Ebert-Str. 85 58454 Witten Internet: www.khp-informatik.de
 
-Seite 12 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 05. Dezember 2026
+Seite 12 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 13. Dezember 2026
 
 Y/1/2507/36/409 30.06.2028
 
@@ -678,7 +678,7 @@ System mit APK
 
 System ohne APK
 
-Seite 13 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 05. Dezember 2026
+Seite 13 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 13. Dezember 2026
 
 Linux Sonstige Windows
 
@@ -718,7 +718,7 @@ Windows
 
 **SAP SE** Dietmar-Hopp-Allee 16 69190 Walldorf Internet: www.sap.com/industries/ healthcare
 
-Seite 14 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 05. Dezember 2026
+Seite 14 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 13. Dezember 2026
 
 System mit APK
 
@@ -779,7 +779,7 @@ Am Propsthof 3 53121 Bonn Internet: www.luuconnect.de
 
 **Cerner Health Services Deutschland** **GmbH** Siemensdamm 50 13629 Berlin Internet: [https://www.oracle.com/](https://www.oracle.com/) de/health/
 
-Seite 15 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 05. Dezember 2026
+Seite 15 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 13. Dezember 2026
 
 System mit APK
 
@@ -835,7 +835,7 @@ Internet: www.ufpgmbh.de
 
 Internet: www.rescuepro.de
 
-Seite 16 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 05. Dezember 2026
+Seite 16 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 13. Dezember 2026
 
 System mit APK
 
@@ -897,7 +897,7 @@ Internet: www.hasomed.de
 
 Internet: www.clinisys.com
 
-Seite 17 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 05. Dezember 2026
+Seite 17 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 13. Dezember 2026
 
 System mit APK
 
@@ -957,7 +957,7 @@ System mit APK
 |---|---|---|---|---|---|
 |  | System ohne APK | Y/207/2507/36/561 | 30.06.2028 | Satzart: Überweisung |  |
 
-Seite 18 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 05. Dezember 2026
+Seite 18 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 13. Dezember 2026
 
 Y/7/2507/36/295 Y/500/2607/36/295 Y/1/2607/36/295
 
@@ -1009,7 +1009,7 @@ System mit APK
 
 System mit APK
 
-Seite 19 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 05. Dezember 2026
+Seite 19 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 13. Dezember 2026
 
 Y/1/2407/36/280 Y/500/2412/36/280
 
@@ -1059,7 +1059,7 @@ System mit APK
 
 System mit APK 69469 Weinheim Internet: http:// www.praxiscomputer.de
 
-Seite 20 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 05. Dezember 2026
+Seite 20 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 13. Dezember 2026
 
 Y/2/2401/36/266 Y/1/2401/36/266 Y/500/2401/36/266
 
@@ -1121,7 +1121,7 @@ System ohne APK 10829 Berlin Internet: [http://www.nexus-](http://www.nexus-) sw
 
 System mit APK 53227 Bonn Internet: www.dedalusgroup.com
 
-Seite 21 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 05. Dezember 2026
+Seite 21 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 13. Dezember 2026
 
 Y/1/2407/36/421
 
@@ -1175,7 +1175,7 @@ Softwarevariante(n): - medvisionAMBULANZ - medvisionMVZ - medvisionPRAXIS
 
 - NEPHRO - PATIDOK AMBULANZ
 
-Seite 22 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 05. Dezember 2026
+Seite 22 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 13. Dezember 2026
 
 System mit APK
 
@@ -1229,7 +1229,7 @@ System mit APK
 
 System ohne APK
 
-Seite 23 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 05. Dezember 2026
+Seite 23 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 13. Dezember 2026
 
 Satzart: Überweisung Y/201/2407/36/721 30.06.2027 Satzart: Notfall/ Notfalldienst
 
@@ -1279,7 +1279,7 @@ Tieberg 7 31191 Algermissen Internet: www.dbi-informatik.de
 
 **Schwerdtner Medizin-Software** **GmbH** Loebensteinstraße 26 30175 Hannover Internet: www.q-med.de
 
-Seite 24 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 05. Dezember 2026
+Seite 24 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 13. Dezember 2026
 
 System mit APK
 
@@ -1343,7 +1343,7 @@ System mit APK
 
 System mit APK
 
-Seite 25 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 05. Dezember 2026
+Seite 25 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 13. Dezember 2026
 
 Y/1/2501/36/551
 
@@ -1399,7 +1399,7 @@ Softwarevariante(n): - x.vianova
 
 Internet: www.nexus-ag.de
 
-Seite 26 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 05. Dezember 2026
+Seite 26 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 13. Dezember 2026
 
 System mit APK
 
@@ -1465,7 +1465,7 @@ Lindenstr. 21
 
 System mit APK 21465 Reinbek Internet: www.j-med.de
 
-Seite 27 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 05. Dezember 2026
+Seite 27 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 13. Dezember 2026
 
 Y/1/2501/36/205
 
@@ -1521,7 +1521,7 @@ System mit APK
 
 System mit APK
 
-Seite 28 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 05. Dezember 2026
+Seite 28 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 13. Dezember 2026
 
 Y/1/2608/36/192
 
@@ -1575,7 +1575,7 @@ Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
 
 **AG** Maria Trost 23 56070 Koblenz Internet: www.turbomed.de
 
-Seite 29 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 05. Dezember 2026
+Seite 29 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 13. Dezember 2026
 
 System ohne APK
 
@@ -1639,7 +1639,7 @@ Windows Satzart: Überweisung 31.12.2027 Satzart: Belegärztliche Behandlung Sat
 
 50226 Frechen Internet: www.ifasystems.de
 
-Seite 30 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 05. Dezember 2026
+Seite 30 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 13. Dezember 2026
 
 System mit APK
 
@@ -1701,7 +1701,7 @@ Internet: www.examion.com
 
 **AG** Maria Trost 25 56070 Koblenz Internet: www.cgm.com/de
 
-Seite 31 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 05. Dezember 2026
+Seite 31 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 13. Dezember 2026
 
 System mit APK
 
@@ -1757,7 +1757,7 @@ Felix-Dahn-Straße 15 70597 Stuttgart Internet: www.pegamed.de
 
 **Abasoft EDV-Programme GmbH** Gründelbachstraße 10 71691 Freiberg am Neckar Internet: www.abasoft.de
 
-Seite 32 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 05. Dezember 2026
+Seite 32 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 13. Dezember 2026
 
 System mit APK
 
@@ -1819,7 +1819,7 @@ System ohne APK
 
 System mit APK
 
-Seite 33 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 05. Dezember 2026
+Seite 33 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 13. Dezember 2026
 
 Y/1/2407/36/030
 

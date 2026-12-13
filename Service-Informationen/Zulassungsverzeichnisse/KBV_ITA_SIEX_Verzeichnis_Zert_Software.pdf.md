@@ -6,7 +6,7 @@
 
 **DEZERNAT DIGITALISIERUNG UND IT**
 
-**05. DEZEMBER 2026**
+**13. DEZEMBER 2026**
 
 **KENNZEICHNUNG: ÖFFENTLICH**
 
@@ -51,7 +51,7 @@ x APRIS Praxiscomputer GmbH
 
 x Vertrieb GmbH
 
-Seite 2 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 05. Dezember 2026
+Seite 2 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
 
 x
 
@@ -152,7 +152,7 @@ x
 
 **CGM MEDICO** CGM Clinical Europe GmbH
 
-Seite 3 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 05. Dezember 2026
+Seite 3 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
 
 x
 
@@ -257,7 +257,7 @@ x
 
 **Z1** CompuGroup Medical Dentalsysteme GmbH
 
-Seite 4 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 05. Dezember 2026
+Seite 4 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
 
 x
 
@@ -357,7 +357,9 @@ x
 | **InterMediNet** | |
 | DBI | Informatik, Dirk Blume |
 
-Seite 5 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 05. Dezember 2026
+Seite 5 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
+
+x
 
 x
 
@@ -548,7 +550,7 @@ Dr. Claudia Neumann
 
 **Limport** Dr. Eissing und Partner GmbH
 
-Seite 6 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 05. Dezember 2026
+Seite 6 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
 
 x
 
@@ -683,7 +685,7 @@ x
 
 **PathoFlow** Florian Kaiser
 
-Seite 7 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 05. Dezember 2026
+Seite 7 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
 
 x
 
@@ -866,7 +868,7 @@ HASOMED GmbH
 
 **Helmsauer Care Manager** Helmsauer IT-Solutions GmbH
 
-Seite 8 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 05. Dezember 2026
+Seite 8 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
 
 x
 
@@ -969,6 +971,8 @@ x
 
 **Skymed** henova GmbH
 
+**HistoNova** HistoNova UG
+
 **ID MEDICS** ID Information und Dokumentation im Gesundheitswesen GmbH & Co. KGaA
 
 **ifap VoS** ifap Service-Institut für Ärzte und Apotheker GmbH
@@ -987,19 +991,7 @@ x
 
 **DAC-Formular 2** IMEDAC GmbH
 
-**Medical Office** INDAMED EDV-Entwicklung und Vertrieb GmbH
-
-Seite 9 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 05. Dezember 2026
-
-x
-
-x
-
-x
-
-x
-
-x
+Seite 9 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
 
 x
 
@@ -1061,20 +1053,14 @@ x
 
 x
 
-x
-
-x
-
-x
-
-x
-
 **Heilmittelverordnung (Link) Verordnung von DiGAs (Link) [Digitale Muster](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB) (Link) [Blankoformular-](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB)[bedruckung](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB)[(Link)](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB) eArztbrief (Link) eTerminservice (Link)**
 
 
 ---
 
 **Name der Software und Anbieter**
+
+**Medical Office** INDAMED EDV-Entwicklung und Vertrieb GmbH
 
 **aurelio/lab** Intellitec Healthcare IT Solutions GmbH
 
@@ -1094,9 +1080,15 @@ x
 
 **LINA** LAB4.0 GmbH
 
-**smartLIS Laborinformationssystem** **Abrechnungsmodul** labdock GmbH
+Seite 10 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
 
-Seite 10 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 05. Dezember 2026
+x
+
+x
+
+x
+
+x
 
 x
 
@@ -1176,12 +1168,22 @@ x
 
 x
 
+x
+
+x
+
+x
+
+x
+
 **Heilmittelverordnung (Link) Verordnung von DiGAs (Link) [Digitale Muster](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB) (Link) [Blankoformular-](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB)[bedruckung](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB)[(Link)](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB) eArztbrief (Link) eTerminservice (Link)**
 
 
 ---
 
 **Name der Software und Anbieter**
+
+**smartLIS Laborinformationssystem** **Abrechnungsmodul** labdock GmbH
 
 **ELADIS** LabKom Biochemische Dienstleistungen GmbH
 
@@ -1199,17 +1201,11 @@ x
 
 **SYLAB** Labor Dr. von Froreich GmbH
 
+**Scanwerk** Laborwerk Systems UG
+
 **LX** labsolution S.à.r.l & Co.KG
 
-**Onlineauftrag** LABUNIQ Servicegesellschaft GmbH
-
-**Klinik Dialog Plus** Leopoldina-Krankenhaus GmbH
-
-**H&S Laborsoftware** Limbach Gruppe SE
-
-Seite 11 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 05. Dezember 2026
-
-x
+Seite 11 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
 
 x
 
@@ -1271,32 +1267,156 @@ x
 
 x
 
-x
-
-x
-
 **Heilmittelverordnung (Link) Verordnung von DiGAs (Link) [Digitale Muster](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB) (Link) [Blankoformular-](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB)[bedruckung](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB)[(Link)](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB) eArztbrief (Link) eTerminservice (Link)**
 
 
 ---
 
+| Name | der | Software und | Anbieter |
+|---|---|---|---|
+|  | **Onlineauftrag** |  |  |
+| LABUNIQ |  | Servicegesellschaft | GmbH |
+| **Klinik** | **Dialog** | **Plus** |  |
+|  | Leopoldina-Krankenhaus | | GmbH |
+| **H&S** | **Laborsoftware** |  |  |
+| Limbach | Gruppe | SE |  |
+|  | **lab@ccess** |  |  |
+| LIMETEC |  | Biotechnologies | GmbH |
+| **LLMedi** | **Software** |  |  |
+| LLMedi | GmbH |  |  |
+|  | **Praxisghost** |  |  |
+| Martin | Jäger |  |  |
+| **David** |  |  |  |
+| Medat |  | Computersysteme | GmbH |
+| **EL -** | **Elaphe** | **Longissima** |  |
+| medatixx | GmbH | & Co. KG |  |
+| **x.isynet** |  |  |  |
+| medatixx | GmbH | & Co. KG |  |
+| **x.concept** | |  |  |
+| medatixx | GmbH | & Co. KG |  |
+| **x.comfort** | |  |  |
+| medatixx | GmbH | & Co. KG |  |
+| **medatixx** | |  |  |
+| medatixx | GmbH | & Co. KG |  |
+
+Seite 12 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+**Abrechnung (Link) elektronische Disease-Management-Programme (Link)elektronischeDokumentation (Link)Labordaten-kommmunikation (Link) Arzneimittelverordnung**
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+Name der Software und Anbieter LABUNIQ Servicegesellschaft GmbH Klinik Dialog Plus Leopoldina-Krankenhaus GmbH H&S Laborsoftware Limbach Gruppe SE LIMETEC Biotechnologies GmbH LLMedi Software LLMedi GmbH Martin Jäger Medat Computersysteme GmbH EL - Elaphe Longissima medatixx GmbH & Co. KG medatixx GmbH & Co. KG medatixx GmbH & Co. KG medatixx GmbH & Co. KG medatixx GmbH & Co. KG**(Link) Heilmittelverordnung (Link) Verordnung von DiGAs (Link) [Digitale Muster](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB) (Link) [Blankoformular-](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB)[bedruckung](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB)[(Link)](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB) eArztbrief (Link) eTerminservice (Link)**
+
+
+---
+
 **Name der Software und Anbieter**
-
-**lab@ccess** LIMETEC Biotechnologies GmbH
-
-**LLMedi Software** LLMedi GmbH
-
-**David** Medat Computersysteme GmbH
-
-**EL - Elaphe Longissima** medatixx GmbH & Co. KG
-
-**x.isynet** medatixx GmbH & Co. KG
-
-**x.concept** medatixx GmbH & Co. KG
-
-**x.comfort** medatixx GmbH & Co. KG
-
-**medatixx** medatixx GmbH & Co. KG
 
 **x.dmp** medatixx GmbH & Co. KG
 
@@ -1306,7 +1426,176 @@ x
 
 **eRIS** medavis GmbH
 
-Seite 12 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 05. Dezember 2026
+**Ashvins xIS** MedicalCommunications GmbH
+
+**Klinik-Assistent** Medical-Software Frank Savini
+
+**medicalvalues Order Intelligence** medicalvalues GmbH
+
+**WIN-RADIOLOG**
+
+medigration GmbH
+
+**Praxis-Programm** medisoftware GmbH & Co. KG
+
+**MEDIPX** MEDITEC Medizinische Datentechnologie GmbH
+
+**garrioPRO**
+
+MEDIVERBUND AG
+
+**EKM-LAB** Medizinisches Labor Ostsachsen MVZ eGbR
+
+Seite 13 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+**Abrechnung (Link) elektronische Disease-Management-Programme (Link)elektronischeDokumentation (Link)Labordaten-kommmunikation (Link) Arzneimittelverordnung**
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+**(Link) Heilmittelverordnung (Link) Verordnung von DiGAs (Link) [Digitale Muster](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB) (Link) [Blankoformular-](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB)[bedruckung](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB)[(Link)](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB) eArztbrief (Link) eTerminservice (Link)**
+
+
+---
+
+**Name der Software und Anbieter**
+
+**MEDICUSplus** MEDNET Service für Ärzte AG
+
+**MEDVISION** MedVision AG
+
+**MEDYS**
+
+MEDYS GmbH
+
+**M-KIS**
+
+Meierhofer AG
+
+**Meona Clinics** Mesalvo Freiburg GmbH
+
+**ClinicCentre Billing (OPD)** Mesalvo Mannheim GmbH
+
+**LabCentre** Mesalvo Mannheim GmbH
+
+**Miranext**
+
+MiraNext GmbH
+
+**Med4WinPlus** Müritz COMP Greifswald Computersystemhaus
+
+GmbH
+
+**Calo (Computer-Aided-Laboratory-Order)** MVZ Labor Dr. Quade und Kollegen GmbH
+
+**Pro_Medico** Neutz GmbH Systemhaus
+
+Seite 14 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
 
 x
 
@@ -1426,203 +1715,12 @@ x
 
 x
 
-x
-
-x
-
-x
-
-x
-
 **(Link) Heilmittelverordnung (Link) Verordnung von DiGAs (Link) [Digitale Muster](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB) (Link) [Blankoformular-](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB)[bedruckung](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB)[(Link)](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB) eArztbrief (Link) eTerminservice (Link)**
 
 
 ---
 
 **Name der Software und Anbieter**
-
-**Ashvins xIS** MedicalCommunications GmbH
-
-**Klinik-Assistent** Medical-Software Frank Savini
-
-**medicalvalues Order Intelligence** medicalvalues GmbH
-
-**WIN-RADIOLOG** medigration GmbH
-
-**Praxis-Programm** medisoftware GmbH & Co. KG
-
-**MEDIPX** MEDITEC Medizinische Datentechnologie GmbH
-
-**garrioPRO** MEDIVERBUND AG
-
-**EKM-LAB** Medizinisches Labor Ostsachsen MVZ eGbR
-
-**MEDICUSplus** MEDNET Service für Ärzte AG
-
-**MEDVISION** MedVision AG
-
-**MEDYS**
-
-MEDYS GmbH
-
-**M-KIS** Meierhofer AG
-
-Seite 13 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 05. Dezember 2026
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-**Abrechnung (Link) elektronische Disease-Management-Programme (Link)elektronischeDokumentation (Link)Labordaten-kommmunikation (Link) Arzneimittelverordnung (Link)**
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-**Heilmittelverordnung (Link) Verordnung von DiGAs (Link) [Digitale Muster](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB) (Link) [Blankoformular-](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB)[bedruckung](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB)[(Link)](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB) eArztbrief (Link) eTerminservice (Link)**
-
-
----
-
-**Name der Software und Anbieter**
-
-**Meona Clinics** Mesalvo Freiburg GmbH
-
-**ClinicCentre Billing (OPD)** Mesalvo Mannheim GmbH
-
-**LabCentre** Mesalvo Mannheim GmbH
-
-**Miranext** MiraNext GmbH
-
-**Med4WinPlus** Müritz COMP Greifswald Computersystemhaus GmbH
-
-**Calo (Computer-Aided-Laboratory-Order)** MVZ Labor Dr. Quade und Kollegen GmbH
-
-**Pro_Medico** Neutz GmbH Systemhaus
 
 **SMARTY** New Media Company GmbH & Co. KG
 
@@ -1631,123 +1729,6 @@ x
 **NEXUS RIS** NEXUS / CHILI GmbH
 
 **NEXUS / PATHOLOGIE und NEXUS / ZYTOLOGIE** NEXUS / DIGITAL PATHOLOGY GmbH
-
-Seite 14 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 05. Dezember 2026
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-**Abrechnung (Link) elektronische Disease-Management-Programme (Link)elektronischeDokumentation (Link)Labordaten-kommmunikation (Link) Arzneimittelverordnung (Link)**
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-**Heilmittelverordnung (Link) Verordnung von DiGAs (Link) [Digitale Muster](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB) (Link) [Blankoformular-](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB)[bedruckung](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB)[(Link)](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB) eArztbrief (Link) eTerminservice (Link)**
-
-
----
-
-**Name der Software und Anbieter**
 
 **dc-pathos/dc-ross** NEXUS / DIGITAL PATHOLOGY GmbH
 
@@ -1763,45 +1744,9 @@ x
 
 **ClinicOS** NoscAI GmbH
 
-**Scan2LDT**
-
-Nowfal Obaid
-
 **OMI Prescriptions** OMI Systems
 
-**Omniplaner** Omnicare Pharma GmbH
-
-**myoncare** Oncare GmbH
-
-Seite 15 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 05. Dezember 2026
-
-x
-
-x
-
-x
-
-x
-
-**Abrechnung (Link) elektronische Disease-**
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-**Management-Programme (Link)elektronischeDokumentation (Link)Labordaten-kommmunikation (Link)**
+Seite 15 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
 
 x
 
@@ -1835,17 +1780,84 @@ x
 
 x
 
-**Arzneimittelverordnung (Link) Heilmittelverordnung (Link) Verordnung von DiGAs (Link) [Digitale Muster](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB) (Link) [Blankoformular-](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB)[bedruckung](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB)[(Link)](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB) eArztbrief (Link) eTerminservice (Link)**
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+**Abrechnung (Link) elektronische Disease-Management-Programme (Link)elektronischeDokumentation (Link)Labordaten-kommmunikation (Link) Arzneimittelverordnung (Link)**
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+**Heilmittelverordnung (Link) Verordnung von DiGAs (Link) [Digitale Muster](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB) (Link) [Blankoformular-](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB)[bedruckung](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB)[(Link)](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB) eArztbrief (Link) eTerminservice (Link)**
 
 
 ---
 
 **Name der Software und Anbieter**
 
-| Compana | - Plattform für psychotherapeutische |
-|---|---|
-| **Inst.** | x |
-| Pai | Coding GmbH |
+**Omniplaner** Omnicare Pharma GmbH
+
+**myoncare**
+
+Oncare GmbH
+
+**Compana - Plattform für psychotherapeutische** **Inst.** Pai Coding GmbH
 
 **Verordnungssoftware MediSuite** Paul Albrechts Verlag GmbH
 
@@ -1865,11 +1877,7 @@ QS QualitySoft GmbH
 
 **RED medical classic** RED Medical Systems GmbH
 
-**RED Medical** RED Medical Systems GmbH
-
-**RescuePro** RescuePro Production GmbH & Co. KG
-
-Seite 16 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 05. Dezember 2026
+Seite 16 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
 
 x
 
@@ -1923,7 +1931,7 @@ x
 
 x
 
-**Abrechnung (Link) elektronische Disease-Management-Programme (Link)elektronischeDokumentation (Link)Labordaten-kommmunikation (Link) Arzneimittelverordnung (Link)**
+**Abrechnung (Link) elektronische Disease-Management-Programme (Link)elektronischeDokumentation (Link)Labordaten-kommmunikation (Link) Arzneimittelverordnung**
 
 x
 
@@ -1971,20 +1979,16 @@ x
 
 x
 
-x
-
-x
-
-x
-
-x
-
-Compana - Plattform für psychotherapeutische Pai Coding GmbH**Heilmittelverordnung (Link) Verordnung von DiGAs (Link) [Digitale Muster](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB) (Link) [Blankoformular-](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB)[bedruckung](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB)[(Link)](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB) eArztbrief (Link) eTerminservice (Link)**
+**(Link) Heilmittelverordnung (Link) Verordnung von DiGAs (Link) [Digitale Muster](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB) (Link) [Blankoformular-](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB)[bedruckung](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB)[(Link)](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB) eArztbrief (Link) eTerminservice (Link)**
 
 
 ---
 
 **Name der Software und Anbieter**
+
+**RED Medical** RED Medical Systems GmbH
+
+**RescuePro** RescuePro Production GmbH & Co. KG
 
 **RpDoc Klinik** RpDoc Solutions GmbH
 
@@ -2006,11 +2010,7 @@ Compana - Plattform für psychotherapeutische Pai Coding GmbH**Heilmittelverordn
 
 **DOCNET** Sonic Healthcare Germany GmbH & Co. KG
 
-**PalliDoc** Statconsult GmbH
-
-**IOX-LS** STIWA AMS GmbH
-
-Seite 17 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 05. Dezember 2026
+Seite 17 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
 
 x
 
@@ -2122,12 +2122,24 @@ x
 
 x
 
+x
+
+x
+
+x
+
+x
+
 **Heilmittelverordnung (Link) Verordnung von DiGAs (Link) [Digitale Muster](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB) (Link) [Blankoformular-](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB)[bedruckung](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB)[(Link)](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB) eArztbrief (Link) eTerminservice (Link)**
 
 
 ---
 
 **Name der Software und Anbieter**
+
+**PalliDoc** Statconsult GmbH
+
+**IOX-LS** STIWA AMS GmbH
 
 **SYNconnect** SYNLAB Holding Deutschland GmbH
 
@@ -2149,13 +2161,7 @@ x
 
 **labGate** vireq software solutions GmbH
 
-**tomedo** Zollsoft GmbH
-
-**tomedo.air** Zollsoft GmbH
-
-Seite 18 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 05. Dezember 2026
-
-x
+Seite 18 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
 
 x
 
@@ -2170,16 +2176,6 @@ x
 x
 
 **Abrechnung (Link) elektronische Disease-**
-
-x
-
-x
-
-x
-
-x
-
-x
 
 x
 
@@ -2241,28 +2237,59 @@ x
 
 x
 
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
 **Arzneimittelverordnung (Link) Heilmittelverordnung (Link) Verordnung von DiGAs (Link) [Digitale Muster](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB) (Link) [Blankoformular-](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB)[bedruckung](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB)[(Link)](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB) eArztbrief (Link) eTerminservice (Link)**
+
+
+---
+
+**Name der Software und Anbieter**
+
+**tomedo** Zollsoft GmbH
+
+**tomedo.air** Zollsoft GmbH
+
+Seite 19 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+**Abrechnung (Link) elektronische Disease-Management-Programme (Link)elektronischeDokumentation (Link)Labordaten-kommmunikation (Link) Arzneimittelverordnung (Link) Heilmittelverordnung (Link) Verordnung von DiGAs (Link) [Digitale Muster](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB) (Link) [Blankoformular-](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB)[bedruckung](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB)[(Link)](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/KBV_ITA_SIEX_Verzeichnis_BFB) eArztbrief (Link) eTerminservice (Link)**

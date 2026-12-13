@@ -8,7 +8,7 @@
 
 **DEZERNAT DIGITALISIERUNG UND IT**
 
-**05. DEZEMBER 2026**
+**13. DEZEMBER 2026**
 
 **KENNZEICHNUNG: ÖFFENTLICH**
 
@@ -38,7 +38,7 @@
 
 **DBI Informatik, Dirk Blume** Tieberg 7 31191 Algermissen Internet: www.dbi-informatik.de
 
-Seite 2 / KBV / Verzeichnis zertifizierter Software für die Verordnungssoftware-Schnittstelle / 05. Dezember 2026
+Seite 2 / KBV / Verzeichnis zertifizierter Software für die Verordnungssoftware-Schnittstelle / 13. Dezember 2026
 
 Y/70/2401/36/081 31.12.2026 B1-Schnittstelle
 
@@ -82,7 +82,7 @@ Windows
 
 **NEXUS / CHILI GmbH** Friedrich-Ebert-Str. 2 69221 Dossenheim Internet: [https://www.nexus-chili.com](https://www.nexus-chili.com)
 
-Seite 3 / KBV / Verzeichnis zertifizierter Software für die Verordnungssoftware-Schnittstelle / 05. Dezember 2026
+Seite 3 / KBV / Verzeichnis zertifizierter Software für die Verordnungssoftware-Schnittstelle / 13. Dezember 2026
 
 Y/70/2410/36/602 30.09.2027 B1-Schnittstelle
 
@@ -126,7 +126,7 @@ Windows
 
 **Vidal MMI Germany GmbH** Monzastraße 4 63225 Langen Internet: www.mmi.de
 
-Seite 4 / KBV / Verzeichnis zertifizierter Software für die Verordnungssoftware-Schnittstelle / 05. Dezember 2026
+Seite 4 / KBV / Verzeichnis zertifizierter Software für die Verordnungssoftware-Schnittstelle / 13. Dezember 2026
 
 Y/70/2401/36/083 31.12.2026 B1-Schnittstelle
 

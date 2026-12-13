@@ -2,9 +2,9 @@
 
 **DEZERNAT DIGITALISIERUNG UND IT**  **IT IN DER ARZTPRAXIS**
 
-**22. JULI 2026**
+**9. DEZEMBER 2026**
 
-**VERSION 2.6**
+**VERSION 2.7**
 
 **DOKUMENTENSTATUS: IN KRAFT**
 
@@ -12,7 +12,7 @@
 
 ## [KBV_ITA_SIEX_FAQ_DIMUS]
 
-Seite 1 von 16 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Format FHIR / 22. Juli 2026
+Seite 1 von 17 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Format FHIR / 9. Dezember 2026
 
 ---
 
@@ -20,26 +20,27 @@ Seite 1 von 16 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Forma
 
 | Version | Datum | Autor | Änderung | Begründung | Seite |
 |---|---|---|---|---|---|
-| 2.6 | 22.07.2026 | KBV | Ergänzung einer Frage zu    Entfernung der Frage zur | Einführung der    Regelung der | 10    10 |
-| 2.5 | 02.06.2026 | KBV | Druckvorgabe der Überschrift |  | 10 |
-| 2.4 | 13.05.2026 | KBV | Ergänzung der Antwort zu    Ergänzung der Antwort zu PZN-   Klarstellung der Fragestellung |  | 12          14        13 |
-| 2.3 | 16.04.2026 | KBV | Ergänzung der Fragestellung zur    Vereinheitlichung der Antwort    Aktualisierung der Information |  | 13    13    11 |
-| 2.2 | 02.09.2025 | KBV | Ergänzung der Liste mit den zu    Anpassung der Frage zur Länge    Streichung der Fragen zur |  | 5        13        f |
+| 2.7 | 09.12.2026 | KBV | Anpassung der Antwort auf die    Ergänzung einer Frage zu | Konkretisierung der      Ungenauigkeit im | 10        10 |
+| 2.6 | 22.07.2026 | KBV | Ergänzung einer Frage zu    Entfernung der Frage zur | Einführung der    Regelung der | 10   **Fehler!** |
+| 2.5 | 02.06.2026 | KBV | Druckvorgabe der Überschrift |  | **Fehler!** |
+| 2.4 | 13.05.2026 | KBV | Ergänzung der Antwort zu    Ergänzung der Antwort zu PZN-   Klarstellung der Fragestellung |  | 13          15        14 |
+| 2.3 | 16.04.2026 | KBV | Ergänzung der Fragestellung zur    Vereinheitlichung der Antwort    Aktualisierung der Information |  | 14    14    12 |
+| 2.2 | 02.09.2025 | KBV | Ergänzung der Liste mit den zu |  | 5        14 |
 
-Seite 2 von 16 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Format FHIR / 22. Juli 2026
+Seite 2 von 17 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Format FHIR / 9. Dezember 2026
 
-überlangen Dosieranweisungen strukturierten beim E-Rezept Dosieranweisung Druckvorgabe über die Technische Anlage E-Rezept für die Patientenausdrucke für eVDGA und eRezepte Teilverordnungen einer Mehrfachverordnung auf dem Patientenausdruck Verordnungen mit nicht vorhandenen Wirkstoffen zur Länge von Wirkstoffnamen Länge von Wirkstoffnamen  zur Länge des Handelsnamens und des Wirkstoffnamens zur Ermittlung der postalischen Adresse zum eAU Versand ignorierenden Meldungen beim eRezept des Handelsnamens Packungsgröße, zur VersichertenID, zur Herstellungsanweisung einer Rezeptur und zur Verschreiber- ID 
+Frage zu überlangen Dosieranweisungen  strukturierter Dosieranweisung Textgenerierungssk mit Uhrzeitbezug und ript  Fehlermeldung überlangen Dosieranweisungen strukturierten beim E-Rezept Dosieranweisung Druckvorgabe über Textmark die Technische e nicht Anlage E-Rezept definiert. für die Patientenausdrucke für Textmark eVDGA und eRezepte e nicht definiert. Teilverordnungen einer Mehrfachverordnung auf dem Patientenausdruck Verordnungen mit nicht vorhandenen Wirkstoffen zur Länge von Wirkstoffnamen Länge von Wirkstoffnamen  zur Länge des Handelsnamens und des Wirkstoffnamens zur Ermittlung der postalischen Adresse zum eAU Versand ignorierenden Meldungen beim eRezept 
 
 
 ---
 
 | Version | Datum | Autor | Änderung | Begründung | Seite |
 |---|---|---|---|---|---|
-|  |  |  |  | Ergänzung der Fragestellung zu    Ergänzung der Fragestellung zu | 13    14 |
+|  |  |  |  | Anpassung der Frage zur Länge    Streichung der Fragen zur    Ergänzung der Fragestellung zu    Ergänzung der Fragestellung zu | f    14    15 |
 
-Seite 3 von 16 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Format FHIR / 22. Juli 2026
+Seite 3 von 17 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Format FHIR / 9. Dezember 2026
 
-Kombipackungen PZN-Verordnungen ohne Wirkstoffinformationen 
+des Handelsnamens Packungsgröße, zur VersichertenID, zur Herstellungsanweisung einer Rezeptur und zur Verschreiber- ID Kombipackungen PZN-Verordnungen ohne Wirkstoffinformationen 
 
 
 ---
@@ -76,7 +77,7 @@ Für die Validierung der XML-Dateien können Sie den freien Validator der HL7 Co
 
 Der HL7-Validator beinhaltet die Möglichkeit Codes (z.B. Snomed-CT-Codes) online zu validieren. Dabei  werden einzelne Codes an einen Terminologieserver, der derzeit in den USA angesiedelt ist, gesendet. Es  werden jedoch auch personenbezogene Daten (IP-Adresse) übertragen und vorübergehend gespeichert. Im
 
-Seite 4 von 16 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Format FHIR / 22. Juli 2026
+Seite 4 von 17 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Format FHIR / 9. Dezember 2026
 
 ---
 
@@ -105,7 +106,7 @@ Info-Meldungen können derzeit nicht beim Aufruf unterdrückt werden. Hier stell
 | 3) | Information @ Bundle.entry[6].resource.ofType(Coverage).type (line 366, col11): Keiner der |
 | 4) | Information @ Bundle.entry[6].resource.ofType(Condition).code.coding[0] : Code System URI |
 
-Seite 5 von 16 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Format FHIR / 22. Juli 2026
+Seite 5 von 17 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Format FHIR / 9. Dezember 2026
 
 angegebenen Codes ist im Valueset 'FHIR Document Type Codes' (http://hl7.org/fhir/ValueSet/doc-typecodes|4.0.1), und es wird empfohlen, einen Code aus dieserm Valueset zu verwenden) (Codes = col12): Keiner der angegebenen Codes ist im Valueset 'Practitioner Speciality' (https://fhir.kbv.de/ValueSet/KBV_VS_Base_Practitioner_Speciality|1.3.0), und es wird empfohlen, einen Code aus dieserm Valueset zu verwenden) (Codes = https://fhir.kbv.de/CodeSystem/KBV_CS_FOR_Qualification_Type#00) angegebenen Codes ist im Valueset 'Coverage Type and Self-Pay Codes' (http://hl7.org/fhir/ValueSet/coverage-type|4.0.1), und es wird empfohlen, einen Code aus dieserm Valueset zu verwenden) (Codes = http://fhir.de/CodeSystem/versicherungsart-de- basis#GKV) "http://fhir.de/CodeSystem/dimdi/icd-10-gm" ist unbekannt, so dass der Code nicht validiert werden kann 
 
@@ -127,7 +128,7 @@ angegebenen Codes ist im Valueset 'FHIR Document Type Codes' (http://hl7.org/fhi
 | 7) | Information @ Bundle.entry[4].resource/*Practitioner/bc329f24-3d65-4286-bf06- |
 | 8) | Information @ Bundle.entry[5].resource/*Practitioner/cb7558e2-0fdf-4107-93f6- |
 
-Seite 6 von 16 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Format FHIR / 22. Juli 2026
+Seite 6 von 17 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Format FHIR / 9. Dezember 2026
 
 hintenangestellte Leerzeichen enthält. angegebenen Codes ist im Valueset 'FHIR Document Type Codes' (http://hl7.org/fhir/ValueSet/doc-typecodes|4.0.1), und es wird empfohlen, einen Code aus dieserm Valueset zu verwenden) (Codes = https://fhir.kbv.de/CodeSystem/KBV_CS_SFHIR_KBV_FORMULAR_ART#e16A) col12): Keiner der angegebenen Codes ist im Valueset 'Practitioner Speciality' (https://fhir.kbv.de/ValueSet/KBV_VS_Base_Practitioner_Speciality|1.3.0), und es wird empfohlen, einen Code aus dieserm Valueset zu verwenden) (Codes = https://fhir.kbv.de/CodeSystem/KBV_CS_FOR_Qualification_Type#00) angegebenen Codes ist im Valueset 'Coverage Type and Self-Pay Codes' (http://hl7.org/fhir/ValueSet/coverage-type|4.0.1), und es wird empfohlen, einen Code aus dieserm Valueset zu verwenden) (Codes = http://fhir.de/CodeSystem/versicherungsart-de- basis#GKV) Code System URI "http://fhir.de/CodeSystem/ifa/pzn" ist unbekannt, so dass der Code nicht validiert werden kann Bundle.entry[2].resource.ofType(Medication).ingredient[0].item.ofType(CodeableConcept).codi ng[0] (line 180, col15): Code System URI "http://fhir.de/CodeSystem/ask" ist unbekannt, so dass der Code nicht validiert werden kann hintenangestellte Leerzeichen enthält. b54dd6cad655*/.qualification[1].code (line 290, col12): !!Keiner der angegebenen Codes ist im Valueset 'Practitioner Speciality' (https://fhir.kbv.de/ValueSet/KBV_VS_Base_Practitioner_Speciality|1.7.0), und es wird empfohlen, einen Code aus dieserm Valueset zu verwenden) (Codes = https://fhir.kbv.de/CodeSystem/KBV_CS_FOR_Berufsbezeichnung#Berufsbezeichnung) 07f13f39e067*/.qualification[2].code (line 349, col12): !!Keiner der angegebenen Codes ist im Valueset 'Practitioner Speciality' (https://fhir.kbv.de/ValueSet/KBV_VS_Base_Practitioner_Speciality|1.7.0), und es wird 
 
@@ -159,7 +160,7 @@ fullUrl.value: „<Typ>/<id>“  bzw. „<Pfad zum Server>/<Typ>/<id>“
 
 Variante 2:
 
-Seite 7 von 16 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Format FHIR / 22. Juli 2026
+Seite 7 von 17 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Format FHIR / 9. Dezember 2026
 
 https://fhir.kbv.de/NamingSystem/KBV_NS_FOR_Fachgruppennummer_ASV#555555472) 07f13f39e067*/.qualification[2].code.coding[0].system (line 349, col12): !!!!!!!!Das CodeSystem https://fhir.kbv.de/NamingSystem/KBV_NS_FOR_Fachgruppennummer_ASV ist unbekannt 
 
@@ -192,7 +193,7 @@ Die aktualisierte Extension wurde auch in den Validierungs-ZIPs für die eAU Ver
 
 [Die FHIR-Vorgaben (](https://www.hl7.org/fhir/datatypes.html#id)[https://www.hl7.org/fhir/datatypes.html#id](https://www.hl7.org/fhir/datatypes.html#id)[) bezüglich des Aufbaus der Ressourcen-ID](https://www.hl7.org/fhir/datatypes.html#id) [(resource.id) sind bei der Vergabe zu berücksichtigen. Dieser Aufbau wird von neueren Validatoren explizit](https://www.hl7.org/fhir/datatypes.html#id) geprüft.
 
-Seite 8 von 16 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Format FHIR / 22. Juli 2026
+Seite 8 von 17 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Format FHIR / 9. Dezember 2026
 
 [im JSON und XML-](http://fhir.de/StructureDefinition/seitenlokalisation) [. Diese](https://update.kbv.de/ita-update/DigitaleMuster/Korrektur_HL7_Basis_V0_9_13)
 
@@ -235,7 +236,7 @@ Ja, für die Informationen Versichertenart, DMP-Kennzeichen, Besondere Personeng
 
 Die Übertragung der Werte sollte für alle Softwaresystem umsetzbar sein, da die entsprechenden Werte im  Rahmen der Fallanlage vorliegen müssen (auch für die Bedruckung von Papierformularen). Grundsätzlich  sollte die Befüllung wie folgt erfolgen:
 
-Seite 9 von 16 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Format FHIR / 22. Juli 2026
+Seite 9 von 17 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Format FHIR / 9. Dezember 2026
 
 ---
 
@@ -243,9 +244,6 @@ Seite 9 von 16 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Forma
 - b. Besondere Personengruppe:  Das Feld sollte den vom Anwender erfassten Wert enthalten. Sofern der Anwender keinen  Wert erfasst hat, sollte das Feld den Wert „00“ enthalten.
 - c. DMP-Kennzeichen:  Das Feld sollte den vom Anwender erfassten Wert enthalten. Sofern der Anwender keinen  Wert erfasst hat, sollte das Feld den Wert „00“ enthalten.
 - d. Kennzeichen Rechtsgrundlage:  Das Feld sollte den vom Anwender erfassten Wert enthalten. Sofern der Anwender keinen  Wert erfasst hat, sollte das Feld den Wert „00“ enthalten.
-- 1. Der Schriftschnitt ist „fett“.
-- 2. Die Schriftart ist Helvetica (ggf. artverwandt, d.h. ohne Serifen und proportional).
-- 3. Die Schriftgröße ist 12 pt.
 
 ## Frage: Ist es Softwareherstellern erlaubt, die Funktionalitäten der Anforderungen 036-39 und O36-40 der  Technischen Anlage eRezept auch in anderen Digitalen Mustern (konkret: eAU) anzuwenden?
 
@@ -253,21 +251,35 @@ Seite 9 von 16 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Forma
 
 Ja, diese Funktionalitäten können auch in weiteren Digitalen Mustern eingesetzt werden.
 
-## Frage: Wie sind die konkreten Druckvorgaben für die Überschrift auf dem Patientenausdruck eVDGA  (elektronische Verordnung Digitaler Gesundheitsanwendungen) und eRezept?
-
-### Antwort der KBV:
-
-Die gemäß den Anforderungen P6-243 (Technische Anlage eRezept) und P62-15 (Technische Anlage  eVDGA) zu druckende Überschrift sollte nach den folgenden Vorgaben gedruckt werden:
-
-Eine entsprechende Anpassung der betroffenen Anforderungen in den Technischen Anlagen ist in  Erarbeitung.
-
 ## Frage: Wie ist die Dosieranweisung anzugeben, wenn eine papiergebundene Verordnung ausgestellt wird  und die Dosieranweisung (freitextlich oder aus einer strukturierten Dosieranweisung menschenlesbar  generiert) für den vorhandenen Platz auf dem Papier zu lang ist?
 
 ### Antwort der KBV:
 
-Im Fall einer überlangen Dosieranweisung auf einer papiergebundenen Verordnung soll die  Dosieranweisung separat ausgedruckt und dem Versicherten mitgegeben werden. Auf dem Muster 16 bzw.  dem amtlichen T-Rezept-Formblatt muss dann ">>Dj<<" aufgedruckt werden. Auf dem amtlichen BtM-Formblatt muss dann ">> gemäß schriftlicher Anweisung<<" aufgedruckt werden.
+Im Fall einer überlangen Dosieranweisung auf Beim Drucken einer papiergebundenen Verordnung müssen  ggf. mehrere Zeilen verwendet werden. Falls dadurch weitere verordnete Produkte auf dem  Verordnungsblatt (z.B. Muster 16) keinen Platz mehr finden, müssen diese auf ein separates  Verordnungsblatt gedruckt werden. Falls die Dosieranweisung so lang ist, dass der gesamte Platz auf dem  Verordnungsblatt nicht ausreicht, um diese vollständig aufzudrucken, muss soll die Dosieranweisung  separat ausgedruckt und dem Versicherten mitgegeben werden. Auf dem Muster 16 bzw. dem amtlichen T-Rezept-Formblatt muss dann ">>Dj<<" aufgedruckt werden. Auf dem amtlichen BtM-Formblatt muss dann  ">> gemäß schriftlicher Anweisung<<" aufgedruckt werden.
 
-Seite 10 von 16 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Format FHIR / 22. Juli 2026
+## Frage: Beim Einstellen eines E-Rezepts mit strukturierter Dosieranweisung mit Uhrzeitbezug kommt es zu  folgender Fehlermeldung: „Validation of rendered dosage-instructions: valueMarkdown does not match  the expected string in extension [http://hl7.org/fhir/5.0/StructureDefinition/extension-](http://hl7.org/fhir/5.0/StructureDefinition/extension-) MedicationRequest.renderedDosageInstruction […]“. Laut Fehlermeldung des E-Rezept-Fachdienstes  wird eine Reihenfolge der Dosierungen erwartet, in der die Uhrzeiten nicht chronologisch sortiert sind.  Liegt hier ein Fehler in der Textgenerierung am Fachdienst vor?
+
+### Antwort der KBV:
+
+Der E-Rezept-Fachdienst erwartet die von der Referenzimplementierung (DosageTextgenerierung-Skript  Version 1.0.1) erzeugte menschenlesbare Ausgabe. Die Referenzimplementierung erzeugt eine Ausgabe mit  nicht chronologisch sortierten Uhrzeitangaben, wenn es in einem dosage-Element mehrere Uhrzeiten gibt  (z.B. 13:00 Uhr, 18:00 Uhr  je 2,5 Pipettenteilstrich). Eine Ausgabe in chronologischer Reihenfolge soll in  einer zukünftigen Version der Referenzimplementierung sichergestellt werden. Aktuell ist jedoch die  Reihenfolge im Datensatz ausschlaggebend.
+
+Seite 10 von 17 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Format FHIR / 9. Dezember 2026
+
+---
+
+Bereits jetzt kann der Fehler umgangen werden, wenn der E-Rezept-Datensatz pro Uhrzeit ein eigenes  dosage-Element enthält, z.B.
+
+dosage1: 08:00 Uhr  je 1,75 Pipettenteilstrich;
+
+dosage2: 11:00 Uhr  je 0,25 Pipettenteilstrich;
+
+dosage3: 13:00 Uhr  je 2,5 Pipettenteilstrich;
+
+dosage4: 16:00 Uhr  je 3 Pipettenteilstrich;
+
+dosage5: 18:00 Uhr  je 2,5 Pipettenteilstrich
+
+Seite 11 von 17 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Format FHIR / 9. Dezember 2026
 
 ---
 
@@ -291,7 +303,7 @@ Nachdem der korrekte XML-Tag* /Einzugsstelle/Adressdaten* identifiziert wurde, m
 
 Auch bei Arbeitsunfähigkeitsbescheinigungen, die im Zuständigkeitsbereich der gesetzlichen  Unfallversicherung liegen, erfolgt die Übermittlung der AU-Daten digital an die gesetzliche Krankenkasse.  Die Krankenkasse leitet bei Bedarf die Daten an die zuständige Berufsgenossenschaft weiter. Dies bedeutet  Hersteller wenden zur Ermittlung der KIM-Adresse die gleichen Funktionen wie bei einer gesetzlichen  Krankenkasse an.
 
-Seite 11 von 16 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Format FHIR / 22. Juli 2026
+Seite 12 von 17 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Format FHIR / 9. Dezember 2026
 
 ---
 
@@ -323,7 +335,7 @@ Bei einer Mehrfachverordnung aus drei Teilverordnungen muss der Patientenausdruc
 
 Bei einer Mehrfachverordnung aus vier Teilverordnungen sind zwei Patientenausdrucke zu erstellen. Dabei  sind die letzten (am spätesten einzulösenden) drei Teilverordnungen auf einem Ausdruck  zusammenzufassen. Der andere Ausdruck umfasst die erste (am zeitigsten einzulösende) Teilverordnung  (TV) und, sofern vorhanden, noch bis zu zwei weitere Verordnungen (V) des Verordnungsvorgangs. (P6-221  in Kombination mit P6-22 Akzeptanzkriterium 1). Schematische Darstellung der beiden Ausdrucke:
 
-Seite 12 von 16 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Format FHIR / 22. Juli 2026
+Seite 13 von 17 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Format FHIR / 9. Dezember 2026
 
 ---
 
@@ -353,7 +365,7 @@ Kombipackungen sind Produkte mit mehreren Teilpräparaten, wie beispielsweise di
 
 Als Darreichungsform ist die PZN-bezogene Darreichungsform, bspw. „KPG“ (Kombipackung), anzugeben.  Die Darreichungsformen der Teilpräparate werden nicht angegeben. Es werden alle Wirkstoffe aller  Teilpräparate in Medication.ingredient angegeben.
 
-Seite 13 von 16 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Format FHIR / 22. Juli 2026
+Seite 14 von 17 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Format FHIR / 9. Dezember 2026
 
 ---
 
@@ -376,7 +388,7 @@ Ersatzwerte:
 - Einheit der Bezugsmenge (ID 159d, FHIR-Element:  Medication.ingredient.strength.denominator.unit)
 - o k.A.
 
-Seite 14 von 16 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Format FHIR / 22. Juli 2026
+Seite 15 von 17 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Format FHIR / 9. Dezember 2026
 
 ---
 
@@ -403,7 +415,7 @@ Es ist entsprechend der Vorgaben der Technischen Anlage immer die für die Weite
 
 Sofern die für die Weiterbildung verantwortliche Person längere Zeit  insbesondere bei einer persönlichen  Vertretung  vertreten werden muss, kann die vertretende Person die Rolle der weiterbildenden Person  übernehmen und wird dann entsprechend im FHIR-Profil als verantwortliche hinterlegt.
 
-Seite 15 von 16 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Format FHIR / 22. Juli 2026
+Seite 16 von 17 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Format FHIR / 9. Dezember 2026
 
 ---
 
@@ -431,4 +443,4 @@ Tel.: 030 4005-2077, [pruefstelle@kbv.de](mailto:pruefstelle@kbv.de)
 
 Kassenärztliche Bundesvereinigung  Herbert-Lewin-Platz 2, 10623 Berlin  [pruefstelle@kbv.de,](http://www.kbv.de/)[www.kbv.de](http://www.kbv.de/)[](http://www.kbv.de/)
 
-Seite 16 von 16 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Format FHIR / 22. Juli 2026
+Seite 17 von 17 / KBV / FAQ für Softwarehersteller zu digitalen Mustern im Format FHIR / 9. Dezember 2026

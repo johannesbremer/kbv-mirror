@@ -1,14 +1,14 @@
-**Übersicht der DMP-Datenannahmestellen (gültig ab 01.01.2027, Stand 03.11.2026)**
+**Übersicht der DMP-Datenannahmestellen (gültig ab 01.01.2027, Stand 09.12.2026)**
 
 | KV-Bereich | Einschränkung | Name | IK | Postanschrift | E-Mail-Adresse und KIM- | Ansprechpersonen |
 |---|---|---|---|---|---|---|
 | Baden- | AOK    Diabetes mellitus Typ 1,  Diabetes mellitus Typ 2,  Brustkrebs,  KHK,  Asthma bronchiale,  COPD  LKK:  Brustkrebs | IQVIA Health System | 66 14 30 035 | IQVIA Health System Services  1 1   Abteilung DMP-BW (AOK)  Postfach 50 07 51  04304 Leipzig | KIM-Adresse:  dmp-datenstelle@iqvia-hss.kim.telematik | DMP-Hotline:  Tel.: 0341-25920-43  Fax: 0341-25920-22    dmp-bw@iqvia-hss.de |
 | Baden- | IKK, BKK, KBS, vdek    Diabetes mellitus Typ 1,  Diabetes mellitus Typ 2,  Brustkrebs,  KHK,  Asthma bronchiale,  COPD | SPS Germany GmbH | 59 09 12 218 | DMP-Datenstelle -   Baden-Württemberg  Postfach 10 03 18  96055 Bamberg | KIM-Adresse:  edmp.datenstelle.bawue@i- motion.kim.telematik | Praxis-Hotline:  0951/30939-68  datenstelle@dmpservices.de |
-| Bayern | AOK, IKK, BKK, KBS, vdek, LKK  Diabetes mellitus Typ 1,  Diabetes mellitus Typ 2,  Brustkrebs,  KHK,  Asthma bronchiale,  COPD,  Osteoporose (ab 01.10.2025) | Arbeitsgemeinschaft | 59 09 14 492 | Arbeitsgemeinschaft | KIM-Adresse:  dokumentation@dmp-datenstelle- bayern.kim.telematik | Herr Brummer  Servicetelefonie:  info@dmp-bayern.de |
+| Bayern | AOK, IKK, BKK, KBS, vdek, LKK  Diabetes mellitus Typ 1,  Diabetes mellitus Typ 2,  Brustkrebs,  KHK,  Asthma bronchiale,  COPD,  Osteoporose (seit 01.10.2025),  Rheumatoide Arthritis (ab | Arbeitsgemeinschaft | 59 09 14 492 | Arbeitsgemeinschaft | KIM-Adresse:  dokumentation@dmp-datenstelle- bayern.kim.telematik | Herr Brummer  Servicetelefonie:  info@dmp-bayern.de |
 
 Datenannahmestellen
 
-Services GmbH (ab 01.07.2025) DMP-Datenstelle Bayern GbR  Die Firma IQVIA Health System Services GmbH vergibt für jeden KV-Bezirk ein Postfach in Leipzig, an welches die Ärzte die Teilnahme- und Einwilligungserklärungen sowie Korrekturen schicken sollen. Für nähere Informationen wenden Sie sich bitte direkt an die Firma IQVIA Health System Services GmbH. DMP-Datenstelle Bayern GbR Postfach 21 01 40 80671 München Adresse für Dokumentations- datensätze 089 327 33 2600 Seite 1 von 6
+Services GmbH DMP-Datenstelle Bayern GbR 01.03.2027)  Die Firma IQVIA Health System Services GmbH vergibt für jeden KV-Bezirk ein Postfach in Leipzig, an welches die Ärzte die Teilnahme- und Einwilligungserklärungen sowie Korrekturen schicken sollen. Für nähere Informationen wenden Sie sich bitte direkt an die Firma IQVIA Health System Services GmbH. DMP-Datenstelle Bayern GbR Postfach 21 01 40 80671 München Adresse für Dokumentations- datensätze 089 327 33 2600 Seite 1 von 6
 
 
 ---
@@ -44,13 +44,13 @@ Vorpommern Services GmbH Services GmbH  Die Firma IQVIA Health System Services G
 | KV-Bereich | Einschränkung | Name | IK | Postanschrift | E-Mail-Adresse und KIM- | Ansprechpersonen |
 |---|---|---|---|---|---|---|
 | Rheinland-Pfalz | AOK  Diabetes mellitus Typ 1,  Diabetes mellitus Typ 2,  Brustkrebs,  KHK,  COPD,  Asthma bronchiale,  Osteoporose (ab 01.01.2024) | DMP-Datenstelle der | 10 73 10 373 | AOK Rheinland-Pfalz/Saarland    DMP-Datenstelle für die Region    Virchowstr. 30  67304 Eisenberg | edmp@rps.aok.de | Eric Maier  0681/6001-293  Eric.Maier@rps.aok.de  dmp@rps.aok.de    Herr Siegfried Lemmert  06351-403286  siegfried.lemmert@rps.aok.de  dmp@rps.aok.de |
-| Rheinland-Pfalz | LKK, IKK, BKK, KBS, vdek    Diabetes mellitus Typ 1,  Diabetes mellitus Typ 2,  Brustkrebs,  KHK,  Asthma bronchiale,  COPD,  Osteoporose (ab 01.10.2025) | DMP-Datenstelle Trier | 98 50 00 011 | Datenstelle für DMP Trier  Postfach 4240  54232 Trier    Schönbornstr. 10  54295 Trier | KIM-Adresse:  edmp@datenstelle-trier.kim.telematik | Herr Joachim Schu  0651/17039-0  info@datenstelle-trier.de    KIM-Kommunikation:  info@datenstelle- trier.kim.telematik |
+| Rheinland-Pfalz | LKK, IKK, BKK, KBS, vdek  Diabetes mellitus Typ 1,  Diabetes mellitus Typ 2,  Brustkrebs,  KHK,  Asthma bronchiale,  COPD,  Osteoporose (ab 01.10.2025),  Rheumatoide Arthritis (ab | DMP-Datenstelle Trier | 98 50 00 011 | Datenstelle für DMP Trier  Postfach 4240  54232 Trier    Schönbornstr. 10  54295 Trier | KIM-Adresse:  edmp@datenstelle-trier.kim.telematik | Herr Joachim Schu  0651/17039-0  info@datenstelle-trier.de    KIM-Kommunikation:  info@datenstelle- trier.kim.telematik |
 | Saarland | AOK, LKK, IKK, KBS, vdek  Diabetes mellitus Typ 1,  Diabetes mellitus Typ 2,  Brustkrebs,  KHK,  Asthma bronchiale,  COPD,  Osteoporose (ab 01.10.2025) | IQVIA Health System | 66 14 30 035 | IQVIA Health System Services  1 1   Abteilung DMP-SL  Postfach 50 02 08  04302 Leipzig | KIM-Adresse:  dmp-datenstelle@iqvia-hss.kim.telematik | DMP-Hotline:  Tel.: 0341-25920-43  Fax: 0341-25920-22    dmp-sl@iqvia-hss.de |
 | Saarland | BKK  Diabetes mellitus Typ 1,  Diabetes mellitus Typ 2,  Brustkrebs,  KHK,  COPD,  Asthma bronchiale,  Osteoporose (ab 01.01.2026) | DMP-Datenstelle Trier | 98 50 00 011 | Datenstelle für DMP Trier  Postfach 4240  54232 Trier    Schönbornstr. 10  54295 Trier | KIM-Adresse:  edmp@datenstelle-trier.kim.telematik | Herr Joachim Schu  0651/17039-0  info@datenstelle-trier.de    KIM-Kommunikation:  info@datenstelle- trier.kim.telematik |
 
 Datenannahmestellen
 
-AOK RP Services GmbH  Die Firma IQVIA Health System Services GmbH  vergibt für jeden KV- sollen. Für nähere Informationen wenden Sie sich bitte direkt an die Firma Die Gesundheitskasse GmbH Bezirk ein Postfach in Leipzig, an welches die Ärzte die Teilnahme- und Einwilligungserklärungen sowie Korrekturen schicken IQVIA Health System Services GmbH. Adresse für Dokumentations- datensätze Seite 4 von 6
+AOK RP 01.01.2027) Services GmbH  Die Firma IQVIA Health System Services GmbH  vergibt für jeden KV- sollen. Für nähere Informationen wenden Sie sich bitte direkt an die Firma Die Gesundheitskasse GmbH Bezirk ein Postfach in Leipzig, an welches die Ärzte die Teilnahme- und Einwilligungserklärungen sowie Korrekturen schicken IQVIA Health System Services GmbH. Adresse für Dokumentations- datensätze Seite 4 von 6
 
 
 ---
