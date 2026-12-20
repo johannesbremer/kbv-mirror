@@ -6,7 +6,7 @@
 
 **DEZERNAT DIGITALISIERUNG UND IT**
 
-**13. DEZEMBER 2026**
+**19. DEZEMBER 2026**
 
 **KENNZEICHNUNG: ÖFFENTLICH**
 
@@ -31,7 +31,7 @@
 
 **Techniker Krankenkasse** Bramfelder Straße 140 22305 Hamburg Internet: tk.de
 
-Seite 2 / KBV / Verzeichnis zertifizierter Software für die Schnittstelle für Dritte nach § 370a Abs. 2 / 13. Dezember 2026
+Seite 2 / KBV / Verzeichnis zertifizierter Software für die Schnittstelle für Dritte nach § 370a Abs. 2 / 19. Dezember 2026
 
 **Prüfnummer**
 

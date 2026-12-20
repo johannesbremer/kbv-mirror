@@ -6,7 +6,7 @@
 
 **DEZERNAT DIGITALISIERUNG UND IT**
 
-**13. DEZEMBER 2026**
+**19. DEZEMBER 2026**
 
 **KENNZEICHNUNG: ÖFFENTLICH**
 
@@ -51,7 +51,7 @@ x APRIS Praxiscomputer GmbH
 
 x Vertrieb GmbH
 
-Seite 2 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
+Seite 2 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 19. Dezember 2026
 
 x
 
@@ -152,7 +152,7 @@ x
 
 **CGM MEDICO** CGM Clinical Europe GmbH
 
-Seite 3 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
+Seite 3 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 19. Dezember 2026
 
 x
 
@@ -257,7 +257,7 @@ x
 
 **Z1** CompuGroup Medical Dentalsysteme GmbH
 
-Seite 4 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
+Seite 4 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 19. Dezember 2026
 
 x
 
@@ -357,7 +357,7 @@ x
 | **InterMediNet** | |
 | DBI | Informatik, Dirk Blume |
 
-Seite 5 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
+Seite 5 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 19. Dezember 2026
 
 x
 
@@ -550,7 +550,7 @@ Dr. Claudia Neumann
 
 **Limport** Dr. Eissing und Partner GmbH
 
-Seite 6 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
+Seite 6 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 19. Dezember 2026
 
 x
 
@@ -685,7 +685,7 @@ x
 
 **PathoFlow** Florian Kaiser
 
-Seite 7 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
+Seite 7 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 19. Dezember 2026
 
 x
 
@@ -868,7 +868,7 @@ HASOMED GmbH
 
 **Helmsauer Care Manager** Helmsauer IT-Solutions GmbH
 
-Seite 8 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
+Seite 8 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 19. Dezember 2026
 
 x
 
@@ -991,7 +991,11 @@ x
 
 **DAC-Formular 2** IMEDAC GmbH
 
-Seite 9 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
+Seite 9 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 19. Dezember 2026
+
+x
+
+x
 
 x
 
@@ -1080,7 +1084,7 @@ x
 
 **LINA** LAB4.0 GmbH
 
-Seite 10 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
+Seite 10 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 19. Dezember 2026
 
 x
 
@@ -1205,7 +1209,7 @@ x
 
 **LX** labsolution S.à.r.l & Co.KG
 
-Seite 11 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
+Seite 11 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 19. Dezember 2026
 
 x
 
@@ -1299,7 +1303,9 @@ x
 | **medatixx** | |  |  |
 | medatixx | GmbH | & Co. KG |  |
 
-Seite 12 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
+Seite 12 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 19. Dezember 2026
+
+x
 
 x
 
@@ -1446,7 +1452,7 @@ MEDIVERBUND AG
 
 **EKM-LAB** Medizinisches Labor Ostsachsen MVZ eGbR
 
-Seite 13 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
+Seite 13 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 19. Dezember 2026
 
 x
 
@@ -1579,7 +1585,7 @@ GmbH
 
 **Pro_Medico** Neutz GmbH Systemhaus
 
-Seite 14 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
+Seite 14 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 19. Dezember 2026
 
 x
 
@@ -1746,7 +1752,7 @@ x
 
 **OMI Prescriptions** OMI Systems
 
-Seite 15 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
+Seite 15 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 19. Dezember 2026
 
 x
 
@@ -1877,7 +1883,7 @@ QS QualitySoft GmbH
 
 **RED medical classic** RED Medical Systems GmbH
 
-Seite 16 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
+Seite 16 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 19. Dezember 2026
 
 x
 
@@ -2010,7 +2016,7 @@ x
 
 **DOCNET** Sonic Healthcare Germany GmbH & Co. KG
 
-Seite 17 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
+Seite 17 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 19. Dezember 2026
 
 x
 
@@ -2161,7 +2167,7 @@ x
 
 **labGate** vireq software solutions GmbH
 
-Seite 18 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
+Seite 18 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 19. Dezember 2026
 
 x
 
@@ -2248,7 +2254,7 @@ x
 
 **tomedo.air** Zollsoft GmbH
 
-Seite 19 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 13. Dezember 2026
+Seite 19 / KBV / Verzeichnis zertifizierter Software - Übersichtsmatrix / 19. Dezember 2026
 
 x
 

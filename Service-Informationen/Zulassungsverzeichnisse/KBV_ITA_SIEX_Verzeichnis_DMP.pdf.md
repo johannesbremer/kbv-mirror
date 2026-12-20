@@ -4,7 +4,7 @@
 
 **DEZERNAT DIGITALISIERUNG UND IT**
 
-**13. DEZEMBER 2026**
+**19. DEZEMBER 2026**
 
 **KENNZEICHNUNG: ÖFFENTLICH**
 
@@ -37,7 +37,7 @@ Saturnstrasse 14
 
 85609 Aschheim Internet: www.asthenis.de
 
-Seite 2 / KBV / Verzeichnis zertifizierter Software für eDMPs und DMP-Brustkrebs / 13. Dezember 2026
+Seite 2 / KBV / Verzeichnis zertifizierter Software für eDMPs und DMP-Brustkrebs / 19. Dezember 2026
 
 **Prüfnummer(n)**
 
@@ -82,87 +82,67 @@ Windows
 
 **Kontaktdaten**
 
-**Prüfnummer(n)**
+**D-Doc**
 
-X/110/2512/37/921 **D-Doc**
-
-X/103/2407/36/921 X/100/2401/36/921 **axaris-software & systeme GmbH**
-
-X/101/2401/36/921 Max-Eyth-Weg 2
-
-X/102/2401/36/921 89160 Dornstadt
-
-X/104/2401/36/921 Internet: www.d-doc.de
-
-X/105/2401/36/921 X/109/2311/38/921
+**axaris-software & systeme GmbH** Max-Eyth-Weg 2 89160 Dornstadt Internet: www.d-doc.de
 
 **Praxis4More**
 
-Y/103/2407/36/346 Y/104/2407/36/346 **CoKom One GmbH**
-
-Y/100/2401/36/346 John-F.-Kennedy-Straße 10
-
-Y/101/2401/36/346 97877 Wertheim
-
-Y/102/2401/36/346 Internet: www.cokom-one.de
-
-Y/105/2401/36/346
-
-Y/103/2407/36/112
+**CoKom One GmbH** John-F.-Kennedy-Straße 10 97877 Wertheim Internet: www.cokom-one.de
 
 **TURBOMED**
 
-Y/100/2401/36/112 **CompuGroup Medical Deutschland AG**
-
-Y/101/2401/36/112 Maria Trost 23
-
-Y/102/2401/36/112 56070 Koblenz
-
-Y/104/2401/36/112 Internet: www.turbomed.de
-
-Y/105/2401/36/112
+**CompuGroup Medical Deutschland AG** Maria Trost 23 56070 Koblenz Internet: www.turbomed.de
 
 **CGM MEDISTAR BLACK PRO**
 
-**CompuGroup Medical Deutschland AG**
+**CompuGroup Medical Deutschland AG** Karl-Wiechert-Allee 64 30625 Hannover Internet: www.medistar.de und www.cgm.com/de
 
-Y/106/2501/24/280 Karl-Wiechert-Allee 64
+Softwarevariante(n):
 
-Y/103/2407/36/280 30625 Hannover
+- CGM MEDISTAR - CGM MEDISTAR BLACK
 
-Y/100/2401/36/280 Internet: www.medistar.de und
-
-Y/101/2401/36/280 www.cgm.com/de
-
-Y/102/2401/36/280 Y/104/2401/36/280 Softwarevariante(n):
-
-Y/105/2401/36/280 - CGM MEDISTAR
+Seite 3 / KBV / Verzeichnis zertifizierter Software für eDMPs und DMP-Brustkrebs / 19. Dezember 2026
 
 **Prüfnummer(n)**
 
-**unterstützte** **zertifizierte Komponente(n)** **gültig bis**
+X/110/2512/37/921 X/103/2407/36/921 X/100/2401/36/921 X/101/2401/36/921 X/102/2401/36/921 X/104/2401/36/921 X/105/2401/36/921 X/109/2311/38/921
 
-**Betriebssysteme**
+Y/109/2612/37/346 Y/103/2407/36/346 Y/104/2407/36/346 Y/100/2401/36/346 Y/101/2401/36/346 Y/102/2401/36/346 Y/105/2401/36/346
 
-31.12.2028 eDMP Rheumatoide Arthritis 30.06.2027 eDMP Asthma bronchiale 31.12.2026 eDMP Diabetes melitus Typ 2 31.12.2026 DMP Brustkrebs
+Y/103/2407/36/112 Y/100/2401/36/112 Y/101/2401/36/112 Y/102/2401/36/112 Y/104/2401/36/112 Y/105/2401/36/112
 
-Windows 31.12.2026 eDMP Koronare Herzkrankheit 31.12.2026 eDMP Diabetes melitus Typ 1 31.12.2026 eDMP COPD 31.12.2026 eDMP Osteoporose
+Y/106/2501/24/280 Y/103/2407/36/280 Y/100/2401/36/280 Y/101/2401/36/280 Y/102/2401/36/280 Y/104/2401/36/280 Y/105/2401/36/280
 
-30.06.2027 eDMP Asthma bronchiale 30.06.2027 eDMP Diabetes melitus Typ 1 31.12.2026 eDMP Diabetes melitus Typ 2
+**Prüfnummer(n)** **gültig bis**
 
-Windows 31.12.2026 DMP Brustkrebs 31.12.2026 eDMP Koronare Herzkrankheit 31.12.2026 eDMP COPD
+31.12.2028 30.06.2027 31.12.2026 31.12.2026 31.12.2026 31.12.2026 31.12.2026 31.12.2026
 
-30.06.2027 eDMP Asthma bronchiale 31.12.2026 eDMP Diabetes melitus Typ 2 31.12.2026 DMP Brustkrebs
+31.12.2029 30.06.2027 30.06.2027 31.12.2026 31.12.2026 31.12.2026 31.12.2026
 
-Windows 31.12.2026 eDMP Koronare Herzkrankheit 31.12.2026 eDMP Diabetes melitus Typ 1 31.12.2026 eDMP COPD
+30.06.2027 31.12.2026 31.12.2026 31.12.2026 31.12.2026 31.12.2026
 
-31.12.2026 eDMP Herzinsuffizienz 30.06.2027 eDMP Asthma bronchiale 31.12.2026 eDMP Diabetes melitus Typ 2 31.12.2026 DMP Brustkrebs
+31.12.2026 30.06.2027 31.12.2026 31.12.2026 31.12.2026 31.12.2026 31.12.2026
 
-Windows 31.12.2026 eDMP Koronare Herzkrankheit 31.12.2026 eDMP Diabetes melitus Typ 1 31.12.2026 eDMP COPD
+**zertifizierte Komponente(n)**
 
-- CGM MEDISTAR BLACK
+eDMP Rheumatoide Arthritis eDMP Asthma bronchiale eDMP Diabetes melitus Typ 2 DMP Brustkrebs eDMP Koronare Herzkrankheit eDMP Diabetes melitus Typ 1 eDMP COPD eDMP Osteoporose
 
-Seite 3 / KBV / Verzeichnis zertifizierter Software für eDMPs und DMP-Brustkrebs / 13. Dezember 2026
+eDMP Osteoporose eDMP Asthma bronchiale eDMP Diabetes melitus Typ 1 eDMP Diabetes melitus Typ 2 DMP Brustkrebs eDMP Koronare Herzkrankheit eDMP COPD
+
+eDMP Asthma bronchiale eDMP Diabetes melitus Typ 2 DMP Brustkrebs eDMP Koronare Herzkrankheit eDMP Diabetes melitus Typ 1 eDMP COPD
+
+eDMP Herzinsuffizienz eDMP Asthma bronchiale eDMP Diabetes melitus Typ 2 DMP Brustkrebs eDMP Koronare Herzkrankheit eDMP Diabetes melitus Typ 1 eDMP COPD
+
+**unterstützte** **Betriebssysteme**
+
+Windows
+
+Windows
+
+Windows
+
+Windows
 
 
 ---
@@ -185,7 +165,7 @@ Seite 3 / KBV / Verzeichnis zertifizierter Software für eDMPs und DMP-Brustkreb
 
 **Data Experts GmbH** Woldegker Str. 12 17033 Neubrandenburg Internet: www.data-experts.de
 
-Seite 4 / KBV / Verzeichnis zertifizierter Software für eDMPs und DMP-Brustkrebs / 13. Dezember 2026
+Seite 4 / KBV / Verzeichnis zertifizierter Software für eDMPs und DMP-Brustkrebs / 19. Dezember 2026
 
 **Prüfnummer(n)**
 
@@ -244,7 +224,7 @@ Windows
 
 **Epikur Software GmbH & Co. KG** Franklinstraße 26 a 10587 Berlin Internet: www.epikur.de
 
-Seite 5 / KBV / Verzeichnis zertifizierter Software für eDMPs und DMP-Brustkrebs / 13. Dezember 2026
+Seite 5 / KBV / Verzeichnis zertifizierter Software für eDMPs und DMP-Brustkrebs / 19. Dezember 2026
 
 **Prüfnummer(n)**
 
@@ -303,7 +283,7 @@ Linux Mac OS Windows
 
 **Frey ADV GmbH** Chausseestraße 189 15712 Königs Wusterhausen Internet: www.frey.de
 
-Seite 6 / KBV / Verzeichnis zertifizierter Software für eDMPs und DMP-Brustkrebs / 13. Dezember 2026
+Seite 6 / KBV / Verzeichnis zertifizierter Software für eDMPs und DMP-Brustkrebs / 19. Dezember 2026
 
 **Prüfnummer(n)**
 
@@ -342,63 +322,61 @@ Windows
 
 **Kontaktdaten**
 
-**Prüfnummer(n)**
-
-Y/101/2612/37/616 Y/106/2612/37/616 Y/109/2612/37/616
-
 **Doctorly**
 
-Y/110/2612/37/616 **Frey ADV GmbH**
+**Frey ADV GmbH** Chausseestraße 189 15712 Königs Wusterhausen Internet: www.frey.de
 
-Y/111/2612/37/616 Chausseestraße 189
+**GMC PaDok**
 
-Y/100/2504/36/616 15712 Königs Wusterhausen
-
-Y/102/2504/36/616 Internet: www.frey.de
-
-Y/103/2504/36/616 Y/104/2504/36/616 Y/105/2504/36/616
-
-X/106/2610/24/940 **GMC PaDok**
-
-X/103/2407/36/940 **GMC Systems GmbH**
-
-X/100/2401/36/940 Albert-Einstein-Str. 3
-
-X/101/2401/36/940 98693 Ilmenau
-
-X/102/2401/36/940 Internet: www.gmc-systems.de
-
-X/104/2401/36/940 X/105/2401/36/940
+**GMC Systems GmbH** Albert-Einstein-Str. 3 98693 Ilmenau Internet: www.gmc-systems.de
 
 **J-MED**
 
-**Haase, Dipl.-Ing. Silvia GbR** Lindenstr. 21
+**Haase, Dipl.-Ing. Silvia GbR** Lindenstr. 21 21465 Reinbek Internet: www.j-med.de
 
-Y/101/2404/36/195
+**Skymed**
+
+**henova GmbH** Lilienthal Strasse 1 86830 Schwabmünchen Internet: www.henova.de
+
+Seite 7 / KBV / Verzeichnis zertifizierter Software für eDMPs und DMP-Brustkrebs / 19. Dezember 2026
 
 **Prüfnummer(n)**
 
-**unterstützte** **zertifizierte Komponente(n)** **gültig bis**
+Y/101/2612/37/616 Y/106/2612/37/616 Y/109/2612/37/616 Y/110/2612/37/616 Y/111/2612/37/616 Y/112/2612/37/616 Y/100/2504/36/616 Y/102/2504/36/616 Y/103/2504/36/616 Y/104/2504/36/616 Y/105/2504/36/616
 
-**Betriebssysteme**
+X/106/2610/24/940 X/103/2407/36/940 X/100/2401/36/940 X/101/2401/36/940 X/102/2401/36/940 X/104/2401/36/940 X/105/2401/36/940
 
-31.12.2029 DMP Brustkrebs 31.12.2029 eDMP Herzinsuffizienz 31.12.2029 eDMP Osteoporose 31.12.2029 eDMP Rheumatoide Arthritis
+Y/101/2404/36/195
 
-iOS/Android 31.12.2029 eDMP Adipositas
+Y/103/2612/37/628
 
-Linux 31.03.2028 eDMP Diabetes melitus Typ 2
+**Prüfnummer(n)** **gültig bis**
 
-Mac OS 31.03.2028 eDMP Koronare Herzkrankheit
+31.12.2029 31.12.2029 31.12.2029 31.12.2029 31.12.2029 31.12.2029 31.03.2028 31.03.2028 31.03.2028 31.03.2028 31.03.2028
 
-Windows 31.03.2028 eDMP Asthma bronchiale 31.03.2028 eDMP Diabetes melitus Typ 1 31.03.2028 eDMP COPD
+30.09.2028 30.06.2027 31.12.2026 31.12.2026 31.12.2026 31.12.2026 31.12.2026 31.03.2027
 
-30.09.2028 eDMP Herzinsuffizienz 30.06.2027 eDMP Asthma bronchiale 31.12.2026 eDMP Diabetes melitus Typ 2 31.12.2026 DMP Brustkrebs
+31.12.2029
 
-Windows 31.12.2026 eDMP Koronare Herzkrankheit 31.12.2026 eDMP Diabetes melitus Typ 1 31.12.2026 eDMP COPD 31.03.2027 DMP Brustkrebs
+**zertifizierte Komponente(n)**
 
-Windows 21465 Reinbek Internet: www.j-med.de
+DMP Brustkrebs eDMP Herzinsuffizienz eDMP Osteoporose eDMP Rheumatoide Arthritis eDMP Adipositas ---eDMP Diabetes melitus Typ 2 eDMP Koronare Herzkrankheit eDMP Asthma bronchiale eDMP Diabetes melitus Typ 1 eDMP COPD
 
-Seite 7 / KBV / Verzeichnis zertifizierter Software für eDMPs und DMP-Brustkrebs / 13. Dezember 2026
+eDMP Herzinsuffizienz eDMP Asthma bronchiale eDMP Diabetes melitus Typ 2 DMP Brustkrebs eDMP Koronare Herzkrankheit eDMP Diabetes melitus Typ 1 eDMP COPD
+
+DMP Brustkrebs
+
+eDMP Asthma bronchiale
+
+**unterstützte** **Betriebssysteme**
+
+iOS/Android Linux Mac OS Windows
+
+Windows
+
+Windows
+
+Linux Mac OS Windows
 
 
 ---
@@ -457,7 +435,7 @@ Windows
 
 Windows 31.03.2028 eDMP Diabetes melitus Typ 1 31.03.2028 eDMP COPD 31.03.2028 eDMP Rheumatoide Arthritis
 
-Seite 8 / KBV / Verzeichnis zertifizierter Software für eDMPs und DMP-Brustkrebs / 13. Dezember 2026
+Seite 8 / KBV / Verzeichnis zertifizierter Software für eDMPs und DMP-Brustkrebs / 19. Dezember 2026
 
 
 ---
@@ -472,7 +450,7 @@ Seite 8 / KBV / Verzeichnis zertifizierter Software für eDMPs und DMP-Brustkreb
 
 **medatixx GmbH & Co. KG** Im Kappelhof 1 65343 Eltville Internet: www.medatixx.de
 
-Seite 9 / KBV / Verzeichnis zertifizierter Software für eDMPs und DMP-Brustkrebs / 13. Dezember 2026
+Seite 9 / KBV / Verzeichnis zertifizierter Software für eDMPs und DMP-Brustkrebs / 19. Dezember 2026
 
 **Prüfnummer(n)**
 
@@ -520,7 +498,7 @@ Windows
 | 24118 | Kiel |  |
 | Internet: |  | www.medisoftware.de |
 
-Seite 10 / KBV / Verzeichnis zertifizierter Software für eDMPs und DMP-Brustkrebs / 13. Dezember 2026
+Seite 10 / KBV / Verzeichnis zertifizierter Software für eDMPs und DMP-Brustkrebs / 19. Dezember 2026
 
 **Prüfnummer(n)**
 
@@ -607,7 +585,7 @@ Mac OS 31.12.2026 DMP Brustkrebs
 
 Windows 31.12.2026 eDMP Koronare Herzkrankheit 31.12.2026 eDMP Diabetes melitus Typ 1 31.12.2026 eDMP COPD
 
-MEDIVERBUND AG Liebknechtstraße 29 70565 Stuttgart Internet: www.garrio.de MEDNET Service für Ärzte AG Prälat-van-Acken-Straße 14 50935 Köln Internet: www.mednet.de MEDYS GmbH Wilhelmstraße 96 42489 Wülfrath Internet: www.medys.deSeite 11 / KBV / Verzeichnis zertifizierter Software für eDMPs und DMP-Brustkrebs / 13. Dezember 2026
+MEDIVERBUND AG Liebknechtstraße 29 70565 Stuttgart Internet: www.garrio.de MEDNET Service für Ärzte AG Prälat-van-Acken-Straße 14 50935 Köln Internet: www.mednet.de MEDYS GmbH Wilhelmstraße 96 42489 Wülfrath Internet: www.medys.deSeite 11 / KBV / Verzeichnis zertifizierter Software für eDMPs und DMP-Brustkrebs / 19. Dezember 2026
 
 
 ---
@@ -626,7 +604,7 @@ MEDIVERBUND AG Liebknechtstraße 29 70565 Stuttgart Internet: www.garrio.de MEDN
 
 **Oncare GmbH** Balanstrße 71a 81541 München Internet: [https://www.myoncare.com/de/](https://www.myoncare.com/de/) startseite
 
-Seite 12 / KBV / Verzeichnis zertifizierter Software für eDMPs und DMP-Brustkrebs / 13. Dezember 2026
+Seite 12 / KBV / Verzeichnis zertifizierter Software für eDMPs und DMP-Brustkrebs / 19. Dezember 2026
 
 **Prüfnummer(n)**
 
@@ -729,7 +707,7 @@ Sonstige 30.06.2028 eDMP Asthma bronchiale
 
 Windows 30.06.2028 eDMP Diabetes melitus Typ 1 30.06.2028 eDMP COPD 30.06.2027 eDMP Rückenschmerz 30.06.2027 eDMP Depression
 
-Seite 13 / KBV / Verzeichnis zertifizierter Software für eDMPs und DMP-Brustkrebs / 13. Dezember 2026
+Seite 13 / KBV / Verzeichnis zertifizierter Software für eDMPs und DMP-Brustkrebs / 19. Dezember 2026
 
 
 ---
@@ -781,7 +759,7 @@ Windows 31.12.2026 eDMP Koronare Herzkrankheit 31.12.2026 eDMP Diabetes melitus 
 
 Windows 31.12.2026 eDMP Diabetes melitus Typ 2 31.12.2026 DMP Brustkrebs 31.12.2026 eDMP Koronare Herzkrankheit 31.12.2026 eDMP Diabetes melitus Typ 1 31.12.2026 eDMP COPD
 
-S3 Praxiscomputer GmbH / Maximilian Lorscher Straße 2 69469 Weinheim Internet: http://www.praxiscomputer.de ARZT 2000 Schmidt Computersysteme Chrysanthemenweg 4 02827 Görlitz Internet: www.arzt2000.de Schwerdtner Medizin-Software GmbH Loebensteinstraße 26 30175 Hannover Internet: www.q-med.deSeite 14 / KBV / Verzeichnis zertifizierter Software für eDMPs und DMP-Brustkrebs / 13. Dezember 2026
+S3 Praxiscomputer GmbH / Maximilian Lorscher Straße 2 69469 Weinheim Internet: http://www.praxiscomputer.de ARZT 2000 Schmidt Computersysteme Chrysanthemenweg 4 02827 Görlitz Internet: www.arzt2000.de Schwerdtner Medizin-Software GmbH Loebensteinstraße 26 30175 Hannover Internet: www.q-med.deSeite 14 / KBV / Verzeichnis zertifizierter Software für eDMPs und DMP-Brustkrebs / 19. Dezember 2026
 
 
 ---
@@ -852,7 +830,7 @@ Windows 31.03.2027 eDMP Diabetes melitus Typ 1 31.03.2027 eDMP COPD
 
 Windows 30.06.2028 eDMP Herzinsuffizienz 30.06.2027 eDMP Asthma bronchiale 30.06.2027 eDMP Rückenschmerz 30.06.2027 eDMP Depression 30.06.2027 eDMP Osteoporose
 
-Seite 15 / KBV / Verzeichnis zertifizierter Software für eDMPs und DMP-Brustkrebs / 13. Dezember 2026
+Seite 15 / KBV / Verzeichnis zertifizierter Software für eDMPs und DMP-Brustkrebs / 19. Dezember 2026
 
 
 ---
@@ -870,25 +848,25 @@ Seite 15 / KBV / Verzeichnis zertifizierter Software für eDMPs und DMP-Brustkre
 | 07745 | Jena |  |
 |  | Internet: | www.zollsoft.de |
 
-Seite 16 / KBV / Verzeichnis zertifizierter Software für eDMPs und DMP-Brustkrebs / 13. Dezember 2026
+Seite 16 / KBV / Verzeichnis zertifizierter Software für eDMPs und DMP-Brustkrebs / 19. Dezember 2026
 
 **Prüfnummer(n)**
 
 Y/111/2610/36/457 Y/112/2610/36/457 Y/110/2512/37/457 Y/101/2507/36/457 Y/106/2504/36/457 Y/109/2404/36/457 Y/100/2401/36/457 Y/102/2401/36/457 Y/103/2401/36/457 Y/104/2401/36/457 Y/105/2401/36/457
 
-Y/100/2612/37/768 Y/102/2612/37/768 Y/104/2612/37/768 Y/103/2610/36/768 Y/105/2610/36/768
+Y/100/2612/37/768 Y/102/2612/37/768 Y/104/2612/37/768 Y/109/2612/37/768 Y/110/2612/37/768 Y/103/2610/36/768 Y/105/2610/36/768
 
 **Prüfnummer(n)** **gültig bis**
 
 30.09.2029 30.09.2029 31.12.2028 30.06.2028 31.03.2028 31.03.2027 31.12.2026 31.12.2026 31.12.2026 31.12.2026 31.12.2026
 
-31.12.2029 31.12.2029 31.12.2029 30.09.2029 30.09.2029
+31.12.2029 31.12.2029 31.12.2029 31.12.2029 31.12.2029 30.09.2029 30.09.2029
 
 **zertifizierte Komponente(n)**
 
 eDMP Adipositas ---eDMP Rheumatoide Arthritis DMP Brustkrebs eDMP Herzinsuffizienz eDMP Osteoporose eDMP Diabetes melitus Typ 2 eDMP Koronare Herzkrankheit eDMP Asthma bronchiale eDMP Diabetes melitus Typ 1 eDMP COPD
 
-eDMP Diabetes melitus Typ 2 eDMP Koronare Herzkrankheit eDMP Diabetes melitus Typ 1 eDMP Asthma bronchiale eDMP COPD
+eDMP Diabetes melitus Typ 2 eDMP Koronare Herzkrankheit eDMP Diabetes melitus Typ 1 eDMP Osteoporose eDMP Rheumatoide Arthritis eDMP Asthma bronchiale eDMP COPD
 
 **unterstützte** **Betriebssysteme**
 

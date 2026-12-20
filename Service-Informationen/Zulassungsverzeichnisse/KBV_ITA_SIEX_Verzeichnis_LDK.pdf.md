@@ -4,7 +4,7 @@
 
 **DEZERNAT DIGITALISIERUNG UND IT**
 
-**13. DEZEMBER 2026**
+**19. DEZEMBER 2026**
 
 **KENNZEICHNUNG: ÖFFENTLICH**
 
@@ -34,7 +34,7 @@
 
 **amedes Medizinische Dienstleistungen** **GmbH** Anna-Vandenhoeck-Ring 4-8 37081 Göttingen Internet: www.amedes-group.com
 
-Seite 2 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 13. Dezember 2026
+Seite 2 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
 
 Y/43/2501/24/395
 
@@ -82,7 +82,7 @@ iOS/Android Mac OS Windows
 
 **CGM LAB International GmbH** Gesundheitscampus-Süd 17 44801 Bochum Internet: www.cgm.com
 
-Seite 3 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 13. Dezember 2026
+Seite 3 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
 
 Y/43/2604/21/081
 
@@ -138,7 +138,7 @@ Y/43/2501/24/549
 
 Y/43/2610/15/704
 
-Seite 4 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 13. Dezember 2026
+Seite 4 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
 
 LDT-Auftrag - Export LDT-Befund - Import 31.12.2027 LDT-Befund - Export LDT-Auftrag - Import
 
@@ -180,7 +180,7 @@ Linux Sonstige
 
 **CompuGroup Medical Deutschland AG** Maria Trost 21 56070 Koblenz Internet: www.albis.de
 
-Seite 5 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 13. Dezember 2026
+Seite 5 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
 
 Y/43/2610/15/729
 
@@ -226,7 +226,7 @@ Softwarevariante(n): - CGM M1 PRO NEXT
 
 Softwarevariante(n): - CGM MEDISTAR - CGM MEDISTAR BLACK
 
-Seite 6 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 13. Dezember 2026
+Seite 6 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
 
 Y/43/2501/24/023
 
@@ -266,7 +266,7 @@ Windows
 
 **Dedalus Labor GmbH** Eupenerstraße 70 50933 Köln Internet: www.osm-gruppe.de
 
-Seite 7 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 13. Dezember 2026
+Seite 7 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
 
 Y/43/2612/37/774
 
@@ -324,7 +324,7 @@ Y/43/2507/36/677
 
 Y/43/2604/21/673
 
-Seite 8 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 13. Dezember 2026
+Seite 8 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
 
 Digitales Muster 10A - Export 31.12.2027 Digitales Muster 10 - Export
 
@@ -372,7 +372,7 @@ Y/43/2501/24/295
 
 Y/43/2610/15/223
 
-Seite 9 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 13. Dezember 2026
+Seite 9 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
 
 Digitales Muster 10A - Export 31.12.2027 Digitales Muster 10 - Export Digitales Muster 39 - Export
 
@@ -412,7 +412,7 @@ Windows
 
 **Frey ADV GmbH** Chausseestraße 189 15712 Königs Wusterhausen Internet: www.frey.de
 
-Seite 10 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 13. Dezember 2026
+Seite 10 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
 
 Y/43/2401/36/034
 
@@ -466,7 +466,7 @@ Y/43/2601/24/473
 
 **InterData Praxiscomputer GmbH** Alte Bahnhofstraße 50-52 48268 Greven Internet: www.InterData.de
 
-Seite 11 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 13. Dezember 2026
+Seite 11 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
 
 |  |  |  | Digitales Muster 10 - Export |  |
 |---|---|---|---|---|
@@ -530,7 +530,7 @@ Linux LDT-Auftrag - Import Digitales Muster 10 - Export 31.03.2027 LDT-Befund - 
 
 Windows 86459 Gessertshausen Internet: www.mdn.de
 
-Seite 12 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 13. Dezember 2026
+Seite 12 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
 
 
 ---
@@ -556,7 +556,7 @@ Seite 12 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunik
 
 **LABLIONS software & solutions GmbH** Franz-Beer-Straße 6 86459 Gessertshausen Internet: www.mdn.de
 
-Seite 13 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 13. Dezember 2026
+Seite 13 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
 
 Y/43/2501/24/409
 
@@ -606,7 +606,7 @@ Linux Windows
 
 **labsolution S.à.r.l & Co.KG** Hauptstrooss 22 L-9753 Heinerscheid Internet: www.labsolution.lu
 
-Seite 14 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 13. Dezember 2026
+Seite 14 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
 
 Y/43/2406/37/604
 
@@ -664,7 +664,7 @@ Y/43/2607/18/721
 
 Y/43/2501/24/135
 
-Seite 15 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 13. Dezember 2026
+Seite 15 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
 
 Digitales Muster 10A - Export 31.12.2026 Digitales Muster 10 - Export
 
@@ -710,7 +710,7 @@ Softwarevariante(n): - psyx
 
 - xentro
 
-Seite 16 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 13. Dezember 2026
+Seite 16 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
 
 Y/43/2501/24/216
 
@@ -754,7 +754,7 @@ Softwarevariante(n): - medvisionAMBULANZ - medvisionMVZ - medvisionPRAXIS - NEPH
 
 **MEDYS GmbH** Wilhelmstraße 96 42489 Wülfrath Internet: www.medys.de
 
-Seite 17 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 13. Dezember 2026
+Seite 17 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
 
 Y/43/2508/38/751 30.09.2028
 
@@ -794,7 +794,7 @@ Mac OS Windows
 
 **New Media Company GmbH & Co. KG** Königstraße 7 26180 Rastede Internet: www.newmediacompany.de
 
-Seite 18 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 13. Dezember 2026
+Seite 18 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
 
 Y/43/2504/24/740
 
@@ -858,7 +858,7 @@ Linux Mac OS Windows
 
 Linux Mac OS Windows Internet: www.clinicos.de
 
-Seite 19 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 13. Dezember 2026
+Seite 19 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
 
 
 ---
@@ -884,7 +884,7 @@ Seite 19 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunik
 
 **QS QualitySoft GmbH** Tempowerkring 21a 21079 Hamburg Internet: www.qualitysoft.de
 
-Seite 20 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 13. Dezember 2026
+Seite 20 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
 
 Y/43/2501/24/083
 
@@ -932,7 +932,7 @@ Windows
 
 **Sonic Healthcare Germany GmbH & Co. KG** Mecklenburgische Straße 28 14197 Berlin Internet: www.sonichealthcare.de
 
-Seite 21 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 13. Dezember 2026
+Seite 21 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
 
 Y/43/2504/24/456
 
@@ -980,7 +980,7 @@ Linux Mac OS Windows
 
 **UfP Systemhaus GmbH** Heinz-Fangman-Str. 4 42287 Wuppertal Internet: www.ufpgmbh.de
 
-Seite 22 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 13. Dezember 2026
+Seite 22 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
 
 Z/43/2610/15/804 31.12.2027
 
@@ -1028,7 +1028,7 @@ X/43/2610/15/529
 |---|---|---|---|---|
 |  | Y/43/2509/37/768 | 30.09.2028 | LDT-Befund - Import |  |
 
-Seite 23 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 13. Dezember 2026
+Seite 23 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
 
 Digitales Muster 39 - Export LDT-Auftrag - Export Digitales Muster 10A - Export 31.12.2027 Digitales Muster 10 - Export LDT-Befund - Import LDT-Befund - Export
 

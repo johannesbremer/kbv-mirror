@@ -4,7 +4,7 @@
 
 **DEZERNAT DIGITALISIERUNG UND IT**
 
-**13. DEZEMBER 2026**
+**19. DEZEMBER 2026**
 
 **KENNZEICHNUNG: ÖFFENTLICH**
 
@@ -54,7 +54,7 @@ Windows
 
 55128 Mainz Internet: www.apw-wiegand.de
 
-Seite 2 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 13. Dezember 2026
+Seite 2 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 19. Dezember 2026
 
 
 ---
@@ -103,7 +103,7 @@ Windows
 
 Windows
 
-Seite 3 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 13. Dezember 2026
+Seite 3 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 19. Dezember 2026
 
 
 ---
@@ -139,7 +139,7 @@ Windows
 
 Softwarevariante(n): - CGM M1 PRO NEXT
 
-Seite 4 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 13. Dezember 2026
+Seite 4 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 19. Dezember 2026
 
 
 ---
@@ -189,7 +189,7 @@ Windows
 
 Linux Mac OS Sonstige Windows
 
-Seite 5 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 13. Dezember 2026
+Seite 5 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 19. Dezember 2026
 
 
 ---
@@ -215,7 +215,7 @@ Seite 5 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 13. D
 
 **Epikur Software GmbH & Co. KG** Franklinstraße 26 a 10587 Berlin Internet: www.epikur.de
 
-Seite 6 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 13. Dezember 2026
+Seite 6 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 19. Dezember 2026
 
 Y/52/2403/36/673 28.02.2027 QS Zervix-Zytologie
 
@@ -280,7 +280,7 @@ iOS/Android Linux Mac OS Windows
 
 Windows 98693 Ilmenau Internet: www.gmc-systems.de
 
-Seite 7 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 13. Dezember 2026
+Seite 7 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 19. Dezember 2026
 
 
 ---
@@ -327,7 +327,7 @@ Linux Mac OS Sonstige Windows
 
 Windows 86459 Gessertshausen Internet: www.mdn.de
 
-Seite 8 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 13. Dezember 2026
+Seite 8 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 19. Dezember 2026
 
 
 ---
@@ -336,46 +336,44 @@ Seite 8 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 13. D
 |---|---|---|---|---|
 | **Kontaktdaten** | **Prüfnummer(n)** |  | **zertifizierte Komponente(n)** |  |
 |  |  | **gültig bis** |  | **Betriebssysteme** |
-|  | Y/52/2601/36/721 | 31.12.2028 | QS Zervix-Zytologie |  |
-|  | Y/55/2404/36/721 | 31.03.2027 | QS Molekulargenetik |  |
+
+**Praxisghost**
+
+**Martin Jäger** Christophstraße 8
+
+Y/53/2612/37/794 88662 Überlingen Internet: www.praxisghost.de
 
 **David**
 
-**Medat Computersysteme GmbH** Albrechtstraße 14 80636 München Internet: www.medat.de
+**Medat Computersysteme GmbH**
+
+|  | Y/52/2601/36/721 | 31.12.2028 | QS Zervix-Zytologie |  |
+|---|---|---|---|---|
+|  | Y/55/2404/36/721 | 31.03.2027 | QS Molekulargenetik |  |
+|  | Y/53/2601/36/135 | 31.12.2028 | Hautkrebs-Screening |  |
+|  | Y/53/2501/36/462 | 31.12.2027 | Hautkrebs-Screening |  |
+|  | Y/56/2405/38/462 | 30.06.2027 | QS Hörgeräteversorgung |  |
+|  | Y/58/2405/38/462 | 30.06.2027 | QS Hörgeräteversorgung Kinder |  |
+
+Albrechtstraße 14 80636 München Internet: www.medat.de
 
 **EL - Elaphe Longissima**
 
-**medatixx GmbH & Co. KG** Im Kappelhof 1
-
-Y/53/2601/36/135 65343 Eltville Internet: www.medatixx.de
+**medatixx GmbH & Co. KG** Im Kappelhof 1 65343 Eltville Internet: www.medatixx.de
 
 **medatixx**
 
-**medatixx GmbH & Co. KG** Im Kappelhof 1
+**medatixx GmbH & Co. KG** Im Kappelhof 1 65343 Eltville Internet: www.medatixx.de 31.12.2029 Hautkrebs-Screening
 
-|  | Y/53/2501/36/462 | 31.12.2027 | Hautkrebs-Screening |  |
-|---|---|---|---|---|
-|  | Y/56/2405/38/462 | 30.06.2027 | QS Hörgeräteversorgung |  |
-|  | Y/58/2405/38/462 | 30.06.2027 | QS Hörgeräteversorgung Kinder |  |
-|  | V/53/2601/36/538 | 31.12.2028 | Hautkrebs-Screening |  |
+Linux Sonstige Windows
 
-65343 Eltville Internet: www.medatixx.de
+Windows
+
+Windows
 
 Softwarevariante(n): - psyx - xentro
 
-**x.dmp**
-
-**medatixx GmbH & Co. KG** Im Kappelhof 1
-
-Linux Sonstige Windows 31.12.2028 Hautkrebs-Screening
-
-Windows
-
-Windows
-
-Windows 65343 Eltville Internet: www.medatixx.de
-
-Seite 9 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 13. Dezember 2026
+Seite 9 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 19. Dezember 2026
 
 
 ---
@@ -384,13 +382,10 @@ Seite 9 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 13. D
 |---|---|---|---|---|
 | **Kontaktdaten** | **Prüfnummer(n)** |  | **zertifizierte Komponente(n)** |  |
 |  |  | **gültig bis** |  | **Betriebssysteme** |
-|  | Y/56/2610/36/030 | 30.09.2029 | QS Hörgeräteversorgung |  |
-|  | Y/53/2601/36/030 | 31.12.2028 | Hautkrebs-Screening |  |
-|  | Y/55/2504/36/030 | 31.03.2028 | QS Molekulargenetik |  |
-|  | Y/52/2407/36/030 | 30.06.2027 | QS Zervix-Zytologie |  |
-|  | Y/58/2401/36/030 | 31.12.2026 | QS Hörgeräteversorgung Kinder |  |
-|  | Y/53/2507/36/701 | 30.06.2028 | Hautkrebs-Screening |  |
-|  | Y/53/2504/36/192 | 31.03.2028 | Hautkrebs-Screening |  |
+
+**x.dmp**
+
+**medatixx GmbH & Co. KG** Im Kappelhof 1 65343 Eltville Internet: www.medatixx.de
 
 **Praxis-Programm**
 
@@ -404,7 +399,20 @@ Seite 9 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 13. D
 
 **MEDNET Service für Ärzte AG** Prälat-van-Acken-Straße 14 50935 Köln Internet: www.mednet.de
 
-Seite 10 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 13. Dezember 2026
+Seite 10 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 19. Dezember 2026
+
+V/53/2601/36/538 31.12.2028 Hautkrebs-Screening
+
+|  | Y/56/2610/36/030 | 30.09.2029 | QS Hörgeräteversorgung |  |
+|---|---|---|---|---|
+|  | Y/53/2601/36/030 | 31.12.2028 | Hautkrebs-Screening |  |
+|  | Y/55/2504/36/030 | 31.03.2028 | QS Molekulargenetik |  |
+|  | Y/52/2407/36/030 | 30.06.2027 | QS Zervix-Zytologie |  |
+|  | Y/58/2401/36/030 | 31.12.2026 | QS Hörgeräteversorgung Kinder |  |
+|  | Y/53/2507/36/701 | 30.06.2028 | Hautkrebs-Screening |  |
+|  | Y/53/2504/36/192 | 31.03.2028 | Hautkrebs-Screening |  |
+
+Windows
 
 Windows
 
@@ -448,7 +456,7 @@ Mac OS Windows
 
 Windows 74189 Weinsberg Internet: www.neutz.net
 
-Seite 11 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 13. Dezember 2026
+Seite 11 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 19. Dezember 2026
 
 
 ---
@@ -460,46 +468,43 @@ Seite 11 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 13. 
 
 **NEXUS / PATHOLOGIE und NEXUS /** **ZYTOLOGIE**
 
-**NEXUS / DIGITAL PATHOLOGY GmbH**
-
-Y/52/2407/36/345 Irmastraße 1 78166 Donaueschingen Internet: nexus-pathozyto.de
+**NEXUS / DIGITAL PATHOLOGY GmbH** Irmastraße 1 78166 Donaueschingen Internet: nexus-pathozyto.de
 
 **dc-pathos/dc-ross**
 
-**NEXUS / DIGITAL PATHOLOGY GmbH** Irmastraße 1
-
-Y/52/2407/36/441 78166 Donaueschingen Internet: nexus-pathozyto.de
+**NEXUS / DIGITAL PATHOLOGY GmbH** Irmastraße 1 78166 Donaueschingen Internet: nexus-pathozyto.de
 
 **ClinicOS**
 
-**NoscAI GmbH**
+**NoscAI GmbH** Jungfernstieg 34 20354 Hamburg Internet: www.clinicos.de
 
-|  | Y/55/2612/37/775 | 31.12.2029 | QS Molekulargenetik |  |
+**PegaMed**
+
+**PEGA Elektronik GmbH** Felix-Dahn-Straße 15 70597 Stuttgart Internet: www.pegamed.de
+
+Seite 12 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 19. Dezember 2026
+
+Y/52/2407/36/345 30.06.2027 QS Zervix-Zytologie
+
+Y/52/2407/36/441 30.06.2027 QS Zervix-Zytologie
+
+|  | Y/53/2612/37/775 | 31.12.2029 | Hautkrebs-Screening |  |
 |---|---|---|---|---|
+|  | Y/55/2612/37/775 | 31.12.2029 | QS Molekulargenetik |  |
+|  | Y/58/2612/37/775 | 31.12.2029 | QS Hörgeräteversorgung Kinder |  |
+|  | Y/59/2612/37/775 | 31.12.2029 | QS Holmium-Laser-Therapie |  |
 |  | Y/52/2611/38/775 | 31.12.2029 | QS Zervix-Zytologie |  |
 |  | Y/53/2601/36/083 | 31.12.2028 | Hautkrebs-Screening |  |
 |  | Y/56/2401/36/083 | 31.12.2026 | QS Hörgeräteversorgung |  |
 |  | Y/58/2401/36/083 | 31.12.2026 | QS Hörgeräteversorgung Kinder |  |
 
-Jungfernstieg 34 20354 Hamburg Internet: www.clinicos.de
-
-**PegaMed**
-
-**PEGA Elektronik GmbH** Felix-Dahn-Straße 15 70597 Stuttgart 30.06.2027 QS Zervix-Zytologie
-
 Windows
 
-Sonstige 30.06.2027 QS Zervix-Zytologie
-
-Windows
+Sonstige Windows
 
 Linux Mac OS Windows
 
 Windows
-
-Internet: www.pegamed.de
-
-Seite 12 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 13. Dezember 2026
 
 
 ---
@@ -544,7 +549,7 @@ Windows
 
 iOS/Android Linux Mac OS Sonstige Windows
 
-Seite 13 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 13. Dezember 2026
+Seite 13 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 19. Dezember 2026
 
 
 ---
@@ -589,7 +594,7 @@ Windows
 
 Linux Windows A-1050 Wien
 
-Seite 14 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 13. Dezember 2026
+Seite 14 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 19. Dezember 2026
 
 
 ---
@@ -638,4 +643,4 @@ Mac OS Windows
 
 Internet: www.zollsoft.de
 
-Seite 15 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 13. Dezember 2026
+Seite 15 / KBV / Verzeichnis zertifizierter Software für Dokumentationen / 19. Dezember 2026
