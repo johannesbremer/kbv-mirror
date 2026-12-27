@@ -1,9 +1,6 @@
 **9**
 
-**Bescheinigung**
-
-**einer Fehlgeburt**
-
+### Bescheinigung einer Fehlgeburt
 Die oben bezeichnete Versicherte befand sich mindestens in der
 
 Name, Vorname des Versicherten

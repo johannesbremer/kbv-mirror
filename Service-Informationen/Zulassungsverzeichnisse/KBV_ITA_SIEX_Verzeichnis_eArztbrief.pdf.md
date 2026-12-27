@@ -4,19 +4,17 @@
 
 **DEZERNAT DIGITALISIERUNG UND IT**
 
-**19. DEZEMBER 2026**
-
-**KENNZEICHNUNG: ÖFFENTLICH**
-
-**STATUS: IN KRAFT**
+**26. DEZEMBER 2026** **KENNZEICHNUNG: ÖFFENTLICH** **STATUS: IN KRAFT**
 
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/63/2408/36/395 | 31.07.2027 |  |
+|  | Y/63/2610/36/031 | 30.09.2029 |  |
+|  | Y/63/2601/36/081 | 31.12.2028 |  |
+|  | Y/63/2608/36/078 | 31.07.2029 |  |
 
 **LIS++**
 
@@ -34,15 +32,7 @@
 
 **Bitron GmbH Technologiesysteme** Bürgeler Str. 18 A 63075 Offenbach am Main Internet: www.med7.de
 
-Seite 2 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 19. Dezember 2026
-
-Y/63/2408/36/395 31.07.2027
-
-Y/63/2610/36/031 30.09.2029
-
-|  | Y/63/2601/36/081 | 31.12.2028 |  |
-|---|---|---|---|
-|  | Y/63/2608/36/078 | 31.07.2029 |  |
+Seite 2 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 26. Dezember 2026
 
 Linux Windows
 
@@ -55,10 +45,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/63/2406/36/636 | 31.05.2027 |  |
+|  | Y/63/2601/36/771 | 31.12.2028 |  |
+|  | Y/63/2402/36/459 | 31.01.2027 |  |
+|  | Y/63/2402/36/226 | 31.01.2027 |  |
 
 **RAD+ RIS System**
 
@@ -74,33 +66,27 @@ Windows
 
 **CGM MEDICO**
 
-**CGM Clinical Europe GmbH** Hadersberg 1
+**CGM Clinical Europe GmbH** Hadersberg 1 84427 Sankt Wolfgang Internet: www.cgm.com/medico
 
-Linux Y/63/2406/36/636 31.05.2027
-
-Mac OS Windows
-
-Y/63/2601/36/771 31.12.2028
+Linux Mac OS Windows
 
 Windows
 
-|  | Y/63/2402/36/459 | 31.01.2027 |  |
-|---|---|---|---|
-|  | Y/63/2402/36/226 | 31.01.2027 |  |
+Windows
 
 Windows
 
-Windows 84427 Sankt Wolfgang Internet: www.cgm.com/medico
-
-Seite 3 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 19. Dezember 2026
+Seite 3 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/63/2406/36/706 | 31.05.2027 |  |
+|  | Y/63/2506/36/702 | 31.05.2028 |  |
+|  | Y/63/2610/36/112 | 30.09.2029 |  |
+|  | Y/63/2610/36/203 | 30.09.2029 |  |
 
 **MOLIS**
 
@@ -118,15 +104,7 @@ Seite 3 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von e
 
 **CompuGroup Medical Deutschland AG** Maria Trost 21 56070 Koblenz Internet: www.albis.de
 
-Seite 4 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 19. Dezember 2026
-
-Y/63/2406/36/706 31.05.2027
-
-Y/63/2506/36/702 31.05.2028
-
-|  | Y/63/2610/36/112 | 30.09.2029 |  |
-|---|---|---|---|
-|  | Y/63/2610/36/203 | 30.09.2029 |  |
+Seite 4 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 26. Dezember 2026
 
 Linux Windows
 
@@ -139,10 +117,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/63/2402/36/023 | 31.01.2027 |  |
+|  | Y/63/2610/36/252 | 30.09.2029 |  |
+|  | Y/63/2609/36/280 | 31.08.2029 |  |
+|  | Y/63/2507/36/262 | 30.06.2028 |  |
 
 **DATA VITAL**
 
@@ -164,31 +144,27 @@ Softwarevariante(n): - CGM MEDISTAR - CGM MEDISTAR BLACK
 
 **DAMPSOFT GmbH** Vogelsang 1
 
-Y/63/2402/36/023 31.01.2027
+24351 Damp Internet: www.dampsoft.de
+
+Seite 5 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 26. Dezember 2026
 
 Linux
 
-Y/63/2610/36/252 30.09.2029
+Windows
 
 Windows
 
-|  | Y/63/2609/36/280 | 31.08.2029 |  |
-|---|---|---|---|
-|  | Y/63/2507/36/262 | 30.06.2028 |  |
-
 Windows
-
-Windows 24351 Damp Internet: www.dampsoft.de
-
-Seite 5 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 19. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/63/2603/36/060 | 28.02.2029 |  |
+|  | Y/63/2407/36/238 | 30.06.2027 |  |
+|  | Y/63/2403/36/254 | 28.02.2027 |  |
+|  | Y/63/2402/36/314 | 31.01.2027 |  |
 
 **Data-AL**
 
@@ -204,33 +180,27 @@ Seite 5 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von e
 
 **IMedOne**
 
-**Deutsche Telekom Clinical Solutions GmbH** Sternengasse 14-16
-
-Y/63/2603/36/060 28.02.2029
+**Deutsche Telekom Clinical Solutions GmbH** Sternengasse 14-16 50676 Köln Internet: www.telekom-healthcare.com
 
 Windows
 
-Y/63/2407/36/238 30.06.2027
+Windows
 
 Windows
 
-|  | Y/63/2403/36/254 | 28.02.2027 |  |
-|---|---|---|---|
-|  | Y/63/2402/36/314 | 31.01.2027 |  |
-
 Windows
 
-Windows 50676 Köln Internet: www.telekom-healthcare.com
-
-Seite 6 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 19. Dezember 2026
+Seite 6 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/63/2407/36/488 | 30.06.2027 |  |
+|  | Y/63/2603/36/677 | 28.02.2029 |  |
+|  | Y/63/2609/36/602 | 31.08.2029 |  |
+|  | Y/63/2601/36/086 | 31.12.2028 |  |
 
 **ETERNO Cloud**
 
@@ -248,15 +218,7 @@ Seite 6 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von e
 
 **Duria eG** Nikolaus-Otto-Straße 22 52351 Düren Internet: www.duria.de
 
-Seite 7 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 19. Dezember 2026
-
-Y/63/2407/36/488 30.06.2027
-
-Y/63/2603/36/677 28.02.2029
-
-|  | Y/63/2609/36/602 | 31.08.2029 |  |
-|---|---|---|---|
-|  | Y/63/2601/36/086 | 31.12.2028 |  |
+Seite 7 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 26. Dezember 2026
 
 Linux Mac OS Sonstige Windows
 
@@ -269,10 +231,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/63/2501/36/276 | 31.12.2027 |  |
+|  | Y/63/2403/36/637 | 28.02.2027 |  |
+|  | Y/63/2601/36/295 | 31.12.2028 |  |
+|  | Y/63/2507/36/253 | 30.06.2028 |  |
 
 **RadCentre Billing (OPD)**
 
@@ -288,35 +252,27 @@ Windows
 
 **PsychoDat**
 
-**ergosoft GmbH** Bahnhofstraße 11 c
-
-Y/63/2501/36/276 31.12.2027
+**ergosoft GmbH** Bahnhofstraße 11 c 67159 Friedelsheim Internet: www.ergosoft.info
 
 Windows
 
-Y/63/2403/36/637 28.02.2027
+Windows
+
+Linux Mac OS Windows
 
 Windows
 
-Linux
-
-|  | Y/63/2601/36/295 | 31.12.2028 |  |
-|---|---|---|---|
-|  | Y/63/2507/36/253 | 30.06.2028 |  |
-
-Mac OS Windows
-
-Windows 67159 Friedelsheim Internet: www.ergosoft.info
-
-Seite 8 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 19. Dezember 2026
+Seite 8 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/63/2506/36/223 | 31.05.2028 |  |
+|  | Y/63/2402/36/421 | 31.01.2027 |  |
+|  | Y/63/2608/36/034 | 31.07.2029 |  |
+|  | Y/63/2406/36/403 | 31.05.2027 |  |
 
 **INDICATION**
 
@@ -332,33 +288,27 @@ Seite 8 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von e
 
 **FIDUS**
 
-**FIDUS Software Entwicklungs-GmbH** Frankfurter Landstr. 117
-
-Y/63/2506/36/223 31.05.2028
+**FIDUS Software Entwicklungs-GmbH** Frankfurter Landstr. 117 64291 Darmstadt Internet: www.fidus.de
 
 Windows
 
-Y/63/2402/36/421 31.01.2027
+Windows
 
 Windows
 
-|  | Y/63/2608/36/034 | 31.07.2029 |  |
-|---|---|---|---|
-|  | Y/63/2406/36/403 | 31.05.2027 |  |
-
 Windows
 
-Windows 64291 Darmstadt Internet: www.fidus.de
-
-Seite 9 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 19. Dezember 2026
+Seite 9 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/63/2605/36/630 | 30.04.2029 |  |
+|  | Y/63/2609/36/244 | 31.08.2029 |  |
+|  | Y/63/2505/36/417 | 30.04.2028 |  |
+|  | Y/63/2603/36/298 | 28.02.2029 |  |
 
 **theHub**
 
@@ -378,15 +328,7 @@ Seite 9 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von e
 
 Internet: www.hasomed.de
 
-Seite 10 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 19. Dezember 2026
-
-Y/63/2605/36/630 30.04.2029
-
-Y/63/2609/36/244 31.08.2029
-
-|  | Y/63/2505/36/417 | 30.04.2028 |  |
-|---|---|---|---|
-|  | Y/63/2603/36/298 | 28.02.2029 |  |
+Seite 10 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 26. Dezember 2026
 
 iOS/Android Linux Mac OS Sonstige Windows
 
@@ -399,10 +341,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/63/2602/36/400 | 31.01.2029 |  |
+|  | Y/63/2407/36/451 | 30.06.2027 |  |
+|  | Y/63/2606/36/642 | 31.05.2029 |  |
+|  | Y/63/2402/36/136 | 31.01.2027 |  |
 
 **IFA-AUGENARZT**
 
@@ -420,15 +364,7 @@ Windows
 
 **InterData Praxiscomputer GmbH** Alte Bahnhofstraße 50-52 48268 Greven Internet: www.InterData.de
 
-Seite 11 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 19. Dezember 2026
-
-Y/63/2602/36/400 31.01.2029
-
-Y/63/2407/36/451 30.06.2027
-
-|  | Y/63/2606/36/642 | 31.05.2029 |  |
-|---|---|---|---|
-|  | Y/63/2402/36/136 | 31.01.2027 |  |
+Seite 11 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 26. Dezember 2026
 
 Windows
 
@@ -441,10 +377,12 @@ Mac OS Windows
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/63/2507/36/406 | 30.06.2028 |  |
+|  | Y/63/2402/36/320 | 31.01.2027 |  |
+|  | Y/63/2609/36/385 | 31.08.2029 |  |
+|  | Y/63/2409/36/065 | 31.08.2027 |  |
 
 **esQlab.online**
 
@@ -462,15 +400,7 @@ Mac OS Windows
 
 **LABLIONS software & solutions GmbH** Franz-Beer-Straße 6 86459 Gessertshausen Internet: www.mdn.de
 
-Seite 12 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 19. Dezember 2026
-
-Y/63/2507/36/406 30.06.2028
-
-Y/63/2402/36/320 31.01.2027
-
-|  | Y/63/2609/36/385 | 31.08.2029 |  |
-|---|---|---|---|
-|  | Y/63/2409/36/065 | 31.08.2027 |  |
+Seite 12 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 26. Dezember 2026
 
 iOS/Android Linux Mac OS Windows
 
@@ -483,10 +413,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/63/2409/36/409 | 31.08.2027 |  |
+|  | Y/63/2409/36/716 | 31.08.2027 |  |
+|  | Y/63/2611/36/135 | 31.10.2029 |  |
+|  | Y/63/2606/36/216 | 31.05.2029 |  |
 
 **DORNER i/med**
 
@@ -506,15 +438,7 @@ Windows
 
 Softwarevariante(n): - x.vianova
 
-Seite 13 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 19. Dezember 2026
-
-Y/63/2409/36/409 31.08.2027
-
-Y/63/2409/36/716 31.08.2027
-
-|  | Y/63/2611/36/135 | 31.10.2029 |  |
-|---|---|---|---|
-|  | Y/63/2606/36/216 | 31.05.2029 |  |
+Seite 13 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 26. Dezember 2026
 
 Windows
 
@@ -527,10 +451,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/63/2607/36/243 | 30.06.2029 |  |
+|  | Y/63/2607/36/266 | 30.06.2029 |  |
+|  | Y/63/2407/36/462 | 30.06.2027 |  |
+|  | Y/63/2603/36/256 | 28.02.2029 |  |
 
 **x.concept**
 
@@ -548,33 +474,27 @@ Softwarevariante(n): - psyx - xentro
 
 **medavis RIS**
 
-**medavis GmbH** Bannwaldallee 60
-
-Y/63/2607/36/243 30.06.2029
+**medavis GmbH** Bannwaldallee 60 76185 Karlsruhe Internet: www.medavis.de
 
 Windows
 
-Y/63/2607/36/266 30.06.2029
+Windows
 
 Windows
 
-|  | Y/63/2407/36/462 | 30.06.2027 |  |
-|---|---|---|---|
-|  | Y/63/2603/36/256 | 28.02.2029 |  |
-
 Windows
 
-Windows 76185 Karlsruhe Internet: www.medavis.de
-
-Seite 14 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 19. Dezember 2026
+Seite 14 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/63/2505/36/439 | 30.04.2028 |  |
+|  | Y/63/2611/36/446 | 31.10.2029 |  |
+|  | Y/63/2611/36/030 | 31.10.2029 |  |
+|  | Y/63/2604/36/087 | 31.03.2029 |  |
 
 **eRIS**
 
@@ -594,15 +514,7 @@ Seite 14 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von 
 
 **MEDITEC Medizinische Datentechnologie GmbH** Griesbergstraße 1B-C 31162 Bad Salzdetfurth Internet: www.meditec-gmbh.com
 
-Seite 15 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 19. Dezember 2026
-
-Y/63/2505/36/439 30.04.2028
-
-Y/63/2611/36/446 31.10.2029
-
-|  | Y/63/2611/36/030 | 31.10.2029 |  |
-|---|---|---|---|
-|  | Y/63/2604/36/087 | 31.03.2029 |  |
+Seite 15 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 26. Dezember 2026
 
 Windows
 
@@ -615,10 +527,11 @@ Linux Windows
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/63/2408/36/701 | 31.07.2027 |  |
+|  | Y/63/2402/36/192 | 31.01.2027 |  |
+|  | Y/63/2603/36/251 | 28.02.2029 |  |
 
 **garrioPRO**
 
@@ -632,31 +545,25 @@ Linux Windows
 
 **MedVision AG** Heinrich-Hertz-Str. 9 59423 Unna Internet: www.medvision.de
 
-Softwarevariante(n):
+Softwarevariante(n): - medvisionAMBULANZ - medvisionMVZ - medvisionPRAXIS - NEPHRO - PATIDOK AMBULANZ
 
-Linux Y/63/2408/36/701 31.07.2027
+Seite 16 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 26. Dezember 2026
 
-Mac OS Windows
-
-|  | Y/63/2402/36/192 | 31.01.2027 |  |
-|---|---|---|---|
-|  | Y/63/2603/36/251 | 28.02.2029 |  |
+Linux Mac OS Windows
 
 Windows
 
 Windows
-
-- medvisionAMBULANZ - medvisionMVZ - medvisionPRAXIS - NEPHRO - PATIDOK AMBULANZ
-
-Seite 16 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 19. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/63/2601/36/015 | 31.12.2028 |  |
+|  | Y/63/2505/36/422 | 30.04.2028 |  |
+|  | Y/63/2610/36/781 | 30.09.2029 |  |
+|  | Y/63/2406/36/494 | 31.05.2027 |  |
 
 **MEDYS**
 
@@ -676,15 +583,7 @@ Internet: www.medys.de
 
 **Müritz COMP Greifswald Computersystemhaus GmbH** An der Jungfernwiese 2 17489 Greifswald Internet: www.med4win.de
 
-Seite 17 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 19. Dezember 2026
-
-Y/63/2601/36/015 31.12.2028
-
-Y/63/2505/36/422 30.04.2028
-
-|  | Y/63/2610/36/781 | 30.09.2029 |  |
-|---|---|---|---|
-|  | Y/63/2406/36/494 | 31.05.2027 |  |
+Seite 17 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 26. Dezember 2026
 
 Mac OS Windows
 
@@ -697,14 +596,18 @@ Windows
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/63/2407/36/043 | 30.06.2027 |  |
+|  | Y/63/2608/36/299 | 31.07.2029 |  |
+|  | Y/63/2507/36/278 | 30.06.2028 |  |
+|  | Y/63/2403/36/487 | 28.02.2027 |  |
 
 **Pro_Medico**
 
-**Neutz GmbH Systemhaus** Schwabstraße 22 74189 Weinsberg Internet: www.neutz.net
+**Neutz GmbH Systemhaus**
+
+Schwabstraße 22 74189 Weinsberg Internet: www.neutz.net
 
 **SMARTY**
 
@@ -716,33 +619,27 @@ Windows
 
 **NEXUS RIS**
 
-**NEXUS / CHILI GmbH** Friedrich-Ebert-Str. 2
+**NEXUS / CHILI GmbH** Friedrich-Ebert-Str. 2 69221 Dossenheim Internet: [https://www.nexus-chili.com](https://www.nexus-chili.com)
 
-Y/63/2407/36/043 30.06.2027
-
-Windows
-
-Y/63/2608/36/299 31.07.2029
+Seite 18 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 26. Dezember 2026
 
 Windows
 
-|  | Y/63/2507/36/278 | 30.06.2028 |  |
-|---|---|---|---|
-|  | Y/63/2403/36/487 | 28.02.2027 |  |
+Windows
 
 Windows
 
-Windows 69221 Dossenheim Internet: [https://www.nexus-chili.com](https://www.nexus-chili.com)
-
-Seite 18 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 19. Dezember 2026
+Windows
 
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/63/2404/36/208 | 31.03.2027 |  |
+|  | Y/63/2601/36/083 | 31.12.2028 |  |
+|  | Y/63/2312/37/247 | 31.12.2026 |  |
+|  | Y/63/2601/36/348 | 31.12.2028 |  |
 
 **NEXUS / KIS**
 
@@ -758,33 +655,27 @@ Seite 18 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von 
 
 **psyprax**
 
-**psyprax GmbH** Landsberger Straße 308
-
-Y/63/2404/36/208 31.03.2027
+**psyprax GmbH** Landsberger Straße 308 80687 München Internet: www.psyprax.de
 
 Windows
 
-Y/63/2601/36/083 31.12.2028
+Windows
 
 Windows
 
-|  | Y/63/2312/37/247 | 31.12.2026 |  |
-|---|---|---|---|
-|  | Y/63/2601/36/348 | 31.12.2028 |  |
-
 Windows
 
-Windows 80687 München Internet: www.psyprax.de
-
-Seite 19 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 19. Dezember 2026
+Seite 19 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/63/2611/36/456 | 31.10.2029 |  |
+|  | Y/63/2402/36/626 | 31.01.2027 |  |
+|  | Y/63/2401/36/261 | 31.12.2026 |  |
+|  | Y/63/2407/36/458 | 30.06.2027 |  |
 
 **RED medical classic**
 
@@ -802,15 +693,7 @@ Seite 19 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von 
 
 **SIEGELE Software GmbH** Wehrgasse 28/3+4 A-1050 Wien
 
-Seite 20 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 19. Dezember 2026
-
-Y/63/2611/36/456 31.10.2029
-
-Y/63/2402/36/626 31.01.2027
-
-|  | Y/63/2401/36/261 | 31.12.2026 |  |
-|---|---|---|---|
-|  | Y/63/2407/36/458 | 30.06.2027 |  |
+Seite 20 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 26. Dezember 2026
 
 iOS/Android Linux Mac OS Sonstige Windows
 
@@ -823,10 +706,12 @@ Linux Windows
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/63/2507/36/498 | 30.06.2028 |  |
+|  | Y/63/2407/36/313 | 30.06.2027 |  |
+|  | Y/63/2312/37/457 | 31.12.2026 |  |
+|  | Y/63/2601/36/768 | 31.12.2028 |  |
 
 **T2med**
 
@@ -846,15 +731,7 @@ Linux Windows
 
 Ernst-Haeckel-Platz 5/6 07745 Jena Internet: www.zollsoft.de
 
-Seite 21 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 19. Dezember 2026
-
-Y/63/2507/36/498 30.06.2028
-
-Y/63/2407/36/313 30.06.2027
-
-|  | Y/63/2312/37/457 | 31.12.2026 |  |
-|---|---|---|---|
-|  | Y/63/2601/36/768 | 31.12.2028 |  |
+Seite 21 / KBV / Verzeichnis zertifizierter Software für die Übermittlung von eArztbriefen gemäß §291f SGB V / 26. Dezember 2026
 
 iOS/Android Linux Mac OS Windows
 

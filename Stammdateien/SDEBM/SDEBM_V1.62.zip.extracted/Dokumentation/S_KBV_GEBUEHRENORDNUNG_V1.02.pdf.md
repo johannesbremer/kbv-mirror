@@ -14,18 +14,11 @@
 
 **01.04.2005**
 
-**Code**
-
-**Bezeichnung**
-
-0
-
-Einheitlicher Bewertungsmaßstab 1
-
-Bewertungsmaßstab Ärzte
-
-| 2 | Ersatzkassengebührenordnung |
+| Code | Bezeichnung |
 |---|---|
+| 0 | Einheitlicher Bewertungsmaßstab |
+| 1 | Bewertungsmaßstab Ärzte |
+| 2 | Ersatzkassengebührenordnung |
 | 3 | Gebührenordnung Ärzte |
 
 Schlüsseltabelle: S_KBV_GEBUEHRENORDNUNG 1

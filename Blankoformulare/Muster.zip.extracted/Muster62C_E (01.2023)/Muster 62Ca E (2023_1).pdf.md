@@ -1,8 +1,6 @@
-Befeuchtung
-
-Trachealkanüle
-
-Tracheotomie
+| Tracheotomie | Trachealkanüle | Befeuchtung |
+|---|---|---|
+| dilatativ chirurgisch | Innendurch-Hersteller messer in mm , | passiv aktiv |
 
 ## Behandlungsplan
 
@@ -34,11 +32,9 @@ ja, folgender Keim
 
 Logopädie
 
-Maßnahmen der Heilmitteltherapie zur Unterstützung der  Therapieziele im Rahmen der AKI
+Maßnahmen der Heilmitteltherapie zur Unterstützung der Therapieziele im Rahmen der AKI
 
 Physiotherapie
-
-dilatativ chirurgisch
 
 Absauggerät
 
@@ -50,13 +46,9 @@ nein
 
 Notfallversorgung
 
-passiv
-
-aktiv
-
 Ergotherapie
 
-Medizinische Behandlungspflege (ggf. Beiblatt nutzen)
+**Medizinische Behandlungspflege *(ggf. Beiblatt nutzen)***
 
 ### Therapieziele
 
@@ -68,7 +60,10 @@ Leistung
 
 Dauer
 
-tgl. wtl. mtl. vom bis
+| tgl. | wtl. | mtl. | vom |
+|---|---|---|---|
+
+bis
 
 **Benennung der zu erfassenden und zu bewertenden Vitalparameter**
 
@@ -90,8 +85,6 @@ Name des Arztes / der Ärztin
 
 Sonstige eingeleitete Maßnahmen (einschließlich weiterer Maßnahmen der AKI)
 
-Innendurch-messer in mm
-
 Häufigkeit
 
 pro Tag
@@ -108,37 +101,11 @@ Medikament/
 
 Substanz
 
-Hersteller
-
-mit Beatmung
-
-Flow
-
-l/min
-
-Dauer
-
-h/tgl.
-
-Dauer
-
-h/tgl.
-
-Dauer
-
-h/tgl.
-
-unter Spontanatmung
-
-Flow
-
-l/min
-
-Mobilität
-
-Flow
-
-l/min
+| mit Beatmung |  | unter Spontanatmung |  | Mobilität |
+|---|---|---|---|---|
+| Dauer |  | Dauer |  | Dauer |
+| Flow l/min |  | Flow l/min |  | Flow l/min |
+| h/tgl. |  | h/tgl. |  | h/tgl. |
 
 ärztliche Unterschrift
 

@@ -1,6 +1,6 @@
 |  | *IT in der Arztpraxis* |
 |---|---|
-|  | *Plausibilitätenkatalog Holmium* |
+|  | *Plausibilitätenkatalog Holmium- Laser-Therapie* |
 |  | [KBV_ITA_VGEX_Plausi_QSHLT] |
 |  |  |
 |  | Dezernat Digitalisierung und IT |
@@ -9,72 +9,63 @@
 |  |  |
 |  |  |
 |  | Kassenärztliche Bundesvereinigung |
-|  | Version |
+|  | Version  1.01 Datum: 11.02.2016 Kennzeichnung: Öffentlich  Status: In Kraft |
 
-Laser-Therapie 1.01 Datum: 11.02.2016 Kennzeichnung: Öffentlich  Status: In Kraft
 
 ---
 
-**IT in der Arztpraxis**  Plausibilitätenkatalog Holmium-Laser-Therapie
+**IT in der Arztpraxis** Plausibilitätenkatalog Holmium-Laser-Therapie
 
 ### DOKUMENTENHISTORIE
 
 | Version | Datum | Autor | Änderung | Begründung | Seite |
 |---|---|---|---|---|---|
-| 1.01 | 11.02.2016 | KBV | Ergänzung von Bedin- |  | **5ff** |
-| 1.00 | 31.03.2014 | KBV |  | Einführung der Schnitt- |  |
+| 1.01 | 11.02.2016 | KBV | Ergänzung von Bedin-gungen bei den Feldern: 6, 7, 16,17,18,19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31 und 32 |  | **5ff** |
+| 1.00 | 31.03.2014 | KBV |  | Einführung der Schnitt-stelle QS Holmium-Laser-Therapie |  |
 
-KBV_ITA_VGEX_Plausi_QSHLT* Version 1.01
+KBV_ITA_VGEX_Plausi_QSHLT\* Version 1.01
 
-gungen bei den Feldern: 6, 7, 16,17,18,19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31 und 32  stelle QS Holmium-Laser- Therapie Seite 2 von 9
+Seite 2 von 9
 
 
 ---
 
+**IT in der Arztpraxis** Plausibilitätenkatalog Holmium-Laser-Therapie
+
 #### INHALTSVERZEICHNIS
 
-**DOKUMENTENHISTORIE ___________________________________________________ 2**
+- **DOKUMENTENHISTORIE ___________________________________________________ 2**
+- **INHALTSVERZEICHNIS_____________________________________________________ 3**
+- **1 PRÄAMBEL ___________________________________________________________ 4**
+- **1.1 Qualitätssicherungsvereinbarung Holmium-Laser-Therapie ....................................................4**
+- **1.2 Hinweise zum Verständnis dieses Dokuments ...........................................................................4**
+- 1.2.1 Beschreibung der Spalte „Art“ ..............................................................................................4
+- 1.2.2 Beschreibung der Begriffe „Fehler“ und „Warnung“ .............................................................4
+- **2 BESCHREIBUNG DER FELDER UND PLAUSIBILITÄTEN ______________________ 5**
+- **3 REFERENZIERTE DOKUMENTE __________________________________________ 9**
 
-**INHALTSVERZEICHNIS_____________________________________________________ 3**
-
-**1** **PRÄAMBEL ___________________________________________________________ 4**
-
-**1.1** **Qualitätssicherungsvereinbarung Holmium-Laser-Therapie ....................................................4**
-
-**1.2** **Hinweise zum Verständnis dieses Dokuments ...........................................................................4**
-
-1.2.1 Beschreibung der Spalte „Art“ ..............................................................................................4
-
-1.2.2 Beschreibung der Begriffe „Fehler“ und „Warnung“ .............................................................4
-
-**2** **BESCHREIBUNG DER FELDER UND PLAUSIBILITÄTEN ______________________ 5**
-
-**3** **REFERENZIERTE DOKUMENTE __________________________________________ 9**
-
-**IT in der Arztpraxis**  Plausibilitätenkatalog Holmium-Laser-Therapie
-
-KBV_ITA_VGEX_Plausi_QSHLT* Version 1.01
+KBV_ITA_VGEX_Plausi_QSHLT\* Version 1.01
 
 Seite 3 von 9
 
 
 ---
 
-**IT in der Arztpraxis**  Plausibilitätenkatalog Holmium-Laser-Therapie
+**IT in der Arztpraxis** Plausibilitätenkatalog Holmium-Laser-Therapie
 
 # 1 Präambel
 
 ## 1.1 Qualitätssicherungsvereinbarung Holmium-Laser-Therapie
 
-Dieser Plausibilitätenkatalog gilt für die Daten, welche im Rahmen der Qualitätssicherungs-vereinbarung Holmium-Laser-Therapie (QSHLT) [1] erhoben werden. Es wird eine arztbezo-gene Jahresstatistik an die zuständige Datenannahmestelle übermittelt.
+Dieser Plausibilitätenkatalog gilt für die Daten, welche im Rahmen der Qualitätssicherungsvereinbarung Holmium-Laser-Therapie (QSHLT) [1] erhoben werden. Es wird eine arztbezogene Jahresstatistik an die zuständige Datenannahmestelle übermittelt.
 
 ## 1.2 Hinweise zum Verständnis dieses Dokuments
 
-Zum Verständnis der unten stehenden Plausibilitätstabelle sind die Hinweise in diesem Kapi-tel hilfreich.
+Zum Verständnis der unten stehenden Plausibilitätstabelle sind die Hinweise in diesem Kapitel hilfreich.
 
 ### 1.2.1 Beschreibung der Spalte „Art“
 
-In der Spalte „Art“ wird über ein Buchstabenkürzel angegeben, ob ein Feld in einem Formular  vorhanden sein muss oder nicht und ob dieses Vorhandensein an eine bestimmte Bedingung  geknüpft ist. Diese Bedingung ist dann in der Spalte „Beschreibung“ näher zu spezifizieren.
+In der Spalte „Art“ wird über ein Buchstabenkürzel angegeben, ob ein Feld in einem Formular vorhanden sein muss oder nicht und ob dieses Vorhandensein an eine bestimmte Bedingung geknüpft ist. Diese Bedingung ist dann in der Spalte „Beschreibung“ näher zu spezifizieren.
 
 **M = Mussfeld (Pflichtfeld)**
 
@@ -82,17 +73,17 @@ Ein Mussfeld muss in einem Formular vorhanden sein.
 
 **m = bedingtes Mussfeld (bedingtes Pflichtfeld)**
 
-Bei einem bedingten Mussfeld ist die Existenz an eine bestimmte Bedingung (s. Spalte „Be-schreibung“) gebunden. Ein bedingtes Mussfeld muss in einem Formular vorhanden sein,  wenn die zugehörige Bedingung in der Spalte „Beschreibung“ erfüllt ist.
+Bei einem bedingten Mussfeld ist die Existenz an eine bestimmte Bedingung (s. Spalte „Beschreibung“) gebunden. Ein bedingtes Mussfeld muss in einem Formular vorhanden sein, wenn die zugehörige Bedingung in der Spalte „Beschreibung“ erfüllt ist.
 
-**Hinweis:** Soll ein bedingtes Pflichtfeld nicht vorhanden sein, wenn die zugehörige Bedingung  nicht erfüllt ist, so wird dies in der Spalte „Beschreibung“ angegeben.
+**Hinweis:** Soll ein bedingtes Pflichtfeld nicht vorhanden sein, wenn die zugehörige Bedingung nicht erfüllt ist, so wird dies in der Spalte „Beschreibung“ angegeben.
 
 **K = Kannfeld (optionales Feld)**
 
-Ein Kannfeld kann in einem Formular auftreten, wobei das Vorkommen an keinerlei Bedin-gungen geknüpft ist.
+Ein Kannfeld kann in einem Formular auftreten, wobei das Vorkommen an keinerlei Bedingungen geknüpft ist.
 
 **k = bedingtes Kannfeld (bedingtes optionales Feld)**
 
-Bei einem bedingten Kannfeld ist die Existenz an eine bestimmte Bedingung (s. Spalte „Be-schreibung“) gebunden. Ein bedingtes Kannfeld kann in einem Formular vorhanden sein,  wenn die zugehörige Bedingung in der Spalte „Beschreibung“ erfüllt ist. Ein bedingtes Kann-feld **darf nicht** vorhanden sein, wenn die zugehörige Bedingung in der Spalte „Beschreibung“  **nicht** erfüllt ist.
+Bei einem bedingten Kannfeld ist die Existenz an eine bestimmte Bedingung (s. Spalte „Beschreibung“) gebunden. Ein bedingtes Kannfeld kann in einem Formular vorhanden sein, wenn die zugehörige Bedingung in der Spalte „Beschreibung“ erfüllt ist. Ein bedingtes Kannfeld **darf nicht** vorhanden sein, wenn die zugehörige Bedingung in der Spalte „Beschreibung“ **nicht** erfüllt ist.
 
 ### 1.2.2 Beschreibung der Begriffe „Fehler“ und „Warnung“
 
@@ -102,116 +93,114 @@ Ein Fehler beschreibt einen Zustand, in welchem die Daten nicht angenommen werde
 
 **Warnung**
 
-Eine Warnung beschreibt einen Zustand, in welchem die Daten dennoch angenommen wer-den.
+Eine Warnung beschreibt einen Zustand, in welchem die Daten dennoch angenommen werden.
 
-KBV_ITA_VGEX_Plausi_QSHLT* Version 1.01
+KBV_ITA_VGEX_Plausi_QSHLT\* Version 1.01
 
 Seite 4 von 9
 
 
 ---
 
-IT in der Arztpraxis  Plausibilitätenkatalog Holmium-Laser-Therapie
+IT in der Arztpraxis Plausibilitätenkatalog Holmium-Laser-Therapie
 
 # 2 Beschreibung der Felder und Plausibilitäten
 
 | Nr. | Feldbezeichnung | Ausprägung/Datenformat | Art | Beschreibung (Bedingung/Plausibilität/Erläuterung) |
 |---|---|---|---|---|
-| 1 | Jahr | 4-stellige Jahreszahl JJJJ | M | Jahr des Berichtszeitraums, berechnet als “<aktuelles Jahr> - 1“ |
-| 2 | LANR | Numerischer String; 9 Zeichen  000000000-999999999 | M |  |
-| 3 | BSNR | Numerischer String; 9 Zeichen  000000000-999999999 | M |  |
+| 1 | Jahr | 4-stellige Jahreszahl JJJJ | M | Jahr des Berichtszeitraums, berechnet als “\<aktuelles Jahr> - 1“ |
+| 2 | LANR | Numerischer String; 9 Zeichen 000000000-999999999 | M |  |
+| 3 | BSNR | Numerischer String; 9 Zeichen 000000000-999999999 | M |  |
 | **Anzahl Eingriffe** | | | | |
-| 4 | Anzahl Ersteingriffe | Ganzzahl 0-99999 | M | Fehler, wenn (Feld 4 + Feld 5) = 0,  in diesem Fall muss keine Jahresstatistik eingereicht werden |
+| 4 | Anzahl Ersteingriffe | Ganzzahl 0-99999 | M | Fehler, wenn (Feld 4 + Feld 5) = 0, in diesem Fall muss keine Jahresstatistik eingereicht werden |
 | 5 | Anzahl Folgeeingriffe | Ganzzahl 0-99999 | M | |
 | **OP-Indikationen** | | | | |
-| 6 | Anzahl | Ganzzahl 0-99999 | M | Warnung, wenn  (Feld 6 + Feld 7) < (Feld 4 + Feld 5)    Fehler, wenn  (Feld 6 + Feld 7) > (Feld 4 + Feld 5) |
-| 7 | Anzahl | Ganzzahl 0-99999 | M | |
+| 6 | Anzahl Eingriffe mit absoluter OP-Indikation | Ganzzahl 0-99999 | M | Warnung, wenn (Feld 6 + Feld 7) < (Feld 4 + Feld 5)  Fehler, wenn (Feld 6 + Feld 7) > (Feld 4 + Feld 5) |
+| 7 | Anzahl Eingriffe mit relativer OP-Indikation | Ganzzahl 0-99999 | M | |
 | **Prostatavolumen** | | | | |
-| 8 | weniger als 25 ml | Ganzzahl 0-99999 | M | Warnung, wenn  (Feld 8 + Feld 9 + Feld 10 + Feld 11) < (Feld 4 + Feld 5)    Fehler, wenn  (Feld 8 + Feld 9 + Feld 10 + Feld 11) > (Feld 4 + Feld 5) |
+| 8 | weniger als 25 ml | Ganzzahl 0-99999 | M | Warnung, wenn (Feld 8 + Feld 9 + Feld 10 + Feld 11) < (Feld 4 + Feld 5)  Fehler, wenn (Feld 8 + Feld 9 + Feld 10 + Feld 11) > (Feld 4 + Feld 5) |
 | 9 | 25 – 49 ml | Ganzzahl 0-99999 | M | |
 | 10 | 50 – 69 ml | Ganzzahl 0-99999 | M | |
 | 11 | 70 und mehr ml | Ganzzahl 0-99999 | M | |
 
-KBV_ITA_VGEX_Plausi_QSHLT* Version 1.01
+KBV_ITA_VGEX_Plausi_QSHLT\* Version 1.01
 
-Eingriffe mit absoluter Eingriffe mit relativer Seite **5** von **9**
+Seite **5** von **9**
 
 
 ---
 
-IT in der Arztpraxis  Plausibilitätenkatalog Holmium-Laser-Therapie
+IT in der Arztpraxis Plausibilitätenkatalog Holmium-Laser-Therapie
 
 | Nr. | Feldbezeichnung | Ausprägung/Datenformat | Art | Beschreibung (Bedingung/Plausibilität/Erläuterung) |
 |---|---|---|---|---|
 | **Harnstrahlmessungen** | | | | |
-| 12 | 0 ml/s (Harnverhalt) | Ganzzahl 0-99999 | M | Warnung, wenn  (Feld 12 + Feld 13 + Feld 14 + Feld 15) < (Feld 4 + Feld 5)    Fehler, wenn  (Feld 12 + Feld 13 + Feld 14 + Feld 15) > (Feld 4 + Feld 5) |
+| 12 | 0 ml/s (Harnverhalt) | Ganzzahl 0-99999 | M | Warnung, wenn (Feld 12 + Feld 13 + Feld 14 + Feld 15) < (Feld 4 + Feld 5)  Fehler, wenn (Feld 12 + Feld 13 + Feld 14 + Feld 15) > (Feld 4 + Feld 5) |
 | 13 | >0 – 9,9 ml/s | Ganzzahl 0-99999 | M | |
 | 14 | 10-15 ml/s | Ganzzahl 0-99999 | M | |
 | 15 | mehr als 15 ml/s | Ganzzahl 0-99999 | M | |
 | **intraoperativ aufgetretene Komplikationen gemäß § 6 Abs. 1 Nr. 2** | | | | |
-| 16 | Blasenverletzungen | Ganzzahl 0-99999 | M | Fehler, wenn  Feld 16 > (Feld 4 + Feld 5) |
-| 17 | Verletzung der Harnleiteros- | Ganzzahl 0-99999 | M | Fehler, wenn  Feld 17 > (Feld 4 + Feld 5) |
-| 18 | Einschwemmung | Ganzzahl 0-99999 | M | Fehler, wenn  Feld 18 > (Feld 4 + Feld 5) |
-| 19 | andere | Ganzzahl 0-99999 | M | Fehler, wenn  Feld 19 > (Feld 4 + Feld 5) |
+| 16 | Blasenverletzungen | Ganzzahl 0-99999 | M | Fehler, wenn Feld 16 > (Feld 4 + Feld 5) |
+| 17 | Verletzung der Harnleiteros-tien | Ganzzahl 0-99999 | M | Fehler, wenn Feld 17 > (Feld 4 + Feld 5) |
+| 18 | Einschwemmung | Ganzzahl 0-99999 | M | Fehler, wenn Feld 18 > (Feld 4 + Feld 5) |
+| 19 | andere | Ganzzahl 0-99999 | M | Fehler, wenn Feld 19 > (Feld 4 + Feld 5) |
 | **Umstiege** | | | | |
-| 20 | Anzahl der Umstiege auf | Ganzzahl 0-99999 | M | Fehler, wenn  (Feld 20 + Feld 21) >(Feld 4 + Feld 5) |
-| 21 | Anzahl Umstiege auf konven- | Ganzzahl 0-99999 | M | |
+| 20 | Anzahl der Umstiege auf TURP-Verfahren | Ganzzahl 0-99999 | M | Fehler, wenn (Feld 20 + Feld 21) >(Feld 4 + Feld 5) |
+| 21 | Anzahl Umstiege auf konven-tionelle OP | Ganzzahl 0-99999 | M | |
 | **Interventionspflichtige Frühkomplikationen gemäß § 6 Abs. 1 Nr. 3b** | | | | |
 
-KBV_ITA_VGEX_Plausi_QSHLT* Version 1.01
+KBV_ITA_VGEX_Plausi_QSHLT\* Version 1.01
 
-tien TURP -Verfahren tionelle OPSeite **6** von **9**
+Seite **6** von **9**
 
 
 ---
 
-IT in der Arztpraxis  Plausibilitätenkatalog Holmium-Laser-Therapie
+IT in der Arztpraxis Plausibilitätenkatalog Holmium-Laser-Therapie
 
 | Nr. | Feldbezeichnung | Ausprägung/Datenformat | Art | Beschreibung (Bedingung/Plausibilität/Erläuterung) |
 |---|---|---|---|---|
-| 22 | Anzahl interventionspflichtige | Ganzzahl 0-99999 | M | Fehler, wenn  (Feld 22 + Feld 23 + Feld 24) > (Feld 4 + Feld 5) |
-| 23 | Anzahl interventionspflichtige | Ganzzahl 0-99999 | M | |
+| 22 | Anzahl interventionspflichtige Nachblutungen ohne Transfu-sion | Ganzzahl 0-99999 | M | Fehler, wenn (Feld 22 + Feld 23 + Feld 24) > (Feld 4 + Feld 5) |
+| 23 | Anzahl interventionspflichtige Nachblutungen mit Transfusi-on | Ganzzahl 0-99999 | M | |
 | 24 | andere | Ganzzahl 0-99999 | M | |
 | **Operationszeit** | | | | |
-| 25 | 0 - 59 Minuten | Ganzzahl 0-99999 | M | Warnung, wenn  (Feld 25 + Feld 26 + Feld 27) < (Feld 4 + Feld 5)    Fehler, wenn  (Feld 25 + Feld 26 + Feld 27) > (Feld 4 + Feld 5) |
+| 25 | 0 - 59 Minuten | Ganzzahl 0-99999 | M | Warnung, wenn (Feld 25 + Feld 26 + Feld 27) < (Feld 4 + Feld 5)  Fehler, wenn (Feld 25 + Feld 26 + Feld 27) > (Feld 4 + Feld 5) |
 | 26 | 60 – 89 Minuten | Ganzzahl 0-99999 | M | |
 | 27 | 90 und mehr Minuten | Ganzzahl 0-99999 | M | |
 | **Resektionsgewicht** | | | | |
-| 28 | 0g (Abbruch) | Ganzzahl 0-99999 | M | Warnung, wenn  (Feld 28 + Feld 29 + Feld 30 + Feld 31 + Feld 32) < (Feld 4 + Feld 5)    Fehler, wenn  (Feld 28 + Feld 29 + Feld 30 + Feld 31 + Feld 32) > (Feld 4 + Feld 5) |
+| 28 | 0g (Abbruch) | Ganzzahl 0-99999 | M | Warnung, wenn (Feld 28 + Feld 29 + Feld 30 + Feld 31 + Feld 32) < (Feld 4 + Feld 5)  Fehler, wenn (Feld 28 + Feld 29 + Feld 30 + Feld 31 + Feld 32) > (Feld 4 + Feld 5) |
 | 29 | >0 – 9,9g | Ganzzahl 0-99999 | M | |
 | 30 | 10 – 19,9g | Ganzzahl 0-99999 | M | |
 | 31 | 20 – 39,9g | Ganzzahl 0-99999 | M | |
 | 32 | 40g und mehr | Ganzzahl 0-99999 | M | |
 | **Spontanmiktion** | | | | |
 
-KBV_ITA_VGEX_Plausi_QSHLT* Version 1.01
+KBV_ITA_VGEX_Plausi_QSHLT\* Version 1.01
 
-Nachblutungen ohne Transf u- sion Nachblutungen mit Transfus i-Seite **7** von **9**
+Seite **7** von **9**
 
 
 ---
 
-IT in der Arztpraxis  Plausibilitätenkatalog Holmium-Laser-Therapie
+IT in der Arztpraxis Plausibilitätenkatalog Holmium-Laser-Therapie
 
-| Nr. | Feldbezeichnung | Ausprägung/Datenformat | Art | Beschreibung (Bedingung/Plausibilität/Erläut |
+| Nr. | Feldbezeichnung | Ausprägung/Datenformat | Art | Beschreibung (Bedingung/Plausibilität/Erläuterung) |
 |---|---|---|---|---|
-| 33 | Anzahl Entlassungen mit | Ganzzahl 0-99999 | M | Fehler, wenn Feld 33 > (Feld 4 + Feld 5) |
+| 33 | Anzahl Entlassungen mit Spontanmiktion | Ganzzahl 0-99999 | M | Fehler, wenn Feld 33 > (Feld 4 + Feld 5) |
 
-KBV_ITA_VGEX_Plausi_QSHLT* Version 1.01
+KBV_ITA_VGEX_Plausi_QSHLT\* Version 1.01
 
-Spontanmiktion erung) Seite **8** von **9**
+Seite **8** von **9**
 
 
 ---
+
+**IT in der Arztpraxis** Plausibilitätenkatalog Holmium-Laser-Therapie
 
 # 3 Referenzierte Dokumente
 
 | Referenz | Dokument |
 |---|---|
-| [1] | Qualitätssicherungsvereinbarung |
+| [1] | Qualitätssicherungsvereinbarung Holmium-Laser-Therapie |
 
-**IT in der Arztpraxis**  Plausibilitätenkatalog Holmium-Laser-Therapie
-
-KBV_ITA_VGEX_Plausi_QSHLT* Version 1.01
-
-Holmium-Laser- Therapie 
+KBV_ITA_VGEX_Plausi_QSHLT\* Version 1.01

@@ -1,46 +1,46 @@
 **Elektronische Ausfüllhilfe Muster 64**
 
-**Hinweistexte für die Erstellung einer elektronischen Ausfüllhilfe für die Verordnung**  **von medizinischer Vorsorge für Mütter oder Väter gemäß § 24 SGB V (Muster 64)**
+**Hinweistexte für die Erstellung einer elektronischen Ausfüllhilfe für die Verordnung** **von medizinischer Vorsorge für Mütter oder Väter gemäß § 24 SGB V (Muster 64)**
 
 **Erläuterungen zu den einzelnen Feldern**
 
 **1. Vorsorgerelevante Gesundheitsstörungen/Erkrankungen**
 
-Geben Sie in den Abschnitten A und B die relevanten Gesundheitsstörungen einschließlich Risikofaktoren  (z. B. Übergewicht, Tabak- und Alkoholkonsum, Bewegungsmangel) und die relevanten Erkrankungen in der  Reihenfolge ihrer Bedeutung an. Die Diagnosen sind nach ICD-10-GM zu verschlüsseln.
+Geben Sie in den Abschnitten A und B die relevanten Gesundheitsstörungen einschließlich Risikofaktoren (z. B. Übergewicht, Tabak- und Alkoholkonsum, Bewegungsmangel) und die relevanten Erkrankungen in der Reihenfolge ihrer Bedeutung an. Die Diagnosen sind nach ICD-10-GM zu verschlüsseln.
 
 Stand: August 2018 1
 
 
 ---
 
-### Elektronische Ausfüllhilfe Muster 64
+**Elektronische Ausfüllhilfe Muster 64**
 
 **2. Kurze Angaben zur Anamnese**
 
-Geben Sie hier die Anamnese und ggf. den bisherigen Verlauf der Krankenbehandlung einschließlich der  Beschwerden an.
+Geben Sie hier die Anamnese und ggf. den bisherigen Verlauf der Krankenbehandlung einschließlich der Beschwerden an.
 
-**3. Vorübergehende Beeinträchtigungen der Aktivitäten/Teilhabe in Folge der unter I.B. genannten**  **Erkrankungen**
+**3. Vorübergehende Beeinträchtigungen der Aktivitäten/Teilhabe in Folge der unter I.B. genannten** **Erkrankungen**
 
-Geben Sie hier die Schwierigkeiten an, die Beeinträchtigungen der Aktivitäten (z. B. mit Stress umgehen, auf  die eigene Gesundheit und Ernährung achten) und Teilhabe (z. B. am Familienleben, an der Arbeitswelt  oder am sozialen Umfeld) darstellen.
+Geben Sie hier die Schwierigkeiten an, die Beeinträchtigungen der Aktivitäten (z. B. mit Stress umgehen, auf die eigene Gesundheit und Ernährung achten) und Teilhabe (z. B. am Familienleben, an der Arbeitswelt oder am sozialen Umfeld) darstellen.
 
 **4. Kontextfaktoren, die für die mütter-/väterspezifische Problemkonstellation relevant sind**
 
-Geben Sie die Lebensumstände an, die für die mütter-/väterspezifische Problemkonstellation relevant sind.  Hierzu gehören die Kompetenzen des Patienten, aber auch externe Faktoren (z. B. soziales Umfeld). Die  Angabe zusätzlicher Faktoren sowie Erläuterungen sind im Freitextfeld möglich.
+Geben Sie die Lebensumstände an, die für die mütter-/väterspezifische Problemkonstellation relevant sind. Hierzu gehören die Kompetenzen des Patienten, aber auch externe Faktoren (z. B. soziales Umfeld). Die Angabe zusätzlicher Faktoren sowie Erläuterungen sind im Freitextfeld möglich.
 
 Stand: August 2018 2
 
 
 ---
 
-### Elektronische Ausfüllhilfe Muster 64
+**Elektronische Ausfüllhilfe Muster 64**
 
 **5. Krankenbehandlung und andere Maßnahmen**
 
-Geben Sie in den Abschnitten A und B die bisher durchgeführten Leistungen der Krankenbehandlung an und  bestätigen Sie, dass die bisherigen Maßnahmen nicht ausreichend bzw. zielführend sind.
+Geben Sie in den Abschnitten A und B die bisher durchgeführten Leistungen der Krankenbehandlung an und bestätigen Sie, dass die bisherigen Maßnahmen nicht ausreichend bzw. zielführend sind.
 
 **6. Vorsorgeziele**
 
-Geben Sie die Vorsorgeziele möglichst in Bezug auf den genannten Gesundheitsstörungen/Erkrankungen  bzw. Kontext- und Risikofaktoren an (z. B. Erlernen von Bewältigungsstrategien).
+Geben Sie die Vorsorgeziele möglichst in Bezug auf den genannten Gesundheitsstörungen/Erkrankungen bzw. Kontext- und Risikofaktoren an (z. B. Erlernen von Bewältigungsstrategien).
 
 **7. Empfohlene Leistungsform: Medizinische Vorsorge für Mütter oder Väter nach § 24 SGB V**
 
@@ -51,19 +51,19 @@ Stand: August 2018 3
 
 ---
 
-### Elektronische Ausfüllhilfe Muster 64
+**Elektronische Ausfüllhilfe Muster 64**
 
 **8. Angaben zu Kindern, die mit aufgenommen werden sollen**
 
-Geben Sie hier bei einer Mutter-Kind-Leistung oder Vater-Kind-Leistung Name und Geburtsdatum des Kin-des an. Darüber hinaus ist anzukreuzen, aus welchem Grund eine Aufnahme erfolgen soll.
+Geben Sie hier bei einer Mutter-Kind-Leistung oder Vater-Kind-Leistung Name und Geburtsdatum des Kindes an. Darüber hinaus ist anzukreuzen, aus welchem Grund eine Aufnahme erfolgen soll.
 
 **9. Anforderungen an die Einrichtung**
 
-Geben Sie hier an, welche Anforderungen an die Vorsorgeeinrichtung gestellt werden (z. B. Klima, Barriere-freiheit, spezialisierte Therapieangebote, besondere Kostformen).
+Geben Sie hier an, welche Anforderungen an die Vorsorgeeinrichtung gestellt werden (z. B. Klima, Barrierefreiheit, spezialisierte Therapieangebote, besondere Kostformen).
 
-**10. Die Leistung ist vor Ablauf der gesetzlichen Wartefrist von 4 Jahren dringend medizinisch not-** **wendig**
+**10. Die Leistung ist vor Ablauf der gesetzlichen Wartefrist von 4 Jahren dringend medizinisch notwendig**
 
-Im Regelfall ist eine medizinische Vorsorge alle vier Jahre möglich. Ausnahmen sind bei Vorliegen einer  neuen Indikation oder einer Verschlimmerung der gleichen Indikation möglich und müssen begründet wer-den.
+Im Regelfall ist eine medizinische Vorsorge alle vier Jahre möglich. Ausnahmen sind bei Vorliegen einer neuen Indikation oder einer Verschlimmerung der gleichen Indikation möglich und müssen begründet werden.
 
 **11. Sonstiges**
 
@@ -75,8 +75,8 @@ Wenn Sie einen telefonischen Rückruf der Krankenkasse wünschen, geben Sie dies
 
 **Mehr Informationen**
 
-[Themenseite Vorsorge/Kur:](http://www.kbv.de/320215)[http://www.kbv.de/320215](http://www.kbv.de/320215)[](http://www.kbv.de/320215)
+Themenseite Vorsorge/Kur: [http://www.kbv.de/320215](http://www.kbv.de/320215)
 
-Erläuterungen zur Vereinbarung über Vordrucke für die vertragsärztliche Versorgung (PDF, 5 MB):  [http://www.kbv.de/873744](http://www.kbv.de/873744)[](http://www.kbv.de/873744)
+Erläuterungen zur Vereinbarung über Vordrucke für die vertragsärztliche Versorgung (PDF, 5 MB): [http://www.kbv.de/873744](http://www.kbv.de/873744)
 
 Stand: August 2018 4

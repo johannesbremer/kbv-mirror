@@ -1,14 +1,14 @@
 # VERZEICHNIS ZERTIFIZIERTER SOFTWARE
 
-**FÜR DIE VERORDNUNGSSOFTWARE-** **SCHNITTSTELLE GEMÄß § 291D ABSATZ 1A**
+**FÜR DIE VERORDNUNGSSOFTWARE-**
 
-# SATZ 1 NR. 1 SGB V
+# SCHNITTSTELLE GEMÄß § 291D ABSATZ 1A SATZ 1 NR. 1 SGB V
 
 ## IT IN DER ARZTPRAXIS
 
 **DEZERNAT DIGITALISIERUNG UND IT**
 
-**19. DEZEMBER 2026**
+**26. DEZEMBER 2026**
 
 **KENNZEICHNUNG: ÖFFENTLICH**
 
@@ -17,10 +17,12 @@
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Schnittstellen | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Schnittstellen** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/70/2401/36/081 | 31.12.2026 | B1-Schnittstelle |  |
+|  | Y/70/2407/36/078 | 30.06.2027 | B1-Schnittstelle |  |
+|  | Y/70/2411/36/332 | 31.10.2027 | B1-Schnittstelle |  |
+|  | Y/70/2409/36/238 | 31.08.2027 | B1-Schnittstelle |  |
 
 **Arztpraxis Wiegand**
 
@@ -38,17 +40,7 @@
 
 **DBI Informatik, Dirk Blume** Tieberg 7 31191 Algermissen Internet: www.dbi-informatik.de
 
-Seite 2 / KBV / Verzeichnis zertifizierter Software für die Verordnungssoftware-Schnittstelle / 19. Dezember 2026
-
-Y/70/2401/36/081 31.12.2026 B1-Schnittstelle
-
-Y/70/2407/36/078
-
-|  | Y/70/2411/36/332 | 31.10.2027 | B1-Schnittstelle |  |
-|---|---|---|---|---|
-|  | Y/70/2409/36/238 | 31.08.2027 | B1-Schnittstelle |  |
-
-30.06.2027 B1-Schnittstelle
+Seite 2 / KBV / Verzeichnis zertifizierter Software für die Verordnungssoftware-Schnittstelle / 26. Dezember 2026
 
 Windows
 
@@ -61,10 +53,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Schnittstellen | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Schnittstellen** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/70/2410/36/602 | 30.09.2027 | B1-Schnittstelle |  |
+|  | Y/70/2408/36/034 | 31.07.2027 | B1-Schnittstelle |  |
+|  | Y/70/2403/36/439 | 28.02.2027 | B1-Schnittstelle |  |
+|  | Y/70/2410/36/487 | 30.09.2027 | B1-Schnittstelle |  |
 
 **apraxos**
 
@@ -82,17 +76,7 @@ Windows
 
 **NEXUS / CHILI GmbH** Friedrich-Ebert-Str. 2 69221 Dossenheim Internet: [https://www.nexus-chili.com](https://www.nexus-chili.com)
 
-Seite 3 / KBV / Verzeichnis zertifizierter Software für die Verordnungssoftware-Schnittstelle / 19. Dezember 2026
-
-Y/70/2410/36/602 30.09.2027 B1-Schnittstelle
-
-Y/70/2408/36/034
-
-|  | Y/70/2403/36/439 | 28.02.2027 | B1-Schnittstelle |  |
-|---|---|---|---|---|
-|  | Y/70/2410/36/487 | 30.09.2027 | B1-Schnittstelle |  |
-
-31.07.2027 B1-Schnittstelle
+Seite 3 / KBV / Verzeichnis zertifizierter Software für die Verordnungssoftware-Schnittstelle / 26. Dezember 2026
 
 Linux
 
@@ -105,10 +89,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Schnittstellen | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Schnittstellen** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/70/2401/36/083 | 31.12.2026 | B1-Schnittstelle |  |
+|  | Y/70/2402/36/247 | 31.01.2027 | B1-Schnittstelle |  |
+|  | Y/70/2402/36/348 | 31.01.2027 | B1-Schnittstelle |  |
+|  | Y/70/2406/36/672 | 31.05.2027 | B2-Schnittstelle |  |
 
 **PegaMed**
 
@@ -126,17 +112,7 @@ Windows
 
 **Vidal MMI Germany GmbH** Monzastraße 4 63225 Langen Internet: www.mmi.de
 
-Seite 4 / KBV / Verzeichnis zertifizierter Software für die Verordnungssoftware-Schnittstelle / 19. Dezember 2026
-
-Y/70/2401/36/083 31.12.2026 B1-Schnittstelle
-
-Y/70/2402/36/247
-
-|  | Y/70/2402/36/348 | 31.01.2027 | B1-Schnittstelle |  |
-|---|---|---|---|---|
-|  | Y/70/2406/36/672 | 31.05.2027 | B2-Schnittstelle |  |
-
-31.01.2027 B1-Schnittstelle
+Seite 4 / KBV / Verzeichnis zertifizierter Software für die Verordnungssoftware-Schnittstelle / 26. Dezember 2026
 
 Windows
 

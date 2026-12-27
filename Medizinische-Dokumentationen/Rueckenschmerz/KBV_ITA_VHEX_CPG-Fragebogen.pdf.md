@@ -1,151 +1,69 @@
 ### CPG-Fragebogen
 
-1 Wie würden Sie Ihre **momentanen** Rückenschmerzen, d.h.  Skala einschätzen, wenn *0 = kein Schmerz* und *10 = stärkster vorstellbarer Schmerz*  [0] [1] [2] [3] [4] [5]
+1**.** Wie würden Sie Ihre **momentanen** Rückenschmerzen, d.h. **jetzt im Augenblick**, auf einer Skala einschätzen, wenn *0 = kein Schmerz* und *10 = stärkster vorstellbarer Schmerz* bedeuten? [0] [1] [2] [3] [4] [5] [6] [7] [8] [9] [10] Kein
 
-Kein
-
-Schmerz
-
-**2.** Wie würden Sie Ihre  wenn *0 = kein Schmerz*
-
-[0] [1] [2]
-
-#### stärksten Rückenschmerzen
-
-und *10 = stärkster vorstellbarer Schmerz*
-
-[3] [4] [5]
-
-Kein  Schmerz
-
-**3.** Wie stark waren Ihre Rückenschmerzen  *0 = kein Schmerz*
-
-[0] [1]
-
-und *10 = stärkster vorstellbarer Schmerz*
-
-[2] [3]
-
-**in den letzten 3 Monaten**
-
-[4] [5]
-
-Kein
+Stärkster
 
 Schmerz
 
-**4. An wie vielen Tagen** konnten Sie in den letzten 3 Monaten aufgrund von Rückenschmerzen  nicht Ihren üblichen Aktivitäten nachgehen (z.B. Arbeit, Schule, Haushalt)?
+vorstellbarer
 
-**5.** In welchem Maße haben Rückenschmerzen in den letzten 3 Monaten Ihre alltäglichen Aktivitäten  (Ankleiden, Waschen, Essen, Einkaufen etc.) beeinträchtigt, wenn  und *10 = keine Aktivitäten mehr möglich*
+Schmerz
 
-[0] [1] [2] [3] [4]
+**2.** Wie würden Sie Ihre **stärksten Rückenschmerzen** in den letzten 3 Monaten einschätzen, wenn *0 = kein Schmerz* und *10 = stärkster vorstellbarer Schmerz* bedeuten?
+
+[0] [1] [2] [3] [4] [5] [6] [7] [8] [9] [10] Kein
+
+Stärkster
+
+Schmerz
+
+vorstellbarer
+
+Schmerz
+
+**3.** Wie stark waren Ihre Rückenschmerzen **in den letzten 3 Monaten im Durchschnitt**, wenn *0 = kein Schmerz* und *10 = stärkster vorstellbarer Schmerz* bedeuten?
+
+[0] [1] [2] [3] [4] [5] [6] [7] [8] [9] [10] Kein
+
+Stärkster
+
+Schmerz
+
+vorstellbarer
+
+Schmerz
+
+**4. An wie vielen Tagen** konnten Sie in den letzten 3 Monaten aufgrund von Rückenschmerzen nicht Ihren üblichen Aktivitäten nachgehen (z.B. Arbeit, Schule, Haushalt)?
 
 an etwa ______Tagen
 
-bedeuten?
+**5.** In welchem Maße haben Rückenschmerzen in den letzten 3 Monaten Ihre alltäglichen Aktivitäten (Ankleiden, Waschen, Essen, Einkaufen etc.) beeinträchtigt, wenn *0 = keine Beeinträchtigung* und *10 = keine Aktivitäten mehr möglich* bedeuten?
 
-[5]
-
-Keine
-
-Beeinträchtigung
-
-**6.** In welchem Maße haben Rückenschmerzen in den letzten 3 Monaten Ihre  oder Unternehmungen im** Familien- und Freundeskreis**  *Beeinträchtigung* und *10 = keine Aktivitäten mehr möglich*
-
-[0] [1] [2] [3] [4] [5]
+[0] [1] [2] [3] [4] [5] [6] [7] [8] [9] [10]
 
 Keine
 
+Keine Aktivität mehr möglich
+
 Beeinträchtigung
 
-**7.** In welchem Maße haben Rückenschmerzen in den letzten 3 Monaten Ihre  (einschließlich Hausarbeit) beeinträchtigt, wenn  *Aktivitäten mehr möglich* bedeuten?
+**6.** In welchem Maße haben Rückenschmerzen in den letzten 3 Monaten Ihre **Freizeitaktivitäten** oder Unternehmungen im **Familien- und Freundeskreis** beeinträchtigt, wenn *0 = keine* *Beeinträchtigung* und *10 = keine Aktivitäten mehr möglich* bedeuten?
 
-[0] [1] [2] [3] [4]
-
-*0 = keine Beeinträchtigung*
-
-[5]
+[0] [1] [2] [3] [4] [5] [6] [7] [8] [9] [10]
 
 Keine
 
+Keine Aktivität mehr möglich
+
 Beeinträchtigung
+
+**7.** In welchem Maße haben Rückenschmerzen in den letzten 3 Monaten Ihre **Arbeitsfähigkeit** (einschließlich Hausarbeit) beeinträchtigt, wenn *0 = keine Beeinträchtigung* und *10 = keine* *Aktivitäten mehr möglich* bedeuten?
+
+[0] [1] [2] [3] [4] [5] [6] [7] [8] [9] [10]
+
+Keine
+
+Keine Aktivität mehr möglich  Beeinträchtigung
 
 Quelle: Klasen et al. 2004, Seite 12 Appendix B
-
-#### jetzt im Augenblick
-
-[6] [7]
-
-in den letzten 3 Monaten einschätzen,
-
-[6]
-
-bedeuten?
-
-[6]
-
-bedeuten?
-
-[7]
-
-**im Durchschnitt**
-
-[7]
-
-*0 = keine Beeinträchtigung*
-
-[6] [7]
-
-beeinträchtigt, wenn  bedeuten?
-
-[6] [7]
-
-[6] [7]
-
-[8]
-
-[8]
-
-[8]
-
-[8]
-
-Keine Aktivität mehr möglich
-
-#### Freizeitaktivitäten
-
-*0 = keine*
-
-[8]
-
-Keine Aktivität mehr möglich
-
-#### Arbeitsfähigkeit
-
-und
-
-[8]
-
-Keine Aktivität mehr möglich
-
-, auf einer  bedeuten?
-
-[9] [10]
-
-Stärkster   vorstellbarer  Schmerz
-
-[9] [10]   Stärkster
-
-vorstellbarer  Schmerz
-
-, wenn
-
-[9] [10]   Stärkster   vorstellbarer  Schmerz
-
-[9] [10]
-
-[9] [10]
-
-*10 = keine*
-
-[9] [10]

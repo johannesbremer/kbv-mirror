@@ -1,63 +1,71 @@
-**Name, Vorname des Versicherten**
+Name, Vorname des Versicherten
 
-**Kostenträgerkennung Versicherten-Nr.**
+Kostenträgerkennung
+
+# Bericht für den Medizinischen Dienst
+
+***Der behandelnde Arzt wird gebeten, den nachstehenden Berichtsvordruck auszufüllen und Röntgen-, Labor- und andere*** ***Spezialbefunde sowie Kankenhausberichte und dergleichen dem Medizinischen Dienst zur Verfügung zu stellen.*** ***Dieser Vordruck ist dann nicht auszufüllen, wenn spätestens am Tage der Begutachtung durch den Medizinischen Dienst die*** ***Arbeitsunfähigkeit beendet ist.***
+
+Datum der letzten Untersuchung
+
+Diagnose
+
+Befunde
+
+Mitbehandlung
+
+nein
+
+ja, im Fachbereich
+
+Es droht
+
+eine Verschlimmerung des Leidens
+
+Besondere Hinweise
+
+Versicherten-Nr.
 
 **11**
 
-**Bericht für den Medizinischen Dienst** ***Der behandelnde Arzt wird gebeten, den nachstehenden Berichtsvordruck auszufüllen und Röntgen-, Labor- und andere*** ***Spezialbefunde sowie Kankenhausberichte und dergleichen dem Medizinischen Dienst zur Verfügung zu stellen.*** ***Dieser Vordruck ist dann nicht auszufüllen, wenn spätestens am Tage der Begutachtung durch den Medizinischen Dienst die*** ***Arbeitsunfähigkeit beendet ist.***
+oder
 
-**Datum der letzten Untersuchung**
+Behinderung
 
-**Diagnose**
+Patientin / Patient kann den Medizinischen Dienst nicht aufsuchen, weil
 
-**Befunde**
+Eine Begutachtung ist voraussichtlich nach
 
-**Mitbehandlung**
+Tagen / Wochen möglich. ***(Nichtzutreffendes streichen)***
 
-**nein**
+Arbeitsfähig ab
 
-**ja, im Fachbereich**
+Voraussichtlich arbeitsfähig ab
 
-**Es droht**
+Folgendes ist mit der Bitte um Rückgabe beigefügt: Röntgen-
 
-**eine Verschlimmerung des Leidens**
+Ultraschall-
 
-**oder**
+EKG-
 
-**Behinderung**
+befund
 
-**Besondere Hinweise**
+befund
 
-**Patientin / Patient kann den Medizinischen Dienst nicht aufsuchen, weil**
+befund
 
-**Eine Begutachtung ist voraussichtlich nach**
+Labor-
 
-**Tagen / Wochen möglich.** ***(Nichtzutreffendes streichen)***
+Arzt- oder befund
 
-**Arbeitsfähig ab**
+Krankenhausbericht
 
-**Voraussichtlich arbeitsfähig ab**
+Sonstiges
 
-**Folgendes ist mit der Bitte um Rückgabe beigefügt:**
+Ausstellungsdatum Für den Bericht des Arztes ist die Nr. 01621 EBM berechnungfähig
 
-|  | Röntgen- |  | Ultraschall- |  |
-|---|---|---|---|---|
-|  | **befund** |  | **befund** |  |
+Vertragsarztstempel / Unterschrift des Arztes
 
-**EKG-** **befund**
+PRF.NR. Der Barcode enthält keine auf dem Formular nicht lesbaren Daten.
 
-**Labor-**
-
-**Arzt- oder** **befund**
-
-**Krankenhausbericht**
-
-**Sonstiges**
-
-**Ausstellungsdatum** **Für den Bericht des Arztes ist die** **Nr. 01621 EBM berechnungfähig**
-
-**Vertragsarztstempel / Unterschrift des Arztes**
-
-**PRF.NR.** **Muster 11/E (1.2015)**
-
-**Der Barcode enthält keine auf dem Formular nicht lesbaren Daten.**
+Muster 11/E (1.2015)

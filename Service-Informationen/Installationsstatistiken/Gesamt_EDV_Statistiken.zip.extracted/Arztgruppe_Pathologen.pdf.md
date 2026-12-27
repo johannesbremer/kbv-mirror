@@ -2,221 +2,34 @@
 
 **Installationsbestand gemäß ADT-Abrechnungen. Die 20 Systeme in dieser Fachgruppe mit den höchsten Installationszahlen. Datenstand:** **31.12.2025**
 
-**Id Praxissoftware**
-
-345 **NEXUS / PATHOLOGIE und NEXUS / ZYTOLOGIE**
-
-441 **dc-pathos/dc-ross**
-
-473 **KVDT (ADT)**
-
-702 **Co-Fox Pathologie (LIMS)**
-
-060 **Data-AL**
-
-254 **ORBIS®**
-
-741 **LINA**
-
-475 **Pegasus Software für Pathologie und Zytologie**
-
-226 **CGM MEDICO**
-
-210 **Medical Office**
-
-343 **SAP Ambulatory Care Management**
-
-216 **x.isynet**
-
-725 **NEXUS / SWISSLAB**
-
-561 **EISHISTO**
-
-455 **imassense ISG**
-
-**Anbieter**
-
-NEXUS / DIGITAL PATHOLOGY GmbH
-
-NEXUS / DIGITAL PATHOLOGY GmbH
-
-IFMS - Institut für medizinische Software GmbH
-
-Co-Fox GmbH
-
-Data-AL GmbH
-
-Dedalus HealthCare GmbH
-
-LAB4.0 GmbH
-
-Pegasus Datensysteme
-
-CGM Clinical Europe GmbH
-
-INDAMED EDV-Entwicklung und Vertrieb GmbH
-
-SAP SE
-
-medatixx GmbH & Co. KG
-
-NEXUS SWISSLAB GmbH
-
-EI Systems, Andreas Eicker
-
-imassense Deutschland GmbH 1
-
-**Installationen 4.Q.2025**
-
-67
-
-62
-
-33
-
-19
-
-7
-
-6
-
-5
-
-4
-
-4
-
-4
-
-3
-
-2
-
-2
-
-2
-
-2
-
-**Installationen 3.Q.2025 Differenz**
-
-69
-
--2
-
-60
-
-2
-
-33
-
-0
-
-16
-
-3
-
-7
-
-0
-
-6
-
-0
-
-5
-
-0
-
-4
-
-0
-
-4
-
-0
-
-3
-
-1
-
-3
-
-0
-
-2
-
-0
-
-2
-
-0
-
-2
-
-0
-
-2
-
-0
+| Id | Praxissoftware | Anbieter | Installationen 4.Q.2025 | Installationen 3.Q.2025 | Differenz |
+|---|---|---|---|---|---|
+| 345 | **NEXUS / PATHOLOGIE und NEXUS / ZYTOLOGIE** | NEXUS / DIGITAL PATHOLOGY GmbH | 67 | 69 | -2 |
+| 441 | **dc-pathos/dc-ross** | NEXUS / DIGITAL PATHOLOGY GmbH | 62 | 60 | 2 |
+| 473 | **KVDT (ADT)** | IFMS - Institut für medizinische Software GmbH | 33 | 33 | 0 |
+| 702 | **Co-Fox Pathologie (LIMS)** | Co-Fox GmbH | 19 | 16 | 3 |
+| 060 | **Data-AL** | Data-AL GmbH | 7 | 7 | 0 |
+| 254 | **ORBIS®** | Dedalus HealthCare GmbH | 6 | 6 | 0 |
+| 741 | **LINA** | LAB4.0 GmbH | 5 | 5 | 0 |
+| 475 | **Pegasus Software für Pathologie und Zytologie** | Pegasus Datensysteme | 4 | 4 | 0 |
+| 226 | **CGM MEDICO** | CGM Clinical Europe GmbH | 4 | 4 | 0 |
+| 210 | **Medical Office** | INDAMED EDV-Entwicklung und Vertrieb GmbH | 4 | 3 | 1 |
+| 343 | **SAP Ambulatory Care Management** | SAP SE | 3 | 3 | 0 |
+| 216 | **x.isynet** | medatixx GmbH & Co. KG | 2 | 2 | 0 |
+| 725 | **NEXUS / SWISSLAB** | NEXUS SWISSLAB GmbH | 2 | 2 | 0 |
+| 561 | **EISHISTO** | EI Systems, Andreas Eicker | 2 | 2 | 0 |
+| 455 | **imassense ISG** | imassense Deutschland GmbH | 2 | 2 | 0 |
+|  |  | 1 |  |  |  |
 
 
 ---
 
-**Id Praxissoftware**
-
-280 **CGM MEDISTAR BLACK PRO**
-
-266 **x.comfort**
-
-112 **TURBOMED**
-
-729 **GLIMS**
-
-078 **Med7**
-
-**Anbieter**
-
-CompuGroup Medical Deutschland AG
-
-medatixx GmbH & Co. KG
-
-CompuGroup Medical Deutschland AG
-
-Clinisys Deutschland GmbH
-
-Bitron GmbH Technologiesysteme 2
-
-**Installationen 4.Q.2025**
+| Id | Praxissoftware | Anbieter | Installationen 4.Q.2025 | Installationen 3.Q.2025 | Differenz |
+|---|---|---|---|---|---|
+| 280 | **CGM MEDISTAR BLACK PRO** | CompuGroup Medical Deutschland AG | 2 | 4 | -2 |
+| 266 | **x.comfort** | medatixx GmbH & Co. KG | 2 | 2 | 0 |
+| 112 | **TURBOMED** | CompuGroup Medical Deutschland AG | 1 | 0 | 1 |
+| 729 | **GLIMS** | Clinisys Deutschland GmbH | 1 | 1 | 0 |
+| 078 | **Med7** | Bitron GmbH Technologiesysteme | 1 | 1 | 0 |
 
 2
-
-2
-
-1
-
-1
-
-1
-
-**Installationen 3.Q.2025 Differenz**
-
-4
-
--2
-
-2
-
-0
-
-0
-
-1
-
-1
-
-0
-
-1
-
-0

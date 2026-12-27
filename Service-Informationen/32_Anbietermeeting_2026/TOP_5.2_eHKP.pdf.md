@@ -1,32 +1,22 @@
-# VERORDNUNG HÄUSLICHE KRANKENPFLEGE  – ANFORDERUNGEN FÜR DEN  VERORDNUNGSVORGANG
+# VERORDNUNG HÄUSLICHE KRANKENPFLEGE – ANFORDERUNGEN FÜR DEN VERORDNUNGSVORGANG
 
-32. ANBIETERMEETING DER KBV
-1. OKTOBER 2026
+# 32. ANBIETERMEETING DER KBV
 
-### ALEXANDER BÖRNER
+# 1. OKTOBER 2026
+
+ALEXANDER BÖRNER
 
 
 ---
 
-# - VERORDNUNGSVORGANG EHKP –
-
-**EIN BLICK IN DIE ZUKUNFT**
-
-# - DATENSÄTZE EHKP
-
-## - ÄRZTLICHE VERORDNUNG
-
-## - BLANKOVERORDNUNGSDATENSATZ, ENTSCHEIDUNGSDATENSATZ,
-
-## - KORREKTURVERFAHREN
-
-# - ANFORDERUNGEN
-
-## - KBV
-
-## - GEMATIK
-
-# - WEITERES VORGEHEN
+- ↗ **VERORDNUNGSVORGANG EHKP – EIN BLICK IN DIE ZUKUNFT**
+- ↗ **DATENSÄTZE EHKP**
+- ↗ ÄRZTLICHE VERORDNUNG
+- ↗ BLANKOVERORDNUNGSDATENSATZ, ENTSCHEIDUNGSDATENSATZ, KORREKTURVERFAHREN
+- ↗ **ANFORDERUNGEN**
+- ↗ KBV
+- ↗ GEMATIK
+- ↗ **WEITERES VORGEHEN**
 
 **EVERORDNUNG HÄUSLICHE KRANKENPFLEGE**
 
@@ -39,31 +29,29 @@ SEITE 2
 
 ## eVerordnung häuslicher Krankenpflege: Arztpraxis
 
-- **VERORDNUNGSVORGANG – EIN BLICK IN DIE ZUKUNFT**
+- ↗ **VERORDNUNGSVORGANG – EIN BLICK IN DIE ZUKUNFT**
 
-## Anzeige von Hinweisen  und Erläuterungen bei  Auswahl und  Bearbeitung der  Leistungen
+Anzeige von Hinweisen und Erläuterungen bei Auswahl und Bearbeitung der Leistungen
 
-## Abgleich der verordneten Dauern  und Mengen mit Empfehlungen  der HKP-Richtlinie
+Abgleich der verordneten Dauern und Mengen mit Empfehlungen der HKP-Richtlinie
 
-## Einstellen auf dem
+Einstellen auf dem
 
-## E-Rezept-Fachdienst
+E-Rezept-Fachdienst
 
-Ggf. Aufteilen der
+Ggf. Aufteilen der Verordnung in bis zu drei Datensätze
 
-## Verordnung in bis  zu drei Datensätze
+Begleitdokumente
 
-## Begleitdokumente
+Prüfung auf Vollständigkeit
 
-## Prüfung auf  Vollständigkeit
+Erfassung der verordnungsrelevanten Informationen
 
 ©Maria Vitkovska - stock.adobe.com
 
 **EVERORDNUNG HÄUSLICHE KRANKENPFLEGE**
 
 32. ANBIETERMEETING DER KBV AM 1. OKTOBER 2026
-
-## Erfassung der  verordnungsrelevanten  Informationen
 
 ©KBV/magnific
 
@@ -74,33 +62,26 @@ SEITE 3
 
 ## eVerordnung häuslicher Krankenpflege: Pflege & Krankenkasse
 
-## Krankenkasse
+**Krankenkasse**
 
-## - Abruf und Prüfung Verordnungsdatensätze
+- › Abruf und Prüfung Verordnungsdatensätze
+- › Ärztliche Verordnung
+- › Blankoverordnungsdatensatz
+- › Ggf. Korrekturanfrage an Arztpraxis und/oder Pflegedienst
+- › Einstellen Entscheidungsdatensatz auf dem E-Rezept-Fachdienst
+- ↗ **VERORDNUNGSVORGANG – EIN BLICK IN DIE ZUKUNFT**
 
-## - Ärztliche Verordnung
+**Pflegedienst** › Abruf und Prüfung ärztliche Verordnung
 
-## - Blankoverordnungsdatensatz
+› Ggf. Erstellen einer Korrekturanfrage › Ggf. Erstellen eines Blankoverordnungsdatensatzes
 
-- Ggf. Korrekturanfrage an Arztpraxis und/oder
+› Weiterleitung zur Krankenkasse (Antragsprüfung)
 
-## - Pflegedienst
+**Korrekturverfahren** › Anfragender: Einstellen einer Korrekturanfrage › Verordnender: Prüfen der Korrekturanfrage
 
-- Einstellen Entscheidungsdatensatz auf dem E-
+› Korrekturverordnung erstellen › Korrekturanfrage ablehnen
 
-## - Rezept-Fachdienst
-
-- **VERORDNUNGSVORGANG – EIN BLICK IN DIE ZUKUNFT**
-
-## Pflegedienst
-
-› Abruf und Prüfung ärztliche Verordnung
-
-› Ggf. Erstellen einer Korrekturanfrage › Ggf. Erstellen eines
-
-## Blankoverordnungsdatensatzes › Weiterleitung zur Krankenkasse  (Antragsprüfung)
-
-## Korrekturverfahren › Anfragender: Einstellen einer Korrekturanfrage  › Verordnender: Prüfen der Korrekturanfrage › Korrekturverordnung erstellen  › Korrekturanfrage ablehnen › Anfragender: Korrekturverordnung abrufen / Ablehnung zur Kenntnis nehmen
+› Anfragender: Korrekturverordnung abrufen / Ablehnung zur Kenntnis nehmen
 
 **EVERORDNUNG HÄUSLICHE KRANKENPFLEGE**
 
@@ -113,20 +94,16 @@ SEITE 4
 
 ## Datensätze und weitere Dokumente im Verordnungsprozess
 
-## - Welche elektronischen Datensätze und Dokumente können im Verordnungsprozess entstehen?
-
-## - FHIR-Dokumente
-
+- › Welche elektronischen Datensätze und Dokumente können im Verordnungsprozess entstehen?
+- › FHIR-Dokumente
 - ärztliche Verordnung
-- Blankoverordnungsdatensatz (*)
+- Blankoverordnungsdatensatz (\*)
 - Entscheidungsdatensatz
-- Korrekturanfrage (*)
+- Korrekturanfrage (\*)
+- › Begleitdokumente
+- ↗ **DATENSÄTZE EHKP**
 
-## - Begleitdokumente
-
-- **DATENSÄTZE EHKP**
-
-## () nur wenn benötigt
+(\*) nur wenn benötigt
 
 **EVERORDNUNG HÄUSLICHE KRANKENPFLEGE**
 
@@ -139,25 +116,20 @@ SEITE 5
 
 ## Datensatz – ärztliche Verordnung
 
-- **DATENSÄTZE EHKP**
+- ↗ **DATENSÄTZE EHKP**
 
-## › Grundlage: Informationsmodell (GKV-SV und KBV)
+› Grundlage: Informationsmodell (GKV-SV und KBV)
 
-## › Inhalte
+› Inhalte
 
-## › Verordnungsdauer
+› Verordnungsdauer
 
-## › Diagnosen › Einschränkungen, die HKP erforderlich machen › Leistungen nach Leistungsverzeichnis der HKP-Richtlinie
+› Diagnosen › Einschränkungen, die HKP erforderlich machen › Leistungen nach Leistungsverzeichnis der HKP-Richtlinie
 
 - Ggf. leistungsspezifische Verordnungsdauer
 - Häufigkeit je Tag/Woche/Monat
-- Ggf. Verordnung als Blankoverordnung
-
-## › Leistungsspezifische Informationen
-
-- Für Erbringung und/oder Beurteilung relevante Informationen
-
-## (Medikamente, Verbandmaterialien, …)
+- Ggf. Verordnung als Blankoverordnung › Leistungsspezifische Informationen
+- Für Erbringung und/oder Beurteilung relevante Informationen (Medikamente, Verbandmaterialien, …)
 
 **EVERORDNUNG HÄUSLICHE KRANKENPFLEGE**
 
@@ -170,27 +142,23 @@ SEITE 6
 
 ## Datensätze der Pflege und Krankenkasse
 
-## Inhalte Blankoverordnungsdatensatz
+**Inhalte Blankoverordnungsdatensatz**
 
-## - Leistungen, für die die Pflegefachkraft
+- › Leistungen, für die die Pflegefachkraft Festlegungen treffen darf
+- › Dauer
+- › Häufigkeit täglich/wöchentlich/monatlich
+- › LBNR der Pflegefachkraft
+- ↗ **DATENSÄTZE EHKP**
 
-## - Festlegungen treffen darf
+**Inhalte Entscheidungsdatensatz der** **Krankenkasse** › Entscheidung der Krankenkasse zu jeder verordneten Leistung
 
-## - Dauer
-
-## - Häufigkeit täglich/wöchentlich/monatlich
-
-## - LBNR der Pflegefachkraft
-
-- **DATENSÄTZE EHKP**
+› (Teil-) Genehmigung / Ablehnung › Bei (Teil-)Genehmigung: Entscheidung über Dauer und Häufigkeit › Bei Teilgenehmigung / Ablehnung: Begründung für die Ärztin
 
 ©KBV/magnific
 
 **EVERORDNUNG HÄUSLICHE KRANKENPFLEGE**
 
 32. ANBIETERMEETING DER KBV AM 1. OKTOBER 2026
-
-## Inhalte Entscheidungsdatensatz der  Krankenkasse › Entscheidung der Krankenkasse zu jeder  verordneten Leistung  › (Teil-) Genehmigung / Ablehnung › Bei (Teil-)Genehmigung: Entscheidung über  Dauer und Häufigkeit › Bei Teilgenehmigung / Ablehnung:  Begründung für die Ärztin
 
 ©KBV/magnific
 
@@ -201,23 +169,23 @@ SEITE 7
 
 ## Folgeverordnung häuslicher Krankenpflege
 
-- **ANFORDERUNGEN**
+- ↗ **ANFORDERUNGEN**
 
-## Erstellen einer  Folgeverordnung
+Erstellen einer Folgeverordnung
 
-## Einstellen auf dem
+Einstellen auf dem
 
-## E-Rezept-Fachdienst
+E-Rezept-Fachdienst
 
-## Begleitdokumente
+Begleitdokumente
+
+Ansicht des Blankoverordnungsdatensatzes und Entscheidungsdatensatzes
 
 ©Maria Vitkovska - stock.adobe.com
 
 **EVERORDNUNG HÄUSLICHE KRANKENPFLEGE**
 
 32. ANBIETERMEETING DER KBV AM 1. OKTOBER 2026
-
-## Ansicht des  Blankoverordnungsdatensatzes und  Entscheidungsdatensatzes
 
 ©KBV/magnific
 
@@ -228,37 +196,28 @@ SEITE 8
 
 ## Anforderung der KBV für Softwaresysteme
 
-## - Erfassung der verordnungsrelevanten
+- › Erfassung der verordnungsrelevanten Informationen
+- › Anwenden einer Stammdatei:
+- Anzeige von Hinweisen und Erläuterungen bei Auswahl und Bearbeitung der Leistungen
+- Abgleich der verordneten Dauern und Mengen mit Empfehlungen der HKP-Richtlinie
+- › Erstellen von Verordnungsdatensätzen
+- › Ggf. Aufteilen der Verordnung in bis zu drei Datensätzen
+- › Prüfung auf Vollständigkeit
+- ↗ **ANFORDERUNGEN**
 
-## - Informationen
+› Begleitdokumente
 
-## - Anwenden einer Stammdatei:
+› Auswahl › Übermittlung
 
-- Anzeige von Hinweisen und Erläuterungen  bei Auswahl und Bearbeitung der
+› Übermitteln Verordnungsdatensatz und Begleitdokumente an E-Rezept-Fachdienst › Abruf und Darstellung Entscheidungsdatensatz, Blankoverordnungsdatensatz › Korrekturverfahren
 
-## - Leistungen
+› Abruf und Darstellung Korrekturanfrage › Bearbeitung Korrekturanfrage
 
-- Abgleich der verordneten Dauern und  Mengen mit Empfehlungen der HKP-
-
-## - Richtlinie
-
-## - Erstellen von Verordnungsdatensätzen
-
-- Ggf. Aufteilen der Verordnung in bis zu drei
-
-## - Datensätzen
-
-## - Prüfung auf Vollständigkeit
-
-- **ANFORDERUNGEN**
+› Ersatzverfahren
 
 **EVERORDNUNG HÄUSLICHE KRANKENPFLEGE**
 
 32. ANBIETERMEETING DER KBV AM 1. OKTOBER 2026
-
-## › Begleitdokumente
-
-## › Auswahl › Übermittlung › Übermitteln Verordnungsdatensatz und  Begleitdokumente an E-Rezept-Fachdienst › Abruf und Darstellung Entscheidungsdatensatz,  Blankoverordnungsdatensatz › Korrekturverfahren › Abruf und Darstellung Korrekturanfrage › Bearbeitung Korrekturanfrage › Ersatzverfahren
 
 SEITE 9
 
@@ -267,21 +226,12 @@ SEITE 9
 
 ## Vorgaben durch die gematik
 
-## - Die gematik definiert Vorgaben für alle am Prozess Beteiligte Akteure, durch die Regelung des
-
-## - Übertragungsweges (
-
-[https://gemspec.gematik.de/prereleases/Draft_VO_HKP_26_1/](https://gemspec.gematik.de/prereleases/Draft_VO_HKP_26_1/)
-
-## - E-Rezept-Fachdienst
-
-## - Korrekturverfahren
-
-## - Übermittlung Begleitdokumente
-
-## - Pilotierung des Verfahrens durch die gematik
-
-- **ANFORDERUNGEN**
+- › Die gematik definiert Vorgaben für alle am Prozess Beteiligte Akteure, durch die Regelung des Übertragungsweges ([https://gemspec.gematik.de/prereleases/Draft_VO_HKP_26_1/](https://gemspec.gematik.de/prereleases/Draft_VO_HKP_26_1/)):
+- › E-Rezept-Fachdienst
+- › Korrekturverfahren
+- › Übermittlung Begleitdokumente
+- › Pilotierung des Verfahrens durch die gematik
+- ↗ **ANFORDERUNGEN**
 
 **EVERORDNUNG HÄUSLICHE KRANKENPFLEGE**
 
@@ -294,21 +244,14 @@ SEITE 10
 
 ## Weiteres Vorgehen
 
-- Zum 1. September 2028 sollen Vertragsärzte gemäß den anstehenden gesetzlichen Änderungen  im GeDIG (§360 Abs. 5) HKP Verordnungen elektronischen ausstellen.
-
-## - KBV Anforderungsdokumente und FHIR-Profile werden aktuell vom GKV-SV geprüft
-
-## - Weiteres Vorgehen
-
-## - Kommentierung der gemeinsamen Vorgaben von KBV und GKV-SV
-
-## - Veröffentlichung (KBV)
-
-## - Zertifizierung (KBV)
-
-## - Erprobung des Verfahrens gemeinsam mit allen Beteiligten
-
-- **WEITERES VORGEHEN**
+- › Zum 1. September 2028 sollen Vertragsärzte gemäß den anstehenden gesetzlichen Änderungen im GeDIG (§360 Abs. 5) HKP Verordnungen elektronischen ausstellen.
+- › KBV Anforderungsdokumente und FHIR-Profile werden aktuell vom GKV-SV geprüft
+- › Weiteres Vorgehen
+- › Kommentierung der gemeinsamen Vorgaben von KBV und GKV-SV
+- › Veröffentlichung (KBV)
+- › Zertifizierung (KBV)
+- › Erprobung des Verfahrens gemeinsam mit allen Beteiligten
+- ↗ **WEITERES VORGEHEN**
 
 **EVERORDNUNG HÄUSLICHE KRANKENPFLEGE**
 
@@ -321,11 +264,13 @@ SEITE 11
 
 ## WIR SIND FÜR SIE NAH.
 
+
 ---
 
-|  | VIELEN | DANK! |
-|---|---|---|
-| **EVERORDNUNG** | **HÄUSLICHE** | **KRANKENPFLEGE** |
-| 32. ANBIETERMEETING | DER KBV | AM 1. OKTOBER 2026 |
+**VIELEN DANK!**
 
-VIELEN DANK! EVERORDNUNG HÄUSLICHE KRANKENPFLEGE 32. ANBIETERMEETING DER KBV AM 1. OKTOBER 2026SEITE 4 VON 4
+**EVERORDNUNG HÄUSLICHE KRANKENPFLEGE**
+
+SEITE 4 VON 4
+
+32. ANBIETERMEETING DER KBV AM 1. OKTOBER 2026

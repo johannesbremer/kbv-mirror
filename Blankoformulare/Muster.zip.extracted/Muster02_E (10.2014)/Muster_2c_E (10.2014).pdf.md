@@ -1,43 +1,51 @@
-**Krankenkasse bzw. Kostenträger**
+Krankenkasse bzw. Kostenträger
 
-**Name, Vorname des Versicherten**
+Name, Vorname des Versicherten
 
-**geb. am**
+geb. am
 
-**Kostenträgerkennung Versicherten-Nr.**
+Kostenträgerkennung Versicherten-Nr.
 
-**Status**
+Status
 
-**Betriebsstätten-Nr.**
+Betriebsstätten-Nr.
 
-**Arzt-Nr.**
+Arzt-Nr.
 
-**Datum**
+Datum
 
-**Diagnose**
+Diagnose
 
 ***Für den Krankenhausarzt! Vertraulich!***
 
-**Untersuchungsergebnisse**
+Untersuchungsergebnisse
 
-**Bisherige Maßnahmen (z. B. Medikation)**
+Bisherige Maßnahmen (z. B. Medikation)
 
-**Fragestellung/Hinweise (z. B. Allergie)**
+Fragestellung/Hinweise (z. B. Allergie)
 
-**Mitgegebene Befunde**
+Mitgegebene Befunde
 
-**Der Barcode enthält keine auf dem Formular nicht lesbaren Daten.**
+Der Barcode enthält keine auf dem Formular nicht lesbaren Daten.
+
+### Ausfertigung für den überweisenden Arzt
+
+## Verordnung von
 
 **2**
 
-**Verordnung von**  **Krankenhausbehandlung** ***(Nur bei medizinischer Notwendigkeit zulässig)***
+## Krankenhausbehandlung
 
-**Belegarzt-** **behandlung Notfall**
+***(Nur bei medizinischer Notwendigkeit zulässig)***
 
-**Unfall,**
+Belegarztbehandlung Notfall
 
-**Versorgungs-** **Unfallfolgen leiden (BVG)** **Nächsterreichbare, geeignete Krankenhäuser**
+Unfall,
 
-**Vertragsarztstempel / Unterschrift des Arztes**
+Versorgungs-
 
-**Muster 2c/E (10.2014)** **PRF.NR.**  **Ausfertigung für den überweisenden Arzt**
+Unfallfolgen leiden (BVG) Nächsterreichbare, geeignete Krankenhäuser
+
+Vertragsarztstempel / Unterschrift des Arztes
+
+Muster 2c/E (10.2014) PRF.NR.

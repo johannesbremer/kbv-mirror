@@ -1,33 +1,28 @@
-\|  |
-\|---|
+|  |
+|---|
+
+|  |
+|---|
+
+|  | **KASSENÄRZTLICHE  BUNDESVEREINIGUNG   DEZERNAT DIGITALISIERUNG UND IT IT IN DER VERSORGUNG   15. NOVEMBER 2023 VERSION 1.0** |
+|---|---|
 
 # KBV PRÜFNUMMERN DEFINITION
 
 [KBV_ITV_VGEX_Definition_von_Prüfnummern]
 
-|  | **KASSENÄRZTLICHE  DEZERNAT DIGITALISIERUNG UND IT  15. NOVEMBER 2023  VERSION 1.0** |
-|---|---|
-
 Seite 1 von 6 / KBV / KBV Prüfnummern Definition / 15. November 2023
 
-\|  |
-\|---|
-
-BUNDESVEREINIGUNG   IT IN DER VERSORGUNG
 
 ---
 
-## INHALT
-
-**1** **EINLEITUNG**
-
-**4**  1.1 Definition der Prüfnummern der KBV zur Zertifizierung von Praxsisoftware 4
-
-**2** **REFERENZIERTE DOKUMENTE**
-
-**6**
+- INHALT
+- **1 EINLEITUNG** **4**
+- 1.1 Definition der Prüfnummern der KBV zur Zertifizierung von Praxsisoftware 4
+- **2 REFERENZIERTE DOKUMENTE** **6**
 
 Seite 2 von 6 / KBV / KBV Prüfnummern Definition / 15. November 2023
+
 
 ---
 
@@ -35,17 +30,16 @@ Seite 2 von 6 / KBV / KBV Prüfnummern Definition / 15. November 2023
 
 | Version | Datum | Autor | Änderung | Begründung | Seite |
 |---|---|---|---|---|---|
-| 1.0 | 15.11.2023 | KBV | Initiales Dokument | Bereitstellung der | alle |
+| 1.0 | 15.11.2023 | KBV | Initiales Dokument | Bereitstellung der Definition von Prüfnummern | alle |
 
 Seite 3 von 6 / KBV / KBV Prüfnummern Definition / 15. November 2023
 
-Definition von Prüfnummern
 
 ---
 
 # 1 EINLEITUNG
 
-Zum Zwecke des Nachweises der erfolgten Zertifizierung werden Prüfnummern vergeben und auf  Zulassungslisten auf der Homepage der KBV veröffentlicht. Diese Prüfnummern gelten in der Regel für 36  Monate und müssen dann über Rezertifizierungen erneuert werden.
+Zum Zwecke des Nachweises der erfolgten Zertifizierung werden Prüfnummern vergeben und auf Zulassungslisten auf der Homepage der KBV veröffentlicht. Diese Prüfnummern gelten in der Regel für 36 Monate und müssen dann über Rezertifizierungen erneuert werden.
 
 ## 1.1 DEFINITION DER PRÜFNUMMERN DER KBV ZUR ZERTIFIZIERUNG VON PRAXSISOFTWARE
 
@@ -57,16 +51,16 @@ Beispiel: Y/1/2206/36/523 (Dr. KBV, Testsystem)
 
 Wobei die Stellen im Einzelnen folgendes bedeuten:
 
-**Softwareklasse:**
+## Softwareklasse:
 
 | WERT | BEDEUTUNG |
 |---|---|
 | X | System |
 | Y | Praxisverwaltungssystem |
 | Z | Subsystem |
-| E | Entlassmanagement (Zertifikate vergibt die |
+| E | Entlassmanagement (Zertifikate vergibt die Deutsche Krankenhausgesellschaft) |
 
-**Komponente**
+## Komponente:
 
 | WERT | NAME |
 |---|---|
@@ -94,13 +88,12 @@ Wobei die Stellen im Einzelnen folgendes bedeuten:
 
 Seite 4 von 6 / KBV / KBV Prüfnummern Definition / 15. November 2023
 
-Deutsche Krankenhausgesellschaft)
 
 ---
 
 | WERT | NAME |
 |---|---|
-| 820-821 | Richtlinie KV |
+| 820-821 | Richtlinie KV-SafeNet (Netzkopplung) Versionen 1.0-1.1 |
 
 ## Gültigkeitsbeginn:
 
@@ -110,31 +103,30 @@ Format in JJMM
 
 Dauer in Monaten
 
-## Software-ID: 3 Ziffern
+## Software-ID:
+
+3 Ziffern
 
 Diese identifizieren das System des Herstellers bei der KBV.
 
 Seite 5 von 6 / KBV / KBV Prüfnummern Definition / 15. November 2023
 
--SafeNet (Netzkopplung) Versionen 1.0-1.1
 
 ---
 
-2 REFERENZIERTE DOKUMENTE
+# 2 REFERENZIERTE DOKUMENTE
 
 |  |  |
 |---|---|
 | **Referenz** | Dokument |
-| Zertifizierungsrichtlinie | Auf dem Update-Server der KBV  https://update.kbv.de/ita-up- |
-| Zulassungslisten für Praxisverwaltungssysteme | Auf der Homepage der KBV  https://www.kbv.de/html/5614.php |
-| Zertifizierungsportal der KBV | ZPORT im Internet  https://zertifizierungsportal2.kbv.de/zport/ |
+| Zertifizierungsrichtlinie | Auf dem Update-Server der KBV https://update.kbv.de/ita-up-date/Allgemein/KBV_ITA_RLEX_Zert.pdf |
+| Zulassungslisten für Praxisverwaltungssysteme | Auf der Homepage der KBV [https://www.kbv.de/html/5614.php](https://www.kbv.de/html/5614.php) |
+| Zertifizierungsportal der KBV | ZPORT im Internet [https://zertifizierungsportal2.kbv.de/zport/](https://zertifizierungsportal2.kbv.de/zport/) |
 
 **Kontakt:**
 
-Dezernat Digitalisierung und IT  IT in der Versorgung, Tel.: 030 4005-0, [ita@kbv.de](mailto:ita@kbv.de)
+Dezernat Digitalisierung und IT IT in der Versorgung, Tel.: 030 4005-0, [ita@kbv.de](mailto:ita@kbv.de)
 
-Kassenärztliche Bundesvereinigung  Herbert-Lewin-Platz 2, 10623 Berlin  [ita@kbv.de,](http://www.kbv.de/)[www.kbv.de](http://www.kbv.de/)[](http://www.kbv.de/)
+Kassenärztliche Bundesvereinigung Herbert-Lewin-Platz 2, 10623 Berlin [ita@kbv.de](mailto:ita@kbv.de), [www.kbv.de](http://www.kbv.de/)
 
 Seite 6 von 6 / KBV / KBV Prüfnummern Definition / 15. November 2023
-
-date/Allgemein/KBV_ITA_RLEX_Zert.pdf

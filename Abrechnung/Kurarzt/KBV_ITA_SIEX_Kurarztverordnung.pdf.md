@@ -1,12 +1,10 @@
-**Freigabe 05.11.2014**
-
-Krankenkasse bzw. Kostenträger Gebühr pfl.
+Krankenkasse bzw. Kostenträger **Freigabe 05.11.2014** Gebühr pfl.
 
 Name, Vorname des Versicherten Gebühr frei
 
 geb. am
 
-Unfall/ Unfall-folgen
+Unfall/ Unfallfolgen
 
 BVG Kostenträgerkennung Versicherten-Nr.
 
@@ -28,15 +26,13 @@ Anzahl
 
 Pos.-Nr.
 
-**Diagnose/Vorsorgeziel**
+#### Diagnose/Vorsorgeziel
 
 **Ggf. Hinweise zur Therapie**
 
-Verordnungs-Heilmittel
+Verordnungsmenge Heilmittel
 
-menge
-
-**Maßnahmen der Gesundheitsförderung**
+#### Maßnahmen der Gesundheitsförderung
 
 Patienten-Gesprächsseminar
 
@@ -48,7 +44,8 @@ Seminar Entspannungstechniken
 
 Seminar Bewegungstraining
 
-**Verordnung** **des Kurarztes** **Ambulante Vorsorgeleistung in anerkannten** **Kurorten nach § 23 Abs. 2 SGB V**
+# Verordnung des Kurarztes
+#### Ambulante Vorsorgeleistung in anerkannten Kurorten nach § 23 Abs. 2 SGB V
 
 IK des Leistungserbringers
 
@@ -74,7 +71,7 @@ Anzahl
 
 Anzahl pro Wo.
 
-**Verbindliches Muster**
+# Verbindliches Muster
 
 Kurarztstempel / Unterschrift des Kurarztes (1.2015)
 

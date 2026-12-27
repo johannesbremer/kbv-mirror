@@ -2,7 +2,7 @@
 
 **Bescheinigung**
 
-**einer Fehlgeburt,**  **Frühgeburt oder**  **Behinderung des Kindes**
+**einer Fehlgeburt,** **Frühgeburt oder** **Behinderung des Kindes**
 
 Die oben bezeichnete Versicherte befand sich mindestens in der
 
@@ -26,9 +26,9 @@ a) Geburtsgewicht unter 2.500 Gramm
 
 ***(Bitte auch Rückseite ausfüllen!)***
 
-b) Geburtsgewicht ab 2.500 Gramm, es besteht jedoch  ein wesentlich erweiterter Pflegebedarf wegen   nicht voll ausgebildeter Reifezeichen oder   verfrühter Beendigung der Schwangerschaft
+b) Geburtsgewicht ab 2.500 Gramm, es besteht jedoch ein wesentlich erweiterter Pflegebedarf wegen  nicht voll ausgebildeter Reifezeichen oder  verfrühter Beendigung der Schwangerschaft
 
-**3. Behinderung gemäß § 2 Abs. 1 Satz 1 SGB IX**
+## 3. Behinderung gemäß § 2 Abs. 1 Satz 1 SGB IX
 
 Bei dem Kind liegt eine Behinderung vor
 

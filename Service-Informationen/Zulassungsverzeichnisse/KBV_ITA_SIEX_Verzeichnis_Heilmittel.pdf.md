@@ -6,19 +6,17 @@
 
 **DEZERNAT DIGITALISIERUNG UND IT**
 
-**19. DEZEMBER 2026**
-
-**KENNZEICHNUNG: ÖFFENTLICH**
-
-**STATUS: IN KRAFT**
+**26. DEZEMBER 2026** **KENNZEICHNUNG: ÖFFENTLICH** **STATUS: IN KRAFT**
 
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/495/2401/36/062 | 31.12.2026 |  |
+|  | Y/495/2401/36/344 | 31.12.2026 |  |
+|  | Y/495/2401/36/031 | 31.12.2026 |  |
+|  | Y/495/2401/36/081 | 31.12.2026 |  |
 
 **EVA**
 
@@ -36,19 +34,11 @@
 
 **APW-Wiegand - Med. Software Entwicklung und Vertrieb GmbH** Draiser Straße 164 55128 Mainz Internet: www.apw-wiegand.de
 
-Seite 2 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 19. Dezember 2026
+Seite 2 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 26. Dezember 2026
 
-Y/495/2401/36/062
+Windows
 
-Y/495/2401/36/344
-
-|  | Y/495/2401/36/031 | 31.12.2026 |  |
-|---|---|---|---|
-|  | Y/495/2401/36/081 | 31.12.2026 |  |
-
-31.12.2026 Windows
-
-Linux Mac OS 31.12.2026 Sonstige Windows
+Linux Mac OS Sonstige Windows
 
 iOS/Android Linux Mac OS Windows
 
@@ -57,10 +47,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/495/2401/36/078 | 31.12.2026 |  |
+|  | Y/495/2401/36/459 | 31.12.2026 |  |
+|  | Y/495/2401/36/226 | 31.12.2026 |  |
+|  | Y/495/2401/36/324 | 31.12.2026 |  |
 
 **Med7**
 
@@ -76,29 +68,27 @@ Windows
 
 **CROSSHEALTH**
 
-**CLICKVALID GmbH** Potsdamer Platz 10
-
-Y/495/2401/36/078 31.12.2026 Windows
-
-Y/495/2401/36/459 31.12.2026 Windows
-
-|  | Y/495/2401/36/226 | 31.12.2026 |  |
-|---|---|---|---|
-|  | Y/495/2401/36/324 | 31.12.2026 |  |
+**CLICKVALID GmbH** Potsdamer Platz 10 10785 Berlin Internet: www.clickvalid.com
 
 Windows
 
-Windows 10785 Berlin Internet: www.clickvalid.com
+Windows
 
-Seite 3 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 19. Dezember 2026
+Windows
+
+Windows
+
+Seite 3 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/495/2401/36/346 | 31.12.2026 |  |
+|  | Y/495/2401/36/332 | 31.12.2026 |  |
+|  | Y/495/2401/36/112 | 31.12.2026 |  |
+|  | Y/495/2401/36/203 | 31.12.2026 |  |
 
 **Praxis4More**
 
@@ -114,29 +104,27 @@ Seite 3 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnun
 
 **ALBIS**
 
-**CompuGroup Medical Deutschland AG** Maria Trost 21
-
-Y/495/2401/36/346 31.12.2026 Windows
-
-Y/495/2401/36/332 31.12.2026 Windows
-
-|  | Y/495/2401/36/112 | 31.12.2026 |  |
-|---|---|---|---|
-|  | Y/495/2401/36/203 | 31.12.2026 |  |
+**CompuGroup Medical Deutschland AG** Maria Trost 21 56070 Koblenz Internet: www.albis.de
 
 Windows
 
-Windows 56070 Koblenz Internet: www.albis.de
+Windows
 
-Seite 4 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 19. Dezember 2026
+Windows
+
+Windows
+
+Seite 4 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/495/2401/36/023 | 31.12.2026 |  |
+|  | Y/495/2401/36/252 | 31.12.2026 |  |
+|  | Y/495/2401/36/280 | 31.12.2026 |  |
+|  | Y/495/2401/36/060 | 31.12.2026 |  |
 
 **DATA VITAL**
 
@@ -156,29 +144,29 @@ Softwarevariante(n): - CGM MEDISTAR - CGM MEDISTAR BLACK
 
 **Data-AL**
 
-**Data-AL GmbH** Edisonallee 25
+**Data-AL GmbH** Edisonallee 25 89231 Neu-Ulm
 
-Y/495/2401/36/023 31.12.2026 Linux
+Internet: www.data-al.de
 
-Y/495/2401/36/252 31.12.2026 Windows
+Seite 5 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 26. Dezember 2026
 
-|  | Y/495/2401/36/280 | 31.12.2026 |  |
-|---|---|---|---|
-|  | Y/495/2401/36/060 | 31.12.2026 |  |
+Linux
 
 Windows
 
-Windows 89231 Neu-Ulm Internet: www.data-al.de
+Windows
 
-Seite 5 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 19. Dezember 2026
+Windows
 
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/495/2401/36/254 | 31.12.2026 |  |
+|  | Y/495/2401/36/314 | 31.12.2026 |  |
+|  | Y/495/2401/36/488 | 31.12.2026 |  |
+|  | Y/495/2509/37/677 | 30.09.2028 |  |
 
 **ORBIS®**
 
@@ -196,19 +184,11 @@ Seite 5 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnun
 
 **Doctolib GmbH** Friedrichstraße 111 10117 Berlin Internet: [https://www.doctolib.de](https://www.doctolib.de)
 
-Seite 6 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 19. Dezember 2026
+Seite 6 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 26. Dezember 2026
 
-Y/495/2401/36/254
+Windows
 
-Y/495/2401/36/314
-
-|  | Y/495/2401/36/488 | 31.12.2026 |  |
-|---|---|---|---|
-|  | Y/495/2509/37/677 | 30.09.2028 |  |
-
-31.12.2026 Windows
-
-31.12.2026 Windows
+Windows
 
 Linux Mac OS Sonstige Windows
 
@@ -219,10 +199,12 @@ Linux Mac OS Sonstige Windows
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/495/2404/36/602 | 31.03.2027 |  |
+|  | Y/495/2401/36/086 | 31.12.2026 |  |
+|  | Y/495/2401/36/276 | 31.12.2026 |  |
+|  | Y/495/2401/36/295 | 31.12.2026 |  |
 
 **apraxos**
 
@@ -238,29 +220,27 @@ Linux Mac OS Sonstige Windows
 
 **Epikur**
 
-**Epikur Software GmbH & Co. KG** Franklinstraße 26 a 10587 Berlin
+**Epikur Software GmbH & Co. KG** Franklinstraße 26 a 10587 Berlin Internet: www.epikur.de
 
-Y/495/2404/36/602 31.03.2027 Linux
-
-Y/495/2401/36/086 31.12.2026 Windows
-
-|  | Y/495/2401/36/276 | 31.12.2026 |  |
-|---|---|---|---|
-|  | Y/495/2401/36/295 | 31.12.2026 |  |
+Linux
 
 Windows
 
-Linux Mac OS Windows Internet: www.epikur.de
+Windows
 
-Seite 7 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 19. Dezember 2026
+Linux Mac OS Windows
+
+Seite 7 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/495/2401/36/253 | 31.12.2026 |  |
+|  | Y/495/2401/36/223 | 31.12.2026 |  |
+|  | Y/495/2401/36/034 | 31.12.2026 |  |
+|  | Y/495/2401/36/403 | 31.12.2026 |  |
 
 **PsychoDat**
 
@@ -276,29 +256,27 @@ Seite 7 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnun
 
 **FIDUS**
 
-**FIDUS Software Entwicklungs-GmbH** Frankfurter Landstr. 117
-
-Y/495/2401/36/253 31.12.2026 Windows
-
-Y/495/2401/36/223 31.12.2026 Windows
-
-|  | Y/495/2401/36/034 | 31.12.2026 |  |
-|---|---|---|---|
-|  | Y/495/2401/36/403 | 31.12.2026 |  |
+**FIDUS Software Entwicklungs-GmbH** Frankfurter Landstr. 117 64291 Darmstadt Internet: www.fidus.de
 
 Windows
 
-Windows 64291 Darmstadt Internet: www.fidus.de
+Windows
 
-Seite 8 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 19. Dezember 2026
+Windows
+
+Windows
+
+Seite 8 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/495/2401/36/244 | 31.12.2026 |  |
+|  | Y/495/2504/21/616 | 31.12.2026 |  |
+|  | Y/495/2401/36/298 | 31.12.2026 |  |
+|  | Y/495/2608/38/628 | 30.09.2029 |  |
 
 **QUINCY WIN**
 
@@ -316,19 +294,11 @@ Seite 8 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnun
 
 **henova GmbH** Lilienthal Strasse 1 86830 Schwabmünchen Internet: www.henova.de
 
-Seite 9 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 19. Dezember 2026
+Seite 9 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 26. Dezember 2026
 
-Y/495/2401/36/244
+Windows
 
-Y/495/2504/21/616
-
-|  | Y/495/2401/36/298 | 31.12.2026 |  |
-|---|---|---|---|
-|  | Y/495/2608/38/628 | 30.09.2029 |  |
-
-31.12.2026 Windows
-
-iOS/Android Linux 31.12.2026 Mac OS Windows
+iOS/Android Linux Mac OS Windows
 
 Windows
 
@@ -337,10 +307,12 @@ Linux Mac OS Windows
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/495/2401/36/451 | 31.12.2026 |  |
+|  | Y/495/2401/36/210 | 31.12.2026 |  |
+|  | Y/495/2401/36/136 | 31.12.2026 |  |
+|  | Y/495/2510/15/406 | 31.12.2026 |  |
 
 **ifa|NX-NEXT Generation AIS**
 
@@ -358,17 +330,11 @@ Linux Mac OS Windows
 
 **IQVIA Commercial GmbH & Co OHG** Angela-Stadler-Str. 9 78224 Singen Internet: www.gradient.de
 
-Seite 10 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 19. Dezember 2026
+Seite 10 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 26. Dezember 2026
 
-Y/495/2401/36/451
+Linux Mac OS Windows
 
-Y/495/2401/36/210
-
-|  | Y/495/2401/36/136 | 31.12.2026 |  |
-|---|---|---|---|
-|  | Y/495/2510/15/406 | 31.12.2026 |  |
-
-Linux 31.12.2026 Mac OS Windows 31.12.2026 Windows
+Windows
 
 Mac OS Windows
 
@@ -377,10 +343,12 @@ iOS/Android Linux Mac OS Windows
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/495/2401/36/320 | 31.12.2026 |  |
+|  | Y/495/2401/36/135 | 31.12.2026 |  |
+|  | Y/495/2401/36/216 | 31.12.2026 |  |
+|  | Y/495/2401/36/243 | 31.12.2026 |  |
 
 **DISweb**
 
@@ -398,29 +366,27 @@ Softwarevariante(n): - x.vianova
 
 **x.concept**
 
-**medatixx GmbH & Co. KG** Im Kappelhof 1
+**medatixx GmbH & Co. KG** Im Kappelhof 1 65343 Eltville Internet: www.medatixx.de
 
-Y/495/2401/36/320 31.12.2026 Windows
-
-Y/495/2401/36/135 31.12.2026 Windows
-
-|  | Y/495/2401/36/216 | 31.12.2026 |  |
-|---|---|---|---|
-|  | Y/495/2401/36/243 | 31.12.2026 |  |
+Seite 11 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 26. Dezember 2026
 
 Windows
 
-Windows 65343 Eltville Internet: www.medatixx.de
+Windows
 
-Seite 11 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 19. Dezember 2026
+Windows
+
+Windows
 
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/495/2401/36/266 | 31.12.2026 |  |
+|  | Y/495/2401/36/462 | 31.12.2026 |  |
+|  | Y/495/2401/36/256 | 31.12.2026 |  |
+|  | Y/495/2401/36/439 | 31.12.2026 |  |
 
 **x.comfort**
 
@@ -438,29 +404,26 @@ Softwarevariante(n): - psyx - xentro
 
 **eRIS**
 
-**medavis GmbH** Bannwaldallee 60
-
-Y/495/2401/36/266 31.12.2026 Windows
-
-Y/495/2401/36/462 31.12.2026 Windows
-
-|  | Y/495/2401/36/256 | 31.12.2026 |  |
-|---|---|---|---|
-|  | Y/495/2401/36/439 | 31.12.2026 |  |
+**medavis GmbH** Bannwaldallee 60 76185 Karlsruhe Internet: www.medavis.de
 
 Windows
 
-Windows 76185 Karlsruhe Internet: www.medavis.de
+Windows
 
-Seite 12 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 19. Dezember 2026
+Windows
+
+Windows
+
+Seite 12 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/495/2401/36/030 | 31.12.2026 |  |
+|  | Y/495/2604/09/701 | 31.12.2026 |  |
+|  | Y/495/2401/36/192 | 31.12.2026 |  |
 
 **Praxis-Programm**
 
@@ -472,29 +435,24 @@ Seite 12 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnu
 
 **MEDICUSplus**
 
-**MEDNET Service für Ärzte AG** Prälat-van-Acken-Straße 14
+**MEDNET Service für Ärzte AG** Prälat-van-Acken-Straße 14 50935 Köln Internet: www.mednet.de
 
-Y/495/2401/36/030 31.12.2026 Windows
+Windows
 
-Linux
+Linux Mac OS Windows
 
-|  | Y/495/2604/09/701 | 31.12.2026 |  |
-|---|---|---|---|
-|  | Y/495/2401/36/192 | 31.12.2026 |  |
+Windows
 
-Mac OS Windows
-
-Windows 50935 Köln Internet: www.mednet.de
-
-Seite 13 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 19. Dezember 2026
+Seite 13 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/495/2401/36/251 | 31.12.2026 |  |
+|  | Y/495/2401/36/015 | 31.12.2026 |  |
+|  | Y/495/2401/36/290 | 31.12.2026 |  |
 
 **MEDVISION**
 
@@ -510,15 +468,9 @@ Softwarevariante(n): - medvisionAMBULANZ - medvisionMVZ - medvisionPRAXIS - NEPH
 
 **Meierhofer AG** Einsteinring 30 85609 Aschheim Internet: www.meierhofer.com
 
-Seite 14 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 19. Dezember 2026
+Seite 14 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 26. Dezember 2026
 
-Y/495/2401/36/251
-
-|  | Y/495/2401/36/015 | 31.12.2026 |  |
-|---|---|---|---|
-|  | Y/495/2401/36/290 | 31.12.2026 |  |
-
-31.12.2026 Windows
+Windows
 
 Mac OS Windows
 
@@ -527,10 +479,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/495/2401/36/422 | 31.12.2026 |  |
+|  | Y/495/2401/36/043 | 31.12.2026 |  |
+|  | Y/495/2401/36/299 | 31.12.2026 |  |
+|  | Y/495/2401/36/278 | 31.12.2026 |  |
 
 **ClinicCentre Billing (OPD)**
 
@@ -538,7 +492,9 @@ Windows
 
 **Pro_Medico**
 
-**Neutz GmbH Systemhaus** Schwabstraße 22 74189 Weinsberg Internet: www.neutz.net
+**Neutz GmbH Systemhaus** Schwabstraße 22
+
+74189 Weinsberg Internet: www.neutz.net
 
 **SMARTY**
 
@@ -546,29 +502,27 @@ Windows
 
 **MEDOS**
 
-**NEXUS / CHILI GmbH** Friedrich-Ebert-Str. 2
+**NEXUS / CHILI GmbH** Friedrich-Ebert-Str. 2 69221 Dossenheim Internet: [https://www.nexus-chili.com](https://www.nexus-chili.com)
 
-Y/495/2401/36/422 31.12.2026 Windows
-
-Y/495/2401/36/043 31.12.2026 Windows
-
-|  | Y/495/2401/36/299 | 31.12.2026 |  |
-|---|---|---|---|
-|  | Y/495/2401/36/278 | 31.12.2026 |  |
+Seite 15 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 26. Dezember 2026
 
 Windows
 
-Windows 69221 Dossenheim Internet: [https://www.nexus-chili.com](https://www.nexus-chili.com)
+Windows
 
-Seite 15 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 19. Dezember 2026
+Windows
+
+Windows
 
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/495/2501/24/620 | 31.12.2026 |  |
+|  | Y/495/2401/36/208 | 31.12.2026 |  |
+|  | Y/495/2611/36/775 | 31.10.2029 |  |
+|  | Y/495/2401/36/083 | 31.12.2026 |  |
 
 **NEXUS/KIS (international)**
 
@@ -584,31 +538,27 @@ Seite 15 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnu
 
 **PegaMed**
 
-**PEGA Elektronik GmbH** Felix-Dahn-Straße 15
+**PEGA Elektronik GmbH** Felix-Dahn-Straße 15 70597 Stuttgart Internet: www.pegamed.de
 
-Y/495/2501/24/620 31.12.2026 Windows
+Windows
 
-Y/495/2401/36/208 31.12.2026 Windows
+Windows
 
-Linux
+Linux Mac OS Windows
 
-|  | Y/495/2611/36/775 | 31.10.2029 |  |
-|---|---|---|---|
-|  | Y/495/2401/36/083 | 31.12.2026 |  |
+Windows
 
-Mac OS Windows
-
-Windows 70597 Stuttgart Internet: www.pegamed.de
-
-Seite 16 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 19. Dezember 2026
+Seite 16 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/495/2401/36/247 | 31.12.2026 |  |
+|  | Y/495/2401/36/348 | 31.12.2026 |  |
+|  | Y/495/2401/36/456 | 31.12.2026 |  |
+|  | Y/495/2611/38/626 | 31.12.2029 |  |
 
 **PROFIMED**
 
@@ -626,19 +576,11 @@ Seite 16 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnu
 
 **RED Medical Systems GmbH** Lutzstraße 2 80687 München Internet: www.REDMEDICAL.DE
 
-Seite 17 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 19. Dezember 2026
+Seite 17 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 26. Dezember 2026
 
-Y/495/2401/36/247
+Windows
 
-Y/495/2401/36/348
-
-|  | Y/495/2401/36/456 | 31.12.2026 |  |
-|---|---|---|---|
-|  | Y/495/2611/38/626 | 31.12.2029 |  |
-
-31.12.2026 Windows
-
-31.12.2026 Windows
+Windows
 
 iOS/Android
 
@@ -651,10 +593,12 @@ Linux Mac OS Sonstige Windows
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/495/2401/36/261 | 31.12.2026 |  |
+|  | Y/495/2401/36/343 | 31.12.2026 |  |
+|  | Y/495/2401/36/171 | 31.12.2026 |  |
+|  | Y/495/2401/36/230 | 31.12.2026 |  |
 
 **S3-Win**
 
@@ -672,19 +616,11 @@ Linux Mac OS Sonstige Windows
 
 **Schwerdtner Medizin-Software GmbH** Loebensteinstraße 26 30175 Hannover Internet: www.q-med.de
 
-Seite 18 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 19. Dezember 2026
+Seite 18 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 26. Dezember 2026
 
-Y/495/2401/36/261
+Sonstige Windows
 
-Y/495/2401/36/343
-
-|  | Y/495/2401/36/171 | 31.12.2026 |  |
-|---|---|---|---|
-|  | Y/495/2401/36/230 | 31.12.2026 |  |
-
-Sonstige 31.12.2026 Windows
-
-Sonstige 31.12.2026 Windows
+Sonstige Windows
 
 Windows
 
@@ -693,10 +629,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
+|  | Y/495/2401/36/458 | 31.12.2026 |  |
+|  | Y/495/2401/36/498 | 31.12.2026 |  |
+|  | Y/495/2401/36/313 | 31.12.2026 |  |
+|  | Y/495/2401/36/205 | 31.12.2026 |  |
 
 **principa**
 
@@ -714,19 +652,11 @@ Windows
 
 **UNISOLO® GmbH** Gaußstr. 7 38106 Braunschweig Internet: www.unisolo.de
 
-Seite 19 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 19. Dezember 2026
+Seite 19 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 26. Dezember 2026
 
-Y/495/2401/36/458
+Linux Windows
 
-Y/495/2401/36/498
-
-|  | Y/495/2401/36/313 | 31.12.2026 |  |
-|---|---|---|---|
-|  | Y/495/2401/36/205 | 31.12.2026 |  |
-
-Linux 31.12.2026 Windows
-
-iOS/Android Linux 31.12.2026 Mac OS Windows
+iOS/Android Linux Mac OS Windows
 
 Windows
 
@@ -735,10 +665,8 @@ Windows
 
 ---
 
-|  |  | Prüfnummer | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | unterstützte Betriebssysteme |
 |---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  |  |
-|  |  | **gültig bis** | **Betriebssysteme** |
 |  | Y/495/2401/36/457 | 31.12.2026 |  |
 |  | Y/495/2603/37/768 | 31.03.2029 |  |
 
@@ -750,7 +678,7 @@ Windows
 
 **Zollsoft GmbH** Ernst-Haeckel-Platz 5/6 07745 Jena Internet: www.zollsoft.de
 
-Seite 20 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 19. Dezember 2026
+Seite 20 / KBV / Verzeichnis zertifizierter Software für die Heilmittelverordnung ab 1. Januar 2021 / 26. Dezember 2026
 
 Mac OS
 

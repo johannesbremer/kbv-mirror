@@ -1,4 +1,6 @@
-**Krankenkasse bzw. Kostenträger**
+Krankenkasse bzw. Kostenträger
+
+Name, Vorname des Versicherten
 
 ## Verordnung spezialisierter
 
@@ -6,90 +8,88 @@
 
 ## ambulanter Palliativversorgung (SAPV)
 
-**Name, Vorname des Versicherten**
+geb. am
 
-**geb. am**
+Erst-
 
-**Folge-**
+Folge-
 
-**Erst-** **verordnung**
+verordnung
 
-**verordnung**
+verordnung
 
-**Unfall** **Kostenträgerkennung** **Versicherten-Nr.**
+Unfall Kostenträgerkennung Versicherten-Nr.
 
-**Status**
+Status
 
-**Unfallfolgen**
+Unfallfolgen
 
-**Betriebsstätten-Nr.** **Arzt-Nr.**
+Betriebsstätten-Nr. Arzt-Nr.
 
-**Datum**
+Datum
 
-**vom**
+vom
 
-**bis**
+bis
 
-**Verordnungsrelevante Diagnose(n) (ICD-10; ggf. Organmanifestationen)**
+**Verordnungsrelevante Diagnose(n)** (ICD-10; ggf. Organmanifestationen)
 
-**Die Krankheit ist nicht heilbar, sie ist fortschreitend und weit fortgeschritten.**
+Die Krankheit ist nicht heilbar, sie ist fortschreitend und weit fortgeschritten.
 
 **Komplexes Symptomgeschehen**
 
-**ausgeprägte** **Schmerzsymptomatik**
+ausgeprägte Schmerzsymptomatik
 
-**ausgeprägte urogenitale**
+ausgeprägte urogenitale
 
-**ausgeprägte respiratorische /**
+ausgeprägte respiratorische /
 
-**ausgeprägte gastrointestinale** **kardiale Symptomatik**
+ausgeprägte gastrointestinale Symptomatik
 
-**Symptomatik**
+kardiale Symptomatik
 
-**Symptomatik**
+Symptomatik
 
-**ausgeprägte ulzerierende /**
+ausgeprägte ulzerierende /
 
-**ausgeprägte neurologische /**
+ausgeprägte neurologische /
 
-**sonstiges komplexes** **psychiatrische / psychische Symptomatik**
+sonstiges komplexes exulzerierende Wunden oder Tumore psychiatrische / psychische Symptomatik
 
-**Symptomgeschehen**
+Symptomgeschehen
 
-**exulzerierende Wunden oder Tumore**
+**Nähere Beschreibung** des komplexen Symptomgeschehens und des besonderen Versorgungsbedarfs zur Begründung, warum spezialisierte ambulante Palliativversorgung notwendig ist (z. B. therapierefraktäre Schmerzen, Ruhedyspnoe / Erstickungsanfälle, nicht beherrschbares Erbrechen / Durchfälle)
 
-**Nähere Beschreibung des komplexen Symptomgeschehens und des besonderen Versorgungsbedarfs zur Begründung,** **warum spezialisierte ambulante Palliativversorgung notwendig ist (z. B. therapierefraktäre Schmerzen, Ruhedyspnoe /** **Erstickungsanfälle, nicht beherrschbares Erbrechen / Durchfälle)**
-
-**Aktuelle Medikation (ggf. einschließlich BtM)**
+**Aktuelle Medikation** (ggf. einschließlich BtM)
 
 **Folgende Maßnahmen sind notwendig**
 
-**Beratung**
+Beratung
 
-**a. des behandelnden Arztes**
+a. des behandelnden Arztes
 
-**Koordination der Palliativversorgung**
+Koordination der Palliativversorgung
 
-**b. der behandelnden Pflegefachkraft**
+b. der behandelnden Pflegefachkraft
 
-**c. des Patienten / der Angehörigen**
+c. des Patienten / der Angehörigen
 
-**mit folgender inhaltlicher Ausrichtung (Gegenstand, Häufigkeit, evtl. Beratung für Sonstige)**
+mit folgender inhaltlicher Ausrichtung (Gegenstand, Häufigkeit, evtl. Beratung für Sonstige)
 
-**Vollständige**
+Additiv unterstützende
 
-**Additiv unterstützende** **Teilversorgung**
+Vollständige Teilversorgung
 
-**Versorgung**
+Versorgung
 
 **Nähere Angaben zu den notwendigen Maßnahmen der SAPV**
 
-**Für die Erstverordnung ist die Kostenpauschale 01425, für die** **Folgeverordnung die Kostenpauschale 01426 berechnungsfähig.**
+Für die Erstverordnung ist die Kostenpauschale 01425, für die Folgeverordnung die Kostenpauschale 01426 berechnungsfähig.
 
-**PRF.NR.** **Muster 63d/E (10.2014)**
+Der Barcode enthält keine auf dem Formular nicht lesbaren Daten.
 
-**Der Barcode enthält keine auf dem Formular nicht lesbaren Daten.**
+Vertragsarztstempel / Unterschrift des Arztes
 
-**Vertragsarztstempel / Unterschrift des Arztes**
+Ausfertigung für den verordnenden Arzt
 
-**Ausfertigung für den verordnenden Arzt**
+PRF.NR. Muster 63d/E (10.2014)

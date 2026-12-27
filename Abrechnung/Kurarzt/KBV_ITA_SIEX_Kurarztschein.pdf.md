@@ -24,9 +24,15 @@ Durchführung als Kompaktkur Kurort:
 
 Dauer in Wochen:
 
-### Zur Beachtung für den Versicherten!
+### Zur Beachtung für den Versicherten! !
 
-Bitte den Kurarztschein ca. 1 Woche vor Beginn
+Bitte den Kurarztschein ca. 1 Woche vor Beginn ! vom behandelnden Arzt ausfüllen lassen
+
+Bitte unbedingt die Krankenversichertenkarte für den Kurarzt mitnehmen
+
+Datum
+
+Krankenkassenstempel und Unterschrift
 
 **- Kurarztschein -** Behandlungsausweis für kurärztliche Behandlung
 
@@ -38,29 +44,19 @@ Rö Sono Keine
 
 **Unterlagen:** **Auswertung**
 
-**Relevante Diagnosen**  **Schädigungen**  **Funktionsstörungen**  **Befunde**  **Risikofak**  **toren**  **Regulations-**  **Befindlichkeitsstörungen**
+**Relevante Diagnosen / Schädigungen / Funktionsstörungen / Befunde / Risikofak -** **toren / Regulations- / Befindlichkeitsstörungen**
 
 **Dauermedikation:**
 
 **Nein** **Ja - welche:**
 
-- **Dauermedikamente sind ausreichend zu verordnen! -**
+- **Dauermedikamente sind ausreichend zu verordnen!** ●
 
 In Behandlung seit:
 
 Der Patient ist vorsorgefähig: Ja Nein
 
 Hinweise/Risiken/Einschränkungen:
-
-| Zur Beachtung | | | !!vombehandelndenArztausfüllenlassen |
-|---|---|---|---|
-| | | | |
-
-Bitte unbedingt die Krankenversichertenkarte für den Kurarzt mitnehmen
-
-Datum
-
-Krankenkassenstempel und Unterschrift
 
 Verhaltenspräventive Maßnahmen empfohlen?
 
@@ -83,15 +79,7 @@ Abbruch am
 
 **1**
 
-Verlängerung bewilligt für Wochen per **7**
-
-Tel. Brief Fax
-
-am
-
-**Diagnosen, Schädigungen, Funktionsstörungen, Befunde, Risikofaktoren, Regulations-/Befindlichkeitsstörungen**
-
-Verhaltenspräventive Maßnahmen angeregt
+Verlängerung
 
 **gemäß § 14 des Kurarztvertrages**
 
@@ -103,6 +91,10 @@ Verhaltenspräventive Maßnahmen angeregt
 
 **5**
 
+**6**
+
+bewilligt für Wochen per **7**
+
 **8**
 
 **9**
@@ -111,15 +103,19 @@ Verhaltenspräventive Maßnahmen angeregt
 
 **11**
 
-durchgeführt
+**12** Tel. Brief Fax
 
-Durchführung als Kompaktkur nicht möglich
+am
+
+**Diagnosen, Schädigungen, Funktionsstörungen, Befunde, Risikofaktoren, Regulations-/Befindlichkeitsstörungen**
 
 **Freigabe 05.11.2014**
 
-**6**
+Durchführung als Verhaltenspräventive Maßnahmen angeregt
 
-**12**
+durchgeführt
+
+Kompaktkur nicht möglich
 
 Kurarztstempel
 

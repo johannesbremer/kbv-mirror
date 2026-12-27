@@ -1,31 +1,31 @@
-**Krankenkasse bzw. Kostenträger**
+Krankenkasse bzw. Kostenträger
 
-**Name, Vorname des Versicherten**
+Name, Vorname des Versicherten
 
-**geb. am**
+geb. am
 
-**Kostenträgerkennung Versicherten-Nr.**
+Kostenträgerkennung Versicherten-Nr.
 
-**Status**
+Status
 
-**Betriebsstätten-Nr.**
+Betriebsstätten-Nr.
 
-**Arzt-Nr.**
+Arzt-Nr.
 
-**Datum**
+Datum
 
-***Bitte informieren Sie sich bei Ihrer Krankenkasse über die*** ***geprüften*** ***und*** ***anerkannten*** ***Präventionsangebote*** ***und*** ***die*** ***Fördervoraussetzungen.***
+***Bitte informieren Sie sich bei Ihrer Krankenkasse über die*** ***geprüften und anerkannten Präventionsangebote und die*** ***Fördervoraussetzungen.***
 
-**Hinweise des behandelnden Arztes (z.B. Kontraindikationen,** **Konkretisierung zur Präventionsempfehlung)**
+Hinweise des behandelnden Arztes (z.B. Kontraindikationen, Konkretisierung zur Präventionsempfehlung)
 
-**Der Barcode enthält keine auf dem Formular nicht lesbaren Daten.**
+Der Barcode enthält keine auf dem Formular nicht lesbaren Daten.
 
-**Empfehlung**
+### Empfehlung
 
-**36** **zur verhaltensbezogenen Primär-** **prävention gem. § 20 Abs. 5 SGB V**
+**36** **zur verhaltensbezogenen Primärprävention gem. § 20 Abs. 5 SGB V**
 
-**Bewegungsgewohnheiten** **Ernährung** **Stressmanagement** **Suchtmittelkonsum** **Sonstiges**
+Bewegungsgewohnheiten Ernährung Stressmanagement Suchtmittelkonsum Sonstiges
 
-**Vertragsarztstempel / Unterschrift des Arztes**
+Vertragsarztstempel / Unterschrift des Arztes
 
-**PRF.NR.** **Muster 36/E (7.2017)**
+PRF.NR. Muster 36/E (7.2017)

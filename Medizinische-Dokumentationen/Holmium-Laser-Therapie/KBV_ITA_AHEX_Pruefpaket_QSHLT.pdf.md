@@ -1,10 +1,10 @@
-\|  |
-\|---|
+|  |
+|---|
 
-\|  |
-\|---|
+|  |
+|---|
 
-|  | **KASSENÄRZTLICHE  DEZERNAT DIGITALISIERUNG UND IT  15. OKTOBER 2026   VERSION: 1.09  DOKUMENTENSTATUS: IN KRAFT** |
+|  | **KASSENÄRZTLICHE BUNDESVEREINIGUNG DEZERNAT DIGITALISIERUNG UND IT IT IN DER ARZTPRAXIS 15. OKTOBER 2026  VERSION: 1.09 DOKUMENTENSTATUS: IN KRAFT** |
 |---|---|
 
 **PRUEFPAKET QS-HOLMIUM-LASER-**
@@ -15,13 +15,10 @@
 
 Seite 1 von 20 / KBV / Pruefpaket QS-Holmium-Laser-Therapie / Version: 1.09 / 15. Oktober 2026
 
-BUNDESVEREINIGUNG IT IN DER ARZTPRAXIS 
-
 
 ---
 
-INHALT
-
+- INHALT
 | 1 | ALLGEMEINES | 5 |
 |---|---|---|
 | 1.1 | Rechtsgrundlage | 5 |
@@ -31,143 +28,134 @@ INHALT
 | 1.5 | Prüfunterlagen | 6 |
 | 1.6 | Prüfvorgaben | 7 |
 |  | 1.6.1 Praxisdaten/ Arztstempel | 8 |
+| **2** | **PRÜFFÄLLE** | **9** |
+| 2.1 | Prüffall 1 | 9 |
+| 2.2 | Prüffall 2 | 11 |
+| 2.3 | Prüffall 3 | 18 |
+| **3** | **TESTDATENVALIDIERUNG** | **19** |
+- **4 REFERENZIERTE DOKUMENTE**
+- **20**
 
-| 2 |  | PRÜFFÄLLE | 9 |
-|---|---|---|---|
-| 2.1 | Prüffall | 1 | 9 |
-| 2.2 | Prüffall | 2 | 11 |
-| 2.3 | Prüffall | 3 | 18 |
-
-**3** **TESTDATENVALIDIERUNG**
-
-**19**
-
-**4** **REFERENZIERTE DOKUMENTE**
-
-**20**
-
-Seite 2 von 20 / KBV / Pruefpaket QS-Holmium-Laser-
-
-Therapie / Version: 1.09 / 15. Oktober 2026
-
-Prüffall 1 Prüffall 2 Prüffall 3 
+Seite 2 von 20 / KBV / Pruefpaket QS-Holmium-Laser-Therapie / Version: 1.09 / 15. Oktober 2026
 
 
 ---
 
 # ABBILDUNGSVERZEICHNIS
 
-Abbildung 1: Exemplarische Verzeichnisstruktur für die Zertifizierung 7
-
-Abbildung 2: Testdatenvalidierung 19
-
-Abbildung 3: Exemplarische Verzeichnisstruktur für die Testdatenvalidierung 19
+- Abbildung 1: Exemplarische Verzeichnisstruktur für die Zertifizierung 7
+- Abbildung 2: Testdatenvalidierung 19
+- Abbildung 3: Exemplarische Verzeichnisstruktur für die Testdatenvalidierung 19
 
 Seite 3 von 20 / KBV / Pruefpaket QS-Holmium-Laser-Therapie / Version: 1.09 / 15. Oktober 2026
 
+
 ---
 
-DOKUMENTENHISTORIE
+# DOKUMENTENHISTORIE
 
 | Version | Datum | Autor | Änderung | Begründung | Seite |
 |---|---|---|---|---|---|
-| 1.09 | 15.10.2026 | KBV | Redaktionelle |  |  |
-| 1.08 | 08.10.2026 | KBV | Datumsanpassungen der  Prüffälle. |  | 9, 18 |
-| 1.07 | 12.08.2021 | KBV | Überarbeitung des | Überführung ins neue | Alle |
-| 1.06 | 12.03.2018 | KBV | Einreichung des Antrags | Anpassung des | 5ff |
-| 1.05 | 23.05.2017 | KBV | Komplettüberarbeitung | Aktualisierung der | Alle |
+| 1.09 | 15.10.2026 | KBV | Redaktionelle Korrekturen |  |  |
+| 1.08 | 08.10.2026 | KBV | Datumsanpassungen der Prüffälle. |  | 9, 18 |
+| 1.07 | 12.08.2021 | KBV | Überarbeitung des Layouts | Überführung ins neue Corporate Design | Alle |
+| 1.06 | 12.03.2018 | KBV | Einreichung des Antrags auf Zertifizierung | Anpassung des Zertifizierungsportals | 5ff |
+| 1.05 | 23.05.2017 | KBV | Komplettüberarbeitung des Prüfpaketes | Aktualisierung der Zertifizierungsrichtlinie | Alle |
 
 Seite 4 von 20 / KBV / Pruefpaket QS-Holmium-Laser-Therapie / Version: 1.09 / 15. Oktober 2026
 
-Korrekturen Layouts Corporate Design auf Zertifizierung Zertifizierungsportals des Prüfpaketes  Zertifizierungsrichtlinie
 
 ---
 
 # 1 ALLGEMEINES
 
-Dieses Dokument beschreibt das allgemeine Vorgehen und beinhaltet Prüffälle für die Zertifizierung eines  Zertifizierungsgegenstandes im Bereich der Qualitätssicherung „Holmium-Laser-Therapie [HLT]“.
+Dieses Dokument beschreibt das allgemeine Vorgehen und beinhaltet Prüffälle für die Zertifizierung eines Zertifizierungsgegenstandes im Bereich der Qualitätssicherung „Holmium-Laser-Therapie [HLT]“.
 
-Die Zertifizierungsrichtlinie der KBV, welche die Rechte und Pflichten des Antragstellers definiert, bildet den  Rahmen der Zertifizierung und ist zu beachten.
+Die Zertifizierungsrichtlinie der KBV, welche die Rechte und Pflichten des Antragstellers definiert, bildet den Rahmen der Zertifizierung und ist zu beachten.
 
-Des Weiteren können dem Antrag auf Zertifizierung neben Zertifizierungskosten und Laufzeit der Zulassung  weitere wichtige Informationen entnommen werden, die nicht Bestandteil dieses Prüfpaketes sind.
+Des Weiteren können dem Antrag auf Zertifizierung neben Zertifizierungskosten und Laufzeit der Zulassung weitere wichtige Informationen entnommen werden, die nicht Bestandteil dieses Prüfpaketes sind.
 
 ## 1.1 RECHTSGRUNDLAGE
 
-Rechtliche Grundlage bildet die „Vereinbarung von Qualitätssicherungsmaßnahmen nach § 135 Abs. 2 SGB  V zu Nicht-medikamentösen, lokalen Verfahren zur Behandlung des benignen Prostatasyndroms (bPS)  mittels Holmium-Laser“.
+Rechtliche Grundlage bildet die „Vereinbarung von Qualitätssicherungsmaßnahmen nach § 135 Abs. 2 SGB V zu Nicht-medikamentösen, lokalen Verfahren zur Behandlung des benignen Prostatasyndroms (bPS) mittels Holmium-Laser“.
 
 ## 1.2 ZERTIFIZIERUNGSABLAUF
 
-Die Zertifizierung erfolgt mit Unterstützung des Zertifizierungsportals der KBV im Rahmen einer  Ergebnisprüfung. Dabei ist folgendes Vorgehen einzuhalten:
+Die Zertifizierung erfolgt mit Unterstützung des Zertifizierungsportals der KBV im Rahmen einer Ergebnisprüfung. Dabei ist folgendes Vorgehen einzuhalten:
 
-- 1. Der Antragssteller muss im Zertifizierungsportal den entsprechenden Prüfvorgang initiieren. Nach  Einleitung des Prüfvorganges wird im Zertifizierungsportal der Antrag auf Zertifizierung mit den der KBV  bisher bekannten Daten vorausgefüllt bereitgestellt. Dieser muss vollständig ausgefüllt und  unterschrieben als PDF-Dokument eingescannt über das Zertifizierungsportal bei der KBV eingereicht  werden.
+1. Der Antragssteller muss im Zertifizierungsportal den entsprechenden Prüfvorgang initiieren. Nach Einleitung des Prüfvorganges wird im Zertifizierungsportal der Antrag auf Zertifizierung mit den der KBV bisher bekannten Daten vorausgefüllt bereitgestellt. Dieser muss vollständig ausgefüllt und unterschrieben als PDF-Dokument eingescannt über das Zertifizierungsportal bei der KBV eingereicht werden.
 
-Antragssteller, die keine Benutzerdaten für das Zertifizierungsportal besitzen, müssen zunächst den  [Antrag auf Zertifizierung eingescannt per Mail (](mailto:pruefstelle@kbv.de)[pruefstelle@kbv.de](mailto:pruefstelle@kbv.de)[) einreichen. Erst nach Erhalt der](mailto:pruefstelle@kbv.de) [Zugangsdaten kann der Prüfvorgang im Zertifizierungsportal initiiert und den vorab via E-Mail](mailto:pruefstelle@kbv.de) eingereichten Antrag auf Zertifizierung dort hochgeladen werden.
+Antragssteller, die keine Benutzerdaten für das Zertifizierungsportal besitzen, müssen zunächst den Antrag auf Zertifizierung eingescannt per Mail [(pruefstelle@kbv.de)](mailto:pruefstelle@kbv.de) einreichen. Erst nach Erhalt der Zugangsdaten kann der Prüfvorgang im Zertifizierungsportal initiiert und den vorab via E-Mail eingereichten Antrag auf Zertifizierung dort hochgeladen werden.
 
-- 2. Eine Verzeichnis- bzw. Ordnerstruktur mit den erstellten und für die Zertifizierung erforderlichen  Prüfunterlagen muss als ZIP-Datei über das Zertifizierungsportal hochgeladen werden. Erst wenn alle  Unterlagen vollständig eingereicht und von der Prüfautomatisierung des Zertifizierungsportals als  fehlerfrei erkannt wurden, erfolgt eine manuelle Prüfung durch das Referat Zertifizierung.
-- 3. Werden bei der Prüfung Fehler in den eingereichten Prüfunterlagen festgestellt, wird der Antragssteller  mit einem Fehlerbrief aufgefordert, eine Korrekturlieferung im Zertifizierungsportal hochzuladen. Bei  Vorliegen von schwerwiegenden Fehlern kann die KBV den Antragsteller zur Sichtprüfung auffordern.
-- 4. Erst nach einem fehlerfreien Prüflauf (dieser schließt die manuelle Prüfung der eingereichten  Unterlagen mit ein) kann dem Zertifizierungsgegenstand die entsprechende Zulassung ausgesprochen  werden.
+2. Eine Verzeichnis- bzw. Ordnerstruktur mit den erstellten und für die Zertifizierung erforderlichen Prüfunterlagen muss als ZIP-Datei über das Zertifizierungsportal hochgeladen werden. Erst wenn alle Unterlagen vollständig eingereicht und von der Prüfautomatisierung des Zertifizierungsportals als fehlerfrei erkannt wurden, erfolgt eine manuelle Prüfung durch das Referat Zertifizierung.
+3. Werden bei der Prüfung Fehler in den eingereichten Prüfunterlagen festgestellt, wird der Antragssteller mit einem Fehlerbrief aufgefordert, eine Korrekturlieferung im Zertifizierungsportal hochzuladen. Bei Vorliegen von schwerwiegenden Fehlern kann die KBV den Antragsteller zur Sichtprüfung auffordern.
+4. Erst nach einem fehlerfreien Prüflauf (dieser schließt die manuelle Prüfung der eingereichten Unterlagen mit ein) kann dem Zertifizierungsgegenstand die entsprechende Zulassung ausgesprochen werden.
+
+Nach Bestätigung des Eingangs und der Korrektheit des Antrages auf Zertifizierung bei der KBV oder des Fehlerbriefes beim Antragssteller müssen der KBV innerhalb von vier Wochen die Prüfunterlagen vorliegen. Nach Ablauf dieser Frist kann die KBV das Zertifizierungsverfahren einstellen.
 
 **HINWEIS**
 
-Nach Bestätigung des Eingangs und der Korrektheit des Antrages auf Zertifizierung bei der KBV oder des  Fehlerbriefes beim Antragssteller müssen der KBV innerhalb von vier Wochen die Prüfunterlagen vorliegen.  Nach Ablauf dieser Frist kann die KBV das Zertifizierungsverfahren einstellen.
-
 Seite 5 von 20 / KBV / Pruefpaket QS-Holmium-Laser-Therapie / Version: 1.09 / 15. Oktober 2026
+
 
 ---
 
 ## 1.3 ZERTIFIZIERUNGSPORTAL
 
-[Das Zertifizierungsportal ist über](https://zertifizierungsportal2.kbv.de/)[https://zertifizierungsportal2.kbv.de/](https://zertifizierungsportal2.kbv.de/)[zu erreichen.](https://zertifizierungsportal2.kbv.de/)
+Das Zertifizierungsportal ist über [https://zertifizierungsportal2.kbv.de/](https://zertifizierungsportal2.kbv.de/) zu erreichen.
 
-[Die vorliegende Ergebnisprüfung besteht sowohl aus einer automatisierten als auch aus einer daran](https://zertifizierungsportal2.kbv.de/) anschließenden manuellen Prüfung.
+Die vorliegende Ergebnisprüfung besteht sowohl aus einer automatisierten als auch aus einer daran anschließenden manuellen Prüfung.
 
-[Die Zugangsdaten können direkt über das Portal oder per E-Mail an](mailto:pruefstelle@kbv.de)[pruefstelle@kbv.de](mailto:pruefstelle@kbv.de)[unter Angabe der](mailto:pruefstelle@kbv.de) [System-ID (die letzten drei Stellen der Prüfnummer) oder des Systemnamens angefordert werden. Bitte](mailto:pruefstelle@kbv.de) beachten Sie, dass pro System bzw. System-ID nur ein Account vergeben wird.
+Die Zugangsdaten können direkt über das Portal oder per E-Mail an [pruefstelle@kbv.de](mailto:pruefstelle@kbv.de) unter Angabe der System-ID (die letzten drei Stellen der Prüfnummer) oder des Systemnamens angefordert werden. Bitte beachten Sie, dass pro System bzw. System-ID nur ein Account vergeben wird.
 
-Der Zertifizierungsprozess beginnt, sobald Sie das Zertifizierungsthema initiiert und den Antrag auf  Zertifizierung hochgeladen haben. Das Portal zeigt dem Antragssteller in Form von Aufgaben (Menüpunkt:  „Meine Aufgaben“) die nächsten Arbeiten an, die von ihm durchzuführen sind. Immer wenn Aktivitäten der  Zertifizierungsstelle abgeschlossen wurden, wird eine neue Aufgabe generiert.
+Der Zertifizierungsprozess beginnt, sobald Sie das Zertifizierungsthema initiiert und den Antrag auf Zertifizierung hochgeladen haben. Das Portal zeigt dem Antragssteller in Form von Aufgaben (Menüpunkt: „Meine Aufgaben“) die nächsten Arbeiten an, die von ihm durchzuführen sind. Immer wenn Aktivitäten der Zertifizierungsstelle abgeschlossen wurden, wird eine neue Aufgabe generiert.
 
-Alle erforderlichen Prüfunterlagen sind für die Zertifizierung zu übermitteln. Vor jedem Upload im  Zertifizierungsportal muss die komplette vorgegebene Verzeichnisstruktur zusammen mit den erstellten  Prüfunterlagen in Form einer ZIP-Datei archiviert werden.
+Alle erforderlichen Prüfunterlagen sind für die Zertifizierung zu übermitteln. Vor jedem Upload im Zertifizierungsportal muss die komplette vorgegebene Verzeichnisstruktur zusammen mit den erstellten Prüfunterlagen in Form einer ZIP-Datei archiviert werden.
 
-Die in das Portal integrierte Prüfautomatisierung führt neben einer inhaltlichen Prüfung auch eine Prüfung  auf Vollständigkeit der eingereichten Prüfunterlagen durch.
+Die in das Portal integrierte Prüfautomatisierung führt neben einer inhaltlichen Prüfung auch eine Prüfung auf Vollständigkeit der eingereichten Prüfunterlagen durch.
 
-Solange fehlerhafte Dateien vorhanden sind oder die Lieferung als unvollständig eingestuft wird, wird der  Antragssteller vom Zertifizierungsportal in Form einer neuen Aufgabe aufgefordert, den gemeldeten Fehler  zu beheben bzw. die Lieferung zu vervollständigen.
+Solange fehlerhafte Dateien vorhanden sind oder die Lieferung als unvollständig eingestuft wird, wird der Antragssteller vom Zertifizierungsportal in Form einer neuen Aufgabe aufgefordert, den gemeldeten Fehler zu beheben bzw. die Lieferung zu vervollständigen.
 
-Zwar werden auch unvollständige Lieferungen inhaltlich geprüft und entsprechende  Fehlermeldungsbenachrichtigungen (sogenannte Log-Dateien im HTML- oder XML-Format) erzeugt und  dem Antragssteller zur Verfügung gestellt, jedoch werden nur vollständige und fehlerfrei eingereichte  Lieferungen geprüft. Erst wenn alle Prüfunterlagen vorliegen und von der Prüfautomatisierung als fehlerfrei  erkannt wurden, erfolgt die Prüfung. Wird hierbei festgestellt, dass Dateien fehlerhaft sind, werden die  Antragssteller aufgefordert, eine Korrekturlieferung hochzuladen.
+Zwar werden auch unvollständige Lieferungen inhaltlich geprüft und entsprechende Fehlermeldungsbenachrichtigungen (sogenannte Log-Dateien im HTML- oder XML-Format) erzeugt und dem Antragssteller zur Verfügung gestellt, jedoch werden nur vollständige und fehlerfrei eingereichte Lieferungen geprüft. Erst wenn alle Prüfunterlagen vorliegen und von der Prüfautomatisierung als fehlerfrei erkannt wurden, erfolgt die Prüfung. Wird hierbei festgestellt, dass Dateien fehlerhaft sind, werden die Antragssteller aufgefordert, eine Korrekturlieferung hochzuladen.
 
-Für das vorliegende Zertifizierungsthema kann auch die Testdatenvalidierung des Zertifizierungsportals  genutzt werden. Bitte beachten Sie, dass hierfür eine anschließende Prüfung nicht stattfindet. Des  Weiteren müssen für die Testdatenvalidierung die Hinweise in Kapitel 3 berücksichtigt werden.
+Für das vorliegende Zertifizierungsthema kann auch die Testdatenvalidierung des Zertifizierungsportals genutzt werden. Bitte beachten Sie, dass hierfür eine anschließende Prüfung nicht stattfindet. Des Weiteren müssen für die Testdatenvalidierung die Hinweise in Kapitel 3 berücksichtigt werden.
 
 ## 1.4 ZERTIFIZIERUNGSDOKUMENTE
 
-[Alle erforderlichen Unterlagen stehen im Internet zum Download unter](https://update.kbv.de/ita-update/)[ITA-Update](https://update.kbv.de/ita-update/)[bereit. In diesem](https://update.kbv.de/ita-update/) Zusammenhang berücksichtigen Sie bitte das Kapitel [Referenzierte Dokumente](https://update.kbv.de/ita-update/)
+Alle erforderlichen Unterlagen stehen im Internet zum Download unter [ITA-Update](https://update.kbv.de/ita-update/) bereit. In diesem Zusammenhang berücksichtigen Sie bitte das Kapitel Referenzierte Dokumente.
 
 ## 1.5 PRÜFUNTERLAGEN
 
 Für das Zertifizierungsverfahren werden als Nachweis folgende Unterlagen erwartet:
 
-- Zwei Jahresstatistiken bestehend aus XML-Dateien:
+- › Zwei Jahresstatistiken bestehend aus XML-Dateien:
 
-Es wird eine Archivdatei (*.zip.XKM), welche die einzelnen XML-Dateien im entsprechenden Verzeichnis  enthält, erwartet. Die Vorgaben für die Bildung der Dateinamen, die Verzeichnisstruktur und die  weiteren Angaben entnehmen Sie bitte folgender Quelle: [KBV_ITA_VGEX_XML-Schnittstellen]. Diese  müssen fehlerfrei gegen das jeweils aktuelle, von der KBV vorgegebene, Prüfschema validierbar sein. Die  Daten können nur über das Zertifizierungsportal (siehe Kapitel 1.3) hochgeladen und geprüft werden.
+Es wird eine Archivdatei (\*.zip.XKM), welche die einzelnen XML-Dateien im entsprechenden Verzeichnis enthält, erwartet. Die Vorgaben für die Bildung der Dateinamen, die Verzeichnisstruktur und die weiteren Angaben entnehmen Sie bitte folgender Quelle: [KBV_ITA_VGEX_XML-Schnittstellen]. Diese müssen fehlerfrei gegen das jeweils aktuelle, von der KBV vorgegebene, Prüfschema validierbar sein. Die Daten können nur über das Zertifizierungsportal (siehe Kapitel 1.3) hochgeladen und geprüft werden.
 
-- Videodateien und/oder Screenshots ausgewählter Anforderungen:
+- › Videodateien und/oder Screenshots ausgewählter Anforderungen:
 
 Seite 6 von 20 / KBV / Pruefpaket QS-Holmium-Laser-Therapie / Version: 1.09 / 15. Oktober 2026
 
+
 ---
 
-Die geforderten Videomitschnitte und Screenshots müssen in einem gesonderten Ordner  „Dokumentation“ übermittelt werden und folgender Namenskonvention entsprechen. Diese werden  durch den Prüfer begutachtet.
+Die geforderten Videomitschnitte und Screenshots müssen in einem gesonderten Ordner „Dokumentation“ übermittelt werden und folgender Namenskonvention entsprechen. Diese werden durch den Prüfer begutachtet.
 
-[PrüffallNr.]1_[lfdNr.]2 3 1 Nummer des Prüffalls
+[PrüffallNr.]1_[lfdNr.]2.\*3
+
+1 Nummer des Prüffalls
 
 2 Laufende Nr.
 
 3 Gängiges Bild- bzw. Videoformat
 
-- Alle Prüfunterlagen (Jahresstatistiken und der Ordner „Dokumentation“) sind in einem zip-Archiv zu  übermitteln. Die Dokumentationsunterlagen werden direkt in dem Hauptverzeichnis übertragen und  nicht gesondert in einem Unterordner abgelegt. Diese Dateien werden automatisiert geprüft. Das zip- Archiv muss wie folgt benannt werden:
+- › Alle Prüfunterlagen (Jahresstatistiken und der Ordner „Dokumentation“) sind in einem zip-Archiv zu übermitteln. Die Dokumentationsunterlagen werden direkt in dem Hauptverzeichnis übertragen und nicht gesondert in einem Unterordner abgelegt. Diese Dateien werden automatisiert geprüft. Das zip- Archiv muss wie folgt benannt werden:
 
 Zert_59_*SystemID*.zip
 
 Die SystemID ergibt sich aus den letzten drei Stellen der Prüfnummer.
 
-Name                    Typ
+Name                   Typ
 
 Zert_59_SystemID.zip              ZIP-komprimierter Ordner
 
@@ -181,11 +169,12 @@ Abbildung 1: Exemplarische Verzeichnisstruktur für die Zertifizierung
 
 ## 1.6 PRÜFVORGABEN
 
-Es sind alle geforderten Prüffälle zu bearbeiten und alle dazugehörigen Unterlagen unter Verwendung des  jeweils gültigen XPM-Pakets einzureichen. Die Daten sind anschließend mit dem KBV-Kryptomodul (XKM)  unter Nutzung des öffentlichen Testschlüssels zu verschlüsseln.
+Es sind alle geforderten Prüffälle zu bearbeiten und alle dazugehörigen Unterlagen unter Verwendung des jeweils gültigen XPM-Pakets einzureichen. Die Daten sind anschließend mit dem KBV-Kryptomodul (XKM) unter Nutzung des öffentlichen Testschlüssels zu verschlüsseln.
 
-________________
+\________________
 
 Seite 7 von 20 / KBV / Pruefpaket QS-Holmium-Laser-Therapie / Version: 1.09 / 15. Oktober 2026
+
 
 ---
 
@@ -205,7 +194,7 @@ Folgende Angaben sind für die Zertifizierung zu verwenden:
 | **Telefon** | 06151 / 1111111 |
 | **Zu verwendende Prüfnummer:** | Y/59/1407/36/000 |
 
-**Hinweis**: Zu den einzelnen Prüffällen ist ein Dokumentationsdatum angegeben. Bitte verstehen Sie dieses  Dokumentationsdatum auch als (Datei-) Erstellungs- und Einreichungsdatum und berücksichtigen Sie es  insbesondere entsprechend bei der Vergabe von Dateinamen. Dies ist wichtig, um bei der automatisierten  Verarbeitung der Prüfunterlagen die übermittelten Dateien den zugehörigen Prüffällen zuzuordnen.
+**Hinweis**: Zu den einzelnen Prüffällen ist ein Dokumentationsdatum angegeben. Bitte verstehen Sie dieses Dokumentationsdatum auch als (Datei-) Erstellungs- und Einreichungsdatum und berücksichtigen Sie es insbesondere entsprechend bei der Vergabe von Dateinamen. Dies ist wichtig, um bei der automatisierten Verarbeitung der Prüfunterlagen die übermittelten Dateien den zugehörigen Prüffällen zuzuordnen.
 
 Seite 8 von 20 / KBV / Pruefpaket QS-Holmium-Laser-Therapie / Version: 1.09 / 15. Oktober 2026
 
@@ -214,12 +203,12 @@ Seite 8 von 20 / KBV / Pruefpaket QS-Holmium-Laser-Therapie / Version: 1.09 / 15
 
 # 2 PRÜFFÄLLE
 
-**2.1** **PRÜFFALL 1**
+## 2.1 PRÜFFALL 1
 
 |  |  |
 |---|---|
 | **Prüffall-ID** | 1 |
-| **Testziel** | Erstellen Sie eine Jahresstatistik für 2025 (zur Übermit |
+| **Testziel** | Erstellen Sie eine Jahresstatistik für 2025 (zur Übermittlung an die Datenannahmestelle) gemäß Tabelle 1 |
 | **Voraussetzung** | Das Dokumentationsdatum ist der 30.03.2026  30.03.2017 |
 | **Prüfunterlagen** | Jahresstatistik |
 | **Hinweis** |  |
@@ -251,8 +240,6 @@ Seite 8 von 20 / KBV / Pruefpaket QS-Holmium-Laser-Therapie / Version: 1.09 / 15
 
 Seite 9 von 20 / KBV / Pruefpaket QS-Holmium-Laser-Therapie / Version: 1.09 / 15. Oktober 2026
 
-tlung an die Datenannahmestelle) gemäß Tabelle 1 
-
 
 ---
 
@@ -274,20 +261,19 @@ tlung an die Datenannahmestelle) gemäß Tabelle 1
 | **Spontanmiktion** | |
 | Anzahl Entlassungen mit Spontanmiktion | 4 |
 
-Seite 10 von 20 / KBV / Pruefpaket QS-Holmium-Laser-Therapie / Version: 1.09 /
+Seite 10 von 20 / KBV / Pruefpaket QS-Holmium-Laser-Therapie / Version: 1.09 / 15. Oktober 2026
 
-15. Oktober 2026
 
 ---
 
-**2.2** **PRÜFFALL 2**
+## 2.2 PRÜFFALL 2
 
 |  |  |
 |---|---|
 | **Prüffall-ID** | 2 |
-| **Testziel** | Die folgenden Konstellationen stellen Plausibilitätsverstöße dar, die durch die  KBV_ITA_VGEX_Plausi_QSHLT) erkannt werden müssen. |
-| **Voraussetzung** | Die weiteren, nicht vorgegebenen Angaben der einzelnen Konstellationen sind |
-| **Prüfunterlagen** | Werden Plausibilitätsverstöße softwareseitig erkannt, so sind entsprechende |
+| **Testziel** | Die folgenden Konstellationen stellen Plausibilitätsverstöße dar, die durch die Software anhand der vorgegebenen Plausibilitäten (siehe KBV_ITA_VGEX_Plausi_QSHLT) erkannt werden müssen. |
+| **Voraussetzung** | Die weiteren, nicht vorgegebenen Angaben der einzelnen Konstellationen sind gemäß Tabelle 1 vorzunehmen. Um die Plausibilitätsverstöße entsprechend darstellen zu können, sollten Sie die jeweils ausgewiesenen Wertkorrekturen an den Ursprungsdaten (Prüffall 1) zwischen den Konstellationen durchführen. |
+| **Prüfunterlagen** | Werden Plausibilitätsverstöße softwareseitig erkannt, so sind entsprechende Screenshots von allen Fehler- oder Warnhinweisen der Konstellationen einzureichen. |
 | **Hinweis** |  |
 
 | KONSTELLATION 1 | |
@@ -313,8 +299,6 @@ Seite 10 von 20 / KBV / Pruefpaket QS-Holmium-Laser-Therapie / Version: 1.09 /
 | Verletzung der Harnleiterostien | 0 |
 
 Seite 11 von 20 / KBV / Pruefpaket QS-Holmium-Laser-Therapie / Version: 1.09 / 15. Oktober 2026
-
-Software anhand der vorgegebenen Plausibilitäten (siehe gemäß Tabelle 1 vorzunehmen. Um die Plausibilitätsverstöße entsprechend darstellen zu können, sollten Sie die jeweils ausgewiesenen Wertkorrekturen an den Ursprungsdaten (Prüffall 1) zwischen den Konstellationen durchführen. Screenshots von allen Fehler- oder Warnhinweisen der Konstellationen einzureichen. 
 
 
 ---
@@ -360,6 +344,7 @@ Software anhand der vorgegebenen Plausibilitäten (siehe gemäß Tabelle 1 vorzu
 
 Seite 12 von 20 / KBV / Pruefpaket QS-Holmium-Laser-Therapie / Version: 1.09 / 15. Oktober 2026
 
+
 ---
 
 | WERTKORREKTUR | |
@@ -400,9 +385,8 @@ Seite 12 von 20 / KBV / Pruefpaket QS-Holmium-Laser-Therapie / Version: 1.09 / 1
 | 10 – 15 ml/s | 1 |
 | Mehr als 15 ml/s | 9 |
 
-Seite 13 von 20 / KBV / Pruefpaket QS-Holmium-Laser-Therapie /
+Seite 13 von 20 / KBV / Pruefpaket QS-Holmium-Laser-Therapie / Version: 1.09 / 15. Oktober 2026
 
-Version: 1.09 / 15. Oktober 2026
 
 ---
 
@@ -449,6 +433,7 @@ Version: 1.09 / 15. Oktober 2026
 
 Seite 14 von 20 / KBV / Pruefpaket QS-Holmium-Laser-Therapie / Version: 1.09 / 15. Oktober 2026
 
+
 ---
 
 | WERTKORREKTUR | |
@@ -494,6 +479,7 @@ Seite 14 von 20 / KBV / Pruefpaket QS-Holmium-Laser-Therapie / Version: 1.09 / 1
 
 Seite 15 von 20 / KBV / Pruefpaket QS-Holmium-Laser-Therapie / Version: 1.09 / 15. Oktober 2026
 
+
 ---
 
 | KONSTELLATION 14 | |
@@ -535,9 +521,8 @@ Seite 15 von 20 / KBV / Pruefpaket QS-Holmium-Laser-Therapie / Version: 1.09 / 1
 | 20 – 39,9 g | 1 |
 | 40 g und mehr | 0 |
 
-Seite 16 von 20 / KBV /
+Seite 16 von 20 / KBV / Pruefpaket QS-Holmium-Laser-Therapie / Version: 1.09 / 15. Oktober 2026
 
-Pruefpaket QS-Holmium-Laser-Therapie / Version: 1.09 / 15. Oktober 2026
 
 ---
 
@@ -555,20 +540,19 @@ Pruefpaket QS-Holmium-Laser-Therapie / Version: 1.09 / 15. Oktober 2026
 | **Spontanmiktion** | |
 | Anzahl Entlassungen mit Spontanmiktion | 22 |
 
-Seite 17 von 20 / KBV / Pruefpaket QS-Holmium-Laser-
+Seite 17 von 20 / KBV / Pruefpaket QS-Holmium-Laser-Therapie / Version: 1.09 / 15. Oktober 2026
 
-Therapie / Version: 1.09 / 15. Oktober 2026
 
 ---
 
-**2.3** **PRÜFFALL 3**
+## 2.3 PRÜFFALL 3
 
 |  |  |
 |---|---|
 | **Prüffall-ID** | 3 |
-| **Testziel** | Nach Eingabe aller zu Prüffall 2 gehörenden Daten erstellen Sie bitte wiederum eine |
+| **Testziel** | Nach Eingabe aller zu Prüffall 2 gehörenden Daten erstellen Sie bitte wiederum eine Jahres-statistik (zur Übermittlung an die Datenannahmestelle) mit den Änderungen der Konstellation 19 als Korrekturlieferung zur Jahresstatistik aus Prüffall 1. |
 | **Voraussetzung** | Das Dokumentationsdatum ist der 30.06.2026  30.06.2017 |
-| **Prüfunterlagen** | › › |
+| **Prüfunterlagen** | › Jahresstatistik › Es soll dabei auch erkennbar sein, dass dem Anwender der bereits exportierte Datensatz von der Software kenntlich gemacht wird (Screenshot) |
 | **Hinweis** |  |
 
 | KONSTELLATION 4 | |
@@ -581,43 +565,32 @@ Therapie / Version: 1.09 / 15. Oktober 2026
 
 Seite 18 von 20 / KBV / Pruefpaket QS-Holmium-Laser-Therapie / Version: 1.09 / 15. Oktober 2026
 
-Jahres-statistik (zur Übermittlung an die Datenannahmestelle) mit den Änderungen der Konstellation 19 als Korrekturlieferung zur Jahresstatistik aus Prüffall 1. Jahresstatistik Es soll dabei auch erkennbar sein, dass dem Anwender der bereits exportierte Datensatz von der Software kenntlich gemacht wird (Screenshot)
 
 ---
 
 # 3 TESTDATENVALIDIERUNG
 
-Alle in Kapitel 2 beschriebenen Prüffälle, bei welchen eine XML-Dokumentation das Ergebnis ist, können  auch in der Testdatenvalidierung des Zertifizierungsportals genutzt werden.
+Alle in Kapitel 2 beschriebenen Prüffälle, bei welchen eine XML-Dokumentation das Ergebnis ist, können auch in der Testdatenvalidierung des Zertifizierungsportals genutzt werden.
 
-Die übermittelten Testdaten werden auf Vollständigkeit und Korrektheit automatisiert geprüft. Eine  manuelle Prüfung der eingereichten Unterlagen durch Mitarbeitende der KBV findet nicht statt,  demzufolge ist der Ordner „Dokumentation“ im Gegensatz zur Zertifizierung nicht Gegenstand der  Testvalidierung. Nach dem das Thema ausgewählt wurde, kann die Verzeichnisstruktur mit den  Prüfunterlagen hochgeladen werden. Die Testergebnisse werden an die angegebene E-Mail-Adresse  gesendet.
+Die übermittelten Testdaten werden auf Vollständigkeit und Korrektheit automatisiert geprüft. Eine manuelle Prüfung der eingereichten Unterlagen durch Mitarbeitende der KBV findet nicht statt, demzufolge ist der Ordner „Dokumentation“ im Gegensatz zur Zertifizierung nicht Gegenstand der Testvalidierung. Nach dem das Thema ausgewählt wurde, kann die Verzeichnisstruktur mit den Prüfunterlagen hochgeladen werden. Die Testergebnisse werden an die angegebene E-Mail-Adresse gesendet.
 
 Abbildung 2: Testdatenvalidierung
 
 Bitte beachten Sie die folgende Verzeichnisstruktur des ZIP-Archives.
 
-Name
+Name                  Typ
 
-Test_59_SystemID.zip
+Test_59_SystemID.zip             ZIP-komprimierter Ordner
 
-Dokumentation
+Dokumentation            Dateiordner
 
-381234511_20260330101010_1_QSHLT.zip.XKM
+381234511_20260330101010_1_QSHLT.zip.XKM XKM-Datei
 
-381234511_20260630101010_1_QSHLT.zip.XKM
+381234511_20260630101010_1_QSHLT.zip.XKM XKM-Datei
 
 Abbildung 3: Exemplarische Verzeichnisstruktur für die Testdatenvalidierung
 
 Seite 19 von 20 / KBV / Pruefpaket QS-Holmium-Laser-Therapie / Version: 1.09 / 15. Oktober 2026
-
-Typ
-
-ZIP-komprimierter Ordner
-
-Dateiordner
-
-XKM-Datei
-
-XKM-Datei
 
 
 ---
@@ -627,22 +600,20 @@ XKM-Datei
 |  |  |
 |---|---|
 | **Referenz** | **Dokument** |
-| KBV_ITA_FMEX_AAZ_QSHLT | Antrag auf Zertifizierung QSHLT |
-| [KBV_ITA_RLEX_Zert] | Zertifizierungsrichtlinie der KBV |
-| [Austausch_von_XML-Daten_V(n.nn ).ZIP] | KBV_ITA_VGEX_XML-Schnittstellen - Austausch von |
-| [KBV_ITA_VGEX_Schnittstelle_QSHLT] | Schnittstellenbeschreibung QS Holmium-Laser- |
-| [KBV_ITA_VGEX_Plausi_QSHLT] | Plausibilitäten und Berechnungsvorschrift QS |
-| [KBV_ITA_VGEX_Anforderungskatalog_QSHLT] | Anforderungskatalog |
-| KBV-Kryptomodul (XKM) und öffentlicher | KBV-Kryptomodul |
+| [KBV_ITA_FMEX_AAZ_QSHLT](https://update.kbv.de/ita-update/Medizinische-Dokumentationen/Holmium-Laser-Therapie/KBV_ITA_FMEX_AAZ_HLT.pdf) | Antrag auf Zertifizierung QSHLT |
+| [[KBV_ITA_RLEX_Zert](https://update.kbv.de/ita-update/Allgemein/)[]](https://update.kbv.de/ita-update/Allgemein/) | Zertifizierungsrichtlinie der KBV |
+| [[Austausch_von_XML-Daten_V(n.nn ).ZIP](https://update.kbv.de/ita-update/Medizinische-Dokumentationen/Leitfaeden/)[]](https://update.kbv.de/ita-update/Medizinische-Dokumentationen/Leitfaeden/) | KBV_ITA_VGEX_XML-Schnittstellen - Austausch von XML-Daten in der vertragsärztlichen Versorgung |
+| [[KBV_ITA_VGEX_Schnittstelle_QSHLT](https://update.kbv.de/ita-update/Medizinische-Dokumentationen/Holmium-Laser-Therapie/)[]](https://update.kbv.de/ita-update/Medizinische-Dokumentationen/Holmium-Laser-Therapie/) | Schnittstellenbeschreibung QS Holmium-Laser-Therapie |
+| [[KBV_ITA_VGEX_Plausi_QSHLT](https://update.kbv.de/ita-update/Medizinische-Dokumentationen/Holmium-Laser-Therapie/KBV_ITA_VGEX_Plausi_QSHLT.pdf)[]](https://update.kbv.de/ita-update/Medizinische-Dokumentationen/Holmium-Laser-Therapie/KBV_ITA_VGEX_Plausi_QSHLT.pdf) | Plausibilitäten und Berechnungsvorschrift QS Holmium-Laser-Therapie |
+| [[KBV_ITA_VGEX_Anforderungskatalog_QSHLT](https://update.kbv.de/ita-update/Medizinische-Dokumentationen/Holmium-Laser-Therapie/KBV_ITA_VGEX_Anforderungskatalog_QSHLT.pdf)[]](https://update.kbv.de/ita-update/Medizinische-Dokumentationen/Holmium-Laser-Therapie/KBV_ITA_VGEX_Anforderungskatalog_QSHLT.pdf) | Anforderungskatalog Qualitätssicherungsvereinbarung Holmium-Laser-Therapie |
+| [KBV-Kryptomodul (XKM) und öffentlicher Testschlüssel](https://update.kbv.de/ita-update/KBV-Software/Kryptomodul/) | KBV-Kryptomodul |
 
 **Ansprechpartner:**
 
 Dezernat Digitalisierung und IT
 
-IT in der Arztpraxis  Tel.: 030 4005-2077, [pruefstelle@kbv.de](mailto:pruefstelle@kbv.de)
+IT in der Arztpraxis Tel.: 030 4005-2077, [pruefstelle@kbv.de](mailto:pruefstelle@kbv.de)
 
-Kassenärztliche Bundesvereinigung  Herbert-Lewin-Platz 2, 10623 Berlin  [pruefstelle@kbv.de,](http://www.kbv.de/)[www.kbv.de](http://www.kbv.de/)[](http://www.kbv.de/)
+Kassenärztliche Bundesvereinigung Herbert-Lewin-Platz 2, 10623 Berlin [pruefstelle@kbv.de](mailto:pruefstelle@kbv.de), [www.kbv.de](http://www.kbv.de/)
 
 Seite 20 von 20 / KBV / Pruefpaket QS-Holmium-Laser-Therapie / Version: 1.09 / 15. Oktober 2026
-
-Testschlüssel XML-Daten in der vertragsärztlichen Versorgung Therapie Holmium-Laser-Therapie Qualitätssicherungsvereinbarung Holmium-Laser- Therapie

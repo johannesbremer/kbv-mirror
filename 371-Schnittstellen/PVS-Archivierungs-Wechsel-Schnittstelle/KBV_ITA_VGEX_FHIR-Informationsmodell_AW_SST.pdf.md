@@ -1,344 +1,356 @@
-# Provenienz Ringversuchs zertifikate Termin Betriebsstätte Behandelnder Patient Krankenversicherungsverhaeltnis Begegnung
-Behandelnder Betriebsstaette Diagnose Anamnese Allergie Termin
+Provenienz
 
-Begegnung **Begegnung Encounter**
+Ringversuchs-zertifikate
 
-Patient
+Termin
 
-Begegnung **Diagnose Condition**
+Betriebsstätte
 
-Patient
-
-Begegnung **Anamnese Observation**
-
-Patient Behandelnder Betriebsstaette Medikament
-
-Begegnung **Behandlung im Auftrag Überweisung ServiceRequest**
+Behandelnder
 
 Patient
-
-Begegnung **Befund Observation**
-
-Patient
-
-Begegnung **Verordnung Arzneimittel Medicationrequest**
-
-Diagnose Patient
-
-Begegnung **Verordnung Heilmittel ServiceRequest**
-
-Patient
-
-Begegnung **Verordnung Hilfsmittel ServiceRequest**
-
-Begegnung **Hilfsmittel Device**
-
-Patient
-
-Begegnung **Verordnung Arbeitsunfähigkeit ServiceRequest**
-
-Patient
-
-Begegnung **Kur Procedure**
-
-Patient
-
-Begegnung **Ambulante Operation General Procedure**
-
-Patient Vertragsaerztliche Abrechnung Privatabrechnung HzV BesondereVersorgung Selektiv BG Abrechnung
-
-Begegnung **Genetische Untersuchung Procedure**
-
-Patient
-
-Begegnung **Krankenbefoerderung Krankenbefoerderung** **42019 ServiceRequest**
-
-Patient
-
-Begegnung **Hausbesuch Encounter**
-
-Betriebsstaette Organisation Patient Behandelnder Diagnose
-
-Begegnung **Ueberweisung KH Einweisung ServiceRequest**
-
-Patient Blutdruck
-
-Begegnung **Krebsfrüherkennung Frauen Composition**
-
-Patient Behandelnder Blutdruck
-
-Begegnung **Krebsfrüherkennung Männer Composition**
-
-Begegnung **Medikament Medication**
-
-Begegnung **Krankenbefoederung Befoerderungsmittel Device**
-
-Patient
-
-Begegnung **Krebsfrueherkennung Frauen Gynaekologische Operation** **Procedure**
-
-Begegnung **Krebsfrueherkennung Befund Rektum Kolon Observation**
-
-Patient
-
-Begegnung **Koerpergewicht KBV Basis Koerpergroesse KBV Basis Koerpertemperatur** **Hueftumfang Bauchumfang Raucherstatus Puls** **Blutdruck Observation**
-
-Patient Begegnung
-
-**Krebsfrueherkennung Frauen Auftrag ServiceRequest**
-
-Begegnung **Krebsfrueherkennung Maenner Auftrag ServiceRequest**
-
-Begegnung **Krebsfrueherkennung Maenner Anamese Diverse** **Observation**
-
-Patient
-
-Begegnung Unfall Condition
-
-Begegnung **Hausbesuch Ort Location**
-
-Patient
-
-Begegnung **Abrechnung vorläufig Claim**
 
 Krankenversicherungsverhaeltnis
 
-Begegnung **Kurgenehmigung Kurverlaengerung EligibilityResponse**
+# Begegnung
 
-Patient Begegnung
+-Behandelnder -Betriebsstaette -Diagnose -Anamnese -Allergie -Termin
 
-**Kur Antrag EligibilityRequest**
+Begegnung:: **Begegnung(Encounter)**
 
-Patient
+-Patient
 
-Begegnung **Ambulante Operation Procedure**
+Begegnung:: **Diagnose(Condition)**
 
-Sonstige **Betriebsstaette Organization**
+-Patient
 
-# Adressbuch
+Begegnung:: **Anamnese(Observation)**
 
-Sonstige **Personen Person**
+-Patient -Behandelnder -Betriebsstaette -Medikament
 
-Sonstige **Organisation Organization**
+Begegnung:: **Behandlung_im_Auftrag_Überweisung(ServiceRequest)**
 
-Behandelnder Medikament
+-Patient
 
-Sonstige **Anforderung Sprechstundenbedarf SupplyRequest**
+Begegnung:: **Befund(Observation)**
 
-Sonstige **Behandelnder Practitioner**
+-Patient
 
-Organisation
+Begegnung:: **Verordnung Arzneimittel(Medicationrequest)**
 
-Sonstige **Termin Appointment**
+-Diagnose -Patient
 
-Organisation Behandelnder
+Begegnung:: **Verordnung Heilmittel(ServiceRequest)**
 
-Sonstige **Patient Patient**
+-Patient
 
-# Abrechnung
+Begegnung:: **Verordnung Hilfsmittel(ServiceRequest)**
 
-# Leistungsgenehmigung
+Begegnung:: **Hilfsmittel(Device)**
 
-Sonstige **Leistungsgenehmigung Psychotherapie Eligibilityresponse**
+-Patient
 
-Organisation
+Begegnung:: **Verordnung Arbeitsunfähigkeit(ServiceRequest)**
 
-Sonstige **Krankenversicherungsverhaeltnis Coverage**
+-Patient
 
-Weiterbehandlung durch Patient
+Begegnung:: **Kur(Procedure)**
 
-Sonstige **Abrechnung Vertragsaerztlich Claim**
+-Patient
 
-Organisation Patient Behandelnder
+Begegnung:: **Ambulante_Operation_General(Procedure)**
 
-Sonstige **Abrechnung Privat Claim**
+-Patient -Vertragsaerztliche Abrechnung -Privatabrechnung -HzV_BesondereVersorgung_Selektiv -BG-Abrechnung
 
-Organisation Betriebsstaette Patient
+Begegnung:: **Genetische Untersuchung(Procedure)**
 
-Sonstige **Abrechnung BG Claim**
+-Patient
 
-Organisation Betriebsstaette Weiterbehandlung durch Patient
+Begegnung:: **Krankenbefoerderung, Krankenbefoerderung-** **42019(ServiceRequest)**
 
-Sonstige **Abrechnung HzV BesondereVersorgung Selektiv** **Claim**
+-Patient
 
-Bezugsperson
+Begegnung:: **Hausbesuch(Encounter)**
 
-Sonstige **Patientenverfügung Consent**
+-Betriebsstaette -Organisation -Patient -Behandelnder -Diagnose
 
-|  |  | Sonstige::Leistungsanfrage_Psychotherapie(EligibilityRequest) |  | Sonstige::Leistungsanfrage_Heilmittel(EligibilityRequest) |
-|---|---|---|---|---|
-| **Sonstige::Weiterbehandlung_durch(ServiceRequest)** |  | -Patient |  | -Patient |
+Begegnung:: **Ueberweisung_KH-Einweisung (ServiceRequest)**
 
-Sonstige **Leistungsgenehmigung Heilmittel Eligibilityresponse**
+-Patient -Blutdruck
 
-Patient Begegnung Betriebsstaette Abrechnung BG Abrechnung HzV BesondereVersorgung Selektiv Abrechnung privat Abrechnung vertragsaerztlich Behandlungsbaustein Textvorlage Observation Anamnese Observation Bauchumfang Observation Befund Observation Blutdruck Observation Hueftumfang Observation Koerpergewicht Observation Koerpergroesse Observation Koerpertemperatur Observation Puls Observation Raucherstatus Observation Schwangerschaft Diagnose Allergie Behandlung im Auftrag Ueberweisung Unfall Ueberweisung KH Einweisung Notfall Therapie Untersuchung Verordnung Arbeitsunfaehigkeit Verordnung Arzneimittel Verordnung Heilmittel Verordnung Hilfsmittel Kur Krankenbefoerderung Krebsfrueherkennung Frauen Krebsfrueherkennung Maenner Hausbesuch Genetische untersuchung Ambulante Operation Genereal Ringversuchszertifikat
+Begegnung:: **Krebsfrüherkennung_Frauen(Composition)**
 
-Sonstige Anlage DocumentReference
+-Patient -Behandelnder -Blutdruck
 
-Medikament
+Begegnung:: **Krebsfrüherkennung_Männer(Composition)**
 
-Sonstige **Behandlungsbaustein Baustein Verordnung ActivityDefinition**
+Begegnung:: **Medikament(Medication)**
 
-Sonstige **Betriebsstaette Ort Location**
+Begegnung:: **Krankenbefoederung_Befoerderungsmittel(Device)**
 
-Organisation Bezugsperson
+-Patient
 
-Sonstige **Selektivvertrag Contract**
+Begegnung:: **Krebsfrueherkennung_Frauen_Gynaekologische_Operation(** **Procedure)**
 
-Sonstige **BehandeldnerFunktion PractitionerRole**
+Begegnung:: **Krebsfrueherkennung_Befund_Rektum_Kolon(Observation)**
 
-Sonstige **Behandlungsbaustein Baustein Textvorlage** **ActivityDefinition**
+-Patient
 
-Person
+Begegnung:: **Koerpergewicht(KBV-Basis), Koerpergroesse (KBV-Basis), Koerpertemperatur,** **Hueftumfang, Bauchumfang, Raucherstatus, Puls,** **Blutdruck(Observation)**
 
-Sonstige **Gesundheitspass DocumentReference**
+-Patient -Begegnung
 
-Sonstige **Behandlungsbaustein Definition PlanDefinition**
+:: **Krebsfrueherkennung_Frauen_Auftrag(ServiceRequest)**
 
-Medikament
+Begegnung:: **Krebsfrueherkennung_Maenner_Auftrag(ServiceRequest)**
 
-Sonstige **Dauermedikation MedicationStatement**
+Begegnung:: **Krebsfrueherkennung_Maenner_Anamese_Diverse(** **Observation)**
 
-Sonstige **Behandlungsbaustein Baustein Diagnose Leistungsziffer** **OMIM G Code Sonstige ActivityDefinition**
+-Patient
 
-Patient
+Begegnung:: Unfall(Condition)
 
-Begegnung **Schwangerschaft Observation**
+Begegnung:: **Hausbesuch_Ort(Location)**
 
-Sonstige **Bezugsperson RelatedPerson**
+-Patient
 
-Bezugsperson
+Begegnung:: **Abrechnung_vorläufig(Claim)**
 
-Sonstige **Notfallberechtigter Consent**
+-Krankenversicherungsverhaeltnis
 
-Organisation Bezugsperson
+Begegnung:: **Kurgenehmigung, Kurverlaengerung(EligibilityResponse)**
 
-Sonstige **Vorsorgevollmacht Consent**
+-Patient -Begegnung
 
-Begegnung **Material Sache Device**
+:: **Kur_Antrag(EligibilityRequest)**
 
-Sonstige **Ringversuchszertifikat Device**
+-Patient
 
-Begegnung **Impfung Immunization**
+Begegnung:: **Ambulante_Operation(Procedure)**
 
-Behandelnder Betriebsstaette ... Jedes KBV Profil
+Sonstige:: **Betriebsstaette(Organization)**
 
-Sonstige **Provenienz Provenance**
+Adressbuch
 
-Sonstige **Mitarbeiter Practitioner**
+Sonstige:: **Personen(Person)**
 
-# Achtung Die Attribute in den Klassen bezeichnen Referenzen Der Name des Attributs ist die  Zielklasse
+Sonstige:: **Organisation(Organization)**
 
-Patient
+-Behandelnder -Medikament
 
-Begegnung **Untersuchung Procedure**
+Sonstige:: **Anforderung_Sprechstundenbedarf(SupplyRequest)**
 
-BehandelnderFunktion Behandelnder Betriebsstaette Organisation Medikament Patient
+Sonstige:: **Behandelnder(Practitioner)**
 
-Begegnung **Notfall ServiceRequest**
+-Organisation
 
-Begegnung **Krankenbefoederung Befoerderungsmittel Lokation** **Location**
+Sonstige:: **Termin(Appointment)**
 
-Diagnose Patient
+-Organisation -Behandelnder
 
-Begegnung Therapie Procedure
+Sonstige:: **Patient(Patient)**
 
-Behandelnder Organisation Betriebsstaette Patient
+Abrechnung
 
-Begegnung **Krebsfrueherkennung Maenner Befund Diverse** **Observation**
+Leistungsgenehmigung
 
-Begegnung **Krebsfrueherkennung Frauen Zytologischer Befund Diverse** **Observation**
+Sonstige:: **Leistungsgenehmigung_Psychotherapie(Eligibilityresponse)**
 
-Begegnung **Krebsfrueherkennung Frauen Zytologischer Befund Endozervikal** **e Zellen Observation**
+-Organisation
 
-Begegnung **Krebsfrueherkennung Frauen Zytologischer Befund Gruppe** **Observation**
+Sonstige:: **Krankenversicherungsverhaeltnis(Coverage)**
 
-Begegnung **Krebsfrueherkennung Frauen Zytologischer Befund Bemerkungen** **Oberservation**
+-Weiterbehandlung_durch -Patient
 
-Begegnung **Krebsfrueherkennung Frauen Zytologischer Befund Kontrolle** **Observation**
+Sonstige:: **Abrechnung_Vertragsaerztlich(Claim)**
 
-Begegnung **Krebsfrueherkennung Frauen Zytologischer Befund Kontrolle na** **ch EntzuendungsBehandlung Observation**
+-Organisation -Patient -Behandelnder
 
-Begegnung **Krebsfrueherkennung Frauen Zytologischer Befund Kontrolle na** **ch Freitext Observation**
+Sonstige:: **Abrechnung_Privat(Claim)**
 
-Begegnung **Krebsfrueherkennung Frauen Zytologischer Befund Kontrolle na** **ch OestrogenBehandlung Observation**
+-Organisation -Betriebsstaette -Patient
 
-Begegnung **Krebsfrueherkennung Frauen Zytologischer Befund histologisch** **e Klaerung Observation**
+Sonstige:: **Abrechnung_BG(Claim)**
 
-Begegnung **Zytologischer Befund DiagnosticReport**
+-Organisation -Betriebsstaette -Weiterbehandlung_durch -Patient
 
-# In der Klasse Provenienz wird nicht jede Klasse als Attribut explizit aufgeführt
+Sonstige:: **Abrechnung_HzV_BesondereVersorgung_Selektiv(** **Claim)**
 
-jedoch könnte jedes beliebige KBV Profil referenziert werden
+-Bezugsperson
 
-Patient
+Sonstige:: **Patientenverfügung(Consent)**
 
-Begegnung **Allergie AllergyIntolerance**
+-Patient
 
-Patient
+Sonstige:: **Leistungsanfrage_Psychotherapie(EligibilityRequest)**
 
-Begegnung **Krebsfrueherkennung Frauen Anamese Diverse** **Observation**
+Sonstige:: **Leistungsgenehmigung_Heilmittel(Eligibilityresponse)**
 
-Patient
+-Patient
 
-Begegnung **Krebsfrueherkennung Frauen Anamese Hormonanwendung** **Observation**
+Sonstige:: **Leistungsanfrage_Heilmittel(EligibilityRequest)**
 
-Patient
+-Patient -Begegnung -Betriebsstaette -Abrechnung_BG -Abrechnung_HzV_BesondereVersorgung_Selektiv -Abrechnung_privat -Abrechnung_vertragsaerztlich -Behandlungsbaustein_Textvorlage -Observation_Anamnese -Observation_Bauchumfang -Observation_Befund -Observation_Blutdruck -Observation_Hueftumfang -Observation_Koerpergewicht -Observation_Koerpergroesse -Observation_Koerpertemperatur -Observation_Puls -Observation_Raucherstatus -Observation_Schwangerschaft -Diagnose -Allergie -Behandlung_im_Auftrag_Ueberweisung -Unfall -Ueberweisung_KH-Einweisung -Notfall -Therapie -Untersuchung -Verordnung_Arbeitsunfaehigkeit -Verordnung_Arzneimittel -Verordnung_Heilmittel -Verordnung_Hilfsmittel -Kur -Krankenbefoerderung -Krebsfrueherkennung_Frauen -Krebsfrueherkennung_Maenner -Hausbesuch -Genetische_untersuchung -Ambulante_Operation_Genereal -Ringversuchszertifikat
 
-Begegnung **Krebsfrueherkennung Frauen Befund Diverse** **Observation**
+Sonstige:: Anlage(DocumentReference) -Medikament
 
-Patient
+Sonstige:: **Behandlungsbaustein_Baustein_Verordnung(ActivityDefinition)**
 
-Begegnung **Krebsfrueherkennung Frauen Befund Diverse Ab30** **Observation**
+Sonstige:: **Betriebsstaette_Ort(Location)**
 
-Patient
+-Organisation -Bezugsperson
 
-Begegnung **Krebsfrueherkennung Frauen Gynaekologische Diagnose** **Observation**
+Sonstige:: **Selektivvertrag(Contract)**
 
-Patient Begegnung
+Sonstige:: **BehandeldnerFunktion(PractitionerRole)**
 
-**Krebsfrueherkennung Frauen Auftrag 2020 ServiceRequest**
+Sonstige:: **Behandlungsbaustein_Baustein_Textvorlage(** **ActivityDefinition)**
 
-Patient
+-Person
 
-Begegnung **Krebsfrueherkennung Frauen HPV Testergebnis 2020 Observation**
+Sonstige:: **Gesundheitspass(DocumentReference)**
 
-Patient
+Sonstige:: **Behandlungsbaustein_Definition(PlanDefinition)**
 
-Begegnung **Krebsfrueherkennung Frauen HPV Impfung 2020 Observation**
+-Medikament
 
-| Begegnung::Krebsfrüherkennung_Frauen_2020(Composition) |  |  |
+Sonstige:: **Dauermedikation (MedicationStatement)**
+
+Sonstige:: **Behandlungsbaustein_Baustein_Diagnose, Leistungsziffer,** **OMIM_G_Code, Sonstige(ActivityDefinition)**
+
+-Patient
+
+Begegnung:: **Schwangerschaft(Observation)**
+
+Sonstige:: **Bezugsperson(RelatedPerson)**
+
+-Bezugsperson
+
+Sonstige:: **Notfallberechtigter(Consent)**
+
+-Organisation -Bezugsperson
+
+Sonstige:: **Vorsorgevollmacht(Consent)**
+
+Begegnung:: **Material_Sache(Device)**
+
+Sonstige:: **Ringversuchszertifikat(Device)**
+
+Begegnung:: **Impfung(Immunization)**
+
+-Behandelnder -Betriebsstaette -... -Jedes KBV-Profil\*
+
+Sonstige:: **Provenienz(Provenance)**
+
+Sonstige:: **Mitarbeiter(Practitioner)**
+
+**Achtung: Die Attribute in den Klassen bezeichnen Referenzen. Der Name des Attributs ist die** **Zielklasse.**
+
+-Patient
+
+Begegnung:: **Untersuchung(Procedure)**
+
+-BehandelnderFunktion -Behandelnder -Betriebsstaette -Organisation -Medikament -Patient
+
+Begegnung:: **Notfall(ServiceRequest)**
+
+Begegnung:: **Krankenbefoederung_Befoerderungsmittel_Lokation(** **Location)**
+
+-Diagnose -Patient
+
+Begegnung:: Therapie(Procedure)
+
+-Behandelnder -Organisation -Betriebsstaette -Patient
+
+Sonstige:: **Weiterbehandlung_durch(ServiceRequest)**
+
+Begegnung:: **Krebsfrueherkennung_Maenner_Befund_Diverse(** **Observation)**
+
+Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Befund_Diverse(** **Observation)**
+
+Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Befund_Endozervikal** **e_Zellen(Observation)**
+
+Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Befund_Gruppe(** **Observation)**
+
+Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Befund_Bemerkungen(** **Oberservation)**
+
+Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Befund_Kontrolle(** **Observation)**
+
+Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Befund_Kontrolle_na** **ch_EntzuendungsBehandlung(Observation)**
+
+Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Befund_Kontrolle_na** **ch_Freitext(Observation)**
+
+Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Befund_Kontrolle_na** **ch_OestrogenBehandlung(Observation)**
+
+Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Befund_histologisch** **e_Klaerung(Observation)**
+
+Begegnung:: **Zytologischer_Befund(DiagnosticReport)**
+
+\*In der Klasse Provenienz wird nicht jede Klasse als Attribut explizit aufgeführt, jedoch könnte jedes beliebige KBV-Profil referenziert werden.
+
+-Patient
+
+Begegnung:: **Allergie(AllergyIntolerance)**
+
+-Patient
+
+Begegnung:: **Krebsfrueherkennung_Frauen_Anamese_Diverse(** **Observation)**
+
+-Patient
+
+Begegnung:: **Krebsfrueherkennung_Frauen_Anamese_Hormonanwendung(** **Observation)**
+
+-Patient
+
+Begegnung:: **Krebsfrueherkennung_Frauen_Befund_Diverse(** **Observation)**
+
+-Patient
+
+Begegnung:: **Krebsfrueherkennung_Frauen_Befund_Diverse_Ab30(** **Observation)**
+
+-Patient
+
+Begegnung:: **Krebsfrueherkennung_Frauen_Gynaekologische_Diagnose(** **Observation)**
+
+-Patient -Begegnung
+
+:: **Krebsfrueherkennung_Frauen_Auftrag_2020(ServiceRequest)**
+
+-Patient
+
+Begegnung:: **Krebsfrueherkennung_Frauen_HPV_Testergebnis_2020(Observation)**
+
+-Patient
+
+Begegnung:: **Krebsfrueherkennung_Frauen_HPV_Impfung_2020(Observation)**
+
+-Patient
+
+Begegnung:: **Krebsfrueherkennung_Frauen_Gynaekologische_Operation(** **Procedure)**
+
+-Patient
+
+Begegnung:: **Krebsfrueherkennung_Frauen_Anamese_Diverse(** **Observation)**
+
+-Patient
+
+Begegnung:: **Krebsfrueherkennung_Frauen_Anamese_Hormonanwendung(** **Observation)**
+
+-Patient
+
+Begegnung:: **Krebsfrueherkennung_Frauen_Befund_Diverse(** **Observation)**
+
+-Patient -Blutdruck
+
+Begegnung:: **Krebsfrüherkennung_Frauen_2020(Composition)**
+
+| Begegnung::Krebsfrueherkennung_Frauen_Zytologischer_Befund_Empfehlung(Se |  | Begegnung::Krebsfrueherkennung_Frauen_Zytologischer_Befund_Gruppe( |
 |---|---|---|
-| -Patient |  | **Begegnung::Krebsfrueherkennung_Frauen_Gynaekologische_Operation(** |
-| -Blutdruck |  | **Procedure)** |
-|  |  | -Patient |
-
-Patient
-
-Begegnung **Krebsfrueherkennung Frauen Anamese Diverse** **Observation**
-
-Patient
-
-Begegnung **Krebsfrueherkennung Frauen Anamese Hormonanwendung** **Observation**
-
-Patient
-
-Begegnung **Krebsfrueherkennung Frauen Befund Diverse** **Observation**
-
-Begegnung **Krebsfrueherkennung Frauen Zytologischer Befund Diverse** **Observation**
-
-| Begegnung::Krebsfrueherkennung_Frauen_Zytologischer_Befund_Bemerkungen( |  | Begegnung::Krebsfrueherkennung_Frauen_Zytologischer_Befund_Endozervikal |
-|---|---|---|
+| **rviceRequest)** |  | **Observation)** |
+| -Patient |  |  |
+| **Begegnung::Krebsfrueherkennung_Frauen_HPV_Testergebnis_2020(Observation)** |  | **Begegnung::Krebsfrueherkennung_Frauen_Zytologischer_Befund_Diverse(** |
+| -Patient |  | **Observation)** |
+| **Begegnung::Krebsfrueherkennung_Frauen_Zytologischer_Befund_Bemerkungen(** |  | **Begegnung::Krebsfrueherkennung_Frauen_Zytologischer_Befund_Endozervikal** |
 | **Oberservation)** |  | **e_Zellen(Observation)** |
 
-Begegnung **Krebsfrueherkennung Frauen Zytologischer Befund Gruppe** **Observation**
-
-Patient
-
-Begegnung **Krebsfrueherkennung Frauen HPV Testergebnis 2020 Observation**
-
-Begegnung **Zytologischer Befund 2020 DiagnosticReport**
-
-Patient
-
-Begegnung **Krebsfrueherkennung Frauen Zytologischer Befund Empfehlung Se** **rviceRequest**
+Begegnung:: **Zytologischer_Befund_2020(DiagnosticReport)**

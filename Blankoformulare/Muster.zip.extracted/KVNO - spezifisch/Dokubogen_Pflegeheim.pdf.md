@@ -1,171 +1,75 @@
 **Angaben zur stationären Pflegeeinrichtung** Anschrift/Station/Zimmer
 
-Institutionskennzeichen **Hausarzt / koordinierender Arzt**  Vor-/Nachname
+Institutionskennzeichen **Hausarzt / koordinierender Arzt**
 
-Straße, Nr.
+| Vor-/Nachname |  |  | | |
+|---|---|---|---|---|
+| Straße, Nr. |  |  |  |  |
+| PLZ Ort |  |  |  |  |
+| Telefon |  |  |  |  |
+| Mobil |  |  |  |  |
+| E-Mail |  |  |  |  |
+| BSNR/LANR |  |  |  | |
+| **Zahnarzt** | **Apotheke** | | **gesetzlicher Betreuer** | |
+| Vor-/Nachname | Apothekenname | | **JA** | **NEIN** |
+| Straße, Nr. | Straße, Nr. | | Vor-/Nachname | |
+| PLZ Ort | PLZ Ort | | Straße, Nr. | |
+| Telefon | Telefon | | PLZ Ort | |
+| Mobil | Mobil | | Telefon | |
+| E-Mail | E-Mail | | Mobil | |
+| **Facharzt** | **Facharzt** | | **Angehörige** | |
+| Fachrichtung | Fachrichtung | | **JA** | **NEIN** |
+| Vor-/Nachname | Vor-/Nachname | | Vor-/Nachname | |
+| Straße, Nr. | Straße, Nr. | | Straße, Nr. | |
+| PLZ Ort | PLZ Ort | | PLZ Ort | |
+| Telefon | Telefon | | Telefon | |
+| Mobil | Mobil | | Mobil | |
+| E-Mail | E-Mail | | E-Mail | |
+| BSNR/LANR | BSNR/LANR | |  | |
+| **Facharzt** | **nicht-ärztlicher Therapeut** | | **Dienstleister** | |
+| Fachrichtung | Bsp. Physiotherapie, Ergotherapie | | Bsp. Physiotherapie, Ergotherapie | |
+| Vor-/Nachname | Vor-/Nachname | | Vor-/Nachname | |
+| Straße, Nr. | Straße, Nr. | | Straße, Nr. | |
+| PLZ Ort | PLZ Ort | | PLZ Ort | |
+| Telefon | Telefon | | Telefon | |
+| Mobil | Mobil | | Mobil | |
+| E-Mail | E-Mail | | E-Mail | |
+| BSNR/LANR |  | |  | |
 
-PLZ Ort
-
-Telefon
-
-Mobil
-
-E-Mail
-
-BSNR/LANR **Zahnarzt**
-
-Vor-/Nachname
-
-Straße, Nr.
-
-PLZ Ort
-
-Telefon
-
-Mobil
-
-E-Mail **Facharzt** Fachrichtung
-
-Vor-/Nachname
-
-Straße, Nr.
-
-PLZ Ort
-
-Telefon
-
-Mobil
-
-E-Mail
-
-BSNR/LANR **Facharzt** Fachrichtung
-
-Vor-/Nachname
-
-Straße, Nr.
-
-PLZ Ort
-
-Telefon
-
-Mobil
-
-E-Mail
-
-BSNR/LANR
-
-Anhang 1 zur Anlage 8  Vergütungsvertrag 2019  KV Nordrhein – nordrheinische Krankenkassen/-verbände
+Anhang 1 zur Anlage 8 Vergütungsvertrag 2019 KV Nordrhein – nordrheinische Krankenkassen/-verbände
 
 Anmerkungen:
 
-**Apotheke** Apothekenname
-
-Straße, Nr.
-
-PLZ Ort
-
-Telefon
-
-Mobil
-
-E-Mail **Facharzt** Fachrichtung
-
-Vor-/Nachname
-
-Straße, Nr.
-
-PLZ Ort
-
-Telefon
-
-Mobil
-
-E-Mail
-
-BSNR/LANR **nicht-ärztlicher Therapeut** Bsp. Physiotherapie, Ergotherapie
-
-Vor-/Nachname
-
-Straße, Nr.
-
-PLZ Ort
-
-Telefon
-
-Mobil
-
-E-Mail
-
 Körperschaft des öffentlichen Rechts
 
-#### Anhang 1: Dokumentationsbogen zur  besonderen Förderung der  Pflegeheimversorgung
+#### Anhang 1: Dokumentationsbogen zur besonderen Förderung der Pflegeheimversorgung
 
-Pflegegrad Grad der Behinderung Medikation: Gesamtanzahl der  Wirkstoffe Liegt eine Patientenverfügung vor?
+Pflegegrad [ ][ ][ ] **1 2 3 4 5** [ ][ ] Merkzeichen
 
-Geriatrisches Assessment  durchgeführt? Wann? Datum letzte Zahnuntersuchung: Heil-/Hilfsmittel benötigt?
+Grad der Behinderung in % Medikation: Gesamtanzahl der
+
+Wirkstoffe Liegt eine Patientenverfügung vor?
+
+Geriatrisches Assessment durchgeführt? Wann? Datum letzte Zahnuntersuchung: Heil-/Hilfsmittel benötigt?
 
 Welche?
 
-Impfstatus überprüft Grippeschutz vorhanden?
+Impfstatus überprüft [ ] **J** [ ] **N** Impfungen erforderlich. Grippeschutz vorhanden?
 
-**123**
+[ ]
 
-in %
-
-**JN**
-
-**gesetzlicher Betreuer**
-
-**JA** Vor-/Nachname
-
-Straße, Nr.
-
-PLZ Ort
-
-Telefon
-
-Mobil **Angehörige**
-
-**JA** Vor-/Nachname
-
-Straße, Nr.
-
-PLZ Ort
-
-Telefon
-
-Mobil
-
-E-Mail
-
-**Dienstleister**  Bsp. Physiotherapie, Ergotherapie
-
-Vor-/Nachname
-
-Straße, Nr.
-
-PLZ Ort
-
-Telefon
-
-Mobil
-
-E-Mail
-
-**4** **5**
-
-Merkzeichen
+[ ]
 
 Anzahl
 
-**JN**
+[ ] **JN** [ ]
 
-**JN**
+[ ] **JN** [ ]
 
-**JN**
+[ ] **JN** [ ]
 
-Impfungen erforderlich. **JN**
+[ ] **JN** [ ]
 
-**NEIN**
+[ ]
 
-**NEIN**
+[ ]

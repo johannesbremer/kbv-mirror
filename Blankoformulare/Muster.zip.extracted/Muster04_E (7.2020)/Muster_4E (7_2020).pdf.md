@@ -18,7 +18,7 @@ Fahrten zu Hospizen:
 
 **e)**
 
-**ambulante Behandlung** bei Merkzeichen „aG“, „BI“, „H“, Pflegegrad 3 mit dauerhafter Mobilitäts-beeinträchtigung, Pflegegrad 4 oder 5 **nur Taxi/Mietwagen***** (Fahrt mit KTW ist unter f) zu verordnen)***
+**ambulante Behandlung** bei Merkzeichen „aG“, „BI“, „H“, Pflegegrad 3 mit dauerhafter Mobilitätsbeeinträchtigung, Pflegegrad 4 oder 5 **nur Taxi/Mietwagen *(Fahrt mit KTW ist unter f) zu verordnen)***
 
 **b)**
 
@@ -62,7 +62,7 @@ vergleichbarer Ausnahmefall
 
 ***(Begründung unter 4. erforderlich)***
 
-**Genehmigungspflichtige Fahrten zu ambulanten Behandlungen** ***(vor Fahrtantritt der Krankenkasse vorzulegen)***
+**Genehmigungspflichtige Fahrten zu ambulanten Behandlungen *(vor Fahrtantritt der Krankenkasse vorzulegen)***
 
 **hochfrequente Behandlung**
 
@@ -70,9 +70,9 @@ Dialyse, onkol. Chemo- oder Strahlentherapie
 
 **dauerhafte Mobilitätsbeeinträchtigung vergleichbar mit b) und Behandlungsdauer**
 
-**mindestens 6 Monate***** (Begründung unter 4. erforderlich)***
+**mindestens 6 Monate *(Begründung unter 4. erforderlich)***
 
-**f) anderer Grund für Fahrt mit KTW**, z.B. fachgerechtes Lagern, Tragen, Heben erforderlich
+**f)** **anderer Grund für Fahrt mit KTW**, z.B. fachgerechtes Lagern, Tragen, Heben erforderlich
 
 ***(Begründung unter 3. und ggf. 4. erforderlich)***
 
@@ -80,7 +80,7 @@ Vertragsarztstempel / Unterschrift des Arztes
 
 **3. Art und Ausstattung der Beförderung**
 
-**4. Begründung/Sonstiges***** (z. B. Datum Aufnahme Krankenhaus, Gewicht***
+**4. Begründung/Sonstiges *(z. B. Datum Aufnahme Krankenhaus, Gewicht***
 
 ***bei Schwergewichttransport, Wartezeit, Gemeinschaftsfahrt, Ortsangabe, wenn***
 
@@ -88,11 +88,13 @@ Vertragsarztstempel / Unterschrift des Arztes
 
 **2. Behandlungstag/Behandlungsfrequenz und nächsterreichbare, geeignete Behandlungsstätte**
 
-Behandlungsstätte*** (Name, Ort)***
+Behandlungsstätte ***(Name, Ort)***
 
 vom/am
 
 x pro Woche, bis voraussichtlich
+
+/
 
 Name, Vorname des Versicherten
 
@@ -122,21 +124,17 @@ Stempel/Unterschrift des Transporteurs
 
 ***Bitte die Fahrt immer durch den Versicherten quittieren lassen!***
 
-**Abrechnungsdaten des Transporteurs**
+### Abrechnungsdaten des Transporteurs
 
 Datum
 
-Fahrtstrecke*** (von ... nach)***
+Fahrtstrecke ***(von ... nach)***
 
 Unterschrift des Versicherten
 
-Rück-
+Rückfahrt
 
-fahrt
-
-Hin-
-
-fahrt
+Hinfahrt
 
 Datum
 
@@ -198,13 +196,15 @@ nach
 
 ja
 
-**Bestätigung des Transporteurs**
+### Bestätigung des Transporteurs
 
-Die Krankenbeförderung wurde gemäß der obigen Bestätigung  durchgeführt.
+Die Krankenbeförderung wurde gemäß der obigen Bestätigung durchgeführt.
 
-**Bestätigung durch den Versicherten**
+### Bestätigung durch den Versicherten
 
 Ich bestätige die Durchführung der im Folgenden aufgeführten Fahrten
+
+,
 
 Gesamt-Brutto
 
@@ -215,6 +215,8 @@ Anzahl km
 Positionsnummer
 
 Anzahl km
+
+,
 
 Der Barcode enthält keine auf dem Formular nicht lesbaren Daten.
 

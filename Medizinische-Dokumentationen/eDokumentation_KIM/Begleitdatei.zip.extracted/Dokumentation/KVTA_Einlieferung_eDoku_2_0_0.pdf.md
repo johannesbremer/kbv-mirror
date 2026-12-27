@@ -5,11 +5,10 @@ element **einlieferung**
 | diagram |  |
 |---|---|
 | namespace | http://www.kv-telematik.de/1-Click/Meldung_Einlieferung/1.0.0 |
-| type | extension of |
-| children | **version guid bsnr** **testdaten** **lieferungs_zeitpunkt** **dokumenten_typ** **quartal** **anhang** |
+| type | extension of **Einlieferung_typ** |
+| children | **version guid bsnr testdaten lieferungs_zeitpunkt dokumenten_typ quartal anhang** |
 | annotation | documentation Einliefungsdokument für eDoku. |
 
-Einlieferung_typ
 
 ---
 
@@ -18,11 +17,11 @@ element **einlieferung/bsnr**
 | diagram |  |
 |---|---|
 | namespace | http://www.kv-telematik.de/1-Click/Meldung_Einlieferung/1.0.0 |
-| attributes | Name   Type   Use   Default   Fixed   Annotation V  **derived by: ** required |
+| attributes | Name   Type   Use   Default   Fixed   Annotation V   **derived by: xs:string**   required |
 
 attribute **einlieferung/bsnr/@V**
 
-| type | restriction of |
+| type | restriction of xs:string |
 |---|---|
 | facets | Kind  Value  Annotation maxLength  9   whiteSpace  collapse |
 
@@ -31,7 +30,7 @@ element **einlieferung/testdaten**
 | diagram |  |
 |---|---|
 | namespace | http://www.kv-telematik.de/1-Click/Meldung_Einlieferung/1.0.0 |
-| attributes | Name   Type   Use   Default   Fixed   Annotation V  **xs:boolean** required |
+| attributes | Name   Type   Use   Default   Fixed   Annotation V   **xs:boolean**   required |
 
 attribute **einlieferung/testdaten/@V**
 
@@ -43,14 +42,13 @@ element **einlieferung/lieferungs_zeitpunkt**
 | diagram |  |
 |---|---|
 | namespace | http://www.kv-telematik.de/1-Click/Meldung_Einlieferung/1.0.0 |
-| attributes | Name   Type   Use   Default   Fixed   Annotation V  **xs:dateTime** required |
+| attributes | Name   Type   Use   Default   Fixed   Annotation V   **xs:dateTime**   required |
 
 attribute **einlieferung/lieferungs_zeitpunkt/@V**
 
 | type | **xs:dateTime** |
 |---|---|
 
-xs:string xs:string
 
 ---
 
@@ -59,12 +57,12 @@ element **einlieferung/dokumenten_typ**
 | diagram |  |
 |---|---|
 | namespace | http://www.kv-telematik.de/1-Click/Meldung_Einlieferung/1.0.0 |
-| attributes | Name   Type   Use   Default   Fixed   Annotation V  **derived by: ** required |
-| annotation | documentation QSMG, QSHGV, QSHGVK, QSHLT oder QSKE (Wird als Schlüssel benutzt um das Dokument einer Gruppe von |
+| attributes | Name   Type   Use   Default   Fixed   Annotation V   **derived by: Abstrakt_dokumententyp_typ**   required |
+| annotation | documentation QSMG, QSHGV, QSHGVK, QSHLT oder QSKE (Wird als Schlüssel benutzt um das Dokument einer Gruppe von Dokumenten zuzuordnen). |
 
 attribute **einlieferung/dokumenten_typ/@V**
 
-| type | restriction of |
+| type | restriction of Abstrakt_dokumententyp_typ |
 |---|---|
 | facets | Kind  Value  Annotation enumeration  QSMG   enumeration  QSHGV   enumeration  QSHGVK   enumeration  QSHLT   enumeration  QSKE |
 
@@ -73,28 +71,27 @@ element **einlieferung/quartal**
 | diagram |  |
 |---|---|
 | namespace | http://www.kv-telematik.de/1-Click/Meldung_Einlieferung/1.0.0 |
-| attributes | Name   Type   Use   Default   Fixed   Annotation V  **derived by: ** required         appinfo <altova:exampleValues> |
-| annotation | documentation Abrechnungszeitraum mit Jahresangabe, z.B.: für 1 Quartal 2011 ist 2011- |
+| attributes | Name   Type   Use   Default   Fixed   Annotation V   **derived by: xs:string**   required         appinfo \<altova:exampleValues>  \<altova:example value="2011-1"/>  \<altova:example value="2011-2"/>  \<altova:example value="2011-3"/>  \<altova:example value="2011-4"/> \</altova:exampleValues> |
+| annotation | documentation Abrechnungszeitraum mit Jahresangabe, z.B.: für 1 Quartal 2011 ist 2011-1 zu übermitteln |
 
 attribute **einlieferung/quartal/@V**
 
-| type | restriction of |
+| type | restriction of **xs:string** |
 |---|---|
 
-Abstrakt_dokumententyp_typ Dokumenten zuzuordnen). Abstrakt_dokumententyp_typ xs:string value="2011-1"/> value="2011-2"/> value="2011-3"/> value="2011-4"/> </altova:exampleValues> 1 zu übermitteln xs:string
 
 ---
 
 | facets | Kind  Value  Annotation length  6 |
 |---|---|
-| annotation | appinfo <altova:exampleValues> |
+| annotation | appinfo \<altova:exampleValues>  \<altova:example value="2011-1"/>  \<altova:example value="2011-2"/>  \<altova:example value="2011-3"/>  \<altova:example value="2011-4"/> \</altova:exampleValues> |
 
 element **einlieferung/anhang**
 
 | diagram |  |
 |---|---|
 | namespace | http://www.kv-telematik.de/1-Click/Meldung_Einlieferung/1.0.0 |
-| attributes | Name   Type   Use   Default   Fixed  Annotation V  **xs:string** required |
+| attributes | Name   Type   Use   Default   Fixed   Annotation V   **xs:string**   required |
 | annotation | documentation eDoku Dokumente eines Types. |
 
 attribute **einlieferung/anhang/@V**
@@ -102,4 +99,4 @@ attribute **einlieferung/anhang/@V**
 | type | **xs:string** |
 |---|---|
 
-<altova:example value="2011-1"/> <altova:example value="2011-2"/> <altova:example value="2011-3"/> <altova:example value="2011-4"/> </altova:exampleValues>[XML Schema documentation generated by](http://www.altova.com/xmlspy)**[XMLSpy](http://www.altova.com/xmlspy)**[Schema Editor](http://www.altova.com/xmlspy)**[http://www.altova.com/xmlspy](http://www.altova.com/xmlspy)**[](http://www.altova.com/xmlspy)
+XML Schema documentation generated by **[XMLSpy](http://www.altova.com/xmlspy)** Schema Editor **[http://www.altova.com/xmlspy](http://www.altova.com/xmlspy)**

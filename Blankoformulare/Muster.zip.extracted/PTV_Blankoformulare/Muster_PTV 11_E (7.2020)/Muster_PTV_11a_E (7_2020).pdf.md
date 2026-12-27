@@ -1,9 +1,9 @@
-## Ihre individuelle Information zur Psychotherapeutischen  Sprechstunde
+## Ihre individuelle Information zur Psychotherapeutischen Sprechstunde
 Nähere Angaben zu den Empfehlungen
 
-Diagnose(n)/Verdachtsdiagnose(n)*** (im Klartext)***, weitere Hinweise zum Krankheitsbild und ggf. zu durchgeführten Maßnahmen
+Diagnose(n)/Verdachtsdiagnose(n) ***(im Klartext)***, weitere Hinweise zum Krankheitsbild und ggf. zu durchgeführten Maßnahmen
 
-**Ausfertigung Patient*in**
+**Ausfertigung Patient\*in**
 
 Datum
 
@@ -13,19 +13,21 @@ Datum
 
 ***Bitte legen Sie diese Information bei einer Weiterbehandlung vor.***
 
-Unterschrift Patient*in,
+Unterschrift Patient\*in,
 
-ggf. der gesetzlichen Vertreter*innen
+ggf. der gesetzlichen Vertreter\*innen
 
 Ausstellungsdatum
 
-Stempel / Unterschrift Therapeut*in
+Stempel / Unterschrift Therapeut\*in
 
 Datum oder ggf. Daten der letzten 50 Minuten der Sprechstunde
 
+,
+
 **Ergebnis der Psychotherapeutischen Sprechstunde**
 
-Bei Ihnen wurde(n) folgende Diagnose(n)/  Verdachtsdiagnose(n) festgestellt
+Bei Ihnen wurde(n) folgende Diagnose(n)/ Verdachtsdiagnose(n) festgestellt
 
 **Empfehlungen zum weiteren Vorgehen**
 
@@ -69,13 +71,13 @@ Bei Ihnen wurden keine Anhaltspunkte für eine
 
 behandlungsbedürftige psychische Störung festgestellt
 
-Die psychotherapeutische Behandlung kann in dieser Praxis  durchgeführt werden
+Die psychotherapeutische Behandlung kann in dieser Praxis durchgeführt werden
 
 Die psychotherapeutische Behandlung kann **NICHT** in
 
 dieser Praxis durchgeführt werden
 
-andere Maßnahmen außerhalb der gesetzlichen  Krankenversicherung
+andere Maßnahmen außerhalb der gesetzlichen Krankenversicherung
 
 ICD-10 - GM endständig
 
@@ -89,15 +91,19 @@ Ort
 
 Straße
 
-Name mitbehandelnde*r Ärztin/Arzt, Hausärztin/Hausarzt
+Name mitbehandelnde\*r Ärztin/Arzt, Hausärztin/Hausarzt
 
-**Erklärung Patient*in**
+**Erklärung Patient\*in**
 
 Eine Kopie dieser Information darf erhalten:
 
 Datum
 
 Uhrzeit
+
+:
+
+,
 
 ## PTV 11
 

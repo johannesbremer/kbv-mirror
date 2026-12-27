@@ -4,221 +4,35 @@
 
 #### Datenstand: 31.12.2025
 
-**Id Praxissoftware**
-
-256 **medavis RIS**
-
-280 **CGM MEDISTAR BLACK PRO**
-
-446 **WIN-RADIOLOG**
-
-254 **ORBIS®**
-
-210 **Medical Office**
-
-112 **TURBOMED**
-
-252 **CGM M1 PRO**
-
-216 **x.isynet**
-
-439 **eRIS**
-
-203 **ALBIS**
-
-343 **SAP Ambulatory Care Management**
-
-276 **RadCentre Billing (OPD)**
-
-462 **medatixx**
-
-**Anbieter**
-
-medavis GmbH
-
-CompuGroup Medical Deutschland AG
-
-medigration GmbH
-
-Dedalus HealthCare GmbH
-
-INDAMED EDV-Entwicklung und Vertrieb GmbH
-
-CompuGroup Medical Deutschland AG
-
-CompuGroup Medical Deutschland AG
-
-medatixx GmbH & Co. KG
-
-Digithurst Bildverarbeitungssysteme GmbH & Co. KG
-
-CompuGroup Medical Deutschland AG
-
-SAP SE
-
-Mesalvo Mannheim GmbH
-
-medatixx GmbH & Co. KG 1
-
-**Installationen 4.Q.2025**
-
-30
-
-18
-
-14
-
-11
-
-11
-
-8
-
-7
-
-7
-
-6
-
-6
-
-5
-
-5
-
-5
-
-**Installationen 3.Q.2025 Differenz**
-
-29
+| Id | Praxissoftware | Anbieter | Installationen 4.Q.2025 | Installationen 3.Q.2025 | Differenz |
+|---|---|---|---|---|---|
+| 256 | **medavis RIS** | medavis GmbH | 30 | 29 | 1 |
+| 280 | **CGM MEDISTAR BLACK PRO** | CompuGroup Medical Deutschland AG | 18 | 19 | -1 |
+| 446 | **WIN-RADIOLOG** | medigration GmbH | 14 | 14 | 0 |
+| 254 | **ORBIS®** | Dedalus HealthCare GmbH | 11 | 12 | -1 |
+| 210 | **Medical Office** | INDAMED EDV-Entwicklung und Vertrieb GmbH | 11 | 10 | 1 |
+| 112 | **TURBOMED** | CompuGroup Medical Deutschland AG | 8 | 8 | 0 |
+| 252 | **CGM M1 PRO** | CompuGroup Medical Deutschland AG | 7 | 8 | -1 |
+| 216 | **x.isynet** | medatixx GmbH & Co. KG | 7 | 7 | 0 |
+| 439 | **eRIS** | Digithurst Bildverarbeitungssysteme GmbH & Co. KG | 6 | 6 | 0 |
+| 203 | **ALBIS** | CompuGroup Medical Deutschland AG | 6 | 7 | -1 |
+| 343 | **SAP Ambulatory Care Management** | SAP SE | 5 | 5 | 0 |
+| 276 | **RadCentre Billing (OPD)** | Mesalvo Mannheim GmbH | 5 | 5 | 0 |
+| 462 | **medatixx** | medatixx GmbH & Co. KG | 5 | 5 | 0 |
 
 1
-
-19
-
--1
-
-14
-
-0
-
-12
-
--1
-
-10
-
-1
-
-8
-
-0
-
-8
-
--1
-
-7
-
-0
-
-6
-
-0
-
-7
-
--1
-
-5
-
-0
-
-5
-
-0
-
-5
-
-0
 
 
 ---
 
-**Id Praxissoftware**
-
-062 **EVA**
-
-457 **tomedo**
-
-243 **x.concept**
-
-135 **EL - Elaphe Longissima**
-
-488 **ETERNO Cloud (ehem. inSuite)**
-
-498 **T2med**
-
-230 **QMED.PRAXIS**
-
-**Anbieter**
-
-Abasoft EDV-Programme GmbH
-
-Zollsoft GmbH
-
-medatixx GmbH & Co. KG
-
-medatixx GmbH & Co. KG
-
-Doc Cirrus GmbH
-
-T2med GmbH & Co. KG
-
-Schwerdtner Medizin-Software GmbH
-
-**Installationen 4.Q.2025 Installationen 3.Q.2025 Differenz**
-
-5
-
-5
-
-0
-
-4
-
-3
-
-1
-
-4
-
-4
-
-0
-
-3
-
-3
-
-0
-
-3
-
-2
-
-1
-
-3
-
-3
-
-0
-
-3
-
-3
-
-0
+| Id | Praxissoftware | Anbieter | Installationen 4.Q.2025 | Installationen 3.Q.2025 | Differenz |
+|---|---|---|---|---|---|
+| 062 | **EVA** | Abasoft EDV-Programme GmbH | 5 | 5 | 0 |
+| 457 | **tomedo** | Zollsoft GmbH | 4 | 3 | 1 |
+| 243 | **x.concept** | medatixx GmbH & Co. KG | 4 | 4 | 0 |
+| 135 | **EL - Elaphe Longissima** | medatixx GmbH & Co. KG | 3 | 3 | 0 |
+| 488 | **ETERNO Cloud (ehem. inSuite)** | Doc Cirrus GmbH | 3 | 2 | 1 |
+| 498 | **T2med** | T2med GmbH & Co. KG | 3 | 3 | 0 |
+| 230 | **QMED.PRAXIS** | Schwerdtner Medizin-Software GmbH | 3 | 3 | 0 |
 
 2

@@ -30,7 +30,7 @@ ja, folgender Keim
 
 Logopädie
 
-Maßnahmen der Heilmitteltherapie zur Unterstützung der  Therapieziele im Rahmen der AKI
+Maßnahmen der Heilmitteltherapie zur Unterstützung der Therapieziele im Rahmen der AKI
 
 Physiotherapie
 
@@ -52,7 +52,7 @@ aktiv
 
 Ergotherapie
 
-Medizinische Behandlungspflege (ggf. Beiblatt nutzen)
+**Medizinische Behandlungspflege *(ggf. Beiblatt nutzen)***
 
 ### Therapieziele
 
@@ -64,7 +64,10 @@ Leistung
 
 Dauer
 
-tgl. wtl. mtl. vom bis
+| tgl. | wtl. | mtl. | vom |
+|---|---|---|---|
+
+bis
 
 **Benennung der zu erfassenden und zu bewertenden Vitalparameter**
 
@@ -88,6 +91,8 @@ Sonstige eingeleitete Maßnahmen (einschließlich weiterer Maßnahmen der AKI)
 
 Innendurch-messer in mm
 
+,
+
 Häufigkeit
 
 pro Tag
@@ -106,15 +111,25 @@ Substanz
 
 Hersteller
 
-| mit Beatmung |  | unter Spontanatmung |
-|---|---|---|
-| Dauer |  | Dauer |
-| Flow l/min |  | Flow l/min |
-| h/tgl. |  | h/tgl. |
+mit Beatmung
+
+Flow l/min
 
 Dauer
 
 h/tgl.
+
+Dauer
+
+h/tgl.
+
+Dauer
+
+h/tgl.
+
+unter Spontanatmung
+
+Flow l/min
 
 Mobilität
 

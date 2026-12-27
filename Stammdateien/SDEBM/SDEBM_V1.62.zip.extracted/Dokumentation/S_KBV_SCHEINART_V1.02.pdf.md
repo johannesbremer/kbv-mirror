@@ -8,25 +8,29 @@
 
 **gültig ab:**
 
-**Code** 00 0101 0102 0103 0104 20 21 23
-
+| Code | Bezeichnung |
+|---|---|
+| 00 | ambulante Behandlung |
+| 0101 | ambulante Behandlung |
+| 0102 | Überweisung |
+| 0103 | Belegärztliche Behandlung |
+| 0104 | Notfall/Vertretung |
+| 20 | Selbstausstellung |
+| 21 | Auftragsleistungen |
+| 23 | Konsiliaruntersuchung |
 | 24 | Mit-/Weiterbehandlung |
-|---|---|
-| 26 | Stationäre Mitbehandlung, Vergütung nach ambulanten |
-
-27
-
-28
-
-30 31 32 41 42 43
-
-44
-
+| 26 | Stationäre Mitbehandlung, Vergütung nach ambulanten Grundsätzen |
+| 27 | Überweisungs-/Abrechnungsschein für Laboratoriumsuntersuchungen als Auftragsleistung |
+| 28 | Anforderungschein für Laboratoriumsuntersuchungen bei Laborgemeinschaften |
+| 30 | Belegärztliche Behandlung |
+| 31 | Belegärztliche Mitbehandlung |
+| 32 | Urlaubs-/Krankheitsvertretung bei belegärztlicher Behandlung |
+| 41 | Ärztlicher Notfalldienst |
+| 42 | Urlaubs-/Krankheitsvertretung |
+| 43 | Notfall |
+| 44 | Notfalldienst mit Taxi |
 | 45 | Notarzt-/Rettungswagen |
-|---|---|
 | 46 | Zentraler Notfalldienst |
-
-Schlüsseltabelle: S_KBV_SCHEINART
 
 **1.2.276.0.76.5.235**
 
@@ -34,10 +38,4 @@ Schlüsseltabelle: S_KBV_SCHEINART
 
 **01.10.2008**
 
-**Bezeichnung** ambulante Behandlung ambulante Behandlung Überweisung Belegärztliche Behandlung Notfall/Vertretung
-
-Selbstausstellung Auftragsleistungen Konsiliaruntersuchung
-
-Grundsätzen Überweisungs-/Abrechnungsschein für Laboratoriumsuntersuchungen als Auftragsleistung Anforderungschein für Laboratoriumsuntersuchungen bei Laborgemeinschaften Belegärztliche Behandlung Belegärztliche Mitbehandlung Urlaubs-/Krankheitsvertretung bei belegärztlicher Behandlung Ärztlicher Notfalldienst Urlaubs-/Krankheitsvertretung
-
-Notfall Notfalldienst mit Taxi 1
+Schlüsseltabelle: S_KBV_SCHEINART 1

@@ -1,18 +1,18 @@
 # INTEROPERABILITÄT
 
-32. ANBIETERMEETING DER KBV
-1. OKTOBER 2026
+# 32. ANBIETERMEETING DER KBV
 
-### MAXIMILIAN REITH
+# 1. OKTOBER 2026
 
-### TEAM INTEROPERABILITÄT
+MAXIMILIAN REITH
+
+TEAM INTEROPERABILITÄT
 
 
 ---
 
-# - KERNDATENSATZ
-
-# - EHDS UPDATE
+- ↗ **KERNDATENSATZ**
+- ↗ **EHDS UPDATE**
 
 **INTEROPERABILITÄT**
 
@@ -23,9 +23,8 @@ SEITE 2
 
 ---
 
-# - KERNDATENSATZ
-
-# - EHDS UPDATE
+- ↗ **KERNDATENSATZ**
+- ↗ **EHDS UPDATE**
 
 **INTEROPERABILITÄT**
 
@@ -42,7 +41,7 @@ SEITE 3
 
 # Unterschiede in Spezifikationen für das gleiche Informationsobjekt
 
-- **KERNDATENSATZ**
+- ↗ **KERNDATENSATZ**
 
 **INTEROPERABILITÄT**
 
@@ -55,29 +54,21 @@ SEITE 4
 
 ## Herausforderung
 
-## Gründe
+Gründe
 
-## - Use-Cases
+- › Use-Cases
+- › Ambulant vs Stationär vs Zahnärztlich vs Unfall vs …
+- › Datenschutz
+- › Zeitlicher Druck
+- › Fehlende zentrale Abstimmungsstelle
+- › Parallele Entwicklung ähnlicher Spezifikationen
 
-## - Ambulant vs Stationär vs Zahnärztlich vs Unfall vs
+Folgen
 
-## - Datenschutz
-
-## - Zeitlicher Druck
-
-## - Fehlende zentrale Abstimmungsstelle
-
-## - Parallele Entwicklung ähnlicher Spezifikationen
-
-## Folgen
-
-## - Langsamere Umsetzung
-
-## - Höhere Kosten
-
-## - Geringere Interoperabilität
-
-- **KERNDATENSATZ**
+- › Langsamere Umsetzung
+- › Höhere Kosten
+- › Geringere Interoperabilität
+- ↗ **KERNDATENSATZ**
 
 **INTEROPERABILITÄT**
 
@@ -90,27 +81,20 @@ SEITE 5
 
 ## Idee
 
-## Eine einheitliche Profilierung von Kernprofilen zur direkten Nutzung
+Eine einheitliche Profilierung von Kernprofilen zur direkten Nutzung
 
 Anzahl der Profile bspw. für einen Patienten wird stark reduziert
 
-## Ziele
+Ziele
 
-## - Informationsmodell für Deutschland
-
-## - Einheitliche Profilierung für Deutschland
-
-## - Administrative Informationen
-
-## - Fachliche Informationen
-
-## - Reduzierung der Implementationskosten
-
-## - Zeit
-
-## - Aufwand
-
-- **KERNDATENSATZ**
+- › Informationsmodell für Deutschland
+- › Einheitliche Profilierung für Deutschland
+- › Administrative Informationen
+- › Fachliche Informationen
+- › Reduzierung der Implementationskosten
+- › Zeit
+- › Aufwand
+- ↗ **KERNDATENSATZ**
 
 **INTEROPERABILITÄT**
 
@@ -123,31 +107,23 @@ SEITE 6
 
 ## Was ist ein Kerndatensatz?
 
-## Idee
+Idee
 
-## - National einheitliches Informationsmodell
+- › National einheitliches Informationsmodell
+- › Harmonisiertes Set von klinischen und/oder gesundheitsbezogenen Datenelementen
+- › Über mehrere Anwendungsfälle hinweg
 
-## - Harmonisiertes Set von klinischen und/oder gesundheitsbezogenen Datenelementen
+Kleinster gemeinsamer Nenner / Nationaler Konsens
 
-## - Über mehrere Anwendungsfälle hinweg
+Übliche Komponenten
 
-## Kleinster gemeinsamer Nenner / Nationaler Konsens
-
-## Übliche Komponenten
-
-## - Nationales Informationsmodell
-
-- Inkl. Terminologievorgaben
-
-## - Kardinalitäten
-
-## - Eine abgeleitete Spezifikation
-
-## - Oder einfach mehrere Profile
-
-## - IG
-
-- **KERNDATENSATZ**
+- › Nationales Informationsmodell
+- › Inkl. Terminologievorgaben
+- › Kardinalitäten
+- › Eine abgeleitete Spezifikation
+- › Oder einfach mehrere Profile
+- › IG
+- ↗ **KERNDATENSATZ**
 
 **INTEROPERABILITÄT**
 
@@ -160,31 +136,22 @@ SEITE 7
 
 ## Aufbau Kerndatensatz
 
-## Eine mögliche Umsetzung:
+Eine mögliche Umsetzung:
 
-## - Base
-
-## - Sammlung von allen möglichen deutschlandspezifischen Informationen
-
+- › Base
+- › Sammlung von allen möglichen deutschlandspezifischen Informationen
 - z.B. Allen bekannten deutschlandüblichen Identifiern
 - z.B. Allen bekannten deutschlandüblichen Extensions
 - z.B. Allen bekannten deutschlandüblichen Terminologien
+- …
+- › Core
 
--
+Sammlung von Use-Case spezifischen Profilen
 
-## - Core
-
-## Sammlung von Use-Case spezifischen Profilen
-
-## - Ableitung von Base
-
-## - Einschränkung von Base
-
-## - Direkte Verwendung ohne
-
-**Ableitung** und **Änderung**
-
-- **KERNDATENSATZ**
+- › Ableitung von Base
+- › Einschränkung von Base
+- › Direkte Verwendung ohne **Ableitung** und **Änderung**
+- ↗ **KERNDATENSATZ**
 
 **INTEROPERABILITÄT**
 
@@ -197,33 +164,24 @@ SEITE 8
 
 ## Derzeitiger Stand
 
-## KIG AK Governance für Kernprofile
+KIG AK Governance für Kernprofile
 
-## November 2024 – Februar 2025
+November 2024 – Februar 2025
 
-## - Europäisches Alignment sicherstellen
-
-## - Nationale Governancestruktur etablieren (KIG als koordinierende Instanz)
-
-## - Relevante Stakeholder verbindlich einbinden
-
-## - Personal aufbauen und qualifizieren
-
-## - Verbindliches Abstimmungsverfahren auf Basis des HL7-Ballotings einführen
-
-## - Nationale Kernprofile und Kerndatensätze definieren
-
-## - Verantwortlichkeiten für Terminologien festlegen
-
-## - Vergleichbarkeit und Transparenz von Profilen verbessern
-
-## - Verbindliche Release- und Versionszyklen etablieren
-
-## - Verwendung von Kernprofilen in Versorgung, Forschung und gesetzlichen Vorgaben fördern
+- › Europäisches Alignment sicherstellen
+- › Nationale Governancestruktur etablieren (KIG als koordinierende Instanz)
+- › Relevante Stakeholder verbindlich einbinden
+- › Personal aufbauen und qualifizieren
+- › Verbindliches Abstimmungsverfahren auf Basis des HL7-Ballotings einführen
+- › Nationale Kernprofile und Kerndatensätze definieren
+- › Verantwortlichkeiten für Terminologien festlegen
+- › Vergleichbarkeit und Transparenz von Profilen verbessern
+- › Verbindliche Release- und Versionszyklen etablieren
+- › Verwendung von Kernprofilen in Versorgung, Forschung und gesetzlichen Vorgaben fördern
 
 [https://www.ina.gematik.de/community-hub/vernetzen-mitwirken/arbeitskreise/governance-fuer-kernprofile](https://www.ina.gematik.de/community-hub/vernetzen-mitwirken/arbeitskreise/governance-fuer-kernprofile)
 
-- **KERNDATENSATZ**
+- ↗ **KERNDATENSATZ**
 
 **INTEROPERABILITÄT**
 
@@ -236,29 +194,21 @@ SEITE 9
 
 ## Derzeitiger Stand
 
-## Workshopreihe „Kernprofile für Deutschland“
+Workshopreihe „Kernprofile für Deutschland“
 
-## KIG, fbeta und Gefyra
+KIG, fbeta und Gefyra
 
-## Februar 2026 – Juli 2026
+Februar 2026 – Juli 2026
 
-- Kernprofile sollten als stabile, generische Baseline modelliert werden, die einen
-
-## - sektorübergreifend tragfähigen Minimalkonsens beschreibt
-
-- Bisher bestehende Profile sind nicht aufwandsfrei als Kernprofil nachnutzbar
-
-## - Kernprofile benötigen ein begleitendes Rollen- und Obligationmodell
-
-## - Release-Zyklen der Kernprofile müssen mit den Umsetzungszeiträumen verbindlicher
-
-## - Spezifikationen abgestimmt sein
-
-## - Vorschlag für eine Prioritätsliste von Kernprofilen
+- › Kernprofile sollten als stabile, generische Baseline modelliert werden, die einen sektorübergreifend tragfähigen Minimalkonsens beschreibt
+- › Bisher bestehende Profile sind nicht aufwandsfrei als Kernprofil nachnutzbar
+- › Kernprofile benötigen ein begleitendes Rollen- und Obligationmodell
+- › Release-Zyklen der Kernprofile müssen mit den Umsetzungszeiträumen verbindlicher Spezifikationen abgestimmt sein
+- › Vorschlag für eine Prioritätsliste von Kernprofilen
 
 Quelle: [https://www.ina.gematik.de/iop-themenwelten/nationale-internationale-entwicklungen/kernprofile](https://www.ina.gematik.de/iop-themenwelten/nationale-internationale-entwicklungen/kernprofile)
 
-- **KERNDATENSATZ**
+- ↗ **KERNDATENSATZ**
 
 **INTEROPERABILITÄT**
 
@@ -275,13 +225,15 @@ SEITE 10
 
 # Start Kommentierung 19.10.26
 
-Wie Kernprofile umgesetzt werden sollen, wer wofür verantwortlich ist, wer eingebunden wird  sowie Antworten auf weitere Governance-Fragen finden Sie im Whitepaper zur Governance für
+# Wie Kernprofile umgesetzt werden sollen, wer wofür verantwortlich ist, wer eingebunden wird
+
+sowie Antworten auf weitere Governance-Fragen finden Sie im Whitepaper zur Governance für
 
 # Kernprofile.
 
 Quelle: [https://www.ina.gematik.de/iop-themenwelten/nationale-internationale-entwicklungen/kernprofile](https://www.ina.gematik.de/iop-themenwelten/nationale-internationale-entwicklungen/kernprofile)
 
-- **KERNDATENSATZ**
+- ↗ **KERNDATENSATZ**
 
 **INTEROPERABILITÄT**
 
@@ -292,9 +244,8 @@ SEITE 11
 
 ---
 
-# - KERNDATENSATZ
-
-# - EHDS UPDATE
+- ↗ **KERNDATENSATZ**
+- ↗ **EHDS UPDATE**
 
 **INTEROPERABILITÄT**
 
@@ -307,7 +258,7 @@ SEITE 12
 
 ## EHDS D5.1
 
-- **EHDS**
+- ↗ **EHDS**
 
 ## Definiert fachliche und
 
@@ -333,29 +284,29 @@ SEITE 12
 
 ## Components
 
-- Terminologie Komponente
-- Identitäts und
+- Terminologie-Komponente
+- Identitäts- und
 
 Authentifizierungskomponente
 
-- Dokumenten und
+- Dokumenten- und
 
 Datenaustauschkomponente
 
-- Metadaten Komponente
-- Security und Audit Komponente
+- Metadaten-Komponente
+- Security- und Audit-Komponente
 
 ## EISC
 
-## European Interoperability  Software Component
+## European Interoperability Software Component
 
-## European Logging Software  Component
+## European Logging Software Component
 
-## Fachliche  Informationsmodelle
+## Fachliche Informationsmodelle
 
-## Politik EHN
+Politik EHN
 
-## Rolle:
+Rolle:
 
 **INTEROPERABILITÄT**
 
@@ -368,21 +319,19 @@ SEITE 13
 
 ## EHDS D5.1
 
-## Keine großen inhaltlichen Änderungen
+Keine großen inhaltlichen Änderungen
 
-## Hauptsächlich Klarstellungen:
+Hauptsächlich Klarstellungen:
 
-## It is important to note that this document contains only recommendations of these functional
+It is **important** to note that this document contains only recommendations of these functional requirements for the **EHR systems' harmonised components** (D5.1 2.1 S.14)
 
-requirements for the **EHR systems' harmonised components** (D5.1 2.1 S.14)
+**Scope / User Story**
 
-## Scope / User Story
-
-## John Doe arrives at a new healthcare facility for a scheduled cardiology review … (D5.1 3.1.1 S.18)
+John Doe arrives at a new **healthcare facility** for a scheduled cardiology review … (D5.1 3.1.1 S.18)
 
 Weiterhin nicht absolut klar, ob es sich auch um PVS-Systeme handelt.
 
-- **EHDS**
+- ↗ **EHDS**
 
 **INTEROPERABILITÄT**
 
@@ -395,23 +344,16 @@ SEITE 14
 
 ## EHDS D5.2
 
-## Data Quality Metadaten hinzugefügt
+Data Quality Metadaten hinzugefügt
 
-## - Qualitätsdimensionen
-
-## - Vollständigkeit
-
-## - Korrektheit
-
-## - Konsistenz
-
-## - Aktualität
-
-## - Eindeutigkeit
-
-## - Nachvollziehbarkeit (Traceability)
-
-- **EHDS**
+- › **Qualitätsdimensionen**
+- › Vollständigkeit
+- › Korrektheit
+- › Konsistenz
+- › Aktualität
+- › Eindeutigkeit
+- › Nachvollziehbarkeit (Traceability)
+- ↗ **EHDS**
 
 **INTEROPERABILITÄT**
 
@@ -424,27 +366,17 @@ SEITE 15
 
 ## EHDS D5.2
 
-## Data Quality Metadaten hinzugefügt
+Data Quality Metadaten hinzugefügt
 
-## - Qualitätsüberwachung & Validierung
-
-## - Automatisierte Prüfungen und Validierungsregeln
-
-## - Kontinuierliches Monitoring der Metadatenqualität
-
-## - Unterstützung von Konformitätsbewertungen (Conformance
-
-Assessment)
-
-## - Governance & Verantwortlichkeiten
-
-## - Klare Rollen für Pflege und Qualitätssicherung
-
-## - Verantwortlichkeiten für Korrekturen und Updates
-
-## - Regelmäßige Qualitätssicherung über den gesamten Lebenszyklus
-
-- **EHDS**
+- › **Qualitätsüberwachung & Validierung**
+- › Automatisierte Prüfungen und Validierungsregeln
+- › Kontinuierliches Monitoring der Metadatenqualität
+- › Unterstützung von Konformitätsbewertungen (Conformance Assessment)
+- › **Governance & Verantwortlichkeiten**
+- › Klare Rollen für Pflege und Qualitätssicherung
+- › Verantwortlichkeiten für Korrekturen und Updates
+- › Regelmäßige Qualitätssicherung über den gesamten Lebenszyklus
+- ↗ **EHDS**
 
 **INTEROPERABILITÄT**
 

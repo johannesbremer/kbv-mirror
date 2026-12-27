@@ -4,7 +4,7 @@
 
 **DEZERNAT DIGITALISIERUNG UND IT**
 
-**19. DEZEMBER 2026**
+**26. DEZEMBER 2026**
 
 **KENNZEICHNUNG: ÖFFENTLICH**
 
@@ -13,10 +13,12 @@
 
 ---
 
-|  | Arzt-Patienten- |  | Prüfnummer(n) |  | unterstützte |
+| Kontaktdaten | Arzt-Patienten-Kontakt (APK) | Prüfnummer(n) | Prüfnummer(n) gültig bis | zertifiziert für | unterstützte Betriebssysteme |
 |---|---|---|---|---|---|
-| **Kontaktdaten** |  | **Prüfnummer(n)** |  | **zertifiziert für** |  |
-|  | **Kontakt (APK)** |  | **gültig bis** |  | **Betriebssysteme** |
+|  | System mit APK | Y/1/2612/36/775 | 30.11.2029 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System mit APK | Y/202/2610/36/781 | 30.09.2029 | Satzart: Ambulante Behandlung Satzart: Überweisung |  |
+|  | System mit APK | Y/1/2604/36/774 | 31.03.2029 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System ohne APK | Y/201/2601/36/770 | 31.12.2028 | Satzart: Überweisung Satzart: Notfall/ Notfalldienst |  |
 
 **ClinicOS**
 
@@ -30,55 +32,31 @@
 
 **CGM Praxis**
 
-**CompuGroup Medical Deutschland**
+**CompuGroup Medical Deutschland** **AG** Maria Trost 21 56070 Koblenz
 
-**AG** Maria Trost 21 56070 Koblenz
-
-Internet: one.cgm.com
-
-**Patho.Net**
+Internet: one.cgm.com **Patho.Net**
 
 **Sonic Healthcare Germany GmbH &** **Co. KG** Mecklenburgische Straße 28 14197 Berlin Internet: www.sonichealthcare.de
 
-Seite 2 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 19. Dezember 2026
-
-System mit APK
-
-System mit APK
-
-System mit APK
-
-System ohne APK
-
-Y/1/2612/36/775
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 30.11.2029 Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Seite 2 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 26. Dezember 2026
 
 Linux Mac OS Windows
 
-Linux Satzart: Ambulante Behandlung Y/202/2610/36/781 30.09.2029
+Linux Mac OS Windows
 
-Mac OS Satzart: Überweisung
+Mac OS Windows
 
-Windows
-
-Satzart: Ambulante Behandlung Satzart: Überweisung
-
-Mac OS Y/1/2604/36/774 31.03.2029 Satzart: Belegärztliche Behandlung Windows Satzart: Notfall / Notfalldienst
-
-Linux Satzart: Überweisung Y/201/2601/36/770 31.12.2028
-
-Mac OS Satzart: Notfall/ Notfalldienst
-
-Windows
+Linux Mac OS Windows
 
 
 ---
 
-|  | Arzt-Patienten- |  | Prüfnummer(n) |  | unterstützte |
+| Kontaktdaten | Arzt-Patienten-Kontakt (APK) | Prüfnummer(n) | Prüfnummer(n) gültig bis | zertifiziert für | unterstützte Betriebssysteme |
 |---|---|---|---|---|---|
-| **Kontaktdaten** |  | **Prüfnummer(n)** |  | **zertifiziert für** |  |
-|  | **Kontakt (APK)** |  | **gültig bis** |  | **Betriebssysteme** |
+|  | System mit APK | Y/1/2509/36/768 | 31.08.2028 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System ohne APK | Y/207/2507/36/769 | 30.06.2028 | Satzart: Überweisung |  |
+|  | System mit APK | Y/1/2405/38/677 | 30.06.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System mit APK | Y/1/2404/36/752 | 31.03.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
 
 **tomedo.air**
 
@@ -94,51 +72,27 @@ Windows
 
 **INFINITYQ HEALTH**
 
-**CROSSSOFT. GmbH** Knooper Weg 126/128 Hofgebäude
+**CROSSSOFT. GmbH** Knooper Weg 126/128 Hofgebäude 24105 Kiel Internet: www.crosssoft.de
 
-24105 Kiel Internet: www.crosssoft.de
-
-System mit APK
-
-System ohne APK
-
-System mit APK
-
-System mit APK
-
-Seite 3 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 19. Dezember 2026
-
-Y/1/2509/36/768
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 31.08.2028 Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Seite 3 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 26. Dezember 2026
 
 Mac OS Windows
 
-Y/207/2507/36/769
+iOS/Android Mac OS Windows
 
-Y/1/2405/38/677
+iOS/Android Linux Mac OS Sonstige Windows
 
-Y/1/2404/36/752
-
-iOS/Android 30.06.2028 Satzart: Überweisung
-
-Mac OS Windows
-
-iOS/Android Satzart: Ambulante Behandlung Linux Satzart: Überweisung 30.06.2027
-
-Mac OS Satzart: Belegärztliche Behandlung Sonstige Satzart: Notfall / Notfalldienst Windows
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 31.03.2027
-
-Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Windows
 
 
 ---
 
-|  | Arzt-Patienten- |  | Prüfnummer(n) |  | unterstützte |
+| Kontaktdaten | Arzt-Patienten-Kontakt (APK) | Prüfnummer(n) | Prüfnummer(n) gültig bis | zertifiziert für | unterstützte Betriebssysteme |
 |---|---|---|---|---|---|
-| **Kontaktdaten** |  | **Prüfnummer(n)** |  | **zertifiziert für** |  |
-|  | **Kontakt (APK)** |  | **gültig bis** |  | **Betriebssysteme** |
+|  | System mit APK | Y/1/2404/36/701 | 31.03.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System ohne APK | Y/201/2609/37/702 | 30.09.2029 | Satzart: Überweisung Satzart: Notfall/ Notfalldienst |  |
+|  | System mit APK | Y/1/2509/36/630 | 31.08.2028 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System mit APK | Y/1/2504/36/642 | 31.03.2028 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
 
 **garrioPRO**
 
@@ -146,56 +100,35 @@ Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
 
 **Co-Fox Pathologie (LIMS)**
 
-**Co-Fox GmbH** Wilhelm-Saucke-Straße 12 29227 Celle Internet: co-fox.de
+**Co-Fox GmbH** Wilhelm-Saucke-Straße 12 29227 Celle
+
+Internet: co-fox.de
 
 **theHub**
 
-**Fresenius Medical Care Deutschland** **GmbH** Else-Kröner-Str. 3 61352 Bad Homburg Internet: www.freseniusmedicalcare.com
+**Fresenius Medical Care Deutschland** **GmbH** Else-Kröner-Str. 3 61352 Bad Homburg Internet: www.freseniusmedicalcare.com **DynaMed**
 
-**DynaMed**
+**IMA-Systems Information-** **Technology GmbH** Römerstraße 2 A-6900 Bregenz Internet: www.ima-systems.com
 
-System mit APK
-
-System ohne APK
-
-System mit APK
-
-**IMA-Systems Information-** **Technology GmbH**
-
-System mit APK Römerstraße 2 A-6900 Bregenz Internet: www.ima-systems.com
-
-Seite 4 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 19. Dezember 2026
-
-Y/1/2404/36/701
-
-Y/201/2609/37/702 31.03.2027
-
-30.09.2029
-
-Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
-
-Satzart: Überweisung Satzart: Notfall/ Notfalldienst
+Seite 4 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 26. Dezember 2026
 
 Linux Mac OS Windows
 
 iOS/Android Linux Mac OS Windows
 
-iOS/Android Satzart: Ambulante Behandlung Linux Satzart: Überweisung Y/1/2509/36/630 31.08.2028
+iOS/Android Linux Mac OS Sonstige Windows
 
-Mac OS Satzart: Belegärztliche Behandlung Sonstige Satzart: Notfall / Notfalldienst Windows
-
-Satzart: Ambulante Behandlung Satzart: Überweisung Y/1/2504/36/642 31.03.2028
-
-Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Windows
 
 
 ---
 
-|  | Arzt-Patienten- |  | Prüfnummer(n) |  | unterstützte |
+| Kontaktdaten | Arzt-Patienten-Kontakt (APK) | Prüfnummer(n) | Prüfnummer(n) gültig bis | zertifiziert für | unterstützte Betriebssysteme |
 |---|---|---|---|---|---|
-| **Kontaktdaten** |  | **Prüfnummer(n)** |  | **zertifiziert für** |  |
-|  | **Kontakt (APK)** |  | **gültig bis** |  | **Betriebssysteme** |
 |  | System ohne APK | Y/200/2407/36/673 | 30.06.2027 | Satzart: Überweisung |  |
+|  | System mit APK | Y/1/2409/36/616 | 31.08.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System ohne APK | Y/200/2606/37/643 | 30.06.2029 | Satzart: Überweisung |  |
+|  | System mit APK | Y/202/2607/36/609 | 30.06.2029 | Satzart: Ambulante Behandlung Satzart: Überweisung |  |
 
 **JPC ZytoLab**
 
@@ -209,29 +142,13 @@ Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
 
 **labdock GmbH** Helenenstieg 4 22765 Hamburg
 
-System mit APK
-
-System ohne APK
-
 Internet: www.labdock.de
 
 **GenLAB8**
 
-**projodis GmbH** Gebrüder-Freitag-Straße 1
+**projodis GmbH** Gebrüder-Freitag-Straße 1 35510 Butzbach Internet: [http://www.projodis.com](http://www.projodis.com)
 
-System mit APK 35510 Butzbach Internet: [http://www.projodis.com](http://www.projodis.com)
-
-Seite 5 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 19. Dezember 2026
-
-Y/1/2409/36/616
-
-Y/200/2606/37/643 31.08.2027
-
-30.06.2029
-
-Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
-
-Satzart: Überweisung
+Seite 5 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 26. Dezember 2026
 
 Windows
 
@@ -239,17 +156,17 @@ iOS/Android Linux Mac OS Windows
 
 Linux Mac OS Windows
 
-Satzart: Ambulante Behandlung Y/202/2607/36/609 30.06.2029
-
-Windows Satzart: Überweisung
+Windows
 
 
 ---
 
-|  | Arzt-Patienten- |  | Prüfnummer(n) |  | unterstützte |
+| Kontaktdaten | Arzt-Patienten-Kontakt (APK) | Prüfnummer(n) | Prüfnummer(n) gültig bis | zertifiziert für | unterstützte Betriebssysteme |
 |---|---|---|---|---|---|
-| **Kontaktdaten** |  | **Prüfnummer(n)** |  | **zertifiziert für** |  |
-|  | **Kontakt (APK)** |  | **gültig bis** |  | **Betriebssysteme** |
+|  | System mit APK | Y/1/2607/36/637 | 30.06.2029 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System mit APK | Y/203/2607/36/636 | 30.06.2029 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Notfall/ Notfalldienst |  |
+|  | System mit APK | Y/1/2507/36/626 | 30.06.2028 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System ohne APK | Y/200/2607/36/525 | 30.06.2029 | Satzart: Überweisung |  |
 
 **Xplore RIS**
 
@@ -267,29 +184,7 @@ Windows Satzart: Überweisung
 
 **BS software development GmbH &** **Co.KG** Blaubeurer Straße 71 89077 Ulm Internet: www.bs-sd.de
 
-Seite 6 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 19. Dezember 2026
-
-System mit APK
-
-System mit APK
-
-System mit APK
-
-System ohne APK
-
-Y/203/2607/36/636
-
-Y/200/2607/36/525
-
-Y/1/2607/36/637
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 30.06.2029 Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
-
-Satzart: Ambulante Behandlung 30.06.2029 Satzart: Überweisung Satzart: Notfall/ Notfalldienst
-
-Satzart: Ambulante Behandlung Satzart: Überweisung Y/1/2507/36/626 30.06.2028 Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
-
-30.06.2029 Satzart: Überweisung
+Seite 6 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 26. Dezember 2026
 
 Windows
 
@@ -302,10 +197,12 @@ Mac OS Windows
 
 ---
 
-|  | Arzt-Patienten- |  | Prüfnummer(n) |  | unterstützte |
+| Kontaktdaten | Arzt-Patienten-Kontakt (APK) | Prüfnummer(n) | Prüfnummer(n) gültig bis | zertifiziert für | unterstützte Betriebssysteme |
 |---|---|---|---|---|---|
-| **Kontaktdaten** |  | **Prüfnummer(n)** |  | **zertifiziert für** |  |
-|  | **Kontakt (APK)** |  | **gültig bis** |  | **Betriebssysteme** |
+|  | System mit APK | Y/1/2401/36/602 | 31.12.2026 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System ohne APK | Y/203/2507/36/493 | 30.06.2028 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Notfall/ Notfalldienst |  |
+|  | System mit APK | Y/1/2501/36/498 Y/500/2501/36/498 | 31.12.2027 31.12.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst SADT |  |
+|  | System ohne APK | Y/207/2501/36/478 | 31.12.2027 | Satzart: Überweisung |  |
 
 **apraxos**
 
@@ -325,49 +222,25 @@ Mac OS Windows
 
 Klosteranger 15 83629 Weyarn
 
-Seite 7 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 19. Dezember 2026
-
-System mit APK
-
-System ohne APK
-
-System mit APK
-
-System ohne APK
-
-Y/1/2401/36/602
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 31.12.2026 Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Seite 7 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 26. Dezember 2026
 
 Linux
 
-Y/203/2507/36/493
+Linux Sonstige Windows
 
-Y/1/2501/36/498 Y/500/2501/36/498
-
-Satzart: Ambulante Behandlung Linux 30.06.2028 Satzart: Überweisung
-
-Sonstige Satzart: Notfall/ Notfalldienst
-
-Windows
-
-Satzart: Ambulante Behandlung iOS/Android Satzart: Überweisung 31.12.2027
-
-Linux Satzart: Belegärztliche Behandlung 31.12.2027
-
-Mac OS Satzart: Notfall / Notfalldienst Windows SADT
-
-Y/207/2501/36/478 31.12.2027 Satzart: Überweisung
+iOS/Android Linux Mac OS Windows
 
 Windows
 
 
 ---
 
-|  | Arzt-Patienten- |  | Prüfnummer(n) |  | unterstützte |
+| Kontaktdaten | Arzt-Patienten-Kontakt (APK) | Prüfnummer(n) | Prüfnummer(n) gültig bis | zertifiziert für | unterstützte Betriebssysteme |
 |---|---|---|---|---|---|
-| **Kontaktdaten** |  | **Prüfnummer(n)** |  | **zertifiziert für** |  |
-|  | **Kontakt (APK)** |  | **gültig bis** |  | **Betriebssysteme** |
+|  | System mit APK | Y/1/2407/36/488 | 30.06.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System mit APK | Y/1/2407/36/494 | 30.06.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System mit APK | Y/1/2401/36/487 | 31.12.2026 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System ohne APK | Y/200/2402/36/466 | 31.01.2027 | Satzart: Überweisung |  |
 
 **ETERNO Cloud**
 
@@ -377,41 +250,17 @@ Windows
 
 **Müritz COMP Greifswald** **Computersystemhaus GmbH** An der Jungfernwiese 2 17489 Greifswald Internet: www.med4win.de
 
-System mit APK
-
-System mit APK
-
 **NEXUS RIS**
 
-**NEXUS / CHILI GmbH** Friedrich-Ebert-Str. 2
-
-System mit APK 69221 Dossenheim
+**NEXUS / CHILI GmbH** Friedrich-Ebert-Str. 2 69221 Dossenheim
 
 Internet: [https://www.nexus-](https://www.nexus-) chili.com
 
 **CGM VT**
 
-**CGM LAB International GmbH** Gesundheitscampus-Süd 17
+**CGM LAB International GmbH** Gesundheitscampus-Süd 17 44801 Bochum Internet: www.cgm.com
 
-System ohne APK 44801 Bochum Internet: www.cgm.com
-
-Seite 8 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 19. Dezember 2026
-
-Y/1/2407/36/488
-
-Y/1/2407/36/494
-
-Y/1/2401/36/487 30.06.2027
-
-30.06.2027
-
-31.12.2026
-
-Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
-
-Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
-
-Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Seite 8 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 26. Dezember 2026
 
 Linux Mac OS Sonstige Windows
 
@@ -419,17 +268,17 @@ Windows
 
 Windows
 
-Y/200/2402/36/466 31.01.2027 Satzart: Überweisung
-
 Windows
 
 
 ---
 
-|  | Arzt-Patienten- |  | Prüfnummer(n) |  | unterstützte |
+| Kontaktdaten | Arzt-Patienten-Kontakt (APK) | Prüfnummer(n) | Prüfnummer(n) gültig bis | zertifiziert für | unterstützte Betriebssysteme |
 |---|---|---|---|---|---|
-| **Kontaktdaten** |  | **Prüfnummer(n)** |  | **zertifiziert für** |  |
-|  | **Kontakt (APK)** |  | **gültig bis** |  | **Betriebssysteme** |
+|  | System ohne APK | Y/1/2403/36/454 | 28.02.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System ohne APK | Y/207/2607/36/455 | 30.06.2029 | Satzart: Überweisung |  |
+|  | System mit APK | Y/1/2607/36/462 | 30.06.2029 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System mit APK | Y/1/2601/36/459 | 31.12.2028 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
 
 **PalliDoc**
 
@@ -443,10 +292,6 @@ Windows
 
 **medatixx GmbH & Co. KG** Im Kappelhof 1
 
-System ohne APK
-
-System ohne APK
-
 65343 Eltville Internet: www.medatixx.de
 
 Softwarevariante(n):
@@ -457,41 +302,25 @@ Softwarevariante(n):
 
 **CGM Clinical Deutschland GmbH** Zur Lüre 44 37671 Höxter Internet: www.cgm-clinical.de
 
-Seite 9 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 19. Dezember 2026
-
-System mit APK
-
-System mit APK
-
-Y/1/2403/36/454
-
-Y/207/2607/36/455 28.02.2027
-
-30.06.2029
-
-Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
-
-Satzart: Überweisung
+Seite 9 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 26. Dezember 2026
 
 Windows
 
 Linux Sonstige Windows
 
-Satzart: Ambulante Behandlung Satzart: Überweisung Y/1/2607/36/462 30.06.2029
+Windows
 
-Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
-
-Satzart: Ambulante Behandlung Satzart: Überweisung Y/1/2601/36/459 31.12.2028
-
-Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Windows
 
 
 ---
 
-|  | Arzt-Patienten- |  | Prüfnummer(n) |  | unterstützte |
+| Kontaktdaten | Arzt-Patienten-Kontakt (APK) | Prüfnummer(n) | Prüfnummer(n) gültig bis | zertifiziert für | unterstützte Betriebssysteme |
 |---|---|---|---|---|---|
-| **Kontaktdaten** |  | **Prüfnummer(n)** |  | **zertifiziert für** |  |
-|  | **Kontakt (APK)** |  | **gültig bis** |  | **Betriebssysteme** |
+|  | System mit APK | Y/1/2601/36/457 Y/500/2601/36/457 | 31.12.2028 31.12.2028 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst SADT |  |
+|  | System mit APK | Y/1/2601/36/458 Y/500/2601/36/458 | 31.12.2028 31.12.2028 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst SADT |  |
+|  | System mit APK | Y/1/2601/36/456 | 31.12.2028 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System mit APK | Y/1/2408/36/451 | 31.07.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
 
 **tomedo**
 
@@ -500,10 +329,6 @@ Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
 **principa**
 
 **SIEGELE Software GmbH** Wehrgasse 28/3+4
-
-System mit APK
-
-System mit APK
 
 A-1050 Wien
 
@@ -515,41 +340,25 @@ A-1050 Wien
 
 **ifa systems AG** Augustinusstraße 11b 50226 Frechen Internet: www.ifasystems.de
 
-System mit APK
-
-System mit APK
-
-Seite 10 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 19. Dezember 2026
-
-Y/1/2601/36/457 Y/500/2601/36/457
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 31.12.2028 Satzart: Belegärztliche Behandlung 31.12.2028 Satzart: Notfall / Notfalldienst SADT
+Seite 10 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 26. Dezember 2026
 
 Mac OS
 
-Y/1/2601/36/458 Y/500/2601/36/458
+Linux Windows
 
-Satzart: Ambulante Behandlung Satzart: Überweisung 31.12.2028
+iOS/Android Linux Mac OS Sonstige Windows
 
-Linux Satzart: Belegärztliche Behandlung 31.12.2028
-
-Windows Satzart: Notfall / Notfalldienst SADT
-
-iOS/Android Satzart: Ambulante Behandlung Linux Satzart: Überweisung Y/1/2601/36/456 31.12.2028
-
-Mac OS Satzart: Belegärztliche Behandlung Sonstige Satzart: Notfall / Notfalldienst Windows
-
-Satzart: Ambulante Behandlung Linux Satzart: Überweisung Y/1/2408/36/451 31.07.2027
-
-Mac OS Satzart: Belegärztliche Behandlung Windows Satzart: Notfall / Notfalldienst
+Linux Mac OS Windows
 
 
 ---
 
-|  | Arzt-Patienten- |  | Prüfnummer(n) |  | unterstützte |
+| Kontaktdaten | Arzt-Patienten-Kontakt (APK) | Prüfnummer(n) | Prüfnummer(n) gültig bis | zertifiziert für | unterstützte Betriebssysteme |
 |---|---|---|---|---|---|
-| **Kontaktdaten** |  | **Prüfnummer(n)** |  | **zertifiziert für** |  |
-|  | **Kontakt (APK)** |  | **gültig bis** |  | **Betriebssysteme** |
+|  | System mit APK | Y/203/2407/36/439 | 30.06.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Notfall/ Notfalldienst |  |
+|  | System mit APK | Y/1/2501/36/406 | 31.12.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System mit APK | Y/1/2607/36/422 | 30.06.2029 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System mit APK | Y/1/2607/36/417 | 30.06.2029 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
 
 **eRIS**
 
@@ -561,46 +370,29 @@ Mac OS Satzart: Belegärztliche Behandlung Windows Satzart: Notfall / Notfalldie
 
 **ClinicCentre Billing (OPD)**
 
-**Mesalvo Mannheim GmbH** Am Exerzierplatz 14 68167 Mannheim Internet: [https://mesalvo.com](https://mesalvo.com)
+**Mesalvo Mannheim GmbH** Am Exerzierplatz 14 68167 Mannheim Internet: [https://mesalvo.com](https://mesalvo.com) **Centricity RIS-i**
 
-**Centricity RIS-i**
+**GE Healthcare Information** **Technologies GmbH & Co. KG** Peter-Müller-Straße 24-26 40468 Düsseldorf Internet: www.gehealthcare.com
 
-System mit APK
+Seite 11 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 26. Dezember 2026
 
-System mit APK
+Windows
 
-System mit APK
+iOS/Android Linux Mac OS Windows
 
-**GE Healthcare Information** **Technologies GmbH & Co. KG**
+Windows
 
-System mit APK Peter-Müller-Straße 24-26 40468 Düsseldorf Internet: www.gehealthcare.com
-
-Seite 11 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 19. Dezember 2026
-
-Satzart: Ambulante Behandlung Y/203/2407/36/439 30.06.2027 Satzart: Überweisung
-
-Windows Satzart: Notfall/ Notfalldienst
-
-Satzart: Ambulante Behandlung iOS/Android Satzart: Überweisung
-
-Linux Y/1/2501/36/406 31.12.2027 Satzart: Belegärztliche Behandlung Mac OS Satzart: Notfall / Notfalldienst Windows
-
-Satzart: Ambulante Behandlung Satzart: Überweisung Y/1/2607/36/422 30.06.2029
-
-Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
-
-Satzart: Ambulante Behandlung Satzart: Überweisung Y/1/2607/36/417 30.06.2029
-
-Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Windows
 
 
 ---
 
-|  | Arzt-Patienten- |  | Prüfnummer(n) |  | unterstützte |
+| Kontaktdaten | Arzt-Patienten-Kontakt (APK) | Prüfnummer(n) | Prüfnummer(n) gültig bis | zertifiziert für | unterstützte Betriebssysteme |
 |---|---|---|---|---|---|
-| **Kontaktdaten** |  | **Prüfnummer(n)** |  | **zertifiziert für** |  |
-|  | **Kontakt (APK)** |  | **gültig bis** |  | **Betriebssysteme** |
 |  | System ohne APK | Y/200/2607/36/416 | 30.06.2029 | Satzart: Überweisung |  |
+|  | System mit APK | Y/1/2507/36/409 | 30.06.2028 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System ohne APK | Y/200/2601/36/395 | 31.12.2028 | Satzart: Überweisung |  |
+|  | System mit APK | Y/1/2501/36/385 | 31.12.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
 
 **MAP Software für Laborärzte**
 
@@ -608,55 +400,39 @@ Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
 
 **DORNER i/med**
 
-**LABLIONS software & solutions**
-
-**GmbH** Franz-Beer-Straße 6 86459 Gessertshausen
-
-System mit APK
+**LABLIONS software & solutions** **GmbH** Franz-Beer-Straße 6 86459 Gessertshausen
 
 Internet: www.mdn.de
 
 **LIS++**
 
-**4labs software gmbh, c/o MVZ Dr.** **Klein Dr. Schmitt & Partner**
-
-System ohne APK Brüsseler Str.1 67657 Kaiserslautern Internet: www.4labs.eu
+**4labs software gmbh, c/o MVZ Dr.** **Klein Dr. Schmitt & Partner** Brüsseler Str.1 67657 Kaiserslautern Internet: www.4labs.eu
 
 **CLASSY RT**
 
 **KHP Kelm & Homberg** **Produktionsgesellschaft GmbH &** **Co.KG**
 
-System mit APK
-
 Friedrich-Ebert-Str. 85 58454 Witten Internet: www.khp-informatik.de
 
-Seite 12 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 19. Dezember 2026
-
-Y/1/2507/36/409 30.06.2028
-
-Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Seite 12 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 26. Dezember 2026
 
 Linux Windows
 
 Windows
 
-Linux Y/200/2601/36/395 31.12.2028 Satzart: Überweisung
+Linux Windows
 
 Windows
-
-Satzart: Ambulante Behandlung Satzart: Überweisung Y/1/2501/36/385 31.12.2027
-
-Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
 
 
 ---
 
-|  | Arzt-Patienten- |  | Prüfnummer(n) |  | unterstützte |
+| Kontaktdaten | Arzt-Patienten-Kontakt (APK) | Prüfnummer(n) | Prüfnummer(n) gültig bis | zertifiziert für | unterstützte Betriebssysteme |
 |---|---|---|---|---|---|
-| **Kontaktdaten** |  | **Prüfnummer(n)** |  | **zertifiziert für** |  |
-|  | **Kontakt (APK)** |  | **gültig bis** |  | **Betriebssysteme** |
 |  | System ohne APK | Y/200/2501/36/375 | 31.12.2027 | Satzart: Überweisung |  |
 |  | System ohne APK | Y/207/2501/36/818 | 31.12.2027 | Satzart: Überweisung |  |
+|  | System mit APK | Y/1/2607/36/348 Y/500/2607/36/348 | 30.06.2029 30.06.2029 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst SADT |  |
+|  | System ohne APK | Y/201/2607/36/347 | 30.06.2029 | Satzart: Überweisung Satzart: Notfall/ Notfalldienst |  |
 
 **H&S Laborsoftware**
 
@@ -664,7 +440,9 @@ Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
 
 **proLAB**
 
-**SysTek GmbH** Bad Meinberger Str. 1 32760 Detmold Internet: www.systek.de
+**SysTek GmbH**
+
+Bad Meinberger Str. 1 32760 Detmold Internet: www.systek.de
 
 **psyprax**
 
@@ -674,33 +452,25 @@ Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
 
 **Dedalus Labor GmbH** Ruhrallee 201 45136 Essen Internet: www.dedalus-labor.com
 
-System mit APK
-
-System ohne APK
-
-Seite 13 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 19. Dezember 2026
+Seite 13 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 26. Dezember 2026
 
 Linux Sonstige Windows
 
 Windows
 
-Y/1/2607/36/348 Y/500/2607/36/348
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 30.06.2029 Satzart: Belegärztliche Behandlung Windows 30.06.2029 Satzart: Notfall / Notfalldienst SADT
-
-Linux Satzart: Überweisung Y/201/2607/36/347 30.06.2029
-
-Sonstige Satzart: Notfall/ Notfalldienst
-
 Windows
+
+Linux Sonstige Windows
 
 
 ---
 
-|  | Arzt-Patienten- |  | Prüfnummer(n) |  | unterstützte |
+| Kontaktdaten | Arzt-Patienten-Kontakt (APK) | Prüfnummer(n) | Prüfnummer(n) gültig bis | zertifiziert für | unterstützte Betriebssysteme |
 |---|---|---|---|---|---|
-| **Kontaktdaten** |  | **Prüfnummer(n)** |  | **zertifiziert für** |  |
-|  | **Kontakt (APK)** |  | **gültig bis** |  | **Betriebssysteme** |
+|  | System mit APK | Y/1/2607/36/346 | 30.06.2029 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System ohne APK | Y/203/2607/36/345 | 30.06.2029 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Notfall/ Notfalldienst |  |
+|  | System ohne APK | Y/201/2607/36/740 | 30.06.2029 | Satzart: Überweisung Satzart: Notfall/ Notfalldienst |  |
+|  | System mit APK | Y/203/2607/36/343 | 30.06.2029 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Notfall/ Notfalldienst |  |
 
 **Praxis4More**
 
@@ -718,31 +488,7 @@ Windows
 
 **SAP SE** Dietmar-Hopp-Allee 16 69190 Walldorf Internet: www.sap.com/industries/ healthcare
 
-Seite 14 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 19. Dezember 2026
-
-System mit APK
-
-System ohne APK
-
-System ohne APK
-
-System mit APK
-
-Y/203/2607/36/345
-
-Y/201/2607/36/740
-
-Y/203/2607/36/343
-
-Y/1/2607/36/346
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 30.06.2029 Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
-
-Satzart: Ambulante Behandlung 30.06.2029 Satzart: Überweisung Satzart: Notfall/ Notfalldienst
-
-Satzart: Überweisung 30.06.2029 Satzart: Notfall/ Notfalldienst
-
-Satzart: Ambulante Behandlung 30.06.2029 Satzart: Überweisung Satzart: Notfall/ Notfalldienst
+Seite 14 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 26. Dezember 2026
 
 Windows
 
@@ -755,11 +501,12 @@ Sonstige Windows
 
 ---
 
-|  | Arzt-Patienten- |  | Prüfnummer(n) |  | unterstützte |
+| Kontaktdaten | Arzt-Patienten-Kontakt (APK) | Prüfnummer(n) | Prüfnummer(n) gültig bis | zertifiziert für | unterstützte Betriebssysteme |
 |---|---|---|---|---|---|
-| **Kontaktdaten** |  | **Prüfnummer(n)** |  | **zertifiziert für** |  |
-|  | **Kontakt (APK)** |  | **gültig bis** |  | **Betriebssysteme** |
 |  | System ohne APK | Y/207/2607/36/741 | 30.06.2029 | Satzart: Überweisung |  |
+|  | System mit APK | Y/1/2609/36/332 | 31.08.2029 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System ohne APK | Y/200/2609/36/475 | 31.08.2029 | Satzart: Überweisung |  |
+|  | System mit APK | Y/1/2607/36/323 | 30.06.2029 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
 
 **LINA**
 
@@ -779,25 +526,7 @@ Am Propsthof 3 53121 Bonn Internet: www.luuconnect.de
 
 **Cerner Health Services Deutschland** **GmbH** Siemensdamm 50 13629 Berlin Internet: [https://www.oracle.com/](https://www.oracle.com/) de/health/
 
-Seite 15 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 19. Dezember 2026
-
-System mit APK
-
-System ohne APK
-
-System mit APK
-
-Y/1/2609/36/332
-
-Y/200/2609/36/475
-
-Y/1/2607/36/323
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 31.08.2029 Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
-
-31.08.2029 Satzart: Überweisung
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 30.06.2029 Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Seite 15 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 26. Dezember 2026
 
 Windows
 
@@ -810,10 +539,12 @@ Windows
 
 ---
 
-|  | Arzt-Patienten- |  | Prüfnummer(n) |  | unterstützte |
+| Kontaktdaten | Arzt-Patienten-Kontakt (APK) | Prüfnummer(n) | Prüfnummer(n) gültig bis | zertifiziert für | unterstützte Betriebssysteme |
 |---|---|---|---|---|---|
-| **Kontaktdaten** |  | **Prüfnummer(n)** |  | **zertifiziert für** |  |
-|  | **Kontakt (APK)** |  | **gültig bis** |  | **Betriebssysteme** |
+|  | System mit APK | Y/1/2601/36/320 | 31.12.2028 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System mit APK | Y/1/2601/36/314 | 31.12.2028 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System mit APK | Y/500/2601/36/313 Y/1/2601/36/313 | 31.12.2028 31.12.2028 | SADT Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System mit APK | Y/500/2606/37/308 Y/1/2606/37/308 | 30.06.2029 30.06.2029 | SADT Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
 
 **DISweb**
 
@@ -835,47 +566,25 @@ Internet: www.ufpgmbh.de
 
 Internet: www.rescuepro.de
 
-Seite 16 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 19. Dezember 2026
-
-System mit APK
-
-System mit APK
-
-System mit APK
-
-System mit APK
-
-Y/1/2601/36/320
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 31.12.2028 Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Seite 16 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 26. Dezember 2026
 
 Windows
 
-Y/1/2601/36/314
+Windows
 
-Y/500/2601/36/313 Y/1/2601/36/313
+Windows
 
-Y/500/2606/37/308 Y/1/2606/37/308
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 31.12.2028
-
-Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
-
-SADT Satzart: Ambulante Behandlung 31.12.2028 Satzart: Überweisung
-
-Windows 31.12.2028 Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
-
-SADT Satzart: Ambulante Behandlung 30.06.2029 Satzart: Überweisung
-
-Windows 30.06.2029 Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Windows
 
 
 ---
 
-|  | Arzt-Patienten- |  | Prüfnummer(n) |  | unterstützte |
+| Kontaktdaten | Arzt-Patienten-Kontakt (APK) | Prüfnummer(n) | Prüfnummer(n) gültig bis | zertifiziert für | unterstützte Betriebssysteme |
 |---|---|---|---|---|---|
-| **Kontaktdaten** |  | **Prüfnummer(n)** |  | **zertifiziert für** |  |
-|  | **Kontakt (APK)** |  | **gültig bis** |  | **Betriebssysteme** |
+|  | System mit APK | Y/1/2601/36/299 Y/500/2601/36/299 | 31.12.2028 31.12.2028 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst SADT |  |
+|  | System mit APK | Y/1/2601/36/298 Y/500/2601/36/298 | 31.12.2028 31.12.2028 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst SADT |  |
+|  | System ohne APK | Y/200/2607/36/730 | 30.06.2029 | Satzart: Überweisung |  |
+|  | System ohne APK | Y/201/2402/36/729 | 31.01.2027 | Satzart: Überweisung Satzart: Notfall/ Notfalldienst |  |
 
 **SMARTY**
 
@@ -897,41 +606,25 @@ Internet: www.hasomed.de
 
 Internet: www.clinisys.com
 
-Seite 17 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 19. Dezember 2026
-
-System mit APK
-
-System mit APK
-
-System ohne APK
-
-System ohne APK
-
-Y/1/2601/36/299 Y/500/2601/36/299
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 31.12.2028 Satzart: Belegärztliche Behandlung 31.12.2028 Satzart: Notfall / Notfalldienst SADT
+Seite 17 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 26. Dezember 2026
 
 Windows
 
-Y/1/2601/36/298 Y/500/2601/36/298
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 31.12.2028 Satzart: Belegärztliche Behandlung Windows 31.12.2028 Satzart: Notfall / Notfalldienst SADT
-
-Y/200/2607/36/730 30.06.2029 Satzart: Überweisung
+Windows
 
 Linux
 
-Satzart: Überweisung Y/201/2402/36/729 31.01.2027
-
-Windows Satzart: Notfall/ Notfalldienst
+Windows
 
 
 ---
 
-|  | Arzt-Patienten- |  | Prüfnummer(n) |  | unterstützte |
+| Kontaktdaten | Arzt-Patienten-Kontakt (APK) | Prüfnummer(n) | Prüfnummer(n) gültig bis | zertifiziert für | unterstützte Betriebssysteme |
 |---|---|---|---|---|---|
-| **Kontaktdaten** |  | **Prüfnummer(n)** |  | **zertifiziert für** |  |
-|  | **Kontakt (APK)** |  | **gültig bis** |  | **Betriebssysteme** |
+|  | System mit APK | Y/7/2507/36/295 Y/500/2607/36/295 Y/1/2607/36/295 | 30.06.2028 30.06.2029 30.06.2029 | NDT SADT Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System mit APK | Y/1/2601/36/290 | 31.12.2028 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System ohne APK | Y/200/2501/36/728 | 31.12.2027 | Satzart: Überweisung |  |
+|  | System ohne APK | Y/207/2507/36/561 | 30.06.2028 | Satzart: Überweisung |  |
 
 **Epikur**
 
@@ -949,33 +642,11 @@ Windows Satzart: Notfall/ Notfalldienst
 
 **EI Systems, Andreas Eicker** Keltenring 210 79199 Kirchzarten
 
-System mit APK
+Seite 18 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 26. Dezember 2026
 
-System mit APK
+Linux Mac OS Windows
 
-|  | System ohne APK | Y/200/2501/36/728 | 31.12.2027 | Satzart: Überweisung |  |
-|---|---|---|---|---|---|
-|  | System ohne APK | Y/207/2507/36/561 | 30.06.2028 | Satzart: Überweisung |  |
-
-Seite 18 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 19. Dezember 2026
-
-Y/7/2507/36/295 Y/500/2607/36/295 Y/1/2607/36/295
-
-Y/1/2601/36/290
-
-NDT
-
-SADT 30.06.2028
-
-Linux Satzart: Ambulante Behandlung 30.06.2029
-
-Mac OS Satzart: Überweisung 30.06.2029
-
-Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 31.12.2028
-
-Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Windows
 
 Windows
 
@@ -984,10 +655,11 @@ Windows
 
 ---
 
-|  | Arzt-Patienten- |  | Prüfnummer(n) |  | unterstützte |
+| Kontaktdaten | Arzt-Patienten-Kontakt (APK) | Prüfnummer(n) | Prüfnummer(n) gültig bis | zertifiziert für | unterstützte Betriebssysteme |
 |---|---|---|---|---|---|
-| **Kontaktdaten** |  | **Prüfnummer(n)** |  | **zertifiziert für** |  |
-|  | **Kontakt (APK)** |  | **gültig bis** |  | **Betriebssysteme** |
+|  | System mit APK | Y/1/2407/36/280 Y/500/2412/36/280 | 30.06.2027 30.11.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst SADT |  |
+|  | System mit APK | Y/1/2407/36/278 | 30.06.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System mit APK | Y/1/2407/36/276 | 30.06.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
 
 **CGM MEDISTAR BLACK PRO**
 
@@ -997,41 +669,29 @@ Softwarevariante(n): - CGM MEDISTAR - CGM MEDISTAR BLACK
 
 **MEDOS**
 
-System mit APK
-
 **NEXUS / CHILI GmbH** Friedrich-Ebert-Str. 2 69221 Dossenheim Internet: [https://www.nexus-](https://www.nexus-) chili.com
 
 **RadCentre Billing (OPD)**
 
 **EDL Software Deutschland GmbH** Alte Bahnhofstraße 77 44892 Bochum Internet: [https://www.edl.gmbh/](https://www.edl.gmbh/)
 
-System mit APK
-
-System mit APK
-
-Seite 19 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 19. Dezember 2026
-
-Y/1/2407/36/280 Y/500/2412/36/280
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 30.06.2027 Satzart: Belegärztliche Behandlung 30.11.2027 Satzart: Notfall / Notfalldienst SADT
+Seite 19 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 26. Dezember 2026
 
 Windows
 
-Satzart: Ambulante Behandlung Satzart: Überweisung Y/1/2407/36/278 30.06.2027
+Windows
 
-Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
-
-Satzart: Ambulante Behandlung Satzart: Überweisung Y/1/2407/36/276 30.06.2027
-
-Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Windows
 
 
 ---
 
-|  | Arzt-Patienten- |  | Prüfnummer(n) |  | unterstützte |
+| Kontaktdaten | Arzt-Patienten-Kontakt (APK) | Prüfnummer(n) | Prüfnummer(n) gültig bis | zertifiziert für | unterstützte Betriebssysteme |
 |---|---|---|---|---|---|
-| **Kontaktdaten** |  | **Prüfnummer(n)** |  | **zertifiziert für** |  |
-|  | **Kontakt (APK)** |  | **gültig bis** |  | **Betriebssysteme** |
+|  | System mit APK | Y/2/2401/36/266 Y/1/2401/36/266 Y/500/2401/36/266 | 31.12.2026 31.12.2026 31.12.2026 | Kurärztliche Behandlung Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst SADT |  |
+|  | System ohne APK | Y/201/2507/36/263 | 30.06.2028 | Satzart: Überweisung Satzart: Notfall/ Notfalldienst |  |
+|  | System mit APK | Y/1/2501/36/262 | 31.12.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System mit APK | Y/2/2407/36/261 Y/500/2407/36/261 Y/1/2407/36/261 | 30.06.2027 30.06.2027 30.06.2027 | Kurärztliche Behandlung SADT Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
 
 **x.comfort**
 
@@ -1045,57 +705,31 @@ Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
 
 **DAMPSOFT GmbH** Vogelsang 1
 
-System mit APK
-
-System ohne APK
-
-System mit APK
-
 24351 Damp Internet: www.dampsoft.de
 
 **S3-Win**
 
-**S3 Praxiscomputer GmbH /** **Maximilian Flender** Lorscher Straße 2
+**S3 Praxiscomputer GmbH /** **Maximilian Flender** Lorscher Straße 2 69469 Weinheim Internet: http:// www.praxiscomputer.de
 
-System mit APK 69469 Weinheim Internet: http:// www.praxiscomputer.de
-
-Seite 20 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 19. Dezember 2026
-
-Y/2/2401/36/266 Y/1/2401/36/266 Y/500/2401/36/266
-
-31.12.2026 31.12.2026 31.12.2026
-
-Kurärztliche Behandlung Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst SADT
+Seite 20 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 26. Dezember 2026
 
 Windows
 
-Y/201/2507/36/263
+Windows
 
-Y/1/2501/36/262
+Windows
 
-Y/2/2407/36/261 Y/500/2407/36/261 Y/1/2407/36/261
-
-Satzart: Überweisung 30.06.2028
-
-Windows Satzart: Notfall/ Notfalldienst
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 31.12.2027
-
-Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
-
-Kurärztliche Behandlung
-
-SADT 30.06.2027 Satzart: Ambulante Behandlung Sonstige 30.06.2027 Satzart: Überweisung
-
-Windows 30.06.2027 Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Sonstige Windows
 
 
 ---
 
-|  | Arzt-Patienten- |  | Prüfnummer(n) |  | unterstützte |
+| Kontaktdaten | Arzt-Patienten-Kontakt (APK) | Prüfnummer(n) | Prüfnummer(n) gültig bis | zertifiziert für | unterstützte Betriebssysteme |
 |---|---|---|---|---|---|
-| **Kontaktdaten** |  | **Prüfnummer(n)** |  | **zertifiziert für** |  |
-|  | **Kontakt (APK)** |  | **gültig bis** |  | **Betriebssysteme** |
+|  | System mit APK | Y/1/2407/36/421 | 30.06.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System mit APK | Y/1/2501/36/256 | 31.12.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System ohne APK | Y/210/2507/36/725 | 30.06.2028 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Notfall/ Notfalldienst |  |
+|  | System mit APK | Y/1/2507/36/254 | 30.06.2028 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
 
 **EVIDENT**
 
@@ -1109,49 +743,30 @@ Windows 30.06.2027 Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfal
 
 **NEXUS SWISSLAB GmbH** Sachsendamm 2-7
 
-System mit APK
-
-System mit APK
-
-System ohne APK 10829 Berlin Internet: [http://www.nexus-](http://www.nexus-) swisslab.de
+10829 Berlin Internet: [http://www.nexus-](http://www.nexus-) swisslab.de
 
 **ORBIS®**
 
-**Dedalus HealthCare GmbH** Konrad-Zuse-Platz 1 -3
+**Dedalus HealthCare GmbH** Konrad-Zuse-Platz 1 -3 53227 Bonn Internet: www.dedalusgroup.com
 
-System mit APK 53227 Bonn Internet: www.dedalusgroup.com
-
-Seite 21 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 19. Dezember 2026
-
-Y/1/2407/36/421
-
-Y/1/2501/36/256 30.06.2027
-
-31.12.2027
-
-Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
-
-Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Seite 21 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 26. Dezember 2026
 
 Windows
 
 Windows
 
-Satzart: Ambulante Behandlung Y/210/2507/36/725 30.06.2028 Satzart: Überweisung
+Windows
 
-Windows Satzart: Notfall/ Notfalldienst
-
-Satzart: Ambulante Behandlung Satzart: Überweisung Y/1/2507/36/254 30.06.2028
-
-Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Windows
 
 
 ---
 
-|  | Arzt-Patienten- |  | Prüfnummer(n) |  | unterstützte |
+| Kontaktdaten | Arzt-Patienten-Kontakt (APK) | Prüfnummer(n) | Prüfnummer(n) gültig bis | zertifiziert für | unterstützte Betriebssysteme |
 |---|---|---|---|---|---|
-| **Kontaktdaten** |  | **Prüfnummer(n)** |  | **zertifiziert für** |  |
-|  | **Kontakt (APK)** |  | **gültig bis** |  | **Betriebssysteme** |
+|  | System mit APK | Y/1/2501/36/253 | 31.12.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System mit APK | Y/1/2501/36/252 Y/500/2501/36/252 | 31.12.2027 31.12.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst SADT |  |
+|  | System mit APK | Y/1/2507/36/251 | 30.06.2028 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
 
 **PsychoDat**
 
@@ -1159,9 +774,7 @@ Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
 
 **CGM M1 PRO**
 
-**CompuGroup Medical Deutschland**
-
-**AG** Maria Trost 25 56070 Koblenz Internet: www.cgm.com/de
+**CompuGroup Medical Deutschland** **AG** Maria Trost 25 56070 Koblenz Internet: www.cgm.com/de
 
 Softwarevariante(n): - CGM M1 PRO NEXT
 
@@ -1175,35 +788,23 @@ Softwarevariante(n): - medvisionAMBULANZ - medvisionMVZ - medvisionPRAXIS
 
 - NEPHRO - PATIDOK AMBULANZ
 
-Seite 22 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 19. Dezember 2026
-
-System mit APK
-
-System mit APK
-
-System mit APK
-
-Y/1/2501/36/253
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 31.12.2027 Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Seite 22 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 26. Dezember 2026
 
 Windows
 
-Y/1/2501/36/252 Y/500/2501/36/252
+Windows
 
-Satzart: Ambulante Behandlung Satzart: Überweisung 31.12.2027 Satzart: Belegärztliche Behandlung Windows 31.12.2027 Satzart: Notfall / Notfalldienst SADT
-
-Satzart: Ambulante Behandlung Satzart: Überweisung Y/1/2507/36/251 30.06.2028
-
-Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Windows
 
 
 ---
 
-|  | Arzt-Patienten- |  | Prüfnummer(n) |  | unterstützte |
+| Kontaktdaten | Arzt-Patienten-Kontakt (APK) | Prüfnummer(n) | Prüfnummer(n) gültig bis | zertifiziert für | unterstützte Betriebssysteme |
 |---|---|---|---|---|---|
-| **Kontaktdaten** |  | **Prüfnummer(n)** |  | **zertifiziert für** |  |
-|  | **Kontakt (APK)** |  | **gültig bis** |  | **Betriebssysteme** |
+|  | System ohne APK | Y/201/2407/36/721 | 30.06.2027 | Satzart: Überweisung Satzart: Notfall/ Notfalldienst |  |
+|  | System mit APK | Y/1/2407/36/247 Y/500/2407/36/247 | 30.06.2027 30.06.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst SADT |  |
+|  | System mit APK | Y/1/2501/36/244 Y/500/2501/36/244 | 31.12.2027 31.12.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst SADT |  |
+|  | System ohne APK | Y/201/2407/36/716 | 30.06.2027 | Satzart: Überweisung Satzart: Notfall/ Notfalldienst |  |
 
 **David**
 
@@ -1215,47 +816,33 @@ Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
 
 **QUINCY WIN**
 
-**Frey ADV GmbH** Chausseestraße 189 15712 Königs Wusterhausen Internet: www.frey.de
+**Frey ADV GmbH** Chausseestraße 189
+
+15712 Königs Wusterhausen Internet: www.frey.de
 
 **Melos-Labor-System**
 
 **LABLIONS software & solutions** **GmbH** Franz-Beer-Straße 6 86459 Gessertshausen Internet: www.mdn.de
 
-System ohne APK
-
-System mit APK
-
-System mit APK
-
-System ohne APK
-
-Seite 23 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 19. Dezember 2026
-
-Satzart: Überweisung Y/201/2407/36/721 30.06.2027 Satzart: Notfall/ Notfalldienst
+Seite 23 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 26. Dezember 2026
 
 Linux Sonstige Windows
 
-Y/1/2407/36/247 Y/500/2407/36/247
-
-Y/1/2501/36/244 Y/500/2501/36/244
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 30.06.2027 Satzart: Belegärztliche Behandlung Windows 30.06.2027 Satzart: Notfall / Notfalldienst SADT
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 31.12.2027 Satzart: Belegärztliche Behandlung Windows 31.12.2027 Satzart: Notfall / Notfalldienst SADT
-
-Satzart: Überweisung
-
-Linux Y/201/2407/36/716 30.06.2027 Satzart: Notfall/ Notfalldienst
+Windows
 
 Windows
+
+Linux Windows
 
 
 ---
 
-|  | Arzt-Patienten- |  | Prüfnummer(n) |  | unterstützte |
+| Kontaktdaten | Arzt-Patienten-Kontakt (APK) | Prüfnummer(n) | Prüfnummer(n) gültig bis | zertifiziert für | unterstützte Betriebssysteme |
 |---|---|---|---|---|---|
-| **Kontaktdaten** |  | **Prüfnummer(n)** |  | **zertifiziert für** |  |
-|  | **Kontakt (APK)** |  | **gültig bis** |  | **Betriebssysteme** |
+|  | System mit APK | Y/1/2407/36/243 Y/500/2407/36/243 Y/2/2407/36/243 Y/7/2601/36/243 | 30.06.2027 30.06.2027 30.06.2027 31.12.2028 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst SADT Kurärztliche Behandlung NDT |  |
+|  | System mit APK | Y/1/2607/36/238 | 30.06.2029 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System ohne APK | Y/201/2407/36/704 | 30.06.2027 | Satzart: Überweisung Satzart: Notfall/ Notfalldienst |  |
+|  | System mit APK | Y/1/2502/36/230 | 31.01.2028 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
 
 **x.concept**
 
@@ -1279,45 +866,25 @@ Tieberg 7 31191 Algermissen Internet: www.dbi-informatik.de
 
 **Schwerdtner Medizin-Software** **GmbH** Loebensteinstraße 26 30175 Hannover Internet: www.q-med.de
 
-Seite 24 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 19. Dezember 2026
-
-System mit APK
-
-System mit APK
-
-System ohne APK
-
-System mit APK
-
-Y/1/2407/36/243 Y/500/2407/36/243 Y/2/2407/36/243 Y/7/2601/36/243
-
-30.06.2027 30.06.2027 30.06.2027 31.12.2028
-
-Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst SADT Kurärztliche Behandlung NDT
+Seite 24 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 26. Dezember 2026
 
 Windows
 
-Satzart: Ambulante Behandlung Satzart: Überweisung Y/1/2607/36/238 30.06.2029
+Windows
 
-Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Linux Sonstige
 
-Satzart: Überweisung
-
-Linux Y/201/2407/36/704 30.06.2027 Satzart: Notfall/ Notfalldienst
-
-Sonstige
-
-Satzart: Ambulante Behandlung Satzart: Überweisung Y/1/2502/36/230 31.01.2028
-
-Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Windows
 
 
 ---
 
-|  | Arzt-Patienten- |  | Prüfnummer(n) |  | unterstützte |
+| Kontaktdaten | Arzt-Patienten-Kontakt (APK) | Prüfnummer(n) | Prüfnummer(n) gültig bis | zertifiziert für | unterstützte Betriebssysteme |
 |---|---|---|---|---|---|
-| **Kontaktdaten** |  | **Prüfnummer(n)** |  | **zertifiziert für** |  |
-|  | **Kontakt (APK)** |  | **gültig bis** |  | **Betriebssysteme** |
+|  | System mit APK | Y/1/2501/36/551 | 31.12.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System ohne APK | Y/201/2507/36/706 | 30.06.2028 | Satzart: Überweisung Satzart: Notfall/ Notfalldienst |  |
+|  | System mit APK | Y/1/2601/36/226 | 31.12.2028 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System mit APK | Y/1/2407/36/223 | 30.06.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
 
 **PDV-FR**
 
@@ -1335,55 +902,29 @@ Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
 
 **ET Software Developments GmbH** Hebelstraße 7 69214 Eppelheim Internet: www.indication.com
 
-System mit APK
-
-System ohne APK
-
-System mit APK
-
-System mit APK
-
-Seite 25 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 19. Dezember 2026
-
-Y/1/2501/36/551
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 31.12.2027 Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Seite 25 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 26. Dezember 2026
 
 Linux Windows
 
-Y/201/2507/36/706
-
-Y/1/2601/36/226
-
-Y/1/2407/36/223
-
-Satzart: Überweisung
-
-Linux 30.06.2028 Satzart: Notfall/ Notfalldienst
+Linux Windows
 
 Windows
 
-Satzart: Ambulante Behandlung Satzart: Überweisung 31.12.2028
-
-Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 30.06.2027
-
-Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Windows
 
 
 ---
 
-|  | Arzt-Patienten- |  | Prüfnummer(n) |  | unterstützte |
+| Kontaktdaten | Arzt-Patienten-Kontakt (APK) | Prüfnummer(n) | Prüfnummer(n) gültig bis | zertifiziert für | unterstützte Betriebssysteme |
 |---|---|---|---|---|---|
-| **Kontaktdaten** |  | **Prüfnummer(n)** |  | **zertifiziert für** |  |
-|  | **Kontakt (APK)** |  | **gültig bis** |  | **Betriebssysteme** |
+|  | System mit APK | Y/1/2501/36/216 Y/500/2501/36/216 | 31.12.2027 31.12.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst SADT |  |
+|  | System ohne APK | Y/201/2407/36/703 | 30.06.2027 | Satzart: Überweisung Satzart: Notfall/ Notfalldienst |  |
+|  | System mit APK | Y/1/2401/36/210 Y/500/2401/36/210 | 31.12.2026 31.12.2026 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst SADT |  |
+|  | System mit APK | Y/1/2501/36/208 | 31.12.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
 
 **x.isynet**
 
-**medatixx GmbH & Co. KG** Im Kappelhof 1 65343 Eltville Internet: www.medatixx.de
-
-Softwarevariante(n): - x.vianova
+**medatixx GmbH & Co. KG** Im Kappelhof 1 65343 Eltville Internet: www.medatixx.de Softwarevariante(n): - x.vianova
 
 **ELADIS**
 
@@ -1399,45 +940,25 @@ Softwarevariante(n): - x.vianova
 
 Internet: www.nexus-ag.de
 
-Seite 26 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 19. Dezember 2026
-
-System mit APK
-
-System ohne APK
-
-System mit APK
-
-System mit APK
-
-Y/1/2501/36/216 Y/500/2501/36/216
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 31.12.2027 Satzart: Belegärztliche Behandlung 31.12.2027 Satzart: Notfall / Notfalldienst SADT
+Seite 26 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 26. Dezember 2026
 
 Windows
 
-Y/201/2407/36/703
+Linux
 
-Y/1/2401/36/210 Y/500/2401/36/210
+Windows
 
-Y/1/2501/36/208
-
-Satzart: Überweisung 30.06.2027
-
-Linux Satzart: Notfall/ Notfalldienst
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 31.12.2026 Satzart: Belegärztliche Behandlung Windows 31.12.2026 Satzart: Notfall / Notfalldienst SADT
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 31.12.2027
-
-Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Windows
 
 
 ---
 
-|  | Arzt-Patienten- |  | Prüfnummer(n) |  | unterstützte |
+| Kontaktdaten | Arzt-Patienten-Kontakt (APK) | Prüfnummer(n) | Prüfnummer(n) gültig bis | zertifiziert für | unterstützte Betriebssysteme |
 |---|---|---|---|---|---|
-| **Kontaktdaten** |  | **Prüfnummer(n)** |  | **zertifiziert für** |  |
-|  | **Kontakt (APK)** |  | **gültig bis** |  | **Betriebssysteme** |
+|  | System mit APK | Y/1/2501/36/205 | 31.12.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System mit APK | Y/1/2407/36/203 Y/500/2407/36/203 | 30.06.2027 30.06.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst SADT |  |
+|  | System ohne APK | Y/200/2501/36/473 | 31.12.2027 | Satzart: Überweisung |  |
+|  | System mit APK | Y/1/2407/36/195 | 30.06.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
 
 **UNISOLO®-POESY**
 
@@ -1455,47 +976,27 @@ Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
 
 **Haase, Dipl.-Ing. Silvia GbR**
 
-System mit APK
+Lindenstr. 21 21465 Reinbek Internet: www.j-med.de
 
-System mit APK
-
-System ohne APK
-
-Lindenstr. 21
-
-System mit APK 21465 Reinbek Internet: www.j-med.de
-
-Seite 27 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 19. Dezember 2026
-
-Y/1/2501/36/205
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 31.12.2027 Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Seite 27 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 26. Dezember 2026
 
 Windows
 
-Y/1/2407/36/203 Y/500/2407/36/203
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 30.06.2027 Satzart: Belegärztliche Behandlung Windows 30.06.2027 Satzart: Notfall / Notfalldienst SADT
-
-Y/200/2501/36/473
-
-Y/1/2407/36/195
-
-31.12.2027 Satzart: Überweisung
+Windows
 
 Windows
 
-Satzart: Ambulante Behandlung Satzart: Überweisung 30.06.2027
-
-Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Windows
 
 
 ---
 
-|  | Arzt-Patienten- |  | Prüfnummer(n) |  | unterstützte |
+| Kontaktdaten | Arzt-Patienten-Kontakt (APK) | Prüfnummer(n) | Prüfnummer(n) gültig bis | zertifiziert für | unterstützte Betriebssysteme |
 |---|---|---|---|---|---|
-| **Kontaktdaten** |  | **Prüfnummer(n)** |  | **zertifiziert für** |  |
-|  | **Kontakt (APK)** |  | **gültig bis** |  | **Betriebssysteme** |
+|  | System mit APK | Y/1/2608/36/192 | 31.07.2029 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System mit APK | Y/203/2507/36/446 | 30.06.2028 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Notfall/ Notfalldienst |  |
+|  | System mit APK | Y/1/2501/36/171 | 31.12.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System mit APK | Y/500/2401/36/015 Y/1/2401/36/015 | 31.12.2026 31.12.2026 | SADT Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
 
 **MEDICUSplus**
 
@@ -1513,49 +1014,25 @@ Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
 
 **MEDYS GmbH** Wilhelmstraße 96 42489 Wülfrath Internet: www.medys.de
 
-System mit APK
-
-System mit APK
-
-System mit APK
-
-System mit APK
-
-Seite 28 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 19. Dezember 2026
-
-Y/1/2608/36/192
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 31.07.2029 Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Seite 28 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 26. Dezember 2026
 
 Windows
 
-Y/203/2507/36/446
+Windows
 
-Y/1/2501/36/171
+Windows
 
-Y/500/2401/36/015 Y/1/2401/36/015
-
-Satzart: Ambulante Behandlung 30.06.2028 Satzart: Überweisung
-
-Windows Satzart: Notfall/ Notfalldienst
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 31.12.2027
-
-Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
-
-SADT Satzart: Ambulante Behandlung 31.12.2026
-
-Mac OS Satzart: Überweisung 31.12.2026
-
-Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Mac OS Windows
 
 
 ---
 
-|  | Arzt-Patienten- |  | Prüfnummer(n) |  | unterstützte |
+| Kontaktdaten | Arzt-Patienten-Kontakt (APK) | Prüfnummer(n) | Prüfnummer(n) gültig bis | zertifiziert für | unterstützte Betriebssysteme |
 |---|---|---|---|---|---|
-| **Kontaktdaten** |  | **Prüfnummer(n)** |  | **zertifiziert für** |  |
-|  | **Kontakt (APK)** |  | **gültig bis** |  | **Betriebssysteme** |
+|  | System ohne APK | Y/201/2501/36/441 | 31.12.2027 | Satzart: Überweisung Satzart: Notfall/ Notfalldienst |  |
+|  | System mit APK | Y/500/2501/36/136 Y/1/2501/36/136 | 31.12.2027 31.12.2027 | SADT Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System mit APK | Y/2/2407/36/135 Y/1/2407/36/135 Y/500/2407/36/135 | 30.06.2027 30.06.2027 30.06.2027 | Kurärztliche Behandlung Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst SADT |  |
+|  | System mit APK | Y/2/2501/36/112 Y/500/2501/36/112 Y/1/2501/36/112 | 31.12.2027 31.12.2027 31.12.2027 | Kurärztliche Behandlung SADT Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
 
 **dc-pathos/dc-ross**
 
@@ -1571,55 +1048,27 @@ Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
 
 **TURBOMED**
 
-**CompuGroup Medical Deutschland**
+**CompuGroup Medical Deutschland** **AG** Maria Trost 23 56070 Koblenz Internet: www.turbomed.de
 
-**AG** Maria Trost 23 56070 Koblenz Internet: www.turbomed.de
+Seite 29 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 26. Dezember 2026
 
-Seite 29 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 19. Dezember 2026
+Sonstige Windows
 
-System ohne APK
-
-System mit APK
-
-System mit APK
-
-System mit APK
-
-Satzart: Überweisung
-
-Sonstige Y/201/2501/36/441 31.12.2027 Satzart: Notfall/ Notfalldienst
+Mac OS Windows
 
 Windows
 
-Y/500/2501/36/136 Y/1/2501/36/136
-
-Y/2/2407/36/135 Y/1/2407/36/135 Y/500/2407/36/135
-
-Y/2/2501/36/112 Y/500/2501/36/112 Y/1/2501/36/112
-
-SADT Satzart: Ambulante Behandlung 31.12.2027
-
-Mac OS Satzart: Überweisung 31.12.2027
-
-Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
-
-Kurärztliche Behandlung Satzart: Ambulante Behandlung 30.06.2027 Satzart: Überweisung 30.06.2027
-
-Windows Satzart: Belegärztliche Behandlung 30.06.2027 Satzart: Notfall / Notfalldienst SADT
-
-Kurärztliche Behandlung
-
-SADT 31.12.2027 Satzart: Ambulante Behandlung 31.12.2027
-
-Windows Satzart: Überweisung 31.12.2027 Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Windows
 
 
 ---
 
-|  | Arzt-Patienten- |  | Prüfnummer(n) |  | unterstützte |
+| Kontaktdaten | Arzt-Patienten-Kontakt (APK) | Prüfnummer(n) | Prüfnummer(n) gültig bis | zertifiziert für | unterstützte Betriebssysteme |
 |---|---|---|---|---|---|
-| **Kontaktdaten** |  | **Prüfnummer(n)** |  | **zertifiziert für** |  |
-|  | **Kontakt (APK)** |  | **gültig bis** |  | **Betriebssysteme** |
+|  | System mit APK | Y/1/2401/36/060 Y/500/2401/36/060 | 31.12.2026 31.12.2026 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst SADT |  |
+|  | System mit APK | Y/1/2408/36/031 Y/500/2408/36/031 | 31.07.2027 31.07.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst SADT |  |
+|  | System mit APK | Y/1/2501/36/403 | 31.12.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System mit APK | Y/1/2407/36/400 | 30.06.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
 
 **Data-AL**
 
@@ -1639,45 +1088,25 @@ Windows Satzart: Überweisung 31.12.2027 Satzart: Belegärztliche Behandlung Sat
 
 50226 Frechen Internet: www.ifasystems.de
 
-Seite 30 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 19. Dezember 2026
-
-System mit APK
-
-System mit APK
-
-System mit APK
-
-System mit APK
-
-Y/1/2401/36/060 Y/500/2401/36/060
-
-Y/1/2408/36/031 Y/500/2408/36/031 31.12.2026 31.12.2026
-
-31.07.2027 31.07.2027
-
-Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst SADT
-
-Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst SADT
+Seite 30 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 26. Dezember 2026
 
 Windows
 
 iOS/Android Linux Mac OS Windows
 
-Satzart: Ambulante Behandlung Satzart: Überweisung Y/1/2501/36/403 31.12.2027
+Windows
 
-Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
-
-Satzart: Ambulante Behandlung Satzart: Überweisung Y/1/2407/36/400 30.06.2027
-
-Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Windows
 
 
 ---
 
-|  | Arzt-Patienten- |  | Prüfnummer(n) |  | unterstützte |
+| Kontaktdaten | Arzt-Patienten-Kontakt (APK) | Prüfnummer(n) | Prüfnummer(n) gültig bis | zertifiziert für | unterstützte Betriebssysteme |
 |---|---|---|---|---|---|
-| **Kontaktdaten** |  | **Prüfnummer(n)** |  | **zertifiziert für** |  |
-|  | **Kontakt (APK)** |  | **gültig bis** |  | **Betriebssysteme** |
+|  | System mit APK | Y/1/2407/36/034 Y/500/2407/36/034 | 30.06.2027 30.06.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst SADT |  |
+|  | System mit APK | Y/1/2407/36/087 | 30.06.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System mit APK | Y/1/2401/36/086 Y/500/2401/36/086 | 31.12.2026 31.12.2026 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst SADT |  |
+|  | System mit APK | Y/1/2402/36/023 Y/500/2402/36/023 | 31.01.2027 31.01.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst SADT |  |
 
 **medibit**
 
@@ -1697,47 +1126,27 @@ Internet: www.examion.com
 
 **DATA VITAL**
 
-**CompuGroup Medical Deutschland**
+**CompuGroup Medical Deutschland** **AG** Maria Trost 25 56070 Koblenz Internet: www.cgm.com/de
 
-**AG** Maria Trost 25 56070 Koblenz Internet: www.cgm.com/de
-
-Seite 31 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 19. Dezember 2026
-
-System mit APK
-
-System mit APK
-
-System mit APK
-
-System mit APK
-
-Y/1/2407/36/034 Y/500/2407/36/034
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 30.06.2027 Satzart: Belegärztliche Behandlung 30.06.2027 Satzart: Notfall / Notfalldienst SADT
+Seite 31 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 26. Dezember 2026
 
 Windows
 
-Y/1/2407/36/087
+Linux Windows
 
-Y/1/2401/36/086 Y/500/2401/36/086
+Windows
 
-Y/1/2402/36/023 Y/500/2402/36/023
-
-Satzart: Ambulante Behandlung Satzart: Überweisung
-
-Linux 30.06.2027 Satzart: Belegärztliche Behandlung Windows Satzart: Notfall / Notfalldienst
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 31.12.2026 Satzart: Belegärztliche Behandlung Windows 31.12.2026 Satzart: Notfall / Notfalldienst SADT
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 31.01.2027 Satzart: Belegärztliche Behandlung Linux 31.01.2027 Satzart: Notfall / Notfalldienst SADT
+Linux
 
 
 ---
 
-|  | Arzt-Patienten- |  | Prüfnummer(n) |  | unterstützte |
+| Kontaktdaten | Arzt-Patienten-Kontakt (APK) | Prüfnummer(n) | Prüfnummer(n) gültig bis | zertifiziert für | unterstützte Betriebssysteme |
 |---|---|---|---|---|---|
-| **Kontaktdaten** |  | **Prüfnummer(n)** |  | **zertifiziert für** |  |
-|  | **Kontakt (APK)** |  | **gültig bis** |  | **Betriebssysteme** |
+|  | System mit APK | Y/1/2407/36/083 Y/500/2407/36/083 | 30.06.2027 30.06.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst SADT |  |
+|  | System mit APK | Y/1/2401/36/081 Y/500/2401/36/081 Y/2/2401/36/081 | 31.12.2026 31.12.2026 31.12.2026 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst SADT Kurärztliche Behandlung |  |
+|  | System mit APK | Y/1/2410/36/078 | 30.09.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System mit APK | Y/500/2407/36/062 Y/1/2407/36/062 | 30.06.2027 30.06.2027 | SADT Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
 
 **PegaMed**
 
@@ -1757,49 +1166,24 @@ Felix-Dahn-Straße 15 70597 Stuttgart Internet: www.pegamed.de
 
 **Abasoft EDV-Programme GmbH** Gründelbachstraße 10 71691 Freiberg am Neckar Internet: www.abasoft.de
 
-Seite 32 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 19. Dezember 2026
-
-System mit APK
-
-System mit APK
-
-System mit APK
-
-System mit APK
-
-Y/1/2407/36/083 Y/500/2407/36/083
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 30.06.2027 Satzart: Belegärztliche Behandlung 30.06.2027 Satzart: Notfall / Notfalldienst SADT
+Seite 32 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 26. Dezember 2026
 
 Windows
 
-Y/1/2401/36/081 Y/500/2401/36/081 Y/2/2401/36/081
+Windows
 
-Y/1/2410/36/078
+Windows
 
-Satzart: Ambulante Behandlung Satzart: Überweisung 31.12.2026 Satzart: Belegärztliche Behandlung 31.12.2026
-
-Windows Satzart: Notfall / Notfalldienst 31.12.2026
-
-SADT Kurärztliche Behandlung
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 30.09.2027
-
-Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
-
-Y/500/2407/36/062 Y/1/2407/36/062
-
-SADT Satzart: Ambulante Behandlung 30.06.2027 Satzart: Überweisung
-
-Windows 30.06.2027 Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Windows
 
 
 ---
 
-|  | Arzt-Patienten- |  | Prüfnummer(n) |  | unterstützte |
+| Kontaktdaten | Arzt-Patienten-Kontakt (APK) | Prüfnummer(n) | Prüfnummer(n) gültig bis | zertifiziert für | unterstützte Betriebssysteme |
 |---|---|---|---|---|---|
-| **Kontaktdaten** |  | **Prüfnummer(n)** |  | **zertifiziert für** |  |
-|  | **Kontakt (APK)** |  | **gültig bis** |  | **Betriebssysteme** |
+|  | System mit APK | Y/1/2407/36/030 | 30.06.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
+|  | System ohne APK | Y/201/2407/36/065 | 30.06.2027 | Satzart: Überweisung Satzart: Notfall/ Notfalldienst |  |
+|  | System mit APK | Y/1/2407/36/043 | 30.06.2027 | Satzart: Ambulante Behandlung Satzart: Überweisung Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst |  |
 
 **Praxis-Programm**
 
@@ -1813,28 +1197,10 @@ Windows 30.06.2027 Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfal
 
 **Neutz GmbH Systemhaus** Schwabstraße 22 74189 Weinsberg Internet: www.neutz.net
 
-System mit APK
-
-System ohne APK
-
-System mit APK
-
-Seite 33 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 19. Dezember 2026
-
-Y/1/2407/36/030
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 30.06.2027 Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Seite 33 / KBV / Verzeichnis zertifizierter Software für die vertragsärztliche Abrechnung - nach erstmaliger Zulassung / 26. Dezember 2026
 
 Windows
 
-Y/201/2407/36/065
+Windows
 
-Y/1/2407/36/043
-
-Satzart: Überweisung 30.06.2027
-
-Windows Satzart: Notfall/ Notfalldienst
-
-Satzart: Ambulante Behandlung Satzart: Überweisung 30.06.2027
-
-Windows Satzart: Belegärztliche Behandlung Satzart: Notfall / Notfalldienst
+Windows

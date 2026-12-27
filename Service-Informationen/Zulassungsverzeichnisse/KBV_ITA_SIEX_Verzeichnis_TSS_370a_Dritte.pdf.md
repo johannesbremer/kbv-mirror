@@ -6,22 +6,20 @@
 
 **DEZERNAT DIGITALISIERUNG UND IT**
 
-**19. DEZEMBER 2026**
-
-**KENNZEICHNUNG: ÖFFENTLICH**
-
-**STATUS: IN KRAFT**
+**26. DEZEMBER 2026** **KENNZEICHNUNG: ÖFFENTLICH** **STATUS: IN KRAFT**
 
 
 ---
 
-**Kontaktdaten**
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis |
+|---|---|---|
+|  | Y/170/2611/36/783 |  |
+|  | Y/170/2609/36/782 |  |
+|  | Y/170/2611/36/785 |  |
 
 **Meine AOK App**
 
-**AOK PLUS - Die Gesundheitskasse für Sachsen und Thüringen.** Sternplatz 7
-
-01067 Dresden Internet: Https://www.aok.de/pk/plus/
+**AOK PLUS - Die Gesundheitskasse für Sachsen und Thüringen.** Sternplatz 7 01067 Dresden Internet: Https://www.aok.de/pk/plus/
 
 **Meine SBK**
 
@@ -31,19 +29,7 @@
 
 **Techniker Krankenkasse** Bramfelder Straße 140 22305 Hamburg Internet: tk.de
 
-Seite 2 / KBV / Verzeichnis zertifizierter Software für die Schnittstelle für Dritte nach § 370a Abs. 2 / 19. Dezember 2026
-
-**Prüfnummer**
-
-Y/170/2611/36/783
-
-Y/170/2609/36/782
-
-Y/170/2611/36/785
-
-**Prüfnummer gültig bis**
-
-31.10.2029
+Seite 2 / KBV / Verzeichnis zertifizierter Software für die Schnittstelle für Dritte nach § 370a Abs. 2 / 26. Dezember 2026 31.10.2029
 
 31.08.2029
 

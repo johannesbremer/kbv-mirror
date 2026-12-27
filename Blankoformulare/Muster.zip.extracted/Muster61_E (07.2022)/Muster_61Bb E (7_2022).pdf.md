@@ -1,10 +1,10 @@
 **Ausfertigung für den Vertragsarzt**
 
-**61 Teil B**
+## 61 Teil B
 
-## Verordnung von medizinischer  Rehabilitation
+## Verordnung von medizinischer Rehabilitation
 
-Es handelt sich weder um eine Minderung / erhebliche Gefährdung  der Erwerbsfähigkeit noch um die Folgen eines Arbeitsunfalls / einer  Berufskrankheit
+Es handelt sich weder um eine Minderung / erhebliche Gefährdung der Erwerbsfähigkeit noch um die Folgen eines Arbeitsunfalls / einer Berufskrankheit
 
 Bei gleichrangiger Zuständigkeit
 
@@ -16,17 +16,17 @@ Versicherte/r wünscht eine medizinische Rehabilitation
 
 zu Lasten der GKV
 
-**A. Kurze Angaben zur Anamnese***** (insbesondere Beginn und Verlauf)*** **und zu Krankenhaus- und Facharztbehandlung**
+**A. Kurze Angaben zur Anamnese *(insbesondere Beginn und Verlauf)* und zu Krankenhaus- und Facharztbehandlung**
 
-**B. Rehabilitationsrelevante Schädigungen und Befunde***** (relevante Untersuchungsergebnisse / aktuelle Assessmentergebnisse)***
+**B. Rehabilitationsrelevante Schädigungen und Befunde *(relevante Untersuchungsergebnisse / aktuelle Assessmentergebnisse)***
 
 **I. Rehabilitationsbegründende und weitere Diagnosen**
 
-II. Angaben zur Rehabilitationsbedürftigkeit und zum Verlauf der Krankenbehandlung
+### II. Angaben zur Rehabilitationsbedürftigkeit und zum Verlauf der Krankenbehandlung
 
 Diagnoseschlüssel
 
-ICD-10-GM Ursache *
+ICD-10-GM Ursache \*
 
 1.
 
@@ -44,7 +44,7 @@ ICD-10-GM Ursache *
 
 **B. Weitere rehabilitationsrelevante/geriatrietypische Diagnosen**
 
-***Mögliche Ursache***
+***\* Mögliche Ursache***
 
 ***der Erkrankung***
 
@@ -54,13 +54,13 @@ ICD-10-GM Ursache *
 
 ***Ursachen zutrifft)***
 
-***1***  ***Arbeitsunfall einschl.***
+***1 = Arbeitsunfall einschl.***
 
 ***Wegeunfall***
 
-***2***  ***Berufskrankheit***
+***2 = Berufskrankheit***
 
-***3***  ***Schädigungsfolge***
+***3 = Schädigungsfolge***
 
 ***durch Einwirken***
 
@@ -68,11 +68,11 @@ ICD-10-GM Ursache *
 
 ***(z. B. Unfallfolgen)***
 
-***4***  ***Folgen von Kriegs-,***
+***4 = Folgen von Kriegs-,***
 
 ***Zivil- oder Wehrdienst***
 
-***5***  ***Meldepflichtige***
+***5 = Meldepflichtige***
 
 ***Erkrankung***
 
@@ -90,9 +90,9 @@ ja, welche?
 
 ***mind. zwei Funktionstests folgender unterschiedlicher Schädigungsbereiche***
 
-**D. Bisherige ärztliche/psychotherapeutische Interventionen sowie andere Maßnahmen***** (z. B. Patientenschulungen, Reha-***
+**D. Bisherige ärztliche/psychotherapeutische Interventionen sowie andere Maßnahmen *(z. B. Patientenschulungen, Reha-***
 
-***bilitationssport/Funktionstraining, Beratungs- und Selbsthilfeangebote)*****; einschließlich Heilmittelverordnung***** (in den letzten 6 Monaten)***
+***bilitationssport/Funktionstraining, Beratungs- und Selbsthilfeangebote)*; einschließlich Heilmittelverordnung *(in den letzten 6 Monaten)***
 
 PRF.NR.
 
@@ -114,16 +114,4 @@ Krankenkasse bzw. Kostenträger
 
 | Mobilität | Kognition | Schmerz | Herz-/Lungenfunktion |
 |---|---|---|---|
-| Chair |  | Schmerz- |  |
-| TUG sek **+** sek | MMST / 30 |  | Watt Ergometrie/10 |
-| Rise |  | skala |  |
-| Hand- |  |  |  |
-| kg **oder** kpa | GDS 15 / 15 |  | FEV1 % **+** VK % |
-| kraft |  |  |  |
-|  | Uhren- |  | NYHA- |
-| DEMMI / 100 Tinetti / 28 | / 7 |  |  |
-|  | test |  | Stadium |
-
-Ergometrie
-
-/ 10
+| Chair TUG sek **+** Rise sek Hand-kraft kg **oder** kpa DEMMI / 100 Tinetti / 28 | MMST / 30 GDS 15 / 15 Uhren-test / 7 | Schmerz-skala 10 | Ergometrie/ Watt FEV1 % **+** VK % NYHA-Stadium |

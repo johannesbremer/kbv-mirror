@@ -1,18 +1,4 @@
-**Krankenkasse bzw. Kostenträger**
-
-**Name, Vorname des Versicherten**
-
-**Kostenträgerkennung Versicherten-Nr.**
-
-**Betriebsstätten-Nr.**
-
-**Arzt-Nr.**
-
-**Krankenhausbehandlung**
-
-**Erklärung des Arztes** **Mit dem Ziel, die Überweisung des Versicherten an einen verordnungsberechtigten** **Facharzt/Psychotherapeuten sicherzustellen, ziehe ich folgenden soziotherapeutischen** **Leistungserbringer hinzu** **Name des soziotherapeutischen Leistungserbringers**
-
-**Straße**
+Krankenkasse bzw. Kostenträger
 
 ## Verordnung bei Überweisung zur
 
@@ -20,56 +6,74 @@
 
 ## Indikationsstellung für Soziotherapie
 
-**gemäß § 37a SGB V im Umfang von** **geb. am maximal 5 Therapieeinheiten**
+Name, Vorname des Versicherten
 
-**Status**
+**gemäß § 37a SGB V im Umfang von** geb. am **maximal 5 Therapieeinheiten**
 
-**Diagnose** ***(ICD-10-Code***
+Kostenträgerkennung Versicherten-Nr.
 
-**Datum**
+Status
 
-**Erkrankung besteht seit (falls bekannt)**
+Diagnose ***(ICD-10-Code*** )
 
-|  | wird |  | wird |  |
-|---|---|---|---|---|
-|  | **vermieden** |  | **verkürzt** |  |
+Betriebsstätten-Nr.
 
-**ist nicht** **ausführbar**
+Arzt-Nr.
 
-**PLZ**
+Datum
 
-**Ort**
+Erkrankung besteht seit (falls bekannt)
 
-**Datum** **Für das Ausstellen dieses Vordrucks ist die Nr. 30800 EBM** **berechnungsfähig.**
+wird
 
-**Vertragsarztstempel / Unterschrift des Arztes**
+wird
 
-**Soziotherapeutischer Leistungserbringer** **Ich erkläre, dass ich einen Vertrag gem. § 132b SGB V geschlossen habe oder eine vergleichbare Abrechnungsgenehmigung** **der zuständigen Krankenkasse vorliegt.**
+ist nicht Krankenhausbehandlung
 
-**IK des Leistungserbringers**
+vermieden
 
-**Abrechnung des soziotherapeutischen Leistungserbringers** **Folgende Leistungen wurden erbracht**
+verkürzt
 
-**Datum**
+ausführbar
 
-**Leistung**
+**Erklärung des Arztes** Mit dem Ziel, die Überweisung des Versicherten an einen verordnungsberechtigten Facharzt/Psychotherapeuten sicherzustellen, ziehe ich folgenden soziotherapeutischen Leistungserbringer hinzu Name des soziotherapeutischen Leistungserbringers
 
-**Bemerkungen zur Abrechnung** **Ich versichere, dass ich die aufgeführten Leistungen persönlich erbracht habe und bitte** **um Überweisung des vertraglich vereinbarten Betrages auf folgendes Konto**
+Straße
 
-**Kontoinhaber**
+PLZ
 
-**IBAN**
+Ort
 
-**BIC**
+Datum Für das Ausstellen dieses Vordrucks ist die Nr. 30800 EBM berechnungsfähig.
 
-**Geldinstitut**
+Vertragsarztstempel / Unterschrift des Arztes
 
-**Datum**
+**Soziotherapeutischer Leistungserbringer** Ich erkläre, dass ich einen Vertrag gem. § 132b SGB V geschlossen habe oder eine vergleichbare Abrechnungsgenehmigung der zuständigen Krankenkasse vorliegt.
+
+IK des Leistungserbringers
+
+**Abrechnung des soziotherapeutischen Leistungserbringers** Folgende Leistungen wurden erbracht
+
+Datum
+
+Leistung
+
+**Bemerkungen zur Abrechnung** Ich versichere, dass ich die aufgeführten Leistungen persönlich erbracht habe und bitte um Überweisung des vertraglich vereinbarten Betrages auf folgendes Konto
+
+Kontoinhaber
+
+IBAN
+
+BIC
+
+Geldinstitut
+
+Datum
 
 **Ausfertigung für den soziotherapeutischen Leistungserbringer**
 
-**Stempel und Unterschrift** **des soziotherapeutischen Leistungserbringers**
+Stempel und Unterschrift des soziotherapeutischen Leistungserbringers
 
-**PRF.NR.** **Muster 28b/E(10.2017)**
+PRF.NR. Der Barcode enthält keine auf dem Formular nicht lesbaren Daten.
 
-**Der Barcode enthält keine auf dem Formular nicht lesbaren Daten.**
+Muster 28b/E(10.2017)

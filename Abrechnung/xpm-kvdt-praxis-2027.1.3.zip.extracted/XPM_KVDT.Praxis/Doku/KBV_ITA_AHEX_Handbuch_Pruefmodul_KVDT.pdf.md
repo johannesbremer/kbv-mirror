@@ -9,9 +9,9 @@
 |  |  |
 |  |  |
 |  | Kassenärztliche Bundesvereinigung |
-|  | Version  1.18 |
+|  | Version  1.18 Datum: 06.08.2024 Kennzeichnung: Öffentlich  Status: In Kraft |
 
-Datum: 06.08.2024 Kennzeichnung: Öffentlich  Status: In Kraft © Kassenärztliche Bundesvereinigung, Berlin 2024
+© Kassenärztliche Bundesvereinigung, Berlin 2024
 
 
 ---
@@ -22,130 +22,117 @@ Dokumentenhistorie
 
 | Version | Datum | Autor | Änderung | Begründung | Seite |
 |---|---|---|---|---|---|
-| 1.18 | 06.08.2024 | KBV | Schalter datenpakete hinzu- | Der Prüflauf kann auf | 17 |
-| 1.17 | 12.01.2024 | KBV | Schalter epa_anzeige ent- | Die Ausgabe der Informa- |  |
+| 1.18 | 06.08.2024 | KBV | Schalter datenpakete hinzu-gefügt | Der Prüflauf kann auf Hybrid-DRG- oder ADT/SADT/KADT-Datenpakete beschränkt werden | 17 |
+| 1.17 | 12.01.2024 | KBV | Schalter epa_anzeige ent-fernt | Die Ausgabe der Informa-tionen zur ePA- und eRe-zept-Fähigkeit soll immer erfolgen |  |
 | 1.16 | 15.08.2023 | KBV | Java Version hochgesetzt |  | 8 |
-| 1.15 | 10.01.2022 | KBV | Beschreibung der Schalter | Neue Schalter | 19 |
-| 1.14 | 20.02.2018 | KBV | Anpassung Dezernatsbe- |  |  |
-| 1.13 | 19.07.2012 | KBV | Dokument an Standard  Struktur angepasst |  |  |
-| 1.12 | 19.12.2011 | KBV | Änderung der SetVariab- | Java Classpath wird | 7 |
+| 1.15 | 10.01.2022 | KBV | Beschreibung der Schalter ePa-Anzeige und VSDM-Anzeige hinzugefügt | Neue Schalter | 19 |
+| 1.14 | 20.02.2018 | KBV | Anpassung Dezernatsbe-zeichnung |  |  |
+| 1.13 | 19.07.2012 | KBV | Dokument an Standard Struktur angepasst |  |  |
+| 1.12 | 19.12.2011 | KBV | Änderung der SetVariab-len.* in SetVersion.* | Java Classpath wird ebenfalls definiert. | 7 |
 | 1.11 | 05.05.2009 | KBV | Ergänzung Abbruchfehler |  | 19 |
-| 1.10 | 05.05.2008 | KBV | Alle Meldungen werden in  PDT-Liste Header-Satz:  Bezeichnung der FK 0201 | Bessere Übersichtlichkeit, | 18  14 |
-| 1.09 | 31.10.2007 | KBV | FK 9237 ( | Neues Datenpaket SADT  AODT/AODT-Hessen | 13 |
-| 1.08 | 31.07.2007 | KBV | Neue Konfigurationsmög-     Übergabeparameter | Programmerweiterung    Einführung XKM  Redaktionelle Überarbei- | 10      13 |
+| 1.10 | 05.05.2008 | KBV | Alle Meldungen werden in den Dateien Meldun-gen.xml und XDT-Meldungen.xml aufgelis-tet. PDT-Liste Header-Satz: FK 0211 durch FK 0203 ersetzt. Bezeichnung der FK 0201 und 0203 geändert. | Bessere Übersichtlichkeit, keine Aktualisierung die-ses Dokumentes mehr nötig. | 18 14 |
+| 1.09 | 31.10.2007 | KBV | FK 9237 (enthaltene Da-tenpakete der Date) | Neues Datenpaket SADT AODT/AODT-Hessen entfallen | 13 |
+| 1.08 | 31.07.2007 | KBV | Neue Konfigurationsmög-lichkeit bei Eingabedatei-en   Übergabeparameter Kommunikationsdatensatz | Programmerweiterung  Einführung XKM Redaktionelle Überarbei-tung | 10   13 |
 | 1.07 | 30.04.2007 | KBV | Meldungen aktualisiert | Neues Datenpaket SADT |  |
-| 1.06 | 31.01.2007 | KBV | Redaktionelle Änderungen  Meldungen aktualisiert | OPS-Einführung | 4  18 |
+| 1.06 | 31.01.2007 | KBV | Redaktionelle Änderungen Meldungen aktualisiert | OPS-Einführung | 4 18 |
 
-KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT
+KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT \* Version 1.18
 
-* Version 1.18
-
-gefügt fernt ePa-Anzeige und VSDM- Anzeige hinzugefügt len.* in SetVersion.* den Dateien Meldun- gen.xml und XDT- Meldungen.xml aufgelis- tet. FK 0211 durch FK 0203 ersetzt. und 0203 geändert. enthaltene Da- tenpakete der Date lichkeit bei Eingabedatei- Kommunikationsdatensatz Hybrid-DRG- oder ADT/SADT/KADT- Datenpakete beschränkt tionen zur ePA- und eRe- zept-Fähigkeit soll immer erfolgen ebenfalls definiert. keine Aktualisierung die- ses Dokumentes mehr nötig. entfallen tung Seite 2 von 19
+Seite 2 von 19
 
 
 ---
 
+**IT in der Arztpraxis** Handbuch KBV-Prüfmodul KVDT XPM
+
 | 1.05 | 02.08.06 | KBV | Meldungen aktualisiert |  |  |
 |---|---|---|---|---|---|
 
-**IT in der Arztpraxis**  Handbuch KBV-Prüfmodul KVDT XPM
-
-KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT * Version 1.18
+KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT \* Version 1.18
 
 Seite 3 von 19
 
 
 ---
 
-**IT in der Arztpraxis**  Handbuch KBV-Prüfmodul KVDT XPM
+**IT in der Arztpraxis** Handbuch KBV-Prüfmodul KVDT XPM
 
 inhaltsverzeichnis
 
-### DOKUMENTENHISTORIE INHALTSVERZEICHNIS ABBILDUNGSVERZEICHNIS TABELLENVERZEICHNIS
-**1 EINLEITUNG**
-
-**2 VERZEICHNISSTRUKTUR**
-
-**2.1 Ordner 'Bin' ....................................................................................................................................................7**
-
-**2.2 Ordner 'Daten' ................................................................................................................................................7**
-
-**2.3 Ordner 'Doku' .................................................................................................................................................7**
-
-**2.4 Ordner 'Kbvtab' ..............................................................................................................................................7**
-
-**2.5 Ordner 'Konfig' ...............................................................................................................................................8**
-
-**2.6 Ordner 'Listen' ...............................................................................................................................................8**
-
-**2.7 Ordner 'Schema' ............................................................................................................................................8**
-
-**3 ARBEITEN MIT XPM**
-
-**3.1 Technische Hinweise ....................................................................................................................................8**
-
-**3.2 Allgemeine Hinweise .....................................................................................................................................9**
-
-**3.3 Konfiguration .................................................................................................................................................9** 3.3.1 Abschnitt: Allgemeiner Teil .....................................................................................................9 3.3.2 Abschnitt: Eingabedateien ................................................................................................... 10 3.3.3 Abschnitt: Ausgabedateien .................................................................................................. 10 3.3.4 Abschnitt: Schalter ............................................................................................................... 16 3.3.5 Umgebungsvariablen ........................................................................................................... 17
-
-**3.4 Return-Code, Errorlevel des XPM ..............................................................................................................**
-
-**3.5 Meldungen ....................................................................................................................................................**
-
-3.5.1 Abbruch-Meldungen ............................................................................................................ 19
+- **DOKUMENTENHISTORIE 2**
+| INHALTSVERZEICHNIS | 4 |
+|---|---|
+| **ABBILDUNGSVERZEICHNIS** | **5** |
+| **TABELLENVERZEICHNIS** | **6** |
+| **EINLEITUNG** | **7** |
+| **VERZEICHNISSTRUKTUR** | **7** |
+- **1**
+- **2**
+- **2.1 Ordner 'Bin' ....................................................................................................................................................7**
+- **2.2 Ordner 'Daten' ................................................................................................................................................7**
+- **2.3 Ordner 'Doku' .................................................................................................................................................7**
+- **2.4 Ordner 'Kbvtab' ..............................................................................................................................................7**
+- **2.5 Ordner 'Konfig' ...............................................................................................................................................8**
+- **2.6 Ordner 'Listen' ...............................................................................................................................................8**
+- **2.7 Ordner 'Schema' ............................................................................................................................................8**
+- **3 ARBEITEN MIT XPM 8**
+- **3.1 Technische Hinweise ....................................................................................................................................8**
+- **3.2 Allgemeine Hinweise .....................................................................................................................................9**
+- **3.3 Konfiguration .................................................................................................................................................9**
+- 3.3.1 Abschnitt: Allgemeiner Teil .....................................................................................................9
+- 3.3.2 Abschnitt: Eingabedateien ................................................................................................... 10
+- 3.3.3 Abschnitt: Ausgabedateien .................................................................................................. 10
+- 3.3.4 Abschnitt: Schalter ............................................................................................................... 16
+- 3.3.5 Umgebungsvariablen ........................................................................................................... 17
+- **3.4 Return-Code, Errorlevel des XPM .............................................................................................................. 18**
+- **3.5 Meldungen .................................................................................................................................................... 18**
+- 3.5.1 Abbruch-Meldungen ............................................................................................................ 19
 
 Abbildungsverzeichnis
 
-KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT * Version 1.18
-
-**2** **4** **5** **6** **7** **7** **8** **18** **18**
+KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT \* Version 1.18
 
 Seite 4 von 19
 
 
 ---
 
-**Es konnten keine Einträge für ein Abbildungsverzeichnis gefunden werden.**
+**IT in der Arztpraxis** Handbuch KBV-Prüfmodul KVDT XPM
 
-**IT in der Arztpraxis**  Handbuch KBV-Prüfmodul KVDT XPM
+- **Es konnten keine Einträge für ein Abbildungsverzeichnis gefunden werden.**
 
-KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT * Version 1.18
+KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT \* Version 1.18
 
 Seite 5 von 19
 
 
 ---
 
+**IT in der Arztpraxis** Handbuch KBV-Prüfmodul KVDT XPM
+
 Tabellenverzeichnis
 
-Tabelle 1: JVM-Aufruf Parameter ........................................................................................... 9
+- Tabelle 1: JVM-Aufruf Parameter ........................................................................................... 9
+- Tabelle 2: Felder KOMU-Satz .............................................................................................. 14
+- Tabelle 3: Felder Protokollsatz ............................................................................................. 15
+- Tabelle 4: Felder PDT-Datei Header Satz ............................................................................ 15
+- Tabelle 5: Felder PDT-Datei Abschluss-Satz ........................................................................ 16
+- Tabelle 6: Prüfstatus ............................................................................................................ 18
 
-Tabelle 2: Felder KOMU-Satz .............................................................................................. 14
-
-Tabelle 3: Felder Protokollsatz ............................................................................................. 15
-
-Tabelle 4: Felder PDT-Datei Header Satz ............................................................................ 15
-
-Tabelle 5: Felder PDT-Datei Abschluss-Satz ........................................................................ 16
-
-Tabelle 6: Prüfstatus ............................................................................................................ 18
-
-**IT in der Arztpraxis**  Handbuch KBV-Prüfmodul KVDT XPM
-
-KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT * Version 1.18
+KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT \* Version 1.18
 
 Seite 6 von 19
 
 
 ---
 
-**IT in der Arztpraxis**  Handbuch KBV-Prüfmodul KVDT XPM
+**IT in der Arztpraxis** Handbuch KBV-Prüfmodul KVDT XPM
 
 # 1 Einleitung
 
-Dieses Dokument dient als Ergänzung zu Dokument E014 XPM-Anwenderhandbuch, und erläutert die KVDT-spezifischen Besonderheiten des XPM.
+Dieses Dokument dient als Ergänzung zu Dokument E014 XPM-Anwenderhandbuch, und erläutert die KVDTspezifischen Besonderheiten des XPM.
 
-----------------------------------------------------------------------------------
+\----------------------------------------------------------------------------------
 
 Kassenärztliche Bundesvereinigung
 
@@ -153,29 +140,39 @@ Körperschaft des öffentlichen Rechts
 
 Dezernat Digitalisierung und IT
 
-Entwicklung
+Telefon: 030 / 40 05 - 2045 Entwicklung
 
-Herbert_Lewin_Platz 2 10623 Berlin
+Fax: 030 / 40 05 – 272045
 
-----------------------------------------------------------------------------------
+Herbert_Lewin_Platz 2
+
+mailto:[ITA@kbv.de](mailto:ITA@kbv.de)
+
+10623 Berlin
+
+www: [http://www.kbv.de](http://www.kbv.de)
+
+\----------------------------------------------------------------------------------
 
 # 2 Verzeichnisstruktur
 
 Im Installationsverzeichnis befinden sich Batchdateien bzw. Shellskripte zum Starten des Prüfmoduls:
 
-SetVariablen.*: Setzt Variablen mit dem aktuellen Quartal und der aktuellen Versionsnummer, die sowohl beim  Programmaufruf als auch in der Konfigurationsdatei verwendet werden. Hierdurch wird vermieden, dass der Pro-grammaufruf und die Konfigurationsdatei bei jeder neuen Version angepasst werden muss. Es reicht aus, die ent-sprechende SetVariablen-Datei zu aktualisieren. Zusätzlich wird hier die Variable XPM_CLASS_PATH definiert,  die die Pfadangaben zu allen benötigten Jar-Dateien enthält.
+SetVariablen.\*: Setzt Variablen mit dem aktuellen Quartal und der aktuellen Versionsnummer, die sowohl beim Programmaufruf als auch in der Konfigurationsdatei verwendet werden. Hierdurch wird vermieden, dass der Programmaufruf und die Konfigurationsdatei bei jeder neuen Version angepasst werden muss. Es reicht aus, die entsprechende SetVariablen-Datei zu aktualisieren. Zusätzlich wird hier die Variable XPM_CLASS_PATH definiert, die die Pfadangaben zu allen benötigten Jar-Dateien enthält.
 
-StartPruefmodul.*:
+StartPruefmodul.\*:
 
 Startet das XPM mit GUI
 
-StartPruefung.*: Startet das XPM als Konsolenanwendung
+StartPruefung.\*: Startet das XPM als Konsolenanwendung
 
-TesteAusgaben.*:
+TesteAusgaben.\*:
 
-Verwendet die Konfigurationsdatei „konfigAusgaben.xml“,
+Verwendet die Konfigurationsdatei „konfigAusgaben.xml“, um alle mög-
 
-lichen Ausgabeformate zu demonstrieren (setzt einen installierten Dru- voraus).
+lichen Ausgabeformate zu demonstrieren (setzt einen installierten Dru-
+
+cker voraus).
 
 Die Verzeichnisstruktur des KBV-Prüfmoduls hat den in Kapitel 2.1 bis 2.7 beschriebenen Aufbau.
 
@@ -183,7 +180,7 @@ Die Verzeichnisstruktur des KBV-Prüfmoduls hat den in Kapitel 2.1 bis 2.7 besch
 
 Dieser Ordner beinhaltet alle Java-Archive, die zur Ausführung des Prüfmoduls benötigt werden.
 
-Hier befinden sich der projektübergreifende Kernel xpm-grundlegenden XPM-Jar-Komponenten. Die (quartalsspezifischen) Prüfdefinitionen sind in xpm-kvdt-praxis-20aa.b.c.jar enthalten (mit c Version und aa Jahr und b Quartalsangabe). Diese Komponente muss aus Kompatibi-litätsgründen auf die Steuertabelle KBV_tabelle.bin (aus dem Ordner kbvtab) abgestimmt sein, daher müssen die  beiden Komponenten immer aus derselben Datenlieferung verwendet werden.
+Hier befinden sich der projektübergreifende Kernel xpm-*v.vv*.jar (wobei *v.vv* die Version angibt) sowie die anderen grundlegenden XPM-Jar-Komponenten. Die (quartalsspezifischen) Prüfdefinitionen sind in xpm-kvdt-praxis-20aa.b.c.jar enthalten (mit c Version und aa Jahr und b Quartalsangabe). Diese Komponente muss aus Kompatibilitätsgründen auf die Steuertabelle KBV_tabelle.bin (aus dem Ordner kbvtab) abgestimmt sein, daher müssen die beiden Komponenten immer aus derselben Datenlieferung verwendet werden.
 
 ## 2.2 Ordner 'Daten'
 
@@ -191,103 +188,87 @@ Dies ist der Standardordner für die zu prüfende Abrechnungsdatei.
 
 ## 2.3 Ordner 'Doku'
 
-Enthält dieses Dokument und das Dokument „E014 XPM
+Enthält dieses Dokument und das Dokument „E014 XPM-Anwenderhandbuch“.
 
 ## 2.4 Ordner 'Kbvtab'
 
-Dieser Ordner enthält alle prüfungsrelevanten Stammdateien im Binärformat so wie die Steuertabelle KBV_.bin.  Darin sind u.a. die KV-Spezifikadateien enthalten. Die Steuertabelle muss aus Kompatibilitätsgründen auf die  Komponente „xpm-kvdt-praxis_20aa.b.c.jar“ aus dem Ordner „Bin“ abgestimmt sein, daher müssen die beiden  Komponenten immer aus derselben Datenlieferung verwendet werden.
+Dieser Ordner enthält alle prüfungsrelevanten Stammdateien im Binärformat so wie die Steuertabelle KBV_.bin. Darin sind u.a. die KV-Spezifikadateien enthalten. Die Steuertabelle muss aus Kompatibilitätsgründen auf die Komponente „xpm-kvdt-praxis_20aa.b.c.jar“ aus dem Ordner „Bin“ abgestimmt sein, daher müssen die beiden Komponenten immer aus derselben Datenlieferung verwendet werden.
 
-KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT * Version 1.18
-
-Telefon: 030 / 40 05 - 2045  Fax: 030 / 40 05  272045
-
-mailto:[ITA@kbv.de](mailto:ITA@kbv.de)
-
-www: [http://www.kbv.de](http://www.kbv.de)
-
-um alle mög-
-
-*v.vv*.jar (wobei *v.vv* die Version angibt) sowie die anderen
-
-Anwenderhandbuch“.
-
-cker
+KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT \* Version 1.18
 
 Seite 7 von 19
 
 
 ---
 
+**IT in der Arztpraxis** Handbuch KBV-Prüfmodul KVDT XPM
+
 ## 2.5 Ordner 'Konfig'
 
-Dieser Ordner enthält zum Ausgabentest die Datei konfigAusgaben.xml sowie die StandardKonfigurationsdatei  „konfig.xml“.
+Dieser Ordner enthält zum Ausgabentest die Datei konfigAusgaben.xml sowie die StandardKonfigurationsdatei „konfig.xml“.
 
 ## 2.6 Ordner 'Listen'
 
 In diesem Ordner werden alle Ausgaben des Prüfmoduls generiert. Standardmäßig erzeugt werden:
 
--
+\-
 
--  Fallstatistikliste
--  GNR-Statistikliste
--  Sortierliste
--  Klammerliste
--  Fehlerprotokoll
--  Kommunikationssatz
--  PDT-Liste
+- Fallstatistikliste
+- GNR-Statistikliste
+- Sortierliste
+- Klammerliste
+- Fehlerprotokoll
+- Kommunikationssatz
+- PDT-Liste
 
 Die Erzeugung der folgenden Listen hängt von den KV-spezifischen Vorgaben ab:
 
--  Scheinabgabeliste
--  Dokumentationsabgabeliste
--  Überweisungsscheinabgabeliste
--  Ü-Schein-Plus-Abgabeliste
+- Scheinabgabeliste
+- Dokumentationsabgabeliste
+- Überweisungsscheinabgabeliste
+- Ü-Schein-Plus-Abgabeliste
 
 Im Falle einer kurärztlichen Abrechnung werden die folgenden Listen erzeugt:
 
--  KDT-Fallstatistikliste
--  KDT-GNR-Liste
--  KDT-Sortierliste
+- KDT-Fallstatistikliste
+- KDT-GNR-Liste
+- KDT-Sortierliste
 
 ## 2.7 Ordner 'Schema'
 
-In diesem Ordner befinden sich die XML-Schemadateien, die das Prüfformat definieren. Die XML-Schemadateien  (*.xsd) dürfen **nicht** verändert werden.
+In diesem Ordner befinden sich die XML-Schemadateien, die das Prüfformat definieren. Die XML-Schemadateien (\*.xsd) dürfen **nicht** verändert werden.
 
 # 3 Arbeiten mit XPM
 
 ## 3.1 Technische Hinweise
 
-### Das XPM ist ein Java-Programm und setzt eine installierte Java Laufzeitumgebung ab Version
+Das XPM ist ein Java-Programm und setzt eine installierte Java Laufzeitumgebung ab Version 17 voraus. Nach dem entpacken des Zip-Archivs ist das XPM direkt einsatzfähig und kann über eine der beiliegenden Startdateien gestartet werden.
 
-17 voraus. Nach dem entpacken des Zip-Archivs ist das XPM direkt einsatzfähig und kann  über eine der beiliegenden Startdateien gestartet werden.
+Hier die Aufrufzeile der Batchdatei StartPruefmodul.bat:
 
-### Hier die Aufrufzeile der Batchdatei StartPruefmodul.bat:
-
-Die Java-Laufzeitumgebung wird mit dem Eintrag java gestartet. Zusätzlich werden folgende
-
-### Parameter übergeben:
+Die Java-Laufzeitumgebung wird mit dem Eintrag java gestartet. Zusätzlich werden folgende Parameter übergeben:
 
 | Parameter | Bedeutung |
 |---|---|
 | -Xmx500m | gibt die Obergrenze des maximal für die JavaVM |
 
-**IT in der Arztpraxis**  Handbuch KBV-Prüfmodul KVDT XPM
-
-KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT * Version 1.18
+KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT \* Version 1.18
 
 Seite 8 von 19
 
 
 ---
 
-**IT in der Arztpraxis**  Handbuch KBV-Prüfmodul KVDT XPM
+**IT in der Arztpraxis**
 
-|  | zur Verfügung gestellten Arbeitsspeichers in MB |
+Handbuch KBV-Prüfmodul KVDT XPM
+
+|  | zur Verfügung gestellten Arbeitsspeichers in MB an. In der Regel kommt das XPM inkl. JVM mit unter 100 MB aus. |
 |---|---|
 | -Dfile.encoding=8859_15 | Verwendeter Zeichensatz (ISO 8859_15) |
-| *-* | Übergibt der Laufzeitumgebung die Variable |
-| -D | Übergibt der Laufzeitumgebung die Variable |
-| - | Pfadangaben zu allen benötigten Jar-Dateien (lie- |
+| *-*D XPM_PAKET_VERSION=%XPM_PAKET_VERSION% | Übergibt der Laufzeitumgebung die Variable XPM_PAKET_VERSION mit deren Inhalt (der zu-vor in SetVariablen zugewiesen wurde) |
+| -D XPM_QUARTAL_VERSION=%XPM_QUARTAL_VERSION% | Übergibt der Laufzeitumgebung die Variable XPM_QUARTAL_VERSION mit deren Inhalt (der zuvor in SetVariablen zugewiesen wurde) |
+| -classpath "%XPM_CLASS_PATH%“ | Pfadangaben zu allen benötigten Jar-Dateien (lie-gen standardmäßig alle im Ordner „Bin“). Die Vari-able XPM_CLASS_PATH wurde zuvor in SetVari-ablen definiert. |
 | de.kbv.pruefmodul.GUI.KVDT | Startklasse |
 | -c Konfig/konfig.xml | Pfad der Konfigurationsdatei |
 | -f Daten/Z05123456699_27.07.2024_12.00.con | Pfad der Prüfdatei |
@@ -296,15 +277,15 @@ Seite 8 von 19
 
 ## 3.2 Allgemeine Hinweise
 
-Bitte beachten Sie, dass das Prüfmodul in der Regel nicht abwärtskompatibel ist, d.h. dass bei gravierenden Ände-rungen zwischen 2 Quartalen bei Nachzüglerscheinen durchaus unberechtigte Fehlermeldungen auftauchen kön-nen.
+Bitte beachten Sie, dass das Prüfmodul in der Regel nicht abwärtskompatibel ist, d.h. dass bei gravierenden Änderungen zwischen 2 Quartalen bei Nachzüglerscheinen durchaus unberechtigte Fehlermeldungen auftauchen können.
 
-Entweder müssen die Vorquartalsfälle separat mit dem Vorgängerprüfmodul geprüft werden, um sie dann der ge-prüften aktuellen Abrechnungsdatei nachträglich beizufügen, oder die Fehlermeldungen müssen in Kauf genom-men und ignoriert werden. Ausnahmen sind die ICD-Format- und Existenzprüfung so wie die GNR-Formatprüfung,  die einer Quartalsunterscheidung unterliegen, wodurch auch Nachzüglerscheine korrekt behandelt werden.
+Entweder müssen die Vorquartalsfälle separat mit dem Vorgängerprüfmodul geprüft werden, um sie dann der geprüften aktuellen Abrechnungsdatei nachträglich beizufügen, oder die Fehlermeldungen müssen in Kauf genommen und ignoriert werden. Ausnahmen sind die ICD-Format- und Existenzprüfung so wie die GNR-Formatprüfung, die einer Quartalsunterscheidung unterliegen, wodurch auch Nachzüglerscheine korrekt behandelt werden.
 
 ## 3.3 Konfiguration
 
 Die Konfiguration eines Prüfmodullaufs erfolgt mit Hilfe einer XML-Konfigurationsdatei.
 
-Die Pfadangaben in der Konfigurationsdatei müssen eventuell dem jeweiligen Betriebssystem angepasst werden.  Die Konfigurationsdateien im Lieferumfang sind so voreingestellt, dass keinerlei Anpassungen nötig sind. Als  Trennzeichen für Verzeichnisse wird das Zeichen ‚/’ verwendet. Konfigurationsdatei auf verschiedenen Betriebssystemen (Windows, Unix, Linux, ...). Relative Pfadangaben wer-den als relativ zum Installationsverzeichnis betrachtet.
+Die Pfadangaben in der Konfigurationsdatei müssen eventuell dem jeweiligen Betriebssystem angepasst werden. Die Konfigurationsdateien im Lieferumfang sind so voreingestellt, dass keinerlei Anpassungen nötig sind. Als Trennzeichen für Verzeichnisse wird das Zeichen ‚/’ verwendet. Diese Voreinstellung erlaubt die Nutzung gleicher Konfigurationsdatei auf verschiedenen Betriebssystemen (Windows, Unix, Linux, ...). Relative Pfadangaben werden als relativ zum Installationsverzeichnis betrachtet.
 
 Die Konfigurationsdatei wird in 4 Abschnitte eingeteilt.
 
@@ -314,50 +295,44 @@ Im allgemeinen Teil werden allgemeine Informationen zum Prüflauf eingestellt.
 
 #### 3.3.1.1 Installationsverzeichnis
 
-Das Installationsverzeichnis wird im Element „**pruefpfad**
+Das Installationsverzeichnis wird im Element „**pruefpfad**“ festgelegt.
 
-Z.B.: <pruefpfad>C:/KBV_Pruefmodul/</pruefpfad>
+Z.B.: \<pruefpfad>C:/KBV_Pruefmodul/\</pruefpfad>
 
 #### 3.3.1.2 Prüfdatenverzeichnis
 
-Das Verzeichnis mit Prüfdateien wird im Element „**pruefdaten**
+Das Verzeichnis mit Prüfdateien wird im Element „**pruefdaten**“ festgelegt.
 
-Z.B.: <pruefdaten>Daten/</pruefdaten>
+Z.B.: \<pruefdaten>Daten/\</pruefdaten>
 
-KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT * Version 1.18
+KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT \* Version 1.18
 
-Diese Voreinstellung erlaubt die Nutzung gleicher
-
-“ festgelegt.
-
-“ festgelegt.
-
-XPM_PAKET_VERSION=%XPM_PAKET_VERSION% XPM_QUARTAL_VERSION=%XPM_QUARTAL_VERSION% classpath "%XPM_CLASS_PATH%“ an. In der Regel kommt das XPM inkl. JVM mit unter 100 MB aus. XPM_PAKET_VERSION mit deren Inhalt (der zu- vor in SetVariablen zugewiesen wurde) XPM_QUARTAL_VERSION mit deren Inhalt (der zuvor in SetVariablen zugewiesen wurde) gen standardmäßig alle im Ordner „Bin“). Die Vari- able XPM_CLASS_PATH wurde zuvor in SetVari- ablen definiert. Seite 9 von 19
+Seite 9 von 19
 
 
 ---
 
-**IT in der Arztpraxis**  Handbuch KBV-Prüfmodul KVDT XPM
+**IT in der Arztpraxis** Handbuch KBV-Prüfmodul KVDT XPM
 
 #### 3.3.1.3 Temporäres Verzeichnis
 
-Hier kann ein existentes Tempverzeichnis angegeben werden, in dem das XPM die temporären Listen anlegt, die  für Klammer- und Sortierzwecke benötigt werden. Der Schalter kann auch auskommentiert werden, dann verwen-det das XPM den Standard-Tempordner des Betriebssystems, falls vorhanden.
+Hier kann ein existentes Tempverzeichnis angegeben werden, in dem das XPM die temporären Listen anlegt, die für Klammer- und Sortierzwecke benötigt werden. Der Schalter kann auch auskommentiert werden, dann verwendet das XPM den Standard-Tempordner des Betriebssystems, falls vorhanden.
 
-Z.B.: <tempdaten>c:/temp/</tempdaten>
+Z.B.: \<tempdaten>c:/temp/\</tempdaten>
 
-Wenn das XPM auf einem Netzlaufwerk aufgerufen wird, sollte der Schalter unbedingt auskommentiert sein bzw.  ein lokales Temp-Verzeichnis des aufrufenden Rechners angegeben werden, da sonst die Performanz erheblich  beeinträchtigt ist.
+Wenn das XPM auf einem Netzlaufwerk aufgerufen wird, sollte der Schalter unbedingt auskommentiert sein bzw. ein lokales Temp-Verzeichnis des aufrufenden Rechners angegeben werden, da sonst die Performanz erheblich beeinträchtigt ist.
 
 #### 3.3.1.4 Datensatzbeschreibung
 
-Die Pfadangabe zur XML-Schemadatei wird im Element „
+Die Pfadangabe zur XML-Schemadatei wird im Element „**pruefschema**“ festgehalten.
 
-Z.B.: <pruefschema>Schema/xdtdata_%XPM_QUARTAL_VERSION%.xsd</pruefschema>
+Z.B.: \<pruefschema>Schema/xdtdata_%XPM_QUARTAL_VERSION%.xsd\</pruefschema>
 
-Wobei %XPM_QUARTAL_VERSION% auf den Inhalt der Variablen XPM_QUARTAL_VERSION referenziert, der  mit SetVariablen.* gesetzt wurde.
+Wobei %XPM_QUARTAL_VERSION% auf den Inhalt der Variablen XPM_QUARTAL_VERSION referenziert, der mit SetVariablen.\* gesetzt wurde.
 
 #### 3.3.1.5 Warnungen
 
-Eine Einstellung, ob Warnungen in der Protokolldatei erscheinen sollen, werden im Element „warnungen“ festge-legt.
+Eine Einstellung, ob Warnungen in der Protokolldatei erscheinen sollen, werden im Element „warnungen“ festgelegt.
 
 Wertebereich: „ja“, „nein“.
 
@@ -365,7 +340,7 @@ Z.B. <warnungen>ja</warnungen>
 
 #### 3.3.1.6 Fehler Begrenzen
 
-Für die PDT-Datei gibt es keine Beschränkung der Meldungsanzahl. Für das Prüfprotokoll kann über diesen Schal-ter festgelegt werden, ob es eine Anzahlbeschränkung geben soll oder nicht. Ist hier der Wert ‚ja’ gesetzt, wird die  Anzahl identischer Meldungen auf 5, die Gesamtzahl möglicher Meldungen auf 1000 beschränkt. Ist der Wert auf  ‚nein’ gesetzt, gibt es keine Beschränkung.
+Für die PDT-Datei gibt es keine Beschränkung der Meldungsanzahl. Für das Prüfprotokoll kann über diesen Schalter festgelegt werden, ob es eine Anzahlbeschränkung geben soll oder nicht. Ist hier der Wert ‚ja’ gesetzt, wird die Anzahl identischer Meldungen auf 5, die Gesamtzahl möglicher Meldungen auf 1000 beschränkt. Ist der Wert auf ‚nein’ gesetzt, gibt es keine Beschränkung.
 
 ### 3.3.2 Abschnitt: Eingabedateien
 
@@ -391,12 +366,17 @@ Im Abschnitt Eingabedateien werden die Pfade zur Steuertabelle und Stammdatei(en
 
 ```
 <ICDStamm2024>Kbvtab/ICDStamm2024_%XPM_QUARTAL_VERSION%.bin</ICDStamm2024>
+```
+
+(ICD-Stammdatei für 2024)
+
+```
 <ICDStamm2023>Kbvtab/ICDStamm2023_%XPM_QUARTAL_VERSION%.bin</ICDStamm2023>
 ```
 
-scheinen aus 2023 greift das XPM automatisch auf diese Datei zurück)
+(ICD-Stammdatei für 2023, bei Nachzüglerscheinen aus 2023 greift das XPM automatisch auf diese Datei zurück)
 
-<GOStamm Einlesen="auto">Kbvtab/GOStamm_KV01.bin</GOStamm>  Einlesen steuert die Handhabung der GO-Stammdatei: Durch den Wert „ja“ wird wie angegeben direkt die GO Stammdatei eingelesen. Die GOS wird NICHT eingelesen und keine Existenzprüfung durchgeführt durch die An-gabe des Wertes „nein“. Der angegebene Pfad wird ignoriert. Bei Auslieferung des XPM wird als default der Wert  „auto“ angegeben. Es wird versucht die GOS für den jeweili Kann die GOS nicht gefunden werden, dann wird versucht die GOS GOStamm_KV74.bin einzulesen, wird diese  auch nicht gefunden, dann wird die Meldung KBVDT-RGOS gemeldet.)
+<GOStamm Einlesen="auto">Kbvtab/GOStamm_KV01.bin</GOStamm> (GO-Stammdatei – Das Attribut Einlesen steuert die Handhabung der GO-Stammdatei: Durch den Wert „ja“ wird wie angegeben direkt die GO-Stammdatei eingelesen. Die GOS wird NICHT eingelesen und keine Existenzprüfung durchgeführt durch die Angabe des Wertes „nein“. Der angegebene Pfad wird ignoriert. Bei Auslieferung des XPM wird als default der Wert „auto“ angegeben. Es wird versucht die GOS für den jeweiligen KV-Bereich GOStamm_KV%KV%.bin einzulesen. Kann die GOS nicht gefunden werden, dann wird versucht die GOS GOStamm_KV74.bin einzulesen, wird diese auch nicht gefunden, dann wird die Meldung KBVDT-RGOS gemeldet.)
 
 ### 3.3.3 Abschnitt: Ausgabedateien
 
@@ -404,54 +384,42 @@ Im Abschnitt Ausgabedateien werden die Pfade für die Ausgabelisten und Protokol
 
 Über das Attribut Format wird das Ausgabeformat festgelegt:
 
-KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT * Version 1.18
-
-**pruefschema**“ festgehalten.
-
-(ICD-Stammdatei für 2024)
-
-(ICD-Stammdatei für 2023, bei Nachzügler-
-
-(GO-Stammdatei
-
-gen KV-Bereich GOStamm_KV%KV%.bin einzulesen.
-
-Das Attribut
+KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT \* Version 1.18
 
 Seite 10 von 19
 
 
 ---
 
--  CSV Kommaseparierte Ausgabe
--  HTML HTML-Format
--  JRPRINT Internes Ausgabeformat, kann vom Prüfmodul angezeigt und gedruckt werden (Spätere  Versionen)
--  PDF Portable Document Format
--  PRINTER Direktausgabe auf den Drucker
--  PRINTER_DIALOG Direktausgabe auf den Drucker mit Druckfenster
--  RTF Rich Text Format
--  TEXT ASCII TEXT
--  XML XML-Format
--  XLS Microsoft Excel-Format
+**IT in der Arztpraxis** Handbuch KBV-Prüfmodul KVDT XPM
+
+- CSV Kommaseparierte Ausgabe
+- HTML HTML-Format
+- JRPRINT Internes Ausgabeformat, kann vom Prüfmodul angezeigt und gedruckt werden (Spätere Versionen)
+- PDF Portable Document Format
+- PRINTER Direktausgabe auf den Drucker
+- PRINTER_DIALOG Direktausgabe auf den Drucker mit Druckfenster
+- RTF Rich Text Format
+- TEXT ASCII TEXT
+- XML XML-Format
+- XLS Microsoft Excel-Format
 
 #### 3.3.3.1 Prüfprotokoll
 
-### Der Name der Datei wird in der Konfigurationsdatei mit dem Schalter Fehlerliste festgelegt.
+Der Name der Datei wird in der Konfigurationsdatei mit dem Schalter Fehlerliste festgelegt. Standardkonfiguration: Listen/Fehler.pdf. Die Datei ist so aufgebaut, dass je Teil-Datenpaket im Fehlerfall ein entsprechender Header angelegt wird, dem dann die Fehlermeldungen für dieses Datenpaket folgen. Wurden in einem Datenpaket keine Fehler festgestellt, so entfällt auch die Ausgabe des Headers. Auf der letzten Seite wird eine Übersicht ausgegeben, welche Datenpakete mit welchem Resultat geprüft wurden, welches Gesamtprüfergebnis erzielt wurde und welche Steuerdateien und welche Programmversion eingesetzt wurde. Je Teil-Datenpaket wird ein eigener Prüfstatus verwaltet. Der Prüfstatus der gesamten Datei entspricht dem höchsten Fehlergrad der Teil-Datenpakete. Traten in keinem Teil-Datenpaket Fehler auf, so beschränkt sich das Protokoll auf die Übersichtsseite. Die Sätze con0 und prax werden dabei als ein Datenpaket mit der Bezeichnung „KVDT-Container“ angesehen. Zusätzlich zu den einzelnen Datenpaketen wird eine Übersichtsseite ausgegeben.
 
-Standardkonfiguration: Listen/Fehler.pdf. Die Datei ist so aufgebaut, dass je Teil-Datenpaket  im Fehlerfall ein entsprechender Header angelegt wird, dem dann die Fehlermeldungen für  dieses Datenpaket folgen. Wurden in einem Datenpaket keine Fehler festgestellt, so entfällt  auch die Ausgabe des Headers. Auf der letzten Seite wird eine Übersicht ausgegeben, wel-che Datenpakete mit welchem Resultat geprüft wurden, welches Gesamtprüfergebnis erzielt  wurde und welche Steuerdateien und welche Programmversion eingesetzt wurde. Je Teil-Datenpaket wird ein eigener Prüfstatus verwaltet. Der Prüfstatus der gesamten Datei ent-spricht dem höchsten Fehlergrad der Teil-Datenpakete. Traten in keinem Teil-Datenpaket  Fehler auf, so beschränkt sich das Protokoll auf die Übersichtsseite. Die Sätze con0 und prax  werden dabei als ein Datenpaket mit der Bezeichnung „KVDT Container“ angesehen. Zusätz-lich zu den einzelnen Datenpaketen wird eine Übersichtsseite ausgegeben.
-
-**IT in der Arztpraxis**  Handbuch KBV-Prüfmodul KVDT XPM
-
-KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT * Version 1.18
+KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT \* Version 1.18
 
 Seite 11 von 19
 
 
 ---
 
+**IT in der Arztpraxis** Handbuch KBV-Prüfmodul KVDT XPM
+
 #### 3.3.3.2 Fehlerstatistik
 
-Der Name der Datei wird in der Konfigurationsdatei mit dem Schalter StatistikListe festgelegt. Standardkonfigurati-on: *Listen/FehlerStatistik.pdf*. Die Liste enthält Angaben, wie häufig welche Meldung vorkommt. Auch bei gesetz-tem Schalter „fehler_begrenzen“ wird hier die Gesamtanzahl angezeigt, obwohl die Meldungen im Prüfbericht nur  in begrenzter Anzahl erscheinen. Der Schalter „icd_zusatz_pruefung“ beeinflusst die Fehlerstatistik, da bei dem  Wert „nein“ die ICD-Zusatzprüfung gar nicht stattfindet, wodurch die Gesamtmeldungsanzahl geringer ausfallen  kann als bei eingeschalteter Prüfung. Eine Schnellübersicht, welche Fehlerkategorien gefunden wurden, gibt der  Eintrag „Status Ok/W/F/A:“ im Header: jede Fehlerkategorie, deren Stelle eine 1 enthält, wurde festgestellt.
+Der Name der Datei wird in der Konfigurationsdatei mit dem Schalter StatistikListe festgelegt. Standardkonfiguration: *Listen/FehlerStatistik.pdf*. Die Liste enthält Angaben, wie häufig welche Meldung vorkommt. Auch bei gesetztem Schalter „fehler_begrenzen“ wird hier die Gesamtanzahl angezeigt, obwohl die Meldungen im Prüfbericht nur in begrenzter Anzahl erscheinen. Der Schalter „icd_zusatz_pruefung“ beeinflusst die Fehlerstatistik, da bei dem Wert „nein“ die ICD-Zusatzprüfung gar nicht stattfindet, wodurch die Gesamtmeldungsanzahl geringer ausfallen kann als bei eingeschalteter Prüfung. Eine Schnellübersicht, welche Fehlerkategorien gefunden wurden, gibt der Eintrag „Status Ok/W/F/A:“ im Header: jede Fehlerkategorie, deren Stelle eine 1 enthält, wurde festgestellt.
 
 Bsp.: Abrechnung Ok
 
@@ -463,52 +431,44 @@ Status Ok/W/F/A: 0/1/1/0
 
 #### 3.3.3.3 Abgabe Dokumentationsliste
 
-Der Name der Datei wird in der Konfigurationsdatei mit dem Schalter DokuAbgabeListe fest-gelegt. Standardkonfiguration: Listen/DokuAbgabeListe.pdf. Die Liste enthält Angaben, wel-che Dokumentationsbögen bei der Kassenärztlichen Vereinigung abzugeben sind. Die Infor-mationen, welche Dokumentationsbögen abzugeben sind, befinden sich in den SDKV-Dateien  (KV-Spezifikadateien), die in konvertierter Form in der KBV-Steuertabelle enthalten sind.
+Der Name der Datei wird in der Konfigurationsdatei mit dem Schalter DokuAbgabeListe festgelegt. Standardkonfiguration: Listen/DokuAbgabeListe.pdf. Die Liste enthält Angaben, welche Dokumentationsbögen bei der Kassenärztlichen Vereinigung abzugeben sind. Die Informationen, welche Dokumentationsbögen abzugeben sind, befinden sich in den SDKV-Dateien (KV-Spezifikadateien), die in konvertierter Form in der KBV-Steuertabelle enthalten sind.
 
 #### 3.3.3.4 Fallstatistikliste
 
-### Der Name der Datei wird in der Konfigurationsdatei mit dem Schalter FallListe festgelegt.
-
-Standardkonfiguration: Listen/FallStatistik.pdf. Die Fallzusammenstellung wird nach ambulan-ten und stationären Fällen getrennt ausgewiesen. Es werden zuerst die ambulanten, dann die  stationären Fälle aufgeführt. Als „stationäre Fälle“ werden die der „Belegärztlichen Behand-lung“, also Fälle der Satzart 0103 bezeichnet; als „ambulante Fälle“ alle übrigen Behandlungs-fall-Satzarten (0101, 0102, 0104 und hdrg1).
+Der Name der Datei wird in der Konfigurationsdatei mit dem Schalter FallListe festgelegt. Standardkonfiguration: Listen/FallStatistik.pdf. Die Fallzusammenstellung wird nach ambulanten und stationären Fällen getrennt ausgewiesen. Es werden zuerst die ambulanten, dann die stationären Fälle aufgeführt. Als „stationäre Fälle“ werden die der „Belegärztlichen Behandlung“, also Fälle der Satzart 0103 bezeichnet; als „ambulante Fälle“ alle übrigen Behandlungsfall-Satzarten (0101, 0102, 0104 und hdrg1).
 
 Die weiteren Zeilen der Fallzusammenstellung sind wie folgt aufgebaut:
 
-### VKNR/KTAB Kostenträgername Fallinformationen
+VKNR/KTAB Kostenträgername Fallinformationen
 
-Der Kostenträgername wird aus der aufbereiteten SDKT-Datei genommen. Wurde keine  SDKT-Datei angebunden, so bleibt der Eintrag für den Kostenträgernamen leer.
+Der Kostenträgername wird aus der aufbereiteten SDKT-Datei genommen. Wurde keine SDKT-Datei angebunden, so bleibt der Eintrag für den Kostenträgernamen leer.
 
-### Die Fallzusammenstellung gibt die Anzahl der Fälle getrennt nach Versichertenstatus wieder.
-
-Vorquartalsfälle sind gesondert ausgewiesen, sind aber schon in den MFR-Summen enthalten  (d.h. die Vorquartalsfälle dürfen bei der Summenbildung nicht zu den MFR-Summen hinzuge-zählt werden, da sie sonst doppelt gezählt würden). Die Summe aller bei einer  VKNR/Kostenträgeruntergruppe abgerechneten Fälle (inkl. Vorquartalsfällen) steht dann am
-
-### Ende der Zeile.
+Die Fallzusammenstellung gibt die Anzahl der Fälle getrennt nach Versichertenstatus wieder. Vorquartalsfälle sind gesondert ausgewiesen, sind aber schon in den MFR-Summen enthalten (d.h. die Vorquartalsfälle dürfen bei der Summenbildung nicht zu den MFR-Summen hinzugezählt werden, da sie sonst doppelt gezählt würden). Die Summe aller bei einer VKNR/Kostenträgeruntergruppe abgerechneten Fälle (inkl. Vorquartalsfällen) steht dann am Ende der Zeile.
 
 #### 3.3.3.5 GNR-Statistikliste
 
-Der Name der Datei wird in der Konfigurationsdatei mit dem Schalter *GNRListe* festgelegt. Standardkonfiguration:  *Listen/GNRListe.pdf.*
+Der Name der Datei wird in der Konfigurationsdatei mit dem Schalter *GNRListe* festgelegt. Standardkonfiguration: *Listen/GNRListe.pdf.*
 
 #### 3.3.3.6 Klammerliste
 
-Der Name der Datei wird in der Konfigurationsdatei mit dem Schalter *KlammerListe* festgelegt. Standardkonfigura-tion: *Listen/KlammerListe.pdf.*
+Der Name der Datei wird in der Konfigurationsdatei mit dem Schalter *KlammerListe* festgelegt. Standardkonfiguration: *Listen/KlammerListe.pdf.*
 
-Die Klammerliste wird nur für das ADT-Teildatenpaket des KVDT generiert. Der Aufbau orien-tiert sich an der Sortierliste. Im Vergleich zu dieser werden anstelle des Einlesedatum KVK  und der Scheinabgabe Informationen zur Klammerung ausgegeben.
+Die Klammerliste wird nur für das ADT-Teildatenpaket des KVDT generiert. Der Aufbau orientiert sich an der Sortierliste. Im Vergleich zu dieser werden anstelle des Einlesedatum KVK und der Scheinabgabe Informationen zur Klammerung ausgegeben.
 
-### Es wird keine Klammerliste ausgegeben, wenn
+Es wird keine Klammerliste ausgegeben, wenn
 
-**IT in der Arztpraxis**  Handbuch KBV-Prüfmodul KVDT XPM
-
-KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT * Version 1.18
+KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT \* Version 1.18
 
 Seite 12 von 19
 
 
 ---
 
-**IT in der Arztpraxis**  Handbuch KBV-Prüfmodul KVDT XPM
+**IT in der Arztpraxis** Handbuch KBV-Prüfmodul KVDT XPM
 
--  der Schalter KlammerListe in der Konfigurationsdatei auskommentiert ist,
--  die KV nicht klammert (vgl. kvx6, SDKV), oder
--  in der ADT-Abrechnung keine Klammerfälle vorkommen.
+- der Schalter KlammerListe in der Konfigurationsdatei auskommentiert ist,
+- die KV nicht klammert (vgl. kvx6, SDKV), oder
+- in der ADT-Abrechnung keine Klammerfälle vorkommen.
 
 Wird die Klammerliste ausgegeben, so entspricht die Reihenfolge der Eintragungen der
 
@@ -516,48 +476,38 @@ entsprechenden KV-spezifischen Sortierung.
 
 #### 3.3.3.7 Kommunikationssatz
 
-Der Kommunikationssatz enthält Informationen zum vorangegangenen Prüflauf (XPM) und wird vom  *(XKM)* bei der Verschlüsselung an die Abrechnungsdatei angehängt. Hierüber wird für die KV ersichtlich, ob und  mit welchen Parametern geprüft wurde.
+Der Kommunikationssatz enthält Informationen zum vorangegangenen Prüflauf (XPM) und wird vom *Kryptomodul* *(XKM)* bei der Verschlüsselung an die Abrechnungsdatei angehängt. Hierüber wird für die KV ersichtlich, ob und mit welchen Parametern geprüft wurde.
 
-Der Name der Datei wird in der Konfigurationsdatei mit dem Schalter konfiguration: *Listen/Komusatz.txt.*
+Der Name der Datei wird in der Konfigurationsdatei mit dem Schalter *KommunikationsSatz* festgelegt. Standardkonfiguration: *Listen/Komusatz.txt.*
 
-Nach der Prüfung der Datei erzeugt das Prüfmodul den sogenannten Kommunikationssatz. Der Kommunikations-satz wird unter Verwendung des Schalters „pruefinfo“ oder des Aufrufparameters „ bei der Verschlüsselung der geprüften KVDT-Datei gelesen. Die Inhalte werden an den „con9“ In der KV entschlüsselt das **Kryptomodul (XKM)** die KVDT-Datei (mit einem erweitertem „con9“
+Nach der Prüfung der Datei erzeugt das Prüfmodul den sogenannten Kommunikationssatz. Der Kommunikationssatz wird unter Verwendung des Schalters „pruefinfo“ oder des Aufrufparameters „-i“ - vom **Kryptomodul (XKM)** bei der Verschlüsselung der geprüften KVDT-Datei gelesen. Die Inhalte werden an den „con9“-er Satz angehängt. In der KV entschlüsselt das **Kryptomodul (XKM)** die KVDT-Datei (mit einem erweitertem „con9“-Satz).
 
-Das KV-Prüfmodul prüft im Anschluss die entschlüsselte Datei. Das KV-Prüfmodul übernimmt die Praxis- und KV-Versionsangaben ins Fehlerprotokoll. Bei abweichendem Prüfstatus können die Versionsnummern Aufschluss über  eventuelle Unterschiede zwischen der Praxis- und KV-Version geben.
+Das KV-Prüfmodul prüft im Anschluss die entschlüsselte Datei. Das KV-Prüfmodul übernimmt die Praxis- und KV-Versionsangaben ins Fehlerprotokoll. Bei abweichendem Prüfstatus können die Versionsnummern Aufschluss über eventuelle Unterschiede zwischen der Praxis- und KV-Version geben.
 
-Aus dem Kommunikationssatz sind die (Teil-)Prüfergebnisse (FK 9232) der einzelnen enthal-tenden Datenpakete (FK 9237) ablesbar.
+Aus dem Kommunikationssatz sind die (Teil-)Prüfergebnisse (FK 9232) der einzelnen enthaltenden Datenpakete (FK 9237) ablesbar.
 
 Der Kommunikationssatz hat die Kennung „KOMU“ und folgende Felder:
 
-| FK | Vorkommen | Feldbezeichnung | Feldart | Bedingung | Erläuterung |
+| FK | Vorkommen 1 2 3 | Feldbezeichnung | Feldart | Bedingung | Erläuterung |
 |---|---|---|---|---|---|
-| 8000 | 1 | Satzart | M |  | „KOMU“; Satzart |
-| 9230 | 1 | Prüfmodul-Version | M |  | Format vgl. Schreiben |
-| 9231 | 1 | Steuerdatei-Version | M |  | Format vgl. Schreiben |
+| 8000 | 1 | Satzart | M |  | „KOMU“; Satzart Kommunikationssatz |
+| 9230 | 1 | Prüfmodul-Version | M |  | Format vgl. Schreiben zu Konvention Datei-namen Prüfmodul |
+| 9231 | 1 | Steuerdatei-Version | M |  | Format vgl. Schreiben zu Konvention Datei-namen Prüfmodul |
 
-KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT * Version 1.18
+KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT \* Version 1.18
 
-*KommunikationsSatz*
-
-i“ - vom
-
-*Kryptomodul*
-
-festgelegt. Standard-
-
-**Kryptomodul (XKM)**  -er Satz angehängt.  -Satz).
-
-Kommunikationssatz zu Konvention Datei- namen Prüfmodul zu Konvention Datei- namen Prüfmodul Seite 13 von 19
+Seite 13 von 19
 
 
 ---
 
-**IT in der Arztpraxis**  Handbuch KBV-Prüfmodul KVDT XPM
+**IT in der Arztpraxis** Handbuch KBV-Prüfmodul KVDT XPM
 
-| FK | Vorkommen | Feldbezeichnung | Feldart | Bedingung | Erläuterung |
+| FK | Vorkommen 1 2 3 | Feldbezeichnung | Feldart | Bedingung | Erläuterung |
 |---|---|---|---|---|---|
-| 9213 | n | Version verwendeter Stammdatei | K |  | Information aus dem |
-| 9237 | n | enthaltene Datenpakete der Datei | M |  | 0 = KVDT-Container |
-| 9232 | 1 | Prüfergebnis | M |  | Wert des Errorlevels  0 = O.k. |
+| 9213 | n | Version verwendeter Stammdatei | K |  | Information aus dem Versionsanteil der Steuer-Libs |
+| 9237 | n | enthaltene Datenpakete der Datei | M |  | 0 = KVDT-Container 1 = ADT 3 = KADT 5 = STDT 6 = SADT 9 = KVDT-Abschluß |
+| 9232 | 1 | Prüfergebnis | M |  | Wert des Errorlevels 0 = O.k. 1 = Warnung 2 = Fehlerhaft 3 = Abbruch |
 | 9234 | 1 | Prüfdatum | M |  |  |
 | 9235 | 1 | Prüfzeit | M |  |  |
 | 9236 | 1 | Name der geprüften Datei | M |  |  |
@@ -566,44 +516,40 @@ Kommunikationssatz zu Konvention Datei- namen Prüfmodul zu Konvention Datei- na
 
 #### 3.3.3.8 PDT-Liste
 
-Der Name PDT-Datei leitet sich aus Protokoll-Daten-Träger ab. Als Inhalt werden Informatio-nen zu den einzelnen Fehlermeldungen übertragen. Der Aufbau der Datei orientiert sich an  den bekannten Satzbeschreibungen. Einem Header-Satz folgen mehrfach die Sätze für die  einzelnen Fehlermeldungen. Die Datei wird dann durch einen Endesatz abgeschlossen.
+Der Name PDT-Datei leitet sich aus Protokoll-Daten-Träger ab. Als Inhalt werden Informationen zu den einzelnen Fehlermeldungen übertragen. Der Aufbau der Datei orientiert sich an den bekannten Satzbeschreibungen. Einem Header-Satz folgen mehrfach die Sätze für die einzelnen Fehlermeldungen. Die Datei wird dann durch einen Endesatz abgeschlossen.
 
-Die Ausgabe der Fehlermeldungen im xDT-Format kann von den Systemen dazu genutzt  werden, den Arzt automatisch zu den vom Prüfmodul gefundenen Fehlern zu führen. Die Da-tei ist gemäß dem xDT Format aufgebaut, d.h. analog zu ADT, LDT, KVDT ... Dateien. Damit  kann gezielt auf spezielle Informationen, z.B. den Errorlevel einer einzelnen Fehlermeldung  oder die interne Scheinidentifikation zugegriffen werden um dann entsprechende Maßnahmen  wie z.B. Korrekturhinweise etc. einzuleiten.
+Die Ausgabe der Fehlermeldungen im xDT-Format kann von den Systemen dazu genutzt werden, den Arzt automatisch zu den vom Prüfmodul gefundenen Fehlern zu führen. Die Datei ist gemäß dem xDT Format aufgebaut, d.h. analog zu ADT, LDT, KVDT ... Dateien. Damit kann gezielt auf spezielle Informationen, z.B. den Errorlevel einer einzelnen Fehlermeldung oder die interne Scheinidentifikation zugegriffen werden um dann entsprechende Maßnahmen wie z.B. Korrekturhinweise etc. einzuleiten.
 
-Jeder Fehlermeldung im Prüfbericht entspricht ein eigener Datensatz. Somit kann jeder Fehler  automatisch ausgewertet werden. Auf die Angabe einer Zeilennummer, in der der Fehler  gefunden wurde, wird verzichtet, da beim ADT z.B. über die Feldkennung 3000 eindeutige  Informationen über den aktuellen Schein mitgeteilt werden können und bei den anderen
+Jeder Fehlermeldung im Prüfbericht entspricht ein eigener Datensatz. Somit kann jeder Fehler automatisch ausgewertet werden. Auf die Angabe einer Zeilennummer, in der der Fehler gefunden wurde, wird verzichtet, da beim ADT z.B. über die Feldkennung 3000 eindeutige Informationen über den aktuellen Schein mitgeteilt werden können und bei den anderen Datensatzbeschreibungen entsprechend andere Informationen vorliegen. Überträgt das Systemhaus keine Patientennummer (FK 3000), Informationen.
 
-### Datensatzbeschreibungen entsprechend andere Informationen vorliegen. Überträgt das  Systemhaus keine Patientennummer  Informationen.
+erhält es auch nur die Standard-
 
 ### Satzart prot
 
-**Dies ist der essentielle Protokollsatz**
+### Dies ist der essentielle Protokollsatz
 
-| Feldkennung | Vorkommen | Bezeichnung der | Feldart | Bedingung | Erläuterung |
+| Feldkennung | Vorkommen 1 2 3 4 | Bezeichnung der Feldinhalte | Feldart | Bedingung | Erläuterung |
 |---|---|---|---|---|---|
-| 8000 | 1 | Satzidentifikation | M |  | Inhalt |
+| 8000 | 1 | Satzidentifikation | M |  | Inhalt *prot* |
 | 9420 | 1 | Nummer der Meldung | M |  |  |
-| 9421 | 1 | errorlevel der Meldung | M |  | 0 = O.k. |
+| 9421 | 1 | errorlevel der Meldung | M |  | 0 = O.k. 1 = Warnung 2 = Fehlerhaft 3 = Abbruch |
 
-KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT * Version 1.18
+KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT \* Version 1.18
 
-### (FK 3000), erhält
-
-### es auch nur die Standard-
-
-Versionsanteil der Steuer-Libs   1 = ADT 3 = KADT 5 = STDT 6 = SADT 9 = KVDT-Abschluß 1 = Warnung 2 = Fehlerhaft 3 = Abbruch 3 Feldinhalte prot 1 = Warnung 2 = Fehlerhaft 3 = Abbruch Seite 14 von 19
+Seite 14 von 19
 
 
 ---
 
-**IT in der Arztpraxis**  Handbuch KBV-Prüfmodul KVDT XPM
+**IT in der Arztpraxis** Handbuch KBV-Prüfmodul KVDT XPM
 
-| Feldkennung | Vorkommen | Bezeichnung der | Feldart | Bedingung | Erläuterung |
+| Feldkennung | Vorkommen 1 2 3 4 | Bezeichnung der Feldinhalte | Feldart | Bedingung | Erläuterung |
 |---|---|---|---|---|---|
-| 9422 | n | Parameter zur Fehlermeldung | K |  | fehlt beim Re- |
-| 9423 | n | vollständiger Text der Feh- | M |  | 1 Eintrag =   1 Zeile |
+| 9422 | n | Parameter zur Fehlermeldung | K |  | fehlt beim Re-gelwerk |
+| 9423 | n | vollständiger Text der Feh-lermeldung | M |  | 1 Eintrag =  1 Zeile |
 | 9424 | 1 | Satzart | M |  | z.B.0101,con0 |
 | 3000 | 1 | Patientennummer | K |  |  |
-| 3003 |  | Schein-ID | K |  | Projekt e- |
+| 3003 |  | Schein-ID | K |  | Projekt e-Abrechnung |
 | 3101 | 1 | Name des Patienten | K |  |  |
 | 3102 | 1 | Vorname des Patienten | K |  |  |
 | 3103 | 1 | Geburtsdatum des Patienten | K |  |  |
@@ -622,42 +568,44 @@ Versionsanteil der Steuer-Libs   1 = ADT 3 = KADT 5 = STDT 6 = SADT 9 = KVDT-Abs
 
 #### Tabelle 3: Felder Protokollsatz
 
-Das Vorhandensein der entsprechenden Informationen hängt vom geprüften Datenpaket ab. Alle in der obigen  Tabelle aufgeführten Informationen der Kann-Felder werden übertragen, wenn sie vorliegen.
+Das Vorhandensein der entsprechenden Informationen hängt vom geprüften Datenpaket ab. Alle in der obigen Tabelle aufgeführten Informationen der Kann-Felder werden übertragen, wenn sie vorliegen.
 
 Hinzu kommt noch ein Header und Abschluss-Satz, in dem das Handling von Versionen erfolgt.
 
-### Satzart pro0
+Satzart pro0
 
 Dies ist der Header-Satz der PDT-Datei.
 
-| Feldkennung | Vorkommen | Bezeichnung der | Feldart | Bedingung | Erläuterung |
+| Feldkennung | Vorkommen 1 2 3 4 | Bezeichnung der Feldinhalte | Feldart | Bedingung | Erläuterung |
 |---|---|---|---|---|---|
-| 8000 | 1 | Satzidentifikation | M |  | Inhalt |
-| 0201 | 1 | Betriebs- (BSNR) oder Ne- | M |  |  |
+| 8000 | 1 | Satzidentifikation | M |  | Inhalt *pro0* |
+| 0201 | 1 | Betriebs- (BSNR) oder Ne-benbetriebsstättennummer (NBSNR) | M |  |  |
 | 0203 | 1 | (N)BSNR-Bezeichnung | M |  |  |
 | 9103 | 1 | Datum der Erstellung | M |  | aus con0 |
 | 9236 | 1 | Name der geprüften Datei | M |  |  |
 
 #### Tabelle 4: Felder PDT-Datei Header Satz
 
-KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT * Version 1.18
+KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT \* Version 1.18
 
-Feldinhalte gelwerk 4 Feldinhalte benbetriebsstättennummer (NBSNR) pro0Seite 15 von 19
+Seite 15 von 19
 
 
 ---
 
-**IT in der Arztpraxis**  Handbuch KBV-Prüfmodul KVDT XPM
+**IT in der Arztpraxis**
 
-### Satzart pro9
+Handbuch KBV-Prüfmodul KVDT XPM
+
+Satzart pro9
 
 Dies ist der Abschluß-Satz der Fehlerprotokolldatei
 
-| Feldkennung | Vorkommen | Bezeichnung der | Feldart | Bedingung | Erläuterung |
+| Feldkennung | Vorkommen 1 2 3 4 | Bezeichnung der Feldinhalte | Feldart | Bedingung | Erläuterung |
 |---|---|---|---|---|---|
-| 8000 | 1 | Satzidentifikation | M |  | Inhalt |
+| 8000 | 1 | Satzidentifikation | M |  | Inhalt *pro9* |
 | 9230 | 1 | Prüfmodul-Version | M |  |  |
-| 9232 | 1 | Prüfergebnis | M |  | Wert des error- 0 = O.k. |
+| 9232 | 1 | Prüfergebnis | M |  | Wert des error-levels 0 = O.k. 1 = Warnung 2 = Fehlerhaft 3 = Abbruch |
 | 9234 | 1 | Prüfdatum | M |  |  |
 | 9235 | 1 | Prüfzeit | M |  |  |
 
@@ -665,144 +613,114 @@ Dies ist der Abschluß-Satz der Fehlerprotokolldatei
 
 #### 3.3.3.9 Scheinabgabeliste
 
-Der Name der Datei wird in der Konfigurationsdatei mit dem Schalter  figuration: *Listen/ScheinAbgabeListe.pdf.*
-
-Die Informationen, welche Behandlungsscheine abzugeben sind, befinden sich in den SDKV-Dateien (KV-Spezifikadateien).
+Der Name der Datei wird in der Konfigurationsdatei mit dem Schalter figuration: *Listen/ScheinAbgabeListe.pdf.*
 
 *ScheinAbgabeListe* festgelegt. Standardkon-
 
+Die Informationen, welche Behandlungsscheine abzugeben sind, befinden sich in den SDKV-Dateien (KV-Spezifikadateien).
+
 #### 3.3.3.10 Sortierliste
 
-Der Name der Datei wird in der Konfigurationsdatei mit dem Schalter *Listen/Sortiert.pdf.*
+Der Name der Datei wird in der Konfigurationsdatei mit dem Schalter *SortierListe* festgelegt. Standardkonfiguration: *Listen/Sortiert.pdf.*
 
-Die Sortierliste spiegelt die für den abrechnenden Arzt relevante KV-Sortierung wider. Die Informationen zur Sortie-rung befinden sich in den SDKV-Dateien.
+Die Sortierliste spiegelt die für den abrechnenden Arzt relevante KV-Sortierung wider. Die Informationen zur Sortierung befinden sich in den SDKV-Dateien.
 
 #### 3.3.3.11 Abgabeliste aller Überweisungsscheine
 
-Der Name der Datei wird in der Konfigurationsdatei mit dem Schalter konfiguration: *Listen/UeScheinAbgabeListe.pdf.*
+Der Name der Datei wird in der Konfigurationsdatei mit dem Schalter *UeScheinAbgabeListe* festgelegt. Standardkonfiguration: *Listen/UeScheinAbgabeListe.pdf.*
 
-Die Liste enthält die Information, welche Überweisungsscheine bei der Kassenärztlichen Vereinigung abzugeben  sind. Damit diese Datei angelegt wird, muss in der entsprechenden KV-Spezifikadatei dem Feld 9473 aus Satzart  „kvx5“ ein „ja“ zugewiesen sein.
+Die Liste enthält die Information, welche Überweisungsscheine bei der Kassenärztlichen Vereinigung abzugeben sind. Damit diese Datei angelegt wird, muss in der entsprechenden KV-Spezifikadatei dem Feld 9473 aus Satzart „kvx5“ ein „ja“ zugewiesen sein.
 
-#### 3.3.3.12 Liste aller abzugebenden Behandlungsscheine zzgl. aller  Überweisungsscheine
+#### 3.3.3.12 Liste aller abzugebenden Behandlungsscheine zzgl. aller Überweisungsscheine
 
-Der Name der Datei wird in der Konfigurationsdatei mit dem Schalter dardkonfiguration: *Listen/UeScheinPlusAbgabeListe.pdf.*
+Der Name der Datei wird in der Konfigurationsdatei mit dem Schalter *UeScheinPlusAbgabeListe* festgelegt. Standardkonfiguration: *Listen/UeScheinPlusAbgabeListe.pdf.*
 
-Damit diese Datei angelegt wird, muss in der entsprechenden KV-ein „ja“ zugewiesen sein.
+Damit diese Datei angelegt wird, muss in der entsprechenden KV-Spezifikadatei dem Feld 9474 aus Satzart „kvx5“ ein „ja“ zugewiesen sein.
 
 ### 3.3.4 Abschnitt: Schalter
 
 #### 3.3.4.1 Adt_interne_Patientennummer
 
-Ist der Wert auf „ja“ gesetzt, wird in der Scheinabgabeliste und in der Dokuabgabeliste die systemint tennummer (FK 3000) anstatt des Patientennamens und –vornamens verwendet. Standardwert: “nein“
+Ist der Wert auf „ja“ gesetzt, wird in der Scheinabgabeliste und in der Dokuabgabeliste die systeminterne Patientennummer (FK 3000) anstatt des Patientennamens und –vornamens verwendet. Standardwert: “nein“
 
-Der Schalter kann auch beim Programmaufruf mit der Option
+Der Schalter kann auch beim Programmaufruf mit der Option –d gesetzt werden:
 
-KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT * Version 1.18
+KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT \* Version 1.18
 
-*SortierListe* festgelegt. Standardkonfiguration:
-
-*UeScheinAbgabeListe* festgelegt. Standard-
-
-*UeScheinPlusAbgabeListe* festgelegt. Stan-
-
-Spezifikadatei dem Feld 9474 aus Satzart „kvx5“
-
-erne Patien-
-
-d gesetzt werden:
-
-Feldinhalte pro9 levels 1 = Warnung 2 = Fehlerhaft 3 = Abbruch Seite 16 von 19
+Seite 16 von 19
 
 
 ---
 
-**IT in der Arztpraxis**  Handbuch KBV-Prüfmodul KVDT XPM
+**IT in der Arztpraxis** Handbuch KBV-Prüfmodul KVDT XPM
 
 -d adt_interne_patientennummer=ja
 
 #### 3.3.4.2 ICD_Zusatz-Prüfung
 
-Ist der Wert auf “ja“ gesetzt, wird geprüft, ob geschlechts „Kannfehler“ verwendet wurden, die nicht zum Alter bzw. Geschlecht des Patienten passen. In diesem Fall wird  eine Warnung ausgegeben. Bei “nein“ bleibt diese Prüfung aus. Es kommt zu keinen ICD-spezifischen Warnungen.
+Ist der Wert auf “ja“ gesetzt, wird geprüft, ob geschlechts- oder altersspezifische ICD-Codes mit der Klassifikation „Kannfehler“ verwendet wurden, die nicht zum Alter bzw. Geschlecht des Patienten passen. In diesem Fall wird eine Warnung ausgegeben. Bei “nein“ bleibt diese Prüfung aus. Es kommt zu keinen ICD-spezifischen Warnungen. Standardwert: “nein“
 
-Standardwert: “nein“
-
-Der Schalter kann auch beim Programmaufruf mit der Option -d icd_zusatz_pruefung=ja
+Der Schalter kann auch beim Programmaufruf mit der Option –d gesetzt werden: -d icd_zusatz_pruefung=ja
 
 #### 3.3.4.3 GUI_Optionen
 
-Über diesen Schalter wird festgelegt, ob das XPM über
+Über diesen Schalter wird festgelegt, ob das XPM über die GUI umkonfiguriert werden kann. Standardwert: “nein“
 
-Der Schalter kann auch beim Programmaufruf mit der Option -d gui_optionen=ja
+Der Schalter kann auch beim Programmaufruf mit der Option –d gesetzt werden: -d gui_optionen=ja
 
 #### 3.3.4.4 GUI_Selektion
 
-Über diesen Schalter wird festgelegt, ob die zu prüfende Datei über die GUI ausgewählt werden kann, oder ob auf  jeden Fall die mit der Option –f übergebene Datei geprüft wird. Standardwert: “ja“
+Über diesen Schalter wird festgelegt, ob die zu prüfende Datei über die GUI ausgewählt werden kann, oder ob auf jeden Fall die mit der Option –f übergebene Datei geprüft wird. Standardwert: “ja“
 
-Der Schalter kann auch beim Programmaufruf mit der Option -d gui_selektion=ja
+Der Schalter kann auch beim Programmaufruf mit der Option –d gesetzt werden: -d gui_selektion=ja
 
 #### 3.3.4.5 VSDMAnzahlAusgabe
 
-Über diesen Schalter wird festgelegt, ob das XPM die Anzahl der gefundenen VSDM auch bei 0 gefundenen
+Über diesen Schalter wird festgelegt, ob das XPM die Anzahl der gefundenen VSDM auch bei 0 gefundenen VSDM ausgibt.
 
-VSDM ausgibt.
-
-Der Schalter kann auch beim Programmaufruf mit der Option -d vsdmAnzahlAusgabe=ja
+Der Schalter kann auch beim Programmaufruf mit der Option –d gesetzt werden: -d vsdmAnzahlAusgabe=ja
 
 #### 3.3.4.6 Datenpakete
 
-Über diesen Schalter wird festgelegt welche Datenpakete bei der Prüfung erlaubt sein sollen (alle, nur  ADT/KADT/SADT oder nur HDRG).
+Über diesen Schalter wird festgelegt welche Datenpakete bei der Prüfung erlaubt sein sollen (alle, nur ADT/KADT/SADT oder nur HDRG).
 
-Der Schalter kann auch beim Programmaufruf mit der Option -d datenpakete=alle
+Der Schalter kann auch beim Programmaufruf mit der Option –d gesetzt werden (mögliche Werte alle/adt/hdrg): -d datenpakete=alle
 
 ### 3.3.5 Umgebungsvariablen
 
 Jedes Element der Konfigurationsdatei darf Umgebungsvariablen enthalten.
 
-Diese Umgebungsvariablen müssen der JavaVM jedoch über den Übergabeparameter  Nach dem Einlesen der Konfigurationsdatei werden die Umgebungsvariablen durch Ihre Werte ersetzt. Findet das  XPM eine Umgebungsvariable nicht wird der Prüflauf abgebrochen.
+Diese Umgebungsvariablen müssen der JavaVM jedoch über den Übergabeparameter –D übergeben werden. Nach dem Einlesen der Konfigurationsdatei werden die Umgebungsvariablen durch Ihre Werte ersetzt. Findet das XPM eine Umgebungsvariable nicht wird der Prüflauf abgebrochen.
 
-Mit Hilfe von Umgebungsvariablen kann mehreren Benutzern eine separate Umgebung zur Verfügung gestellt  werden, die auf eine einzige Installation zugreift.
+Mit Hilfe von Umgebungsvariablen kann mehreren Benutzern eine separate Umgebung zur Verfügung gestellt werden, die auf eine einzige Installation zugreift.
 
 Beispiel:
 
 In der Konfigurationsdatei wird der Prüfpfad folgendermaßen festgelegt:
 
-<pruefpfad>%INSTALLATION%/%UMGEBUNG%/</pruefpfad>
+\<pruefpfad>%INSTALLATION%/%UMGEBUNG%/\</pruefpfad>
 
-Die zwei Umgebungsvariablen INSTALLATION und UMGEBUNG müssen entweder in einer Batchdatei bzw. ei-nem Shellskript:
+Die zwei Umgebungsvariablen INSTALLATION und UMGEBUNG müssen entweder in einer Batchdatei bzw. einem Shellskript:
 
-KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT * Version 1.18
-
-- oder altersspezifische ICD-Codes mit der Klassifikation
-
-d gesetzt werden:
-
-die GUI umkonfiguriert werden kann. Standardwert: “nein“
-
-d gesetzt werden:
-
-d gesetzt werden:
-
-d gesetzt werden:
-
-d gesetzt werden (mögliche Werte alle/adt/hdrg):
-
-D übergeben werden.
+KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT \* Version 1.18
 
 Seite 17 von 19
 
 
 ---
 
+**IT in der Arztpraxis** Handbuch KBV-Prüfmodul KVDT XPM
+
 - Infomeldungen
 - Warnungen
-- Fehlermeldungen (durch F* gekennzeichnet)
-- Abbruchmeldungen (durch A* gekennzeichnet)
--  Meldungsnummer (z.B. KVDT-RQL1)
--  In Klammern: Abkürzung der Fehlerart, gefolgt von der Zeilennummer, in der  der Fehler aufgetaucht ist (z.B. (F*/842))
--  Meldungstext
--  Maximale Anzahl zu protokollierender Meldungen, bei der Konfigurationsein-stellung fehler_begrenzen=ja.
+- Fehlermeldungen (durch F\* gekennzeichnet)
+- Abbruchmeldungen (durch A\* gekennzeichnet)
+- Meldungsnummer (z.B. KVDT-RQL1)
+- In Klammern: Abkürzung der Fehlerart, gefolgt von der Zeilennummer, in der der Fehler aufgetaucht ist (z.B. (F\*/842))
+- Meldungstext
+- Maximale Anzahl zu protokollierender Meldungen, bei der Konfigurationseinstellung fehler_begrenzen=ja.
 
-set INSTALLATION=C:\Projekte\JavaPruefmodul\Test
+set INSTALLATION=C:\\Projekte\\JavaPruefmodul\\Test
 
 set UMGEBUNG=KVDT.Praxis
 
@@ -816,11 +734,9 @@ java -DINSTALLATION=%INSTALLATION% -DUMGEBUNG=%UMGEBUNG% ...
 
 ## 3.4 Return-Code, Errorlevel des XPM
 
-### Der Errorlevel wird in der Kommunikationsdatei unter der Feldkennung 9232 (Prüfergebnis)
+Der Errorlevel wird in der Kommunikationsdatei unter der Feldkennung 9232 (Prüfergebnis) und in der PDT-Datei unter den Feldkennungen 9421 (errorlevel der Meldung) und 9232 abgelegt.
 
-und in der PDT-Datei unter den Feldkennungen 9421 (errorlevel der Meldung) und 9232 ab-gelegt.
-
-Der Return-Code steht in direktem Zusammenhang mit dem Ergebnis-Status des Prüfvor-gangs. Die Zusammenhänge sind in der folgenden Tabelle wiedergegeben:
+Der Return-Code steht in direktem Zusammenhang mit dem Ergebnis-Status des Prüfvorgangs. Die Zusammenhänge sind in der folgenden Tabelle wiedergegeben:
 
 | Status | Bedeutung | Return-Code |
 |---|---|---|
@@ -837,73 +753,63 @@ Ab dem Return-Code 2 ist eine Weiterverarbeitung in der KV nicht möglich.
 
 Es gibt vier verschiedene Arten von Fehlermeldungen:
 
-Wenn in der Konfigurationsdatei der Schalter Warnungen auf ‚nein’ gestellt ist, werden keine Warnungen aufgelis-tet. Es erfolgt lediglich ein Hinweis: „Das Prüfmodul hat Warnungen gefunden“.
+Wenn in der Konfigurationsdatei der Schalter Warnungen auf ‚nein’ gestellt ist, werden keine Warnungen aufgelistet. Es erfolgt lediglich ein Hinweis: „Das Prüfmodul hat Warnungen gefunden“.
 
 Die Meldungen sind wie folgt aufgebaut:
 
 Eine Fehlermeldung zu einem Fehler in Zeile 842 hätte in der PDF-Prüfliste folgenden Aufbau:
 
-KVDT-RQL1 (F*/842) Dieser Behandlungsfall kann erst im nächsten Quartal abgerechnet werden.  Bitte setzen Sie sich mit Ihrem Systemhaus in Verbindung.
+KVDT-RQL1 (F\*/842) Dieser Behandlungsfall kann erst im nächsten Quartal abgerechnet werden. Bitte setzen Sie sich mit Ihrem Systemhaus in Verbindung.
 
-**IT in der Arztpraxis**  Handbuch KBV-Prüfmodul KVDT XPM
-
-KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT * Version 1.18
+KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT \* Version 1.18
 
 Seite 18 von 19
 
 
 ---
 
-**IT in der Arztpraxis**  Handbuch KBV-Prüfmodul KVDT XPM
+**IT in der Arztpraxis** Handbuch KBV-Prüfmodul KVDT XPM
 
-Alle Meldungen wurden im Verzeichnis XPM_KVDT.Praxis\Doku in den Dateien  dungenKVDT.xml aufgelistet. Alle Kontextprüfungen des KVDT-Prüfpaketes wurden in der Datei MeldungenPra-xis.xml aufgeführt. Alle Meldungen, die den Aufbau der KVDT-Datensatzbeschreibung betreffen, wurden in der  Datei MeldungenKVDT.xml aufgeführt. Zur besseren Lesbarkeit empfiehlt es sich die zwei Dateien mit dem Inter-net Explorer zu betrachten. Alle variablen Anteile in den einzelnen Meldungen wurden mit der Zeichenkette ’%s’  gekennzeichnet, deren genauer Inhalt erst zur Laufzeit feststeht.
+Alle Meldungen wurden im Verzeichnis XPM_KVDT.Praxis\\Doku in den Dateien „MeldungenPraxis.xml“ und „MeldungenKVDT.xml“ aufgelistet. Alle Kontextprüfungen des KVDT-Prüfpaketes wurden in der Datei MeldungenPraxis.xml aufgeführt. Alle Meldungen, die den Aufbau der KVDT-Datensatzbeschreibung betreffen, wurden in der Datei MeldungenKVDT.xml aufgeführt. Zur besseren Lesbarkeit empfiehlt es sich die zwei Dateien mit dem Internet Explorer zu betrachten. Alle variablen Anteile in den einzelnen Meldungen wurden mit der Zeichenkette ’%s’ gekennzeichnet, deren genauer Inhalt erst zur Laufzeit feststeht.
 
 ### 3.5.1 Abbruch-Meldungen
 
-Bei einer Fehlbedienung des XPMs kann u.A. ein schwerwiegender Fehler auftreten. Hier ist eine Übersicht über  mögliche Abbruchfehler und deren Ursachen:
+Bei einer Fehlbedienung des XPMs kann u.A. ein schwerwiegender Fehler auftreten. Hier ist eine Übersicht über mögliche Abbruchfehler und deren Ursachen:
 
 1. java.lang.NoClassDefFoundError
 
-Eine Java-Klasse wird nicht gefunden. Die Ursache kann darin liegen, dass Java nicht die nötigen Bibliotheken  (*.jar Dateien) findet, die mit Aufruf classpath übergeben wurden. Lösung: Überprüfen Sie, ob die in der Variablen  XPM_CLASS_PATH angegebenen Pfadangaben als Dateien existieren. Die Variable XPM_CLASS_PATH wird in  SetVariablen definiert.
+Eine Java-Klasse wird nicht gefunden. Die Ursache kann darin liegen, dass Java nicht die nötigen Bibliotheken (\*.jar Dateien) findet, die mit Aufruf –classpath übergeben wurden. Lösung: Überprüfen Sie, ob die in der Variablen XPM_CLASS_PATH angegebenen Pfadangaben als Dateien existieren. Die Variable XPM_CLASS_PATH wird in SetVariablen definiert.
 
-Bsp: -classpath "Bin/xpm-kvdt-praxis-2022.1.1.jar;Bin/ xpm-core-4.2.10.
+Bsp: -classpath "Bin/xpm-kvdt-praxis-2022.1.1.jar;Bin/ xpm-core-4.2.10.jar; usw.“
 
-2. de.kbv.pruefmodul.XPMException, Das KBV-Prüfmodul hat sich mit einem XML-Fehler beendet.  org.xml.sax.SAXParseException
+2. de.kbv.pruefmodul.XPMException, Das KBV-Prüfmodul hat sich mit einem XML-Fehler beendet. org.xml.sax.SAXParseException
 
-Es gibt einen internen Fehler, der Hinweis auf den XML-Fehler kommt von dem Parser. Es gibt mehrere Ursachen  für diese Fehlermeldung:
+Es gibt einen internen Fehler, der Hinweis auf den XML-Fehler kommt von dem Parser. Es gibt mehrere Ursachen für diese Fehlermeldung:
 
-a) Die Ursache liegt in der Verarbeitung der Datei, die nicht der Datensatzbeschreibung entspricht. Lösung:  Überprüfen sie den Inhalt der Datei auf unbekannte/unerlaubte Feldkennungen. Meistens steht in der  Fehlermeldung dabei, welche Zeichenkette der Parser nicht verarbeiten konnte.
+a) Die Ursache liegt in der Verarbeitung der Datei, die nicht der Datensatzbeschreibung entspricht. Lösung: Überprüfen sie den Inhalt der Datei auf unbekannte/unerlaubte Feldkennungen. Meistens steht in der Fehlermeldung dabei, welche Zeichenkette der Parser nicht verarbeiten konnte.
 
-b) In einem Server-Client Netzwerk können Daten bei der Übertragung verloren gehen, so dass XPM keine  vollständigen Daten erhält und abbricht. Lösung: überprüfen Sie dass die Netzwerkverbindung stabil läuft.  Am besten legen Sie die Daten vor der Prüfung lokal in den XPM-
+b) In einem Server-Client Netzwerk können Daten bei der Übertragung verloren gehen, so dass XPM keine vollständigen Daten erhält und abbricht. Lösung: überprüfen Sie dass die Netzwerkverbindung stabil läuft. Am besten legen Sie die Daten vor der Prüfung lokal in den XPM-Ordner „Daten“ ab.
 
 3. OutOfMemoryException
 
-Das Programm hat keinen Arbeitsspeicher für die Verarbeitung. Es gibt mehrere Ursachen für diese Fehlermel-dung:
+Das Programm hat keinen Arbeitsspeicher für die Verarbeitung. Es gibt mehrere Ursachen für diese Fehlermeldung:
 
-a) Das Programm verarbeitet eine sehr große Datei >500MB hat aber nur 500MB Arbeitsspeicher zugewiesen  bekommen. Lösung: weisen Sie dem Programm mit Parameter: -Xmx800m mehr Speicher zu.
+a) Das Programm verarbeitet eine sehr große Datei >500MB hat aber nur 500MB Arbeitsspeicher zugewiesen bekommen. Lösung: weisen Sie dem Programm mit Parameter:
 
-b) Das Programm verarbeitet eine große Datei, die sehr viele Fehler enthält. Das Fehlerprotokoll wird sehr groß, so  dass das Programm abstürzt. Lösung: begrenzen Sie die Anzahl der Fehlermeldungen, siehe Kapitel  ler Begrenzen
+-Xmx800m mehr Speicher zu.
 
-4. de.kbv.pruefmodul.XPMException, …. (Zugriff verweigert)
+b) Das Programm verarbeitet eine große Datei, die sehr viele Fehler enthält. Das Fehlerprotokoll wird sehr groß, so dass das Programm abstürzt. Lösung: begrenzen Sie die Anzahl der Fehlermeldungen, siehe Kapitel 3.3.1.6 Fehler Begrenzen.
+
+   4. de.kbv.pruefmodul.XPMException, …. (Zugriff verweigert)
 
 Das Programm kann auf eine Datei/Ordner nicht zugreifen. Es gibt mehrere Ursachen für diese Fehlermeldung:
 
-a) Der Ordner/Datei wurde nicht gefunden. Lösung: überprüfen Sie die Konfigurationsdatei konfig.xml, ob die  Pfade richtig eingestellt sind.
+a) Der Ordner/Datei wurde nicht gefunden. Lösung: überprüfen Sie die Konfigurationsdatei konfig.xml, ob die Pfade richtig eingestellt sind.
 
-b) Der Ordner/Datei ist durch ein anderes Programm oder eine andere XPM-Instanz blockiert. Lösung: über-prüfen Sie, dass keine andere XPM-Instanz oder Programm wie AcrobatReader offen sind.
+b) Der Ordner/Datei ist durch ein anderes Programm oder eine andere XPM-Instanz blockiert. Lösung: überprüfen Sie, dass keine andere XPM-Instanz oder Programm wie AcrobatReader offen sind.
 
-c) Das XPM hat keine Zugriffsrechte für den Ordner/Datei. Lösung: überprüfen Sie die Zugriffsrechte für  den Ordner/Datei und geben Sie diese frei.
+c) Das XPM hat keine Zugriffsrechte für den Ordner/Datei. Lösung: überprüfen Sie die Zugriffsrechte für den Ordner/Datei und geben Sie diese frei.
 
-KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT * Version 1.18
-
-„MeldungenPraxis.xml und Mel-
-
-jar; usw.“
-
-- Ordner „Daten“ ab.
-
-3.3.1.6 Feh-
-
--
+KBV_ITA_AHEX_Handbuch_Pruefmodul_KVDT \* Version 1.18
 
 Seite 19 von 19

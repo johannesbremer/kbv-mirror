@@ -8,15 +8,15 @@ bis
 
 Bevollmächtige/r bzw. Betreuer/in
 
-Ja, es wird die Übernahme folgender Maßnahmen der außerklinischen Intensivpflege  durch An- und Zugehörige angestrebt:
+Ja, es wird die Übernahme folgender Maßnahmen der außerklinischen Intensivpflege durch An- und Zugehörige angestrebt:
 
 Wird von den An- und Zugehörigen im Verordnungszeitraum die Übernahme von Leistungen angestrebt?
 
-Die außerklinische Intensivpflege wird durchgeführt von einem zugelassenen Leistungserbringer*** (§ 132l Abs. 5 SGB V)***
+Die außerklinische Intensivpflege wird durchgeführt von einem zugelassenen Leistungserbringer ***(§ 132l Abs. 5 SGB V)***
 
 Die außerklinische Intensivpflege wird täglich in der Zeit
 
-Nein, es wird keine Übernahme von Maßnahmen der außerklinischen Intensivpflege  durch An- und Zugehörige angestrebt.
+Nein, es wird keine Übernahme von Maßnahmen der außerklinischen Intensivpflege durch An- und Zugehörige angestrebt.
 
 Unterschrift des Versicherten
 

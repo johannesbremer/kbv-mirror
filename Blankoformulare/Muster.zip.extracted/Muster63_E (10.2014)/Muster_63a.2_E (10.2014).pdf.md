@@ -1,71 +1,71 @@
-**Name, Vorname des Versicherten**
+Name, Vorname des Versicherten
 
-**Kostenträgerkennung**
-
-**Versicherten-Nr.**
+Kostenträgerkennung
 
 ### Antrag des Versicherten
 
-**Die spezialisierte ambulante Palliativversorgung wird** **wie vom behandelnden Arzt verordnet beantragt.**
+Die spezialisierte ambulante Palliativversorgung wird wie vom behandelnden Arzt verordnet beantragt.
 
-**Datenschutzhinweis (§ 67a Abs. 3 SGB X): Damit wir Ihren Antrag auf SAPV-Leistungen** **bearbeiten können, ist Ihr Mitwirken nach § 60 SGB I erforderlich. Ihre Daten sind im** **vorliegenden Falle aufgrund § 37b SGB V i. V. m. § 92 Abs. 1 SGB V zu erheben.**
+Datenschutzhinweis (§ 67a Abs. 3 SGB X): Damit wir Ihren Antrag auf SAPV-Leistungen bearbeiten können, ist Ihr Mitwirken nach § 60 SGB I erforderlich. Ihre Daten sind im vorliegenden Falle aufgrund § 37b SGB V i. V. m. § 92 Abs. 1 SGB V zu erheben.
 
 ### Angaben des Leistungserbringers für die SAPV
 
-**Die verordnete spezialisierte ambulante Palliativversorgung**
+Die verordnete spezialisierte ambulante Palliativversorgung wird für den Zeitraum
 
-**bis**
+Name des Leistungserbringers / ggf. Stempel
 
-**erbracht.**
+Anschrift (Straße, Hausnummer, PLZ, Wohnort) / ggf. Stempel
 
-**wird für den Zeitraum**
+Institutionskennzeichen des Leistungserbringers
 
-**vom**
+Ansprechpartner (Name)
 
-**Name des Leistungserbringers / ggf. Stempel**
+Telefonnummer
 
-**Datum**
+Fax-Nummer
 
-**Unterschrift des Versicherten / Vertretungsberechtigten**
-
-**Anschrift** **(Straße,** **Hausnummer,** **PLZ,** **Wohnort)**  **ggf.** **Stempel**
-
-**Institutionskennzeichen des Leistungserbringers**
-
-**Ansprechpartner (Name)**
-
-**Telefonnummer**
-
-**Fax-Nummer**
-
-**E-Mail**
+E-Mail
 
 ### Genehmigung der Krankenkasse
 
-**Die spezialisierte ambulante Palliativversorgung wird nach den vereinbarten Sätzen**
+Die spezialisierte ambulante Palliativversorgung wird nach den vereinbarten Sätzen
 
-**entsprechend der Verordnung übernommen**
+entsprechend der Verordnung übernommen
 
-**in folgendem Umfang übernommen**
+in folgendem Umfang übernommen
 
-| Die Genehmigung der Krankenkasse ist angegebenen Zeitraums, so erlischt Sollte die SAPV über den letzten Zeitraums eine erneute Verordnung bei | der Abrechnung beizufügen. Endet die damit auch die Kostenverpflichtung. Bewilligungstag hinaus erforderlich sein, so ist der Krankenkasse einzureichen. rechtzeitig |
-|---|---|
-| ***Auszufüllen, soweit von Seiten der Krankenkasse*** **Name, Vorname des Versicherten Straße, Hausnummer, PLZ, Wohnort** | |
+Die Genehmigung der Krankenkasse ist der Abrechnung beizufügen. Endet die Notwendigkeit vor Ablauf des angegebenen Zeitraums, so erlischt damit auch die Kostenverpflichtung.
 
-**eizufügen. Endet die Notwendigkeit vor Ablauf des**
+Sollte die SAPV über den letzten Bewilligungstag hinaus erforderlich sein, so ist Zeitraums eine erneute Verordnung bei der Krankenkasse einzureichen.
 
-**Versichertennummer**
+***Auszufüllen, soweit von Seiten der Krankenkasse Bedarf besteht*** Name, Vorname des Versicherten
 
-**Geburtsdatum**
+Straße, Hausnummer, PLZ, Wohnort
 
-**Datum**
+Versichertennummer
 
-**Stempel / Unterschrift des SAPV-Leistungserbringers**
+Geburtsdatum
 
-**des genehmigten**
+Versicherten-Nr.
 
-**Datum**
+Datum
 
-**Stempel / Unterschrift der Krankenkasse**
+Unterschrift des Versicherten / Vertretungsberechtigten
 
-Die Genehmigung der Krankenkasse ist der Abrechnung b angegebenen Zeitraums, so erlischt damit auch die Kostenverpflichtung. Sollte die SAPV über den letzten Bewilligungstag hinaus erforderlich sein, so ist Zeitraums eine erneute Verordnung bei der Krankenkasse einzureichen. Auszufüllen, soweit von Seiten der Krankenkasse Bedarf besteht rechtzeitig vor Ablauf**PRF.NR.** **Muster 63a.2/E (10.2014)**
+vom
+
+bis
+
+erbracht.
+
+Datum
+
+Stempel / Unterschrift des SAPV-Leistungserbringers
+
+**rechtzeitig vor Ablauf** des genehmigten
+
+Datum
+
+Stempel / Unterschrift der Krankenkasse
+
+PRF.NR. Muster 63a.2/E (10.2014)

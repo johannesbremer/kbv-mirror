@@ -1,26 +1,22 @@
-**Krankenkasse bzw. Kostenträger**
+Krankenkasse bzw. Kostenträger
 
-**Name, Vorname des Versicherten**
+#### Verordnung medizinischer Vorsorge für Mütter oder Väter
 
-**Kostenträgerkennung** **Versicherten-Nr.**
+Name, Vorname des Versicherten
 
-#### Verordnung medizinischer
-
-**64 Teil A**
-
-#### Vorsorge für Mütter oder Väter
-
-**gemäß § 24 SGB V** **geb. am**
+**gemäß § 24 SGB V** geb. am
 
 **Ausreichende physische und psychische Belastbarkeit** **für eine Vorsorgeleistung ist gegeben**
 
-**Status**
+Kostenträgerkennung Versicherten-Nr.
 
-**Betriebsstätten-Nr.**
+Status
 
-**Arzt-Nr.**
+Betriebsstätten-Nr.
 
-**Datum**
+Arzt-Nr.
+
+Datum
 
 **I. Vorsorgerelevante Gesundheitsstörungen/Erkrankungen** **A. Vorsorgerelevante Gesundheitsstörungen einschließlich Risikofaktoren** ***(Beschwerden, die in absehbarer Zeit zu einer Erkrankung führen können)***
 
@@ -30,88 +26,56 @@
 
 **B. Vorübergehende Beeinträchtigungen der Aktivitäten/Teilhabe in Folge der unter I. B. genannten Erkrankungen** ***(beispielsweise Entscheidungen treffen, mit Stress umgehen, auf die eigene Gesundheit und Ernährung achten, Hausarbeiten erledigen,*** ***häusliches Leben organisieren, Familien-/soziale Beziehungen pflegen, einer Beschäftigung sowie eigenen Interessen und Hobbies nachgehen)***
 
-**C. Kontextfaktoren, die für die mütter-/väterspezifische Problemkonstellation relevant sind**
+**C. Kontextfaktoren, die für die mütter-/väterspezifische Problemkonstellation relevant sind** Mehrfachbelastung durch Beruf/Familie
 
-**Mehrfachbelastung**
+mangelnde Unterstützung bei der Kindererziehung
 
-**durch Beruf/Familie**
+fehlende Anerkennung der Mutter-/Vaterrolle
 
-**mangelnde Unterstützung**
+Partner-/ Eheprobleme/ Trennung vom Partner
 
-**Arbeitsplatz/in der Schule**
+Erziehungs-
 
-**bei der Kindererziehung**
+Pflege von schwierigkeiten
 
-**Trennung vom Partner**
+Familienangehörigen
 
-**schwangerschaft**
+Schwierigkeiten bei der Problembewältigung (Alltagsprobleme)
 
-**der Mutter-/Vaterrolle** **fehlende Anerkennung**
+mangelnde Grundkompetenzen im Zusammenhang mit den Aufgaben einer Mutter/eines Vaters
 
-**Tod des Partners/** **naher Angehöriger**
+erhöhter Betreuungsaufwand durch häufig oder chronisch erkrankte, verhaltensauffällige oder behinderte Kinder, frühgeborene Kinder, Mehrlingsgeburten
 
-**Partner-/ Eheprobleme/**
+andere Kontextfaktoren; ggf. nähere Erläuterungen
 
-**Teenager-**
+**Ausfertigung für die Krankenkasse** Der Barcode enthält keine auf dem Formular nicht lesbaren Daten.
 
-**Erziehungs-**
+Tod des Partners/ naher Angehöriger
 
-**Pflege von**
+Teenagerschwangerschaft
 
-**soziale Isolation**
+soziale Isolation
 
-**schwierigkeiten**
+finanzielle Sorgen
 
-**schwierigkeiten**
+ständiger Zeitdruck
 
-**Familienangehörigen**
+allein erziehend
 
-**Schwierigkeiten bei der Problembewältigung**
+PRF.NR. Muster 64 Aa/E (10.2018)
 
-**finanzielle Sorgen**
+**64 Teil A**
 
-**(Alltagsprobleme)**
+Diagnoseschlüssel ICD-10-GM
 
-**unregelmäßige Arbeitszeiten**
+beeinträchtigte Mutter-/Vater-Kind Beziehung
 
-**mangelnde Grundkompetenzen im Zusammenhang**
+Überforderungssituation am Arbeitsplatz/in der Schule
 
-**ständiger Zeitdruck**
+sprachliche Verständigungsschwierigkeiten
 
-**mit den Aufgaben einer Mutter/eines Vaters**
+besonders belastende/ unregelmäßige Arbeitszeiten
 
-**Arbeitslosigkeit**
+drohender Arbeitsplatzverlust/ Arbeitslosigkeit
 
-**erhöhter Betreuungsaufwand durch häufig oder**
-
-**allein erziehend**
-
-**chronisch erkrankte, verhaltensauffällige oder behinderte**
-
-**der Frau / des Mannes in der**
-
-**Kinder, frühgeborene Kinder, Mehrlingsgeburten**
-
-**andere Kontextfaktoren; ggf. nähere Erläuterungen**
-
-**Ausfertigung für die Krankenkasse**
-
-**PRF.NR.** **Muster 64 Aa/E (10.2018)**
-
-**Der Barcode enthält keine auf dem Formular nicht lesbaren Daten.**
-
-**Diagnoseschlüssel** **ICD-10-GM**
-
-**beeinträchtigte Mutter-/Vater-** **Kind Beziehung**
-
-**Überforderungssituation am**
-
-**sprachliche Verständigungs-**
-
-**besonders belastende/**
-
-**drohender Arbeitsplatzverlust/**
-
-**nicht gleichberechtigte Stellung**
-
-**Familie**
+nicht gleichberechtigte Stellung der Frau / des Mannes in der Familie

@@ -4,245 +4,35 @@
 
 #### Datenstand: 31.12.2025
 
-**Id**
-
-112
-
-216
-
-280
-
-462
-
-210
-
-203
-
-457
-
-498
-
-348
-
-243
-
-254
-
-298
-
-**Praxissoftware**
-
-**TURBOMED**
-
-**x.isynet**
-
-**CGM MEDISTAR BLACK PRO**
-
-**medatixx**
-
-**Medical Office**
-
-**ALBIS**
-
-**tomedo**
-
-**T2med**
-
-**psyprax**
-
-**x.concept**
-
-**ORBIS®**
-
-**Elefant**
-
-**Anbieter**
-
-CompuGroup Medical Deutschland AG
-
-medatixx GmbH & Co. KG
-
-CompuGroup Medical Deutschland AG
-
-medatixx GmbH & Co. KG
-
-INDAMED EDV-Entwicklung und Vertrieb GmbH
-
-CompuGroup Medical Deutschland AG
-
-Zollsoft GmbH
-
-T2med GmbH & Co. KG
-
-psyprax GmbH
-
-medatixx GmbH & Co. KG
-
-Dedalus HealthCare GmbH
-
-HASOMED GmbH 1
-
-**Installationen 4.Q.2025 Installationen 3.Q.2025 Differenz**
-
-376
-
-386
-
--10
-
-353
-
-350
-
-3
-
-332
-
-335
-
--3
-
-307
-
-294
-
-13
-
-238
-
-238
-
-0
-
-229
-
-235
-
--6
-
-219
-
-206
-
-13
-
-186
-
-171
-
-15
-
-184
-
-187
-
--3
-
-162
-
-171
-
--9
-
-159
-
-163
-
--4
-
-139
-
-142
-
--3
+| Id | Praxissoftware | Anbieter | Installationen 4.Q.2025 | Installationen 3.Q.2025 | Differenz |
+|---|---|---|---|---|---|
+| 112 | **TURBOMED** | CompuGroup Medical Deutschland AG | 376 | 386 | -10 |
+| 216 | **x.isynet** | medatixx GmbH & Co. KG | 353 | 350 | 3 |
+| 280 | **CGM MEDISTAR BLACK PRO** | CompuGroup Medical Deutschland AG | 332 | 335 | -3 |
+| 462 | **medatixx** | medatixx GmbH & Co. KG | 307 | 294 | 13 |
+| 210 | **Medical Office** | INDAMED EDV-Entwicklung und Vertrieb GmbH | 238 | 238 | 0 |
+| 203 | **ALBIS** | CompuGroup Medical Deutschland AG | 229 | 235 | -6 |
+| 457 | **tomedo** | Zollsoft GmbH | 219 | 206 | 13 |
+| 498 | **T2med** | T2med GmbH & Co. KG | 186 | 171 | 15 |
+| 348 | **psyprax** | psyprax GmbH | 184 | 187 | -3 |
+| 243 | **x.concept** | medatixx GmbH & Co. KG | 162 | 171 | -9 |
+| 254 | **ORBIS®** | Dedalus HealthCare GmbH | 159 | 163 | -4 |
+| 298 | **Elefant** | HASOMED GmbH | 139 | 142 | -3 |
+
+1
 
 
 ---
 
-**Id Praxissoftware**
-
-244 **QUINCY WIN**
-
-252 **CGM M1 PRO**
-
-295 **Epikur**
-
-266 **x.comfort**
-
-299 **SMARTY**
-
-135 **EL - Elaphe Longissim**
-
-086 **DURIA**
-
-226 **CGM MEDICO**
-
-**Anbieter**
-
-Frey ADV GmbH
-
-CompuGroup Medical Deutschland AG
-
-Epikur Software GmbH & Co. KG
-
-medatixx GmbH & Co. KG
-
-New Media Company GmbH & Co. KG
-
-**a**
-
-medatixx GmbH & Co. KG
-
-Duria eG
-
-CGM Clinical Europe GmbH 2
-
-**Installationen 4.Q.2025 Installationen 3.Q.2025 Differenz**
-
-130
-
-129
-
-1
-
-121
-
-124
-
--3
-
-109
-
-110
-
--1
-
-97
-
-102
-
--5
-
-87
-
-85
+| Id | Praxissoftware | Anbieter | Installationen 4.Q.2025 | Installationen 3.Q.2025 | Differenz |
+|---|---|---|---|---|---|
+| 244 | **QUINCY WIN** | Frey ADV GmbH | 130 | 129 | 1 |
+| 252 | **CGM M1 PRO** | CompuGroup Medical Deutschland AG | 121 | 124 | -3 |
+| 295 | **Epikur** | Epikur Software GmbH & Co. KG | 109 | 110 | -1 |
+| 266 | **x.comfort** | medatixx GmbH & Co. KG | 97 | 102 | -5 |
+| 299 | **SMARTY** | New Media Company GmbH & Co. KG | 87 | 85 | 2 |
+| 135 | **EL - Elaphe Longissima** | medatixx GmbH & Co. KG | 78 | 80 | -2 |
+| 086 | **DURIA** | Duria eG | 72 | 72 | 0 |
+| 226 | **CGM MEDICO** | CGM Clinical Europe GmbH | 69 | 65 | 4 |
 
 2
-
-78
-
-80
-
--2
-
-72
-
-72
-
-0
-
-69
-
-65
-
-4

@@ -1,22 +1,22 @@
 ### Schema KVTA_Einliefung_Abrechnung_2_0_0.xsd
 
-Definition der KV Telematik GmbH Schnittstelle zur Einlieferung von Abrechnungen. Das vorliegende  Schema beschreibt die Daten der zu übermittelnden XML Datei.
+Definition der KV Telematik GmbH Schnittstelle zur Einlieferung von Abrechnungen. Das vorliegende Schema beschreibt die Daten der zu übermittelnden XML Datei.
 
 | schema location: | KVTA_Einliefung_Abrechnung_2_0_0.xsd |
 |---|---|
 | attributeFormDefault: | **unqualified** |
-| elementFormDefault: |  |
+| elementFormDefault: | **qualified** |
 | targetNamespace: | **http://www.kv-telematik.de/1-Click/Meldung_Einlieferung/2.0.0** |
 |  |  |
 
-\| Elements |
-\|---|
-\| **einlieferung** |
+| Elements |
+|---|
+| **einlieferung** |
 
 | schema location: | ..\..\Allgemein_Abrechnung\Schema\KVTA_Datentypen_1_0_4.xsd |
 |---|---|
 | attributeFormDefault: | **unqualified** |
-| elementFormDefault: |  |
+| elementFormDefault: | **qualified** |
 | targetNamespace: | **http://www.kv-telematik.de/1-Click/Meldung_Einlieferung/2.0.0** |
 |  |  |
 
@@ -39,7 +39,7 @@ element **einlieferung**
 | namespace | http://www.kv-telematik.de/1-Click/Meldung_Einlieferung/2.0.0 |
 | type | extension of **Einlieferung_typ** |
 | properties | content  complex |
-| children | **version** **guid** **bsnr** **testdaten** **lieferungs_zeitpunkt** **dokumenten_typ** **quartal** **vollstaendig** **anhang** |
+| children | **version guid bsnr testdaten lieferungs_zeitpunkt dokumenten_typ quartal vollstaendig anhang** |
 | annotation | documentation Einliefungsdokument für die Arzt Abrechnung in die KV. |
 
 
@@ -51,11 +51,11 @@ element **einlieferung/bsnr**
 |---|---|
 | namespace | http://www.kv-telematik.de/1-Click/Meldung_Einlieferung/2.0.0 |
 | properties | content  complex |
-| attributes | Name   Type   Use   Default   Fixed   Annotation V  **derived by: ** required |
+| attributes | Name   Type   Use   Default   Fixed   Annotation V   **derived by: xs:string**   required |
 
 attribute **einlieferung/bsnr/@V**
 
-| type | restriction of |
+| type | restriction of xs:string |
 |---|---|
 | properties | use  required |
 | facets | Kind  Value  Annotation maxLength  9   whiteSpace  collapse   pattern  [0-9]+ |
@@ -66,7 +66,7 @@ element **einlieferung/testdaten**
 |---|---|
 | namespace | http://www.kv-telematik.de/1-Click/Meldung_Einlieferung/2.0.0 |
 | properties | content  complex |
-| attributes | Name   Type   Use   Default   Fixed   Annotation V  **xs:boolean** required |
+| attributes | Name   Type   Use   Default   Fixed   Annotation V   **xs:boolean**   required |
 
 attribute **einlieferung/testdaten/@V**
 
@@ -80,9 +80,8 @@ element **einlieferung/lieferungs_zeitpunkt**
 |---|---|
 | namespace | http://www.kv-telematik.de/1-Click/Meldung_Einlieferung/2.0.0 |
 | properties | content  complex |
-| attributes | Name   Type   Use   Default   Fixed   Annotation V  **xs:dateTime** required |
+| attributes | Name   Type   Use   Default   Fixed   Annotation V   **xs:dateTime**   required |
 
-xs:string xs:string
 
 ---
 
@@ -98,8 +97,8 @@ element **einlieferung/dokumenten_typ**
 |---|---|
 | namespace | http://www.kv-telematik.de/1-Click/Meldung_Einlieferung/2.0.0 |
 | properties | content  complex |
-| attributes | Name   Type   Use   Default   Fixed   Annotation V  **Abstrakt_dokumententyp_typ**   required |
-| annotation | documentation ABRECHNUNG, SAMMELERKLÄRUNG oder ABRECHN |
+| attributes | Name   Type   Use   Default   Fixed   Annotation V   **Abstrakt_dokumententyp_typ**   required |
+| annotation | documentation ABRECHNUNG, SAMMELERKLÄRUNG oder ABRECHNUNG+SAMMELERKLÄRUNG  (Wird als Schlüssel benutzt um das Dokument einer Gruppe von Dokumenten zuzuordnen). |
 
 attribute **einlieferung/dokumenten_typ/@V**
 
@@ -114,22 +113,21 @@ element **einlieferung/quartal**
 |---|---|
 | namespace | http://www.kv-telematik.de/1-Click/Meldung_Einlieferung/2.0.0 |
 
-UNG+SAMMELERKLÄRUNG  (Wird als Schlüssel benutzt um das Dokument einer Gruppe von Dokumenten zuzuordnen).
 
 ---
 
 | properties | content  complex |
 |---|---|
-| attributes | Name   Type   Use   Default   Fixed   Annotation V  **derived by: ** required         appinfo <altova:exampleValues> |
+| attributes | Name   Type   Use   Default   Fixed   Annotation V   **derived by: xs:string**   required         appinfo \<altova:exampleValues>  \<altova:example value="2011-1"/>  \<altova:example value="2011-2"/>  \<altova:example value="2011-3"/>  \<altova:example value="2011-4"/> \</altova:exampleValues> |
 | annotation | documentation Abrechnungszeitraum mit Jahresangabe, z.B.: für 1 Quartal 2011 ist 2011-1 zu übermitteln |
 
 attribute **einlieferung/quartal/@V**
 
-| type | restriction of |
+| type | restriction of xs:string |
 |---|---|
 | properties | use  required |
 | facets | Kind  Value  Annotation length  6   pattern  [\d]{4}[\-]+[1-4]+ |
-| annotation | appinfo <altova:exampleValues> |
+| annotation | appinfo \<altova:exampleValues>  \<altova:example value="2011-1"/>  \<altova:example value="2011-2"/>  \<altova:example value="2011-3"/>  \<altova:example value="2011-4"/> \</altova:exampleValues> |
 
 element **einlieferung/vollstaendig**
 
@@ -137,7 +135,7 @@ element **einlieferung/vollstaendig**
 |---|---|
 | namespace | http://www.kv-telematik.de/1-Click/Meldung_Einlieferung/2.0.0 |
 | properties | content  complex |
-| attributes | Name   Type   Use   Default   Fixed   Annotation V  **xs:boolean** required |
+| attributes | Name   Type   Use   Default   Fixed   Annotation V   **xs:boolean**   required |
 | annotation | documentation True: Abrechnung ist vollständig, Sonst: False ( Z.B. Bei mehreren Teillieferung aus Nebenbetriebsstätten. |
 
 attribute **einlieferung/vollstaendig/@V**
@@ -146,7 +144,6 @@ attribute **einlieferung/vollstaendig/@V**
 |---|---|
 | properties | use  required |
 
-xs:string value="2011-1"/> value="2011-2"/> value="2011-3"/> value="2011-4"/> </altova:exampleValues> xs:string <altova:example value="2011-1"/> <altova:example value="2011-2"/> <altova:example value="2011-3"/> <altova:example value="2011-4"/> </altova:exampleValues>
 
 ---
 
@@ -156,7 +153,7 @@ element **einlieferung/anhang**
 |---|---|
 | namespace | http://www.kv-telematik.de/1-Click/Meldung_Einlieferung/2.0.0 |
 | properties | minOcc  1 maxOcc  unbounded content  complex |
-| attributes | Name   Type   Use   Default   Fixed   Annotation V  **xs:string** required |
+| attributes | Name   Type   Use   Default   Fixed   Annotation V   **xs:string**   required |
 | annotation | documentation CON Dokument, XKM und ggf. Sammelerklärung, erkennbar an den Dokumentenendungen. |
 
 attribute **einlieferung/anhang/@V**
@@ -165,16 +162,14 @@ attribute **einlieferung/anhang/@V**
 |---|---|
 | properties | use  required |
 
-complexType
+complexType **Com_typ**
 
 | diagram |  |
 |---|---|
 | namespace | http://www.kv-telematik.de/1-Click/Meldung_Einlieferung/2.0.0 |
 | properties | abstract  true |
-| children | **version** **guid** |
-| used by | complexTypes **Einlieferung_typ** **Meldung_typ** |
-
-**Com_typ**
+| children | **version guid** |
+| used by | complexTypes  **Einlieferung_typ Meldung_typ** |
 
 
 ---
@@ -186,8 +181,8 @@ element **Com_typ/version**
 | namespace | http://www.kv-telematik.de/1-Click/Meldung_Einlieferung/2.0.0 |
 | type | **Version_typ** |
 | properties | content  complex |
-| attributes | Name   Type   Use   Default   Fixed   Annotation V  **xs:integer** required |
-| annotation | documentation Fortlaufende Nummer um Ergänzungen d.h. Neue Daten von Ersetzenden zu unterscheiden. Zusammen mit der guid |
+| attributes | Name   Type   Use   Default   Fixed   Annotation V   **xs:integer**   required |
+| annotation | documentation Fortlaufende Nummer um Ergänzungen d.h. Neue Daten von Ersetzenden zu unterscheiden. Zusammen mit der guid wird ein Dokument und seine Version gebildet. |
 
 element **Com_typ/guid**
 
@@ -196,10 +191,9 @@ element **Com_typ/guid**
 | namespace | http://www.kv-telematik.de/1-Click/Meldung_Einlieferung/2.0.0 |
 | type | **Guid_typ** |
 | properties | content  complex |
-| attributes | Name   Type   Use   Default   Fixed   Annotation V  **xs:string** required |
-| annotation | documentation Global eindeuitige ID. Kennzeichent ein Dokument eindeutig. Muss gemäß GUID Definition (Siehe Anforderungskatalog) |
+| attributes | Name   Type   Use   Default   Fixed   Annotation V   **xs:string**   required |
+| annotation | documentation Global eindeuitige ID. Kennzeichent ein Dokument eindeutig. Muss gemäß GUID Definition (Siehe Anforderungskatalog) gefüllt werden. |
 
-wird ein Dokument und seine Version gebildet. gefüllt werden.
 
 ---
 
@@ -210,16 +204,16 @@ complexType **Einlieferung_typ**
 | namespace | http://www.kv-telematik.de/1-Click/Meldung_Einlieferung/2.0.0 |
 | type | extension of **Com_typ** |
 | properties | base  Com_typ abstract  true |
-| children | **version** **guid** |
-| used by | **einlieferung** |
+| children | **version guid** |
+| used by | element  **einlieferung** |
 
 complexType **Guid_typ**
 
 | diagram |  |
 |---|---|
 | namespace | http://www.kv-telematik.de/1-Click/Meldung_Einlieferung/2.0.0 |
-| used by | **Com_typ/guid** |
-| attributes | Name   Type   Use   Default   Fixed   Annotation V  **xs:string** required |
+| used by | element  **Com_typ/guid** |
+| attributes | Name   Type   Use   Default   Fixed   Annotation V   **xs:string**   required |
 
 attribute **Guid_typ/@V**
 
@@ -227,7 +221,6 @@ attribute **Guid_typ/@V**
 |---|---|
 | properties | use  required |
 
-element element
 
 ---
 
@@ -238,26 +231,25 @@ complexType **Meldung_typ**
 | namespace | http://www.kv-telematik.de/1-Click/Meldung_Einlieferung/2.0.0 |
 | type | extension of **Com_typ** |
 | properties | base  Com_typ abstract  true |
-| children | **version** **guid** |
+| children | **version guid** |
 
 complexType **status_typ**
 
 | diagram |  |
 |---|---|
 | namespace | http://www.kv-telematik.de/1-Click/Meldung_Einlieferung/2.0.0 |
-| attributes | Name   Type   Use   Default   Fixed   Annotation ID  **derived by: ** required         documentation Gemeinsam    TYP  **derived by: **    STANDARD      documentation Gibt an ob es |
+| attributes | Name   Type   Use   Default   Fixed   Annotation ID   **derived by: xs:string**   required         documentation Gemeinsam vereinbarter Status bezogen auf den Dokumententyp.  TYP   **derived by: xs:string**      STANDARD      documentation Gibt an ob es sich um einen Status handelt der den Beginn, das Ende oder einen Standardzustand innerhalb des |
 
-xs:string vereinbarter Status bezogen auf den Dokumententyp. xs:string sich um einen Status handelt der den Beginn, das Ende oder einen Standardzustand innerhalb des
 
 ---
 
-|  | Workflows    KV_DETAIL   xs:string          documentation Hier können KV |
+|  | Workflows handelt.  KV_DETAIL   xs:string            documentation Hier können KV spezifische Ergänzungen zu einem allgemeinen Status abgelegt werden. |
 |---|---|
 | annotation | documentation Ein Status innerhalb eines dokumentenbezogenen Workflows. |
 
 attribute **status_typ/@ID**
 
-| type | restriction of |
+| type | restriction of xs:string |
 |---|---|
 | properties | use  required |
 | facets | Kind  Value  Annotation enumeration  SENDEN   enumeration  SENDE_FEHLER   enumeration  SENDE_FEHLER_P   enumeration  SENDE_FEHLER_A   enumeration  NEU   enumeration  ABRECHNUNGS_BEREIT   enumeration  PRUEFUNG_FEHLER   enumeration  HONORAR_BEREIT   enumeration  ABRECHNUNGS_FEHLER |
@@ -265,11 +257,11 @@ attribute **status_typ/@ID**
 
 attribute **status_typ/@TYP**
 
-| type | restriction of |
+| type | restriction of xs:string |
 |---|---|
 | properties | default  STANDARD |
 | facets | Kind  Value  Annotation enumeration  START   enumeration  ENDE   enumeration  STANDARD |
-| annotation | documentation Gibt an ob es sich um einen Status handelt der den Beginn, das Ende oder einen Standardzustand innerhalb des |
+| annotation | documentation Gibt an ob es sich um einen Status handelt der den Beginn, das Ende oder einen Standardzustand innerhalb des Workflows handelt. |
 
 attribute **status_typ/@KV_DETAIL**
 
@@ -277,7 +269,6 @@ attribute **status_typ/@KV_DETAIL**
 |---|---|
 | annotation | documentation Hier können KV spezifische Ergänzungen zu einem allgemeinen Status abgelegt werden. |
 
-handelt. spezifische Ergänzungen zu einem allgemeinen Status abgelegt werden. xs:string xs:string Workflows handelt.
 
 ---
 
@@ -286,8 +277,8 @@ complexType **Version_typ**
 | diagram |  |
 |---|---|
 | namespace | http://www.kv-telematik.de/1-Click/Meldung_Einlieferung/2.0.0 |
-| used by | element **Com_typ/version** |
-| attributes | Name   Type   Use   Default   Fixed   Annotation V  **xs:integer** required |
+| used by | element  **Com_typ/version** |
+| attributes | Name   Type   Use   Default   Fixed   Annotation V   **xs:integer**   required |
 
 attribute **Version_typ/@V**
 
@@ -299,9 +290,9 @@ simpleType **Abstrakt_dokumententyp_typ**
 
 | namespace | http://www.kv-telematik.de/1-Click/Meldung_Einlieferung/2.0.0 |
 |---|---|
-| type | restriction of |
+| type | restriction of **xs:string** |
 | properties | base  xs:string |
-| used by | attribute **einlieferung/dokumenten_typ/@V** |
+| used by | attribute  **einlieferung/dokumenten_typ/@V** |
 | facets | Kind  Value  Annotation enumeration  ABRECHNUNG   enumeration  ABRECHNUNG HZV   enumeration  SAMMELERKLÄRUNG   enumeration  ABRECHNUNG+SAMMELERKLÄRUNG   enumeration  DMP   enumeration  EHKS   enumeration  QSMG   enumeration  QSHGV   enumeration  QSHGVK   enumeration  QSHLT   enumeration  QSKE |
 
-[XML Schema documentation generated by](http://www.altova.com/xmlspy)**[XMLSpy](http://www.altova.com/xmlspy)**[Schema Editor](http://www.altova.com/xmlspy)**[http://www.altova.com/xmlspy](http://www.altova.com/xmlspy)**[](http://www.altova.com/xmlspy)
+XML Schema documentation generated by **[XMLSpy](http://www.altova.com/xmlspy)** Schema Editor **[http://www.altova.com/xmlspy](http://www.altova.com/xmlspy)**

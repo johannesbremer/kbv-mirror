@@ -4,19 +4,17 @@
 
 **DEZERNAT DIGITALISIERUNG UND IT**
 
-**19. DEZEMBER 2026**
-
-**KENNZEICHNUNG: ÖFFENTLICH**
-
-**STATUS: IN KRAFT**
+**26. DEZEMBER 2026** **KENNZEICHNUNG: ÖFFENTLICH** **STATUS: IN KRAFT**
 
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Komponente(n) | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Komponente(n)** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/43/2501/24/395 | 31.12.2026 | Digitales Muster 10A - Export Digitales Muster 10 - Import LDT-Auftrag - Export Digitales Muster 10A - Import Digitales Muster 10 - Export LDT-Befund - Export LDT-Auftrag - Import LDT-Befund - Import |  |
+|  | Y/43/2504/24/062 | 31.03.2027 | LDT-Befund - Import |  |
+|  | Y/43/2609/37/786 | 30.09.2029 | LDT-Befund-Zervix-Zytologie - Export |  |
+|  | Y/43/2501/24/676 | 31.12.2026 | LDT-Befund - Export LDT-Befund - Import |  |
 
 **LIS++**
 
@@ -34,21 +32,7 @@
 
 **amedes Medizinische Dienstleistungen** **GmbH** Anna-Vandenhoeck-Ring 4-8 37081 Göttingen Internet: www.amedes-group.com
 
-Seite 2 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
-
-Y/43/2501/24/395
-
-Y/43/2504/24/062
-
-Y/43/2609/37/786
-
-Y/43/2501/24/676
-
-Digitales Muster 10A - Export Digitales Muster 10 - Import LDT-Auftrag - Export Digitales Muster 10A - Import 31.12.2026 Digitales Muster 10 - Export LDT-Befund - Export LDT-Auftrag - Import LDT-Befund - Import 31.03.2027 LDT-Befund - Import
-
-30.09.2029 LDT-Befund-Zervix-Zytologie - Export
-
-LDT-Befund - Export 31.12.2026 LDT-Befund - Import
+Seite 2 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 26. Dezember 2026
 
 Linux Windows
 
@@ -61,10 +45,12 @@ iOS/Android Mac OS Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Komponente(n) | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Komponente(n)** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/43/2604/21/081 | 31.12.2027 | LDT-Befund - Import |  |
+|  | X/43/2610/15/525 | 31.12.2027 | Digitales Muster 10A - Export Digitales Muster 39 - Export Digitales Muster 10 - Export LDT-Befund - Export |  |
+|  | Y/43/2607/18/466 | 31.12.2027 | LDT-Befund - Export Digitales Muster 10A - Import LDT-Auftrag - Import Digitales Muster 10 - Import LDT-Befund - Import |  |
+|  | Z/43/2507/24/574 | 30.06.2027 | Digitales Muster 10 - Export Digitales Muster 10A - Export LDT-Auftrag - Export LDT-Befund - Import |  |
 
 **Arztpraxis Wiegand**
 
@@ -82,21 +68,7 @@ iOS/Android Mac OS Windows
 
 **CGM LAB International GmbH** Gesundheitscampus-Süd 17 44801 Bochum Internet: www.cgm.com
 
-Seite 3 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
-
-Y/43/2604/21/081
-
-X/43/2610/15/525
-
-Y/43/2607/18/466
-
-Z/43/2507/24/574 31.12.2027 LDT-Befund - Import
-
-Digitales Muster 10A - Export Digitales Muster 39 - Export 31.12.2027 Digitales Muster 10 - Export LDT-Befund - Export
-
-LDT-Befund - Export Digitales Muster 10A - Import 31.12.2027 LDT-Auftrag - Import Digitales Muster 10 - Import LDT-Befund - Import
-
-Digitales Muster 10 - Export Digitales Muster 10A - Export 30.06.2027 LDT-Auftrag - Export LDT-Befund - Import
+Seite 3 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 26. Dezember 2026
 
 Windows
 
@@ -109,10 +81,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Komponente(n) | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Komponente(n)** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/43/2607/18/706 | 31.12.2027 | LDT-Auftrag - Export LDT-Befund - Import LDT-Befund - Export LDT-Auftrag - Import |  |
+|  | Y/43/2407/36/263 | 30.06.2027 | LDT-Befund - Export Digitales Muster 10A - Import Digitales Muster 10 - Import Digitales Muster 10 - Export LDT-Auftrag - Import LDT-Befund - Import LDT-Auftrag - Export |  |
+|  | Y/43/2501/24/549 | 31.12.2026 | Digitales Muster 10A - Export Digitales Muster 10 - Export |  |
+|  | Y/43/2610/15/704 | 31.12.2027 | LDT-Auftrag - Export LDT-Befund - Export LDT-Befund - Import |  |
 
 **MOLIS**
 
@@ -122,10 +96,6 @@ Windows
 
 **Clinisys Deutschland GmbH** Am Klingenweg 6 65396 Walluf Internet: www.clinisys.com
 
-Y/43/2607/18/706
-
-Y/43/2407/36/263
-
 **CyberLab**
 
 **Clinisys Deutschland GmbH** Am Klingenweg 6 65396 Walluf Internet: www.clinisys.com
@@ -134,19 +104,7 @@ Y/43/2407/36/263
 
 **Clinisys Deutschland GmbH** Am Klingenweg 6 65396 Walluf Internet: www.clinisys.com
 
-Y/43/2501/24/549
-
-Y/43/2610/15/704
-
-Seite 4 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
-
-LDT-Auftrag - Export LDT-Befund - Import 31.12.2027 LDT-Befund - Export LDT-Auftrag - Import
-
-LDT-Befund - Export Digitales Muster 10A - Import Digitales Muster 10 - Import 30.06.2027 Digitales Muster 10 - Export LDT-Auftrag - Import LDT-Befund - Import LDT-Auftrag - Export
-
-Digitales Muster 10A - Export 31.12.2026 Digitales Muster 10 - Export
-
-LDT-Auftrag - Export 31.12.2027 LDT-Befund - Export LDT-Befund - Import
+Seite 4 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 26. Dezember 2026
 
 Linux Windows
 
@@ -159,10 +117,12 @@ Linux Sonstige
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Komponente(n) | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Komponente(n)** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/43/2610/15/729 | 31.12.2027 | LDT-Befund - Export |  |
+|  | Y/43/2601/24/629 | 31.12.2027 | LDT-Befund - Import Digitales Muster 10 - Export Digitales Muster 10 - Import LDT-Befund - Export |  |
+|  | Y/43/2501/24/112 | 31.12.2026 | LDT-Befund - Import |  |
+|  | Y/43/2504/24/203 | 31.03.2027 | LDT-Befund - Import |  |
 
 **GLIMS**
 
@@ -180,19 +140,7 @@ Linux Sonstige
 
 **CompuGroup Medical Deutschland AG** Maria Trost 21 56070 Koblenz Internet: www.albis.de
 
-Seite 5 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
-
-Y/43/2610/15/729
-
-Y/43/2601/24/629
-
-|  | Y/43/2501/24/112 | 31.12.2026 | LDT-Befund - Import |  |
-|---|---|---|---|---|
-|  | Y/43/2504/24/203 | 31.03.2027 | LDT-Befund - Import |  |
-
-31.12.2027 LDT-Befund - Export
-
-LDT-Befund - Import Digitales Muster 10 - Export 31.12.2027 Digitales Muster 10 - Import LDT-Befund - Export
+Seite 5 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 26. Dezember 2026
 
 Windows
 
@@ -205,10 +153,11 @@ Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Komponente(n) | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Komponente(n)** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/43/2501/24/023 | 31.12.2026 | LDT-Befund - Import |  |
+|  | Y/43/2501/24/252 | 31.12.2026 | LDT-Befund - Import |  |
+|  | Y/43/2501/24/280 | 31.12.2026 | LDT-Befund - Import |  |
 
 **DATA VITAL**
 
@@ -226,15 +175,7 @@ Softwarevariante(n): - CGM M1 PRO NEXT
 
 Softwarevariante(n): - CGM MEDISTAR - CGM MEDISTAR BLACK
 
-Seite 6 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
-
-Y/43/2501/24/023
-
-|  | Y/43/2501/24/252 | 31.12.2026 | LDT-Befund - Import |  |
-|---|---|---|---|---|
-|  | Y/43/2501/24/280 | 31.12.2026 | LDT-Befund - Import |  |
-
-31.12.2026 LDT-Befund - Import
+Seite 6 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 26. Dezember 2026
 
 Linux
 
@@ -245,10 +186,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Komponente(n) | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Komponente(n)** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/43/2612/37/774 | 31.12.2029 | LDT-Befund - Import |  |
+|  | Y/43/2501/24/060 | 31.12.2026 | LDT-Befund - Import |  |
+|  | Y/43/2501/24/347 | 31.12.2026 | LDT-Befund - Export |  |
+|  | Y/43/2610/15/374 | 31.12.2027 | Digitales Muster 10 - Export Digitales Muster 39 - Export Digitales Muster 10A - Export LDT-Befund - Import |  |
 
 **CGM Praxis**
 
@@ -266,21 +209,7 @@ Windows
 
 **Dedalus Labor GmbH** Eupenerstraße 70 50933 Köln Internet: www.osm-gruppe.de
 
-Seite 7 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
-
-Y/43/2612/37/774
-
-Y/43/2501/24/060
-
-Y/43/2501/24/347
-
-Y/43/2610/15/374 31.12.2029 LDT-Befund - Import
-
-31.12.2026 LDT-Befund - Import
-
-31.12.2026 LDT-Befund - Export
-
-Digitales Muster 10 - Export Digitales Muster 39 - Export 31.12.2027 Digitales Muster 10A - Export LDT-Befund - Import
+Seite 7 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 26. Dezember 2026
 
 Mac OS Windows
 
@@ -293,18 +222,16 @@ Linux Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Komponente(n) | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Komponente(n)** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | X/43/2607/18/429 | 31.12.2027 | Digitales Muster 10A - Export Digitales Muster 10 - Export |  |
+|  | Y/43/2507/24/488 | 30.06.2027 | LDT-Befund - Import LDT-Auftrag - Import |  |
+|  | Y/43/2507/36/677 | 30.06.2028 | LDT-Befund - Import |  |
+|  | Y/43/2604/21/673 | 31.12.2027 | LDT-Befund - Export LDT-Befund-Zervix-Zytologie - Export |  |
 
 **GUSbox LOEM Labor-Order-Entry**
 
-**DGN Deutsches Gesundheitsnetz Service** **GmbH**
-
-Hüngert 15 41564 Kaarst Internet: www.dgn.de
-
-X/43/2607/18/429
+**DGN Deutsches Gesundheitsnetz Service** **GmbH** Hüngert 15 41564 Kaarst Internet: www.dgn.de
 
 **ETERNO Cloud**
 
@@ -318,35 +245,27 @@ X/43/2607/18/429
 
 **Dr. Axel Stenkamp Consulting &** **SoftwareEngineering** Denglerstraße 55 53173 Bonn
 
-Y/43/2507/24/488
-
-Y/43/2507/36/677
-
-Y/43/2604/21/673
-
-Seite 8 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
-
-Digitales Muster 10A - Export 31.12.2027 Digitales Muster 10 - Export
-
-LDT-Befund - Import 30.06.2027 LDT-Auftrag - Import 30.06.2028 LDT-Befund - Import
-
-LDT-Befund - Export 31.12.2027 LDT-Befund-Zervix-Zytologie - Export
+Seite 8 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 26. Dezember 2026
 
 Linux Mac OS Windows
 
 Linux Mac OS Sonstige Windows
 
-iOS/Android Linux Mac OS Sonstige Windows
+iOS/Android
+
+Linux Mac OS Sonstige Windows
 
 Windows
 
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Komponente(n) | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Komponente(n)** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/43/2610/15/606 | 31.12.2027 | Digitales Muster 10A - Export Digitales Muster 10 - Export Digitales Muster 39 - Export |  |
+|  | Y/43/2501/24/086 | 31.12.2026 | LDT-Befund - Import Digitales Muster 10A - Export Digitales Muster 10 - Import Digitales Muster 10 - Export |  |
+|  | Y/43/2501/24/295 | 31.12.2026 | LDT-Auftrag - Export LDT-Befund - Import Digitales Muster 10A - Export Digitales Muster 10 - Export |  |
+|  | Y/43/2610/15/223 | 31.12.2027 | LDT-Befund - Import |  |
 
 **Limport**
 
@@ -364,21 +283,7 @@ Windows
 
 **ET Software Developments GmbH** Hebelstraße 7 69214 Eppelheim Internet: www.indication.com
 
-Y/43/2610/15/606
-
-Y/43/2501/24/086
-
-Y/43/2501/24/295
-
-Y/43/2610/15/223
-
-Seite 9 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
-
-Digitales Muster 10A - Export 31.12.2027 Digitales Muster 10 - Export Digitales Muster 39 - Export
-
-LDT-Befund - Import Digitales Muster 10A - Export 31.12.2026 Digitales Muster 10 - Import Digitales Muster 10 - Export
-
-LDT-Auftrag - Export LDT-Befund - Import 31.12.2026 Digitales Muster 10A - Export Digitales Muster 10 - Export 31.12.2027 LDT-Befund - Import
+Seite 9 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 26. Dezember 2026
 
 Windows
 
@@ -391,10 +296,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Komponente(n) | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Komponente(n)** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/43/2401/36/034 | 31.12.2026 | LDT-Befund - Import |  |
+|  | Y/43/2604/21/630 | 31.12.2027 | LDT-Befund - Import |  |
+|  | Y/43/2501/24/244 | 31.12.2026 | Digitales Muster 10A - Export Digitales Muster 10 - Export LDT-Befund - Import |  |
+|  | Y/43/2411/38/616 | 31.12.2027 | LDT-Befund - Import |  |
 
 **medibit**
 
@@ -412,21 +319,7 @@ Windows
 
 **Frey ADV GmbH** Chausseestraße 189 15712 Königs Wusterhausen Internet: www.frey.de
 
-Seite 10 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
-
-Y/43/2401/36/034
-
-Y/43/2604/21/630
-
-|  |  |  | Digitales Muster 10A - Export |  |
-|---|---|---|---|---|
-|  | Y/43/2501/24/244 | 31.12.2026 | Digitales Muster 10 - Export |  |
-|  |  |  | LDT-Befund - Import |  |
-|  | Y/43/2411/38/616 | 31.12.2027 | LDT-Befund - Import |  |
-
-31.12.2026 LDT-Befund - Import
-
-31.12.2027 LDT-Befund - Import
+Seite 10 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 26. Dezember 2026
 
 Windows
 
@@ -439,10 +332,12 @@ iOS/Android Linux Mac OS Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Komponente(n) | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Komponente(n)** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/43/2610/15/298 | 31.12.2027 | LDT-Befund - Import |  |
+|  | Y/43/2601/24/473 | 31.12.2027 | LDT-Befund - Export |  |
+|  | Y/43/2504/24/210 | 31.03.2027 | Digitales Muster 10 - Export LDT-Befund - Import Digitales Muster 10A - Export |  |
+|  | Y/43/2501/24/136 | 31.12.2026 | LDT-Befund - Import |  |
 
 **Elefant**
 
@@ -452,31 +347,15 @@ iOS/Android Linux Mac OS Windows
 
 **IFMS - Institut für medizinische Software** **GmbH** Sulzbachstraße 39 - 41 66111 Saarbrücken Internet: www.ifms.de
 
-Y/43/2610/15/298
-
-Y/43/2601/24/473
-
 **Medical Office**
 
-**INDAMED EDV-Entwicklung und Vertrieb**
-
-**GmbH** Ziegeleiweg 1 19057 Schwerin Internet: www.indamed.de
+**INDAMED EDV-Entwicklung und Vertrieb** **GmbH** Ziegeleiweg 1 19057 Schwerin Internet: www.indamed.de
 
 **InterARZT**
 
 **InterData Praxiscomputer GmbH** Alte Bahnhofstraße 50-52 48268 Greven Internet: www.InterData.de
 
-Seite 11 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
-
-|  |  |  | Digitales Muster 10 - Export |  |
-|---|---|---|---|---|
-|  | Y/43/2504/24/210 | 31.03.2027 | LDT-Befund - Import |  |
-|  |  |  | Digitales Muster 10A - Export |  |
-|  | Y/43/2501/24/136 | 31.12.2026 | LDT-Befund - Import |  |
-
-31.12.2027 LDT-Befund - Import
-
-31.12.2027 LDT-Befund - Export
+Seite 11 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 26. Dezember 2026
 
 Windows
 
@@ -489,56 +368,48 @@ Mac OS Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Komponente(n) | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Komponente(n)** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Z/43/2509/37/817 | 30.09.2028 | Digitales Muster 10 - Export |  |
+|  | Y/43/2504/24/320 | 31.03.2027 | LDT-Befund - Import |  |
+|  | Y/43/2504/24/703 | 31.03.2027 | LDT-Befund - Export LDT-Befund - Import LDT-Auftrag - Import Digitales Muster 10 - Export |  |
+|  | Y/43/2504/24/065 | 31.03.2027 | LDT-Befund - Export |  |
 
 **ILAB**
 
-**itech Laborlösungen GmbH** Masenheimer Weg 5
-
-Z/43/2509/37/817 33165 Lichtenau Internet: [https://itech-gmbh.de](https://itech-gmbh.de)
+**itech Laborlösungen GmbH** Masenheimer Weg 5 33165 Lichtenau Internet: [https://itech-gmbh.de](https://itech-gmbh.de)
 
 **DISweb**
 
-**KfH - Kuratorium für Dialyse und** **Nierentransplantation e.V.**
-
-Y/43/2504/24/320 Martin-Behaim-Straße 20 63263 Neu-Isenburg Internet: www.kfh.de
+**KfH - Kuratorium für Dialyse und** **Nierentransplantation e.V.** Martin-Behaim-Straße 20 63263 Neu-Isenburg Internet: www.kfh.de
 
 **ELADIS**
 
-**LabKom Biochemische Dienstleistungen** **GmbH**
-
-Y/43/2504/24/703 August-Wessels-Str. 5 86154 Augsburg Internet: www.labkom.de
+**LabKom Biochemische Dienstleistungen** **GmbH** August-Wessels-Str. 5 86154 Augsburg Internet: www.labkom.de
 
 **MELOS MeCom Arzt & Labor**
 
-**LABLIONS software & solutions GmbH** Franz-Beer-Straße 6
+**LABLIONS software & solutions GmbH** Franz-Beer-Straße 6 86459 Gessertshausen Internet: www.mdn.de
 
-Y/43/2504/24/065
+Seite 12 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 26. Dezember 2026
 
-Linux 30.09.2028 Digitales Muster 10 - Export
-
-Mac OS Windows 31.03.2027 LDT-Befund - Import
+Linux Mac OS Windows
 
 Windows
 
-LDT-Befund - Export LDT-Befund - Import 31.03.2027
+Linux
 
-Linux LDT-Auftrag - Import Digitales Muster 10 - Export 31.03.2027 LDT-Befund - Export
-
-Windows 86459 Gessertshausen Internet: www.mdn.de
-
-Seite 12 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
+Windows
 
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Komponente(n) | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Komponente(n)** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/43/2501/24/409 | 31.12.2026 | LDT-Auftrag - Import LDT-Auftrag - Export LDT-Befund - Import LDT-Befund - Export |  |
+|  | X/43/2607/18/537 | 31.12.2027 | Digitales Muster 10A - Export Digitales Muster 39 - Export Digitales Muster 10 - Export LDT-Auftrag - Export LDT-Auftrag - Import Digitales Muster 6 - Export Digitales Muster 10 - Import Digitales Muster 10A - Import |  |
+|  | Y/43/2610/15/607 | 31.12.2027 | Digitales Muster 10A - Export Digitales Muster 10 - Export |  |
+|  | Y/43/2501/24/716 | 31.12.2026 | LDT-Befund - Export LDT-Auftrag - Import |  |
 
 **DORNER i/med**
 
@@ -556,23 +427,7 @@ Seite 12 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunik
 
 **LABLIONS software & solutions GmbH** Franz-Beer-Straße 6 86459 Gessertshausen Internet: www.mdn.de
 
-Seite 13 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
-
-Y/43/2501/24/409
-
-X/43/2607/18/537
-
-Y/43/2610/15/607
-
-Y/43/2501/24/716
-
-LDT-Auftrag - Import LDT-Auftrag - Export 31.12.2026 LDT-Befund - Import LDT-Befund - Export
-
-Digitales Muster 10A - Export Digitales Muster 39 - Export Digitales Muster 10 - Export LDT-Auftrag - Export 31.12.2027 LDT-Auftrag - Import Digitales Muster 6 - Export Digitales Muster 10 - Import Digitales Muster 10A - Import
-
-Digitales Muster 10A - Export 31.12.2027 Digitales Muster 10 - Export
-
-LDT-Befund - Export 31.12.2026 LDT-Auftrag - Import
+Seite 13 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 26. Dezember 2026
 
 Windows
 
@@ -585,10 +440,12 @@ Linux Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Komponente(n) | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Komponente(n)** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/43/2406/37/604 | 30.06.2027 | Digitales Muster 10 - Export |  |
+|  | Y/43/2501/24/730 | 31.12.2026 | Digitales Muster 10 - Import LDT-Befund - Export Digitales Muster 10A - Import |  |
+|  | Y/43/2610/36/792 | 30.09.2029 | LDT-Auftrag - Export LDT-Auftrag - Import |  |
+|  | Y/43/2507/24/493 | 30.06.2027 | LDT-Befund-Zervix-Zytologie - Export LDT-Befund - Export |  |
 
 **ELLA**
 
@@ -606,23 +463,7 @@ Linux Windows
 
 **labsolution S.à.r.l & Co.KG** Hauptstrooss 22 L-9753 Heinerscheid Internet: www.labsolution.lu
 
-Seite 14 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
-
-Y/43/2406/37/604
-
-Y/43/2501/24/730
-
-Y/43/2610/36/792
-
-Y/43/2507/24/493
-
-30.06.2027 Digitales Muster 10 - Export
-
-Digitales Muster 10 - Import 31.12.2026 LDT-Befund - Export Digitales Muster 10A - Import
-
-LDT-Auftrag - Export 30.09.2029 LDT-Auftrag - Import
-
-LDT-Befund-Zervix-Zytologie - Export 30.06.2027 LDT-Befund - Export
+Seite 14 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 26. Dezember 2026
 
 Mac OS Windows
 
@@ -635,22 +476,20 @@ Linux Sonstige Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Komponente(n) | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Komponente(n)** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | X/43/2501/24/492 | 31.12.2026 | Digitales Muster 10A - Export Digitales Muster 10 - Export |  |
+|  | Y/43/2501/24/375 | 31.12.2026 | LDT-Auftrag - Import LDT-Befund - Import LDT-Befund - Export LDT-Auftrag - Export |  |
+|  | Y/43/2607/18/721 | 31.12.2027 | Digitales Muster 10 - Export LDT-Befund - Export Digitales Muster 10A - Import Digitales Muster 10 - Import Digitales Muster 10A - Export |  |
+|  | Y/43/2501/24/135 | 31.12.2026 | LDT-Befund - Import |  |
 
 **Onlineauftrag**
 
 **LABUNIQ Servicegesellschaft GmbH** Schlossstraße 19 82031 Grünwald bei München Internet: www.labuniq.com
 
-X/43/2501/24/492
-
 **H&S Laborsoftware**
 
-**Limbach Gruppe SE** Marktstraße 32 - 34
-
-Y/43/2501/24/375 65428 Rüsselsheim Internet: www.hus-soft.de
+**Limbach Gruppe SE** Marktstraße 32 - 34 65428 Rüsselsheim Internet: www.hus-soft.de
 
 **David**
 
@@ -660,17 +499,7 @@ Y/43/2501/24/375 65428 Rüsselsheim Internet: www.hus-soft.de
 
 **medatixx GmbH & Co. KG** Im Kappelhof 1 65343 Eltville Internet: www.medatixx.de
 
-Y/43/2607/18/721
-
-Y/43/2501/24/135
-
-Seite 15 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
-
-Digitales Muster 10A - Export 31.12.2026 Digitales Muster 10 - Export
-
-LDT-Auftrag - Import LDT-Befund - Import 31.12.2026 LDT-Befund - Export LDT-Auftrag - Export
-
-Digitales Muster 10 - Export LDT-Befund - Export 31.12.2027 Digitales Muster 10A - Import Digitales Muster 10 - Import Digitales Muster 10A - Export 31.12.2026 LDT-Befund - Import
+Seite 15 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 26. Dezember 2026
 
 iOS/Android Linux Mac OS Windows
 
@@ -683,10 +512,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Komponente(n) | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Komponente(n)** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/43/2501/24/216 | 31.12.2026 | LDT-Befund - Import |  |
+|  | Y/43/2501/24/243 | 31.12.2026 | LDT-Befund - Import |  |
+|  | Y/43/2501/24/266 | 31.12.2026 | LDT-Befund - Import |  |
+|  | Y/43/2501/24/462 | 31.12.2026 | LDT-Befund - Import |  |
 
 **x.isynet**
 
@@ -710,19 +541,7 @@ Softwarevariante(n): - psyx
 
 - xentro
 
-Seite 16 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
-
-Y/43/2501/24/216
-
-Y/43/2501/24/243
-
-|  | Y/43/2501/24/266 | 31.12.2026 | LDT-Befund - Import |  |
-|---|---|---|---|---|
-|  | Y/43/2501/24/462 | 31.12.2026 | LDT-Befund - Import |  |
-
-31.12.2026 LDT-Befund - Import
-
-31.12.2026 LDT-Befund - Import
+Seite 16 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 26. Dezember 2026
 
 Windows
 
@@ -735,10 +554,11 @@ Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Komponente(n) | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Komponente(n)** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/43/2508/38/751 | 30.09.2028 | Digitales Muster 10 - Export Digitales Muster 10A - Export Digitales Muster 39 - Export |  |
+|  | Y/43/2610/15/251 | 31.12.2027 | LDT-Befund - Import |  |
+|  | Y/43/2501/24/015 | 31.12.2026 | LDT-Befund - Import |  |
 
 **medicalvalues Order Intelligence**
 
@@ -754,15 +574,7 @@ Softwarevariante(n): - medvisionAMBULANZ - medvisionMVZ - medvisionPRAXIS - NEPH
 
 **MEDYS GmbH** Wilhelmstraße 96 42489 Wülfrath Internet: www.medys.de
 
-Seite 17 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
-
-Y/43/2508/38/751 30.09.2028
-
-|  | Y/43/2610/15/251 | 31.12.2027 | LDT-Befund - Import |  |
-|---|---|---|---|---|
-|  | Y/43/2501/24/015 | 31.12.2026 | LDT-Befund - Import |  |
-
-Digitales Muster 10 - Export Digitales Muster 10A - Export Digitales Muster 39 - Export
+Seite 17 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 26. Dezember 2026
 
 iOS/Android Linux Mac OS Sonstige Windows
 
@@ -773,10 +585,12 @@ Mac OS Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Komponente(n) | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Komponente(n)** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/43/2504/24/740 | 31.03.2027 | LDT-Auftrag - Export LDT-Auftrag - Import LDT-Befund - Export LDT-Befund - Import LDT-Auftrag - Export LDT-Auftrag - Import LDT-Befund - Import LDT-Befund - Export |  |
+|  | Y/43/2507/24/603 | 30.06.2027 | Digitales Muster 10 - Export |  |
+|  | Y/43/2409/37/043 | 30.09.2027 | LDT-Befund - Import |  |
+|  | Y/43/2501/24/299 | 31.12.2026 | LDT-Befund - Import |  |
 
 **LabCentre**
 
@@ -794,19 +608,7 @@ Mac OS Windows
 
 **New Media Company GmbH & Co. KG** Königstraße 7 26180 Rastede Internet: www.newmediacompany.de
 
-Seite 18 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
-
-Y/43/2504/24/740
-
-Y/43/2507/24/603
-
-|  | Y/43/2409/37/043 | 30.09.2027 | LDT-Befund - Import |  |
-|---|---|---|---|---|
-|  | Y/43/2501/24/299 | 31.12.2026 | LDT-Befund - Import |  |
-
-LDT-Auftrag - Export LDT-Auftrag - Import LDT-Befund - Export LDT-Befund - Import 31.03.2027 LDT-Auftrag - Export LDT-Auftrag - Import LDT-Befund - Import LDT-Befund - Export
-
-30.06.2027 Digitales Muster 10 - Export
+Seite 18 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 26. Dezember 2026
 
 Linux Sonstige Windows
 
@@ -819,54 +621,48 @@ Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Komponente(n) | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Komponente(n)** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/43/2607/18/345 | 31.12.2027 | LDT-Befund-Zervix-Zytologie - Export |  |
+|  | Y/43/2604/21/441 | 31.12.2027 | LDT-Befund-Zervix-Zytologie - Export |  |
+|  | Y/43/2501/24/692 | 31.12.2026 | Digitales Muster 39 - Export |  |
+|  | Y/43/2611/38/775 | 31.12.2029 | LDT-Befund - Import |  |
 
 **NEXUS / PATHOLOGIE und NEXUS /** **ZYTOLOGIE**
 
-**NEXUS / DIGITAL PATHOLOGY GmbH**
-
-Y/43/2607/18/345 Irmastraße 1 78166 Donaueschingen Internet: nexus-pathozyto.de
+**NEXUS / DIGITAL PATHOLOGY GmbH** Irmastraße 1 78166 Donaueschingen Internet: nexus-pathozyto.de
 
 **dc-pathos/dc-ross**
 
-**NEXUS / DIGITAL PATHOLOGY GmbH** Irmastraße 1
-
-Y/43/2604/21/441 78166 Donaueschingen Internet: nexus-pathozyto.de
+**NEXUS / DIGITAL PATHOLOGY GmbH** Irmastraße 1 78166 Donaueschingen Internet: nexus-pathozyto.de
 
 **order-entry**
 
-**NEXUS / DIGITAL PATHOLOGY GmbH** Irmastraße 1
-
-|  | Y/43/2501/24/692 | 31.12.2026 | Digitales Muster 39 - Export |  |
-|---|---|---|---|---|
-|  | Y/43/2611/38/775 | 31.12.2029 | LDT-Befund - Import |  |
-
-78166 Donaueschingen Internet: nexus-pathozyto.de
+**NEXUS / DIGITAL PATHOLOGY GmbH** Irmastraße 1 78166 Donaueschingen Internet: nexus-pathozyto.de
 
 **ClinicOS**
 
-**NoscAI GmbH** Jungfernstieg 34 20354 Hamburg
+**NoscAI GmbH** Jungfernstieg 34 20354 Hamburg Internet: www.clinicos.de
 
-31.12.2027 LDT-Befund-Zervix-Zytologie - Export Windows
+Seite 19 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 26. Dezember 2026
 
-Sonstige 31.12.2027 LDT-Befund-Zervix-Zytologie - Export Windows
+Windows
+
+Sonstige Windows
 
 Linux Mac OS Windows
 
-Linux Mac OS Windows Internet: www.clinicos.de
-
-Seite 19 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
+Linux Mac OS Windows
 
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Komponente(n) | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Komponente(n)** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/43/2501/24/083 | 31.12.2026 | LDT-Befund - Import |  |
+|  | Y/43/2501/24/475 | 31.12.2026 | LDT-Befund - Export |  |
+|  | Y/43/2507/24/247 | 30.06.2027 | LDT-Befund - Import |  |
+|  | Z/43/2610/15/801 | 31.12.2027 | LDT-Auftrag - Export Digitales Muster 10 - Export Digitales Muster 10A - Import LDT-Auftrag - Import LDT-Befund - Import Digitales Muster 10A - Export Digitales Muster 10 - Import |  |
 
 **PegaMed**
 
@@ -884,21 +680,7 @@ Seite 19 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunik
 
 **QS QualitySoft GmbH** Tempowerkring 21a 21079 Hamburg Internet: www.qualitysoft.de
 
-Seite 20 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
-
-Y/43/2501/24/083
-
-Y/43/2501/24/475
-
-Y/43/2507/24/247
-
-Z/43/2610/15/801 31.12.2026 LDT-Befund - Import
-
-31.12.2026 LDT-Befund - Export
-
-30.06.2027 LDT-Befund - Import
-
-LDT-Auftrag - Export Digitales Muster 10 - Export Digitales Muster 10A - Import 31.12.2027 LDT-Auftrag - Import LDT-Befund - Import Digitales Muster 10A - Export Digitales Muster 10 - Import
+Seite 20 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 26. Dezember 2026
 
 Windows
 
@@ -911,42 +693,24 @@ Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Komponente(n) | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Komponente(n)** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/43/2504/24/456 | 31.03.2027 | LDT-Befund - Import |  |
+|  | Y/43/2510/24/261 | 30.09.2027 | LDT-Befund - Import |  |
+|  | Y/43/2501/36/458 | 31.12.2027 | LDT-Befund - Import |  |
+|  | Y/43/2610/15/412 | 31.12.2027 | Digitales Muster 10A - Import Digitales Muster 10A - Export Digitales Muster 10 - Export Digitales Muster 10 - Import LDT-Auftrag - Export |  |
 
 **RED medical classic**
 
-**RED Medical Systems GmbH** Lutzstraße 2 80687 München Internet: www.REDMEDICAL.DE
+**RED Medical Systems GmbH** Lutzstraße 2 80687 München Internet: www.REDMEDICAL.DE **S3-Win**
 
-**S3-Win**
+**S3 Praxiscomputer GmbH / Maximilian** **Flender** Lorscher Straße 2 69469 Weinheim Internet: [http://www.praxiscomputer.de](http://www.praxiscomputer.de) **principa**
 
-**S3 Praxiscomputer GmbH / Maximilian** **Flender** Lorscher Straße 2 69469 Weinheim Internet: [http://www.praxiscomputer.de](http://www.praxiscomputer.de)
-
-**principa**
-
-**SIEGELE Software GmbH** Wehrgasse 28/3+4 A-1050 Wien
-
-**star.net® Labor**
+**SIEGELE Software GmbH** Wehrgasse 28/3+4 A-1050 Wien **star.net® Labor**
 
 **Sonic Healthcare Germany GmbH & Co. KG** Mecklenburgische Straße 28 14197 Berlin Internet: www.sonichealthcare.de
 
-Seite 21 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
-
-Y/43/2504/24/456
-
-Y/43/2510/24/261
-
-Y/43/2501/36/458
-
-Y/43/2610/15/412 31.03.2027 LDT-Befund - Import
-
-30.09.2027 LDT-Befund - Import
-
-31.12.2027 LDT-Befund - Import
-
-Digitales Muster 10A - Import Digitales Muster 10A - Export 31.12.2027 Digitales Muster 10 - Export Digitales Muster 10 - Import LDT-Auftrag - Export
+Seite 21 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 26. Dezember 2026
 
 iOS/Android Linux Mac OS Sonstige Windows
 
@@ -959,10 +723,12 @@ Linux Mac OS Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Komponente(n) | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Komponente(n)** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Z/43/2610/15/804 | 31.12.2027 | LDT-Befund-Zervix-Zytologie - Export LDT-Befund - Export |  |
+|  | X/43/2604/21/675 | 31.12.2027 | LDT-Auftrag - Export |  |
+|  | Y/43/2610/15/498 | 31.12.2027 | LDT-Befund - Import |  |
+|  | Y/43/2610/15/313 | 31.12.2027 | LDT-Befund - Import |  |
 
 **DOCNET**
 
@@ -980,19 +746,7 @@ Linux Mac OS Windows
 
 **UfP Systemhaus GmbH** Heinz-Fangman-Str. 4 42287 Wuppertal Internet: www.ufpgmbh.de
 
-Seite 22 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
-
-Z/43/2610/15/804 31.12.2027
-
-X/43/2604/21/675 31.12.2027
-
-|  | Y/43/2610/15/498 | 31.12.2027 | LDT-Befund - Import |  |
-|---|---|---|---|---|
-|  | Y/43/2610/15/313 | 31.12.2027 | LDT-Befund - Import |  |
-
-LDT-Befund-Zervix-Zytologie - Export LDT-Befund - Export
-
-LDT-Auftrag - Export
+Seite 22 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 26. Dezember 2026
 
 iOS/Android Linux Mac OS Windows
 
@@ -1005,16 +759,15 @@ Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Komponente(n) | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Komponente(n)** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | X/43/2610/15/529 | 31.12.2027 | Digitales Muster 39 - Export LDT-Auftrag - Export Digitales Muster 10A - Export Digitales Muster 10 - Export LDT-Befund - Import LDT-Befund - Export |  |
+|  | Y/43/2501/24/457 | 31.12.2026 | LDT-Befund - Import |  |
+|  | Y/43/2509/37/768 | 30.09.2028 | LDT-Befund - Import |  |
 
 **labGate**
 
 **vireq software solutions GmbH** Carl-Reichstein-Straße 11 14770 Brandenburg an der Havel Internet: www.vireq.com
-
-X/43/2610/15/529
 
 **tomedo**
 
@@ -1024,13 +777,7 @@ X/43/2610/15/529
 
 **Zollsoft GmbH** Ernst-Haeckel-Platz 5/6 07745 Jena Internet: www.zollsoft.de
 
-|  | Y/43/2501/24/457 | 31.12.2026 | LDT-Befund - Import |  |
-|---|---|---|---|---|
-|  | Y/43/2509/37/768 | 30.09.2028 | LDT-Befund - Import |  |
-
-Seite 23 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 19. Dezember 2026
-
-Digitales Muster 39 - Export LDT-Auftrag - Export Digitales Muster 10A - Export 31.12.2027 Digitales Muster 10 - Export LDT-Befund - Import LDT-Befund - Export
+Seite 23 / KBV / Verzeichnis zertifizierter Software für die Labordatenkommunikation / 26. Dezember 2026
 
 Mac OS Windows
 

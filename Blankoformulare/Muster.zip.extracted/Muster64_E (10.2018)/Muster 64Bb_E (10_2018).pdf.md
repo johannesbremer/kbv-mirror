@@ -1,71 +1,63 @@
-**Kostenträgerkennung**
+Name, Vorname des Versicherten
 
-**Name, Vorname des Versicherten**
+Kostenträgerkennung Versicherten-Nr.
 
-**Versicherten-Nr.**
+**64 Teil B**
 
 **III. Krankenbehandlung und andere Maßnahmen** **A. Bisherige ärztliche/psychotherapeutische Interventionen einschließlich Arzneimittel-/Heilmitteltherapie**
 
-**Heilmittel zur Erreichung des Behandlungsziels nicht ausreichend / nicht zielführend**
+Heilmittel zur Erreichung des Behandlungsziels nicht ausreichend / nicht zielführend
 
-**B. Bisherige andere Maßnahmen***** (z. B. Patientenschulungen, Rehabilitationssport/Funktionstraining, Wahrnehmung von Beratungs- und*** ***Selbsthilfeangeboten, Angaben zu Maßnahmen in eigener Regie)***
+**B. Bisherige andere Maßnahmen *(z. B. Patientenschulungen, Rehabilitationssport/Funktionstraining, Wahrnehmung von Beratungs- und*** ***Selbsthilfeangeboten, Angaben zu Maßnahmen in eigener Regie)***
 
 **IV. Vorsorgeziele** **Vorsorgeziele in Bezug auf die genannten Gesundheitsstörungen/Erkrankungen, Kontext- und Risikofaktoren**
 
 **V. Zuweisungsempfehlungen** **A. Empfohlene Leistungsform: Medizinische Vorsorge für Mütter oder Väter nach § 24 SGB V als**
 
-**Mütter-Leistung**
+Mütter-Leistung
 
-**Väter-Leistung**
+Väter-Leistung
 
-**B. Angaben zu Kindern, die mit aufgenommen werden sollen** **Name des Kindes**
+**B. Angaben zu Kindern, die mit aufgenommen werden sollen** Name des Kindes
 
-**Geburtsdatum**
+Geburtsdatum
 
-**1.**
+1.
 
-**2.**
+Mutter-Kind-Leistung
 
-**3.** ***Das "Ärztliche Attest Kind" (Muster 65) nur ausfüllen bei Behandlungsbedürftigkeit, chronischer Erkrankung, Behinderung oder bei psychischen*** ***Auffälligkeiten des Kindes (ggf. durch den behandelnden Kinderarzt)***
+Vater-Kind-Leistung
+
+s. Attest Kind Belastete Psychosoziale insbes. bei Mutter-/
+
+Gründe/ Behandlungs- Vater-Kind- Betreuung notwendigkeit\* Beziehung notwendig
+
+2.
+
+3. ***\* Das "Ärztliche Attest Kind" (Muster 65) nur ausfüllen bei Behandlungsbedürftigkeit, chronischer Erkrankung, Behinderung oder bei psychischen*** ***Auffälligkeiten des Kindes (ggf. durch den behandelnden Kinderarzt)***
 
 **VI. Sonstige Angaben**
 
-**A. Anforderungen an die Einrichtung***** (z.B. Klima, Barrierefreiheit, Allergenarmut, besondere Kostformen, fremdsprachliche Angebote,*** ***spezialisierte Therapieangebote, konfessionelle Ausrichtung, Einrichtung nur für Frauen, Hinweise für mitaufzunehmende Kinder)***
+**A. Anforderungen an die Einrichtung *(z.B. Klima, Barrierefreiheit, Allergenarmut, besondere Kostformen, fremdsprachliche Angebote,***
 
-**ja, folgende**
+***spezialisierte Therapieangebote, konfessionelle Ausrichtung, Einrichtung nur für Frauen, Hinweise für mitaufzunehmende Kinder)***
+
+ja, folgende
 
 **B. Die Leistung ist vor Ablauf der gesetzlichen Wartefrist von 4 Jahren dringend medizinisch notwendig**
 
-**ja, Erläuterung**
+ja, Erläuterung
 
-**C. Sonstiges***** (z. B. besondere Hinweise zur Reisefähigkeit, ggf. vorliegende Schwangerschaft)***
+**C. Sonstiges *(z. B. besondere Hinweise zur Reisefähigkeit, ggf. vorliegende Schwangerschaft)***
 
 **D. Rückruf erbeten unter Telefon-Nummer**
 
-**Für das Ausstellen der ärztlichen Verordnung** **ist die Nr. 01624 EBM berechnungsfähig**
+Für das Ausstellen der ärztlichen Verordnung ist die Nr. 01624 EBM berechnungsfähig
 
-**Ausfertigung für den Arzt**
+**Ausfertigung für den Arzt** Der Barcode enthält keine auf dem Formular nicht lesbaren Daten.
 
-**PRF.NR.** **Muster 64 Bb/E (10.2018)**
+Ausstellungsdatum
 
-**Der Barcode enthält keine auf dem Formular nicht lesbaren Daten.**
+Vertragsarztstempel / Unterschrift des Arztes
 
-**64 Teil B**
-
-**Mutter-Kind-Leistung**
-
-**Vater-Kind-Leistung**
-
-**s. Attest Kind** **Belastete** **Psychosoziale** **insbes. bei Mutter-/**
-
-**Gründe/**
-
-**notwendigkeit*** **Behandlungs-**
-
-**Betreuung**
-
-**Vater-Kind-** **Beziehung** **notwendig**
-
-**Ausstellungsdatum**
-
-**Vertragsarztstempel / Unterschrift des Arztes**
+PRF.NR. Muster 64 Bb/E (10.2018)

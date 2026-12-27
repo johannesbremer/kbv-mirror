@@ -1,26 +1,23 @@
-# DIGITALES ANTRAGS- UND  GUTACHTERVERFAHREN IN DER  PSYCHOTHERAPIE
+# DIGITALES ANTRAGS- UND GUTACHTERVERFAHREN IN DER PSYCHOTHERAPIE
 
-32. ANBIETERMEETING DER KBV
-1. OKTOBER 2026
+# 32. ANBIETERMEETING DER KBV
+
+# 1. OKTOBER 2026
 
 DR. THOMAS GERKEN
 
-### DIGITALISIERUNG UND IT, TELEMATIK/IT IN DER VERSORGUNG
+DIGITALISIERUNG UND IT, TELEMATIK/IT IN DER VERSORGUNG
 
 
 ---
 
 ## Zielsetzung
 
-## - Mehrwert der TI für die Psychotherapie
-
-## - Weniger Zettelwirtschaft
-
-## - Weniger Medienbrüche
-
-## - Geringere Wartezeiten für Patienten
-
-- **ZIELSETZUNG**
+- › Mehrwert der TI für die Psychotherapie
+- › Weniger Zettelwirtschaft
+- › Weniger Medienbrüche
+- › Geringere Wartezeiten für Patienten
+- ↗ **ZIELSETZUNG**
 
 **DIGITALES ANTRAGS- UND GUTACHTERVERFAHREN IN DER PSYCHOTHERAPIE**
 
@@ -33,7 +30,7 @@ SEITE 2
 
 ## IST-Prozess
 
-- **IST**
+- ↗ **IST**
 
 **DIGITALES ANTRAGS- UND GUTACHTERVERFAHREN IN DER PSYCHOTHERAPIE**
 
@@ -46,28 +43,26 @@ SEITE 3
 
 ## Digitalisierung
 
+- ↗ **DIGITALISIERUNG**
+
+**DIGITALES ANTRAGS- UND GUTACHTERVERFAHREN IN DER PSYCHOTHERAPIE**
+
 | IST | SOLL |  |
 |---|---|---|
-| **Datenträger** | Papierformulare, | XML/FHIR |
+| **Datenträger** | Papierformulare, bedruckte Umschläge | XML/FHIR |
 | **Übertragungsweg** | Post | KIM |
 | **Laufzeit Übertragungen** | 4 x Postversand (≈ 8 Tage) | 4 x 5 Minuten |
 
-**DIGITALES ANTRAGS- UND GUTACHTERVERFAHREN IN DER**
+SEITE 4
 
 32. ANBIETERMEETING DER KBV AM 1. OKTOBER 2026
-
-**PSYCHOTHERAPIE**
-
-- **DIGITALISIERUNG**
-
-bedruckte UmschlägeSEITE 4
 
 
 ---
 
 ## Antrags-Prozess SOLL
 
-- **SOLL**
+- ↗ **SOLL**
 
 **DIGITALES ANTRAGS- UND GUTACHTERVERFAHREN IN DER PSYCHOTHERAPIE**
 
@@ -80,7 +75,7 @@ SEITE 5
 
 ## Gutachten-Prozess SOLL
 
-- **SOLL**
+- ↗ **SOLL**
 
 **DIGITALES ANTRAGS- UND GUTACHTERVERFAHREN IN DER PSYCHOTHERAPIE**
 
@@ -93,27 +88,17 @@ SEITE 6
 
 ## Weitere Prozesse mit Digitalisierungspotential
 
-## - Psychotherapie-Richtlinie
-
-## - Rückfragen des Gutachters an den antragstellenden Therapeuten
-
-## - Anzeige Akutbehandlung (PTV12)
-
-## - Anzeige Therapieunterbrechung für mehr als 6 Monate
-
-## - Anzeige Therapieende
-
-## - Patienteninformation zur Sprechstunde (PTV11)
-
-## - KSVPsych-Richtlinie
-
-## - Anzeige Therapiebeginn
-
-## - Anzeige Wechsel des Netzverbundes
-
-## - Anzeige Therapieende
-
-- **WEITERES POTENTIAL**
+- › Psychotherapie-Richtlinie
+- › Rückfragen des Gutachters an den antragstellenden Therapeuten
+- › Anzeige Akutbehandlung (PTV12)
+- › Anzeige Therapieunterbrechung für mehr als 6 Monate
+- › Anzeige Therapieende
+- › Patienteninformation zur Sprechstunde (PTV11)
+- › KSVPsych-Richtlinie
+- › Anzeige Therapiebeginn
+- › Anzeige Wechsel des Netzverbundes
+- › Anzeige Therapieende
+- ↗ **WEITERES POTENTIAL**
 
 **DIGITALES ANTRAGS- UND GUTACHTERVERFAHREN IN DER PSYCHOTHERAPIE**
 
@@ -126,27 +111,17 @@ SEITE 7
 
 ## Stand der Umsetzung / Zeitplan
 
-## - Rahmenbedingungen
-
-## - Psychotherapie-Richtlinie des G-BA angepasst
-
-- Gesetzliche Grundlage und Anpassung BMV-Ä ausstehend
-
-## - Technik
-
-## - Infomodelle in Abstimmung mit GKV-SV
-
-## - Entwürfe FHIR-Profile in Erarbeitung
-
-## - Nächste Schritte
-
-## - Abstimmung FHIR-Profile mit GKV-SV
-
-## - Öffentliche Kommentierung FHIR-Profile
-
-## - Erprobung
-
-- **ZEITPLAN**
+- › Rahmenbedingungen
+- › Psychotherapie-Richtlinie des G-BA angepasst
+- › Gesetzliche Grundlage und Anpassung BMV-Ä ausstehend
+- › Technik
+- › Infomodelle in Abstimmung mit GKV-SV
+- › Entwürfe FHIR-Profile in Erarbeitung
+- › Nächste Schritte
+- › Abstimmung FHIR-Profile mit GKV-SV
+- › Öffentliche Kommentierung FHIR-Profile
+- › Erprobung
+- ↗ **ZEITPLAN**
 
 **DIGITALES ANTRAGS- UND GUTACHTERVERFAHREN IN DER PSYCHOTHERAPIE**
 
@@ -157,9 +132,10 @@ SEITE 8
 
 ---
 
-|  | VIELEN |  | DANK! |
-|---|---|---|---|
-| **DIGITALES** | **ANTRAGS- UND** | **GUTACHTERVERFAHREN** | **IN DER PSYCHOTHERAPIE** |
-| 32. | ANBIETERMEETING DER KBV | AM 1. | OKTOBER 2026 |
+**VIELEN DANK!**
 
-VIELEN DANK! DIGITALES ANTRAGS- UND GUTACHTERVERFAHREN IN DER PSYCHOTHERAPIE 32. ANBIETERMEETING DER KBV AM 1. OKTOBER 2026SEITE 4 VON 4
+**DIGITALES ANTRAGS- UND GUTACHTERVERFAHREN IN DER PSYCHOTHERAPIE**
+
+SEITE 4 VON 4
+
+32. ANBIETERMEETING DER KBV AM 1. OKTOBER 2026

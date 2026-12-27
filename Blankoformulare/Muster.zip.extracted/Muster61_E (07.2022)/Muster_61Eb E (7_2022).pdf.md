@@ -1,8 +1,8 @@
 **Ausfertigung für den Vertragsarzt**
 
-**61 Teil E**
+## 61 Teil E
 
-VIII. Inhalt der abgegebenen Einwilligungserklärungen und Angaben der/des Versicherten
+### VIII. Inhalt der abgegebenen Einwilligungserklärungen und Angaben der/des Versicherten
 
 Datum
 
@@ -14,7 +14,7 @@ Unterschrift der oder des Versicherten (des gesetzlichen Vertreters,
 
 des Betreuers, des Bevollmächtigten)
 
-Für das Ausstellen der ärztlichen  Verordnung (Teil B-E)
+Für das Ausstellen der ärztlichen Verordnung (Teil B-E)
 
 ist die Nr. 01611 EBM berechnungsfähig
 
@@ -42,12 +42,7 @@ Ort
 
 Straße, Haus-Nr.
 
-|  | ja |  |
-|---|---|---|
-|  | Einwilligung | der/des |
-|  | Krankenkasse | an |
-|  | einrichtungen | wurde |
-|  | ja |  |
+ja
 
 nein
 
@@ -57,7 +52,13 @@ des Medizinischen Dienstes an die verordnende Vertragsärztin / den verordnenden
 
 Vertragsarzt wurde erteilt.
 
+ja
+
 nein
+
+Einwilligung der/des Versicherten zur Übermittlung der Leistungsentscheidung der
+
+Krankenkasse an Angehörige und Vertrauenspersonen sowie Pflege- und Betreuungs- einrichtungen wurde erteilt.
 
 **A. Erteilte Einwillligungserklärungen**
 
@@ -77,7 +78,7 @@ dem verordnenden Arzt widerrufen werden.
 
 **2.**
 
-Angaben durch die Versicherte/den Versicherten zu Angehörigen und Vertrauenspersonen sowie Pflege- und  Betreuungseinrichtungen, denen die Leistungsentscheidung durch die Krankenkasse übermittelt werden soll (VIII. A. 2.).
+Angaben durch die Versicherte/den Versicherten zu Angehörigen und Vertrauenspersonen sowie Pflege- und Betreuungseinrichtungen, denen die Leistungsentscheidung durch die Krankenkasse übermittelt werden soll (VIII. A. 2.).
 
 ***Vor der Weiterleitung des Vordrucks an die Krankenkasse von der/dem Versicherten auszufüllen,***
 
@@ -91,4 +92,4 @@ Kostenträgerkennung
 
 PRF.NR.
 
-Einwilligung der/des Versicherten zur Übermittlung der Leistungsentscheidung der Krankenkasse an Angehörige und Vertrauenspersonen sowie Pflege- und Betreuungs- einrichtungen wurde erteilt.Muster 61 Teil Eb/E (7.2022)
+Muster 61 Teil Eb/E (7.2022)

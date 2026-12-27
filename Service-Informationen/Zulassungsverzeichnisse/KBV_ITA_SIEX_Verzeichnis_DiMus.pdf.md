@@ -4,19 +4,17 @@
 
 **DEZERNAT DIGITALISIERUNG UND IT**
 
-**19. DEZEMBER 2026**
-
-**KENNZEICHNUNG: ÖFFENTLICH**
-
-**STATUS: IN KRAFT**
+**26. DEZEMBER 2026** **KENNZEICHNUNG: ÖFFENTLICH** **STATUS: IN KRAFT**
 
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Muster | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Muster** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/80/2607/36/062 | 30.06.2029 | eAU |  |
+|  | Y/80/2507/24/344 | 30.06.2027 | eAU |  |
+|  | Y/80/2607/36/612 | 30.06.2029 | eAU |  |
+|  | Y/80/2502/24/031 | 31.01.2027 | eAU |  |
 
 **EVA**
 
@@ -34,19 +32,7 @@
 
 **APRIS Praxiscomputer GmbH** Wetterkreuz 19 91058 Erlangen Internet: www.apris.de
 
-Seite 2 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 19. Dezember 2026
-
-Y/80/2607/36/062 30.06.2029
-
-Y/80/2507/24/344 30.06.2027
-
-|  | Y/80/2607/36/612 | 30.06.2029 | eAU |  |
-|---|---|---|---|---|
-|  | Y/80/2502/24/031 | 31.01.2027 | eAU |  |
-
-eAU
-
-eAU
+Seite 2 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 26. Dezember 2026
 
 Windows
 
@@ -59,10 +45,12 @@ iOS/Android Linux Mac OS Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Muster | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Muster** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/80/2607/36/081 | 30.06.2029 | eAU |  |
+|  | Y/80/2410/36/754 | 30.09.2027 | eAU |  |
+|  | Y/80/2612/37/078 | 31.12.2029 | eAU |  |
+|  | Y/80/2501/24/636 | 31.12.2026 | eAU |  |
 
 **Arztpraxis Wiegand**
 
@@ -80,19 +68,7 @@ iOS/Android Linux Mac OS Windows
 
 **boos-uttenthaler-garcia RAD+** **Entwicklungsgesellschaft bR** Augustin-Schwarz Str. 6 85276 Pfaffenhofen a.d. Ilm
 
-Seite 3 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 19. Dezember 2026
-
-Y/80/2607/36/081 30.06.2029
-
-Y/80/2410/36/754 30.09.2027
-
-|  | Y/80/2612/37/078 | 31.12.2029 | eAU |  |
-|---|---|---|---|---|
-|  | Y/80/2501/24/636 | 31.12.2026 | eAU |  |
-
-eAU
-
-eAU
+Seite 3 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 26. Dezember 2026
 
 Windows
 
@@ -105,10 +81,12 @@ Linux Mac OS Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Muster | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Muster** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/80/2609/37/459 | 30.09.2029 | eAU |  |
+|  | Y/80/2609/37/226 | 30.09.2029 | eAU |  |
+|  | Y/80/2609/37/346 | 30.09.2029 | eAU |  |
+|  | Y/80/2607/36/332 | 30.06.2029 | eAU |  |
 
 **CGM CLINICAL**
 
@@ -126,19 +104,7 @@ Linux Mac OS Windows
 
 **CompuGroup Medical Dentalsysteme GmbH** Maria Trost 25 56070 Koblenz Internet: www.cgm-dentalsysteme.de
 
-Seite 4 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 19. Dezember 2026
-
-Y/80/2609/37/459
-
-Y/80/2609/37/226
-
-|  | Y/80/2609/37/346 | 30.09.2029 | eAU |  |
-|---|---|---|---|---|
-|  | Y/80/2607/36/332 | 30.06.2029 | eAU |  |
-
-30.09.2029 eAU
-
-30.09.2029 eAU
+Seite 4 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 26. Dezember 2026
 
 Windows
 
@@ -151,10 +117,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Muster | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Muster** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/80/2608/35/112 | 30.06.2029 | eAU |  |
+|  | Y/80/2607/36/203 | 30.06.2029 | eAU |  |
+|  | Y/80/2608/38/023 | 30.09.2029 | eAU |  |
+|  | Y/80/2608/35/252 | 30.06.2029 | eAU |  |
 
 **TURBOMED**
 
@@ -174,19 +142,7 @@ Windows
 
 Softwarevariante(n): - CGM M1 PRO NEXT
 
-Seite 5 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 19. Dezember 2026
-
-Y/80/2608/35/112
-
-Y/80/2607/36/203
-
-|  | Y/80/2608/38/023 | 30.09.2029 | eAU |  |
-|---|---|---|---|---|
-|  | Y/80/2608/35/252 | 30.06.2029 | eAU |  |
-
-30.06.2029 eAU
-
-30.06.2029 eAU
+Seite 5 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 26. Dezember 2026
 
 Windows
 
@@ -199,10 +155,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Muster | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Muster** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/80/2609/37/280 | 30.09.2029 | eAU |  |
+|  | Y/80/2610/36/774 | 30.09.2029 | eAU |  |
+|  | Y/80/2609/37/752 | 30.09.2029 | eAU |  |
+|  | Y/80/2607/36/262 | 30.06.2029 | eAU |  |
 
 **CGM MEDISTAR BLACK PRO**
 
@@ -216,9 +174,7 @@ Softwarevariante(n): - CGM MEDISTAR - CGM MEDISTAR BLACK
 
 **INFINITYQ HEALTH**
 
-**CROSSSOFT. GmbH** Knooper Weg 126/128 Hofgebäude
-
-24105 Kiel Internet: www.crosssoft.de
+**CROSSSOFT. GmbH** Knooper Weg 126/128 Hofgebäude 24105 Kiel Internet: www.crosssoft.de
 
 **DS-WIN-PLUS (DS-WIN-MED)**
 
@@ -226,19 +182,7 @@ Softwarevariante(n): - CGM MEDISTAR - CGM MEDISTAR BLACK
 
 Vogelsang 1 24351 Damp Internet: www.dampsoft.de
 
-Seite 6 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 19. Dezember 2026
-
-Y/80/2609/37/280
-
-Y/80/2610/36/774
-
-|  | Y/80/2609/37/752 | 30.09.2029 | eAU |  |
-|---|---|---|---|---|
-|  | Y/80/2607/36/262 | 30.06.2029 | eAU |  |
-
-30.09.2029 eAU
-
-30.09.2029 eAU
+Seite 6 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 26. Dezember 2026
 
 Windows
 
@@ -251,10 +195,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Muster | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Muster** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/80/2607/36/060 | 30.06.2029 | eAU |  |
+|  | Y/80/2609/37/238 | 30.09.2029 | eAU |  |
+|  | Y/80/2607/36/254 | 30.06.2029 | eAU |  |
+|  | Y/80/2607/36/314 | 30.06.2029 | eAU |  |
 
 **Data-AL**
 
@@ -272,19 +218,7 @@ Windows
 
 **Deutsche Telekom Clinical Solutions GmbH** Sternengasse 14-16 50676 Köln Internet: www.telekom-healthcare.com
 
-Seite 7 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 19. Dezember 2026
-
-Y/80/2607/36/060
-
-Y/80/2609/37/238
-
-|  | Y/80/2607/36/254 | 30.06.2029 | eAU |  |
-|---|---|---|---|---|
-|  | Y/80/2607/36/314 | 30.06.2029 | eAU |  |
-
-30.06.2029 eAU
-
-30.09.2029 eAU
+Seite 7 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 26. Dezember 2026
 
 Windows
 
@@ -297,10 +231,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Muster | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Muster** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/80/2609/37/488 | 30.09.2029 | eAU |  |
+|  | Y/80/2506/37/677 | 30.06.2028 | eAU |  |
+|  | Y/80/2610/36/602 | 30.09.2029 | eAU |  |
+|  | Y/80/2607/36/086 | 30.06.2029 | eAU |  |
 
 **ETERNO Cloud**
 
@@ -318,19 +254,7 @@ Windows
 
 **Duria eG** Nikolaus-Otto-Straße 22 52351 Düren Internet: www.duria.de
 
-Seite 8 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 19. Dezember 2026
-
-Y/80/2609/37/488 30.09.2029
-
-Y/80/2506/37/677 30.06.2028
-
-|  | Y/80/2610/36/602 | 30.09.2029 | eAU |  |
-|---|---|---|---|---|
-|  | Y/80/2607/36/086 | 30.06.2029 | eAU |  |
-
-eAU
-
-eAU
+Seite 8 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 26. Dezember 2026
 
 Linux Mac OS Sonstige Windows
 
@@ -343,10 +267,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Muster | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Muster** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/80/2608/35/276 | 30.06.2029 | eAU |  |
+|  | Y/80/2609/37/637 | 30.09.2029 | eAU |  |
+|  | Y/80/2607/36/295 | 30.06.2029 | eAU |  |
+|  | Y/80/2607/36/253 | 30.06.2029 | eAU |  |
 
 **RadCentre Billing (OPD)**
 
@@ -364,19 +290,7 @@ Windows
 
 **ergosoft GmbH** Bahnhofstraße 11 c 67159 Friedelsheim Internet: www.ergosoft.info
 
-Seite 9 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 19. Dezember 2026
-
-Y/80/2608/35/276 30.06.2029
-
-Y/80/2609/37/637 30.09.2029
-
-|  | Y/80/2607/36/295 | 30.06.2029 | eAU |  |
-|---|---|---|---|---|
-|  | Y/80/2607/36/253 | 30.06.2029 | eAU |  |
-
-eAU
-
-eAU
+Seite 9 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 26. Dezember 2026
 
 Windows
 
@@ -389,10 +303,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Muster | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Muster** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/80/2607/36/223 | 30.06.2029 | eAU |  |
+|  | Y/80/2607/36/421 | 30.06.2029 | eAU |  |
+|  | Y/80/2611/35/034 | 30.09.2029 | eAU |  |
+|  | Y/80/2607/36/403 | 30.06.2029 | eAU |  |
 
 **INDICATION**
 
@@ -410,19 +326,7 @@ Windows
 
 **FIDUS Software Entwicklungs-GmbH** Frankfurter Landstr. 117 64291 Darmstadt Internet: www.fidus.de
 
-Seite 10 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 19. Dezember 2026
-
-Y/80/2607/36/223
-
-Y/80/2607/36/421
-
-|  | Y/80/2611/35/034 | 30.09.2029 | eAU |  |
-|---|---|---|---|---|
-|  | Y/80/2607/36/403 | 30.06.2029 | eAU |  |
-
-30.06.2029 eAU
-
-30.06.2029 eAU
+Seite 10 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 26. Dezember 2026
 
 Windows
 
@@ -435,10 +339,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Muster | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Muster** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/80/2502/36/630 | 31.01.2028 | eAU |  |
+|  | Y/80/2607/36/244 | 30.06.2029 | eAU |  |
+|  | Y/80/2507/18/616 | 31.12.2026 | eAU |  |
+|  | Y/80/2507/24/417 | 30.06.2027 | eAU |  |
 
 **theHub**
 
@@ -456,19 +362,7 @@ Windows
 
 **GE Healthcare Information Technologies** **GmbH & Co. KG** Peter-Müller-Straße 24-26 40468 Düsseldorf Internet: www.gehealthcare.com
 
-Seite 11 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 19. Dezember 2026
-
-Y/80/2502/36/630 31.01.2028
-
-Y/80/2607/36/244 30.06.2029
-
-|  | Y/80/2507/18/616 | 31.12.2026 | eAU |  |
-|---|---|---|---|---|
-|  | Y/80/2507/24/417 | 30.06.2027 | eAU |  |
-
-eAU
-
-eAU
+Seite 11 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 26. Dezember 2026
 
 iOS/Android Linux Mac OS Sonstige Windows
 
@@ -481,10 +375,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Muster | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Muster** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/80/2503/37/765 | 31.03.2028 | eAU |  |
+|  | Y/80/2505/38/767 | 30.06.2028 | eAU |  |
+|  | Y/80/2603/24/749 | 29.02.2028 | eAU |  |
+|  | Y/80/2610/36/195 | 30.09.2029 | eAU |  |
 
 **Torin**
 
@@ -502,19 +398,7 @@ Windows
 
 **Haase, Dipl.-Ing. Silvia GbR** Lindenstr. 21 21465 Reinbek Internet: www.j-med.de
 
-Seite 12 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 19. Dezember 2026
-
-Y/80/2503/37/765
-
-Y/80/2505/38/767
-
-|  | Y/80/2603/24/749 | 29.02.2028 | eAU |  |
-|---|---|---|---|---|
-|  | Y/80/2610/36/195 | 30.09.2029 | eAU |  |
-
-31.03.2028 eAU
-
-30.06.2028 eAU
+Seite 12 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 26. Dezember 2026
 
 Windows
 
@@ -527,10 +411,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Muster | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Muster** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/80/2608/35/298 | 30.06.2029 | eAU |  |
+|  | Y/80/2609/37/400 | 30.09.2029 | eAU |  |
+|  | Y/80/2608/35/451 | 30.06.2029 | eAU |  |
+|  | Y/80/2505/24/596 | 30.04.2027 | eAU |  |
 
 **Elefant**
 
@@ -548,19 +434,7 @@ Windows
 
 **IFU OR GmbH Nürnberg** Dorfäckerstr. 21 90427 Nürnberg Internet: ifu-kis.de
 
-Seite 13 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 19. Dezember 2026
-
-Y/80/2608/35/298 30.06.2029
-
-Y/80/2609/37/400 30.09.2029
-
-|  | Y/80/2608/35/451 | 30.06.2029 | eAU |  |
-|---|---|---|---|---|
-|  | Y/80/2505/24/596 | 30.04.2027 | eAU |  |
-
-eAU
-
-eAU
+Seite 13 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 26. Dezember 2026
 
 Windows
 
@@ -573,10 +447,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Muster | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Muster** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/80/2505/24/642 | 30.04.2027 | eAU |  |
+|  | Y/80/2608/35/210 | 30.06.2029 | eAU |  |
+|  | Y/80/2608/38/136 | 30.09.2029 | eAU |  |
+|  | Y/80/2412/25/406 | 31.12.2026 | eAU |  |
 
 **DynaMed**
 
@@ -594,19 +470,7 @@ Windows
 
 **IQVIA Commercial GmbH & Co OHG** Angela-Stadler-Str. 9 78224 Singen Internet: www.gradient.de
 
-Seite 14 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 19. Dezember 2026
-
-Y/80/2505/24/642 30.04.2027
-
-Y/80/2608/35/210 30.06.2029
-
-|  | Y/80/2608/38/136 | 30.09.2029 | eAU |  |
-|---|---|---|---|---|
-|  | Y/80/2412/25/406 | 31.12.2026 | eAU |  |
-
-eAU
-
-eAU
+Seite 14 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 26. Dezember 2026
 
 Windows
 
@@ -619,10 +483,12 @@ iOS/Android Linux Mac OS Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Muster | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Muster** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/80/2607/36/320 | 30.06.2029 | eAU |  |
+|  | Y/80/2607/36/385 | 30.06.2029 | eAU |  |
+|  | Y/80/2609/37/684 | 30.09.2029 | eAU |  |
+|  | Y/80/2609/37/135 | 30.09.2029 | eAU |  |
 
 **DISweb**
 
@@ -640,19 +506,7 @@ iOS/Android Linux Mac OS Windows
 
 **medatixx GmbH & Co. KG** Im Kappelhof 1 65343 Eltville Internet: www.medatixx.de
 
-Seite 15 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 19. Dezember 2026
-
-Y/80/2607/36/320
-
-Y/80/2607/36/385
-
-|  | Y/80/2609/37/684 | 30.09.2029 | eAU |  |
-|---|---|---|---|---|
-|  | Y/80/2609/37/135 | 30.09.2029 | eAU |  |
-
-30.06.2029 eAU
-
-30.06.2029 eAU
+Seite 15 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 26. Dezember 2026
 
 Windows
 
@@ -665,10 +519,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Muster | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Muster** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/80/2608/35/216 | 30.06.2029 | eAU |  |
+|  | Y/80/2608/35/243 | 30.06.2029 | eAU |  |
+|  | Y/80/2608/35/266 | 30.06.2029 | eAU |  |
+|  | Y/80/2607/36/462 | 30.06.2029 | eAU |  |
 
 **x.isynet**
 
@@ -690,19 +546,7 @@ Softwarevariante(n): - x.vianova
 
 Softwarevariante(n): - psyx - xentro
 
-Seite 16 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 19. Dezember 2026
-
-Y/80/2608/35/216
-
-Y/80/2608/35/243
-
-|  | Y/80/2608/35/266 | 30.06.2029 | eAU |  |
-|---|---|---|---|---|
-|  | Y/80/2607/36/462 | 30.06.2029 | eAU |  |
-
-30.06.2029 eAU
-
-30.06.2029 eAU
+Seite 16 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 26. Dezember 2026
 
 Windows
 
@@ -715,10 +559,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Muster | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Muster** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/80/2609/37/256 | 30.09.2029 | eAU |  |
+|  | Y/80/2610/36/439 | 30.09.2029 | eAU |  |
+|  | Y/80/2606/25/746 | 30.06.2028 | eAU |  |
+|  | Y/80/2612/37/446 | 31.12.2029 | eAU |  |
 
 **medavis RIS**
 
@@ -736,19 +582,7 @@ Windows
 
 **medigration GmbH** Dr.-Rudolf-Eberle-Straße 8 - 10 76534 Baden-Baden Internet: www.medigration.de
 
-Seite 17 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 19. Dezember 2026
-
-Y/80/2609/37/256
-
-Y/80/2610/36/439
-
-|  | Y/80/2606/25/746 | 30.06.2028 | eAU |  |
-|---|---|---|---|---|
-|  | Y/80/2612/37/446 | 31.12.2029 | eAU |  |
-
-30.09.2029 eAU
-
-30.09.2029 eAU
+Seite 17 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 26. Dezember 2026
 
 Windows
 
@@ -761,10 +595,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Muster | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Muster** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/80/2608/38/030 | 30.09.2029 | eAU |  |
+|  | Y/80/2501/24/087 | 31.12.2026 | eAU |  |
+|  | Y/80/2407/36/701 | 30.06.2027 | eAU |  |
+|  | Y/80/2609/37/192 | 30.09.2029 | eAU |  |
 
 **Praxis-Programm**
 
@@ -782,19 +618,7 @@ Windows
 
 **MEDNET Service für Ärzte AG** Prälat-van-Acken-Straße 14 50935 Köln Internet: www.mednet.de
 
-Seite 18 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 19. Dezember 2026
-
-Y/80/2608/38/030 30.09.2029
-
-Y/80/2501/24/087 31.12.2026
-
-|  | Y/80/2407/36/701 | 30.06.2027 | eAU |  |
-|---|---|---|---|---|
-|  | Y/80/2609/37/192 | 30.09.2029 | eAU |  |
-
-eAU
-
-eAU
+Seite 18 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 26. Dezember 2026
 
 Windows
 
@@ -807,10 +631,11 @@ Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Muster | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Muster** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/80/2607/36/251 | 30.06.2029 | eAU |  |
+|  | Y/80/2607/36/015 | 30.06.2029 | eAU |  |
+|  | Y/80/2607/36/290 | 30.06.2029 | eAU |  |
 
 **MEDVISION**
 
@@ -826,15 +651,7 @@ Softwarevariante(n): - medvisionAMBULANZ - medvisionMVZ - medvisionPRAXIS - NEPH
 
 **Meierhofer AG** Einsteinring 30 85609 Aschheim Internet: www.meierhofer.com
 
-Seite 19 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 19. Dezember 2026
-
-Y/80/2607/36/251
-
-|  | Y/80/2607/36/015 | 30.06.2029 | eAU |  |
-|---|---|---|---|---|
-|  | Y/80/2607/36/290 | 30.06.2029 | eAU |  |
-
-30.06.2029 eAU
+Seite 19 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 26. Dezember 2026
 
 Windows
 
@@ -845,10 +662,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Muster | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Muster** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/80/2609/37/387 | 30.09.2029 | eAU |  |
+|  | Y/80/2607/36/422 | 30.06.2029 | eAU |  |
+|  | Y/80/2507/24/494 | 30.06.2027 | eAU |  |
+|  | Y/80/2607/36/043 | 30.06.2029 | eAU |  |
 
 **Meona Clinics**
 
@@ -866,19 +685,7 @@ Windows
 
 **Neutz GmbH Systemhaus** Schwabstraße 22 74189 Weinsberg Internet: www.neutz.net
 
-Seite 20 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 19. Dezember 2026
-
-Y/80/2609/37/387
-
-Y/80/2607/36/422
-
-|  | Y/80/2507/24/494 | 30.06.2027 | eAU |  |
-|---|---|---|---|---|
-|  | Y/80/2607/36/043 | 30.06.2029 | eAU |  |
-
-30.09.2029 eAU
-
-30.06.2029 eAU
+Seite 20 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 26. Dezember 2026
 
 Windows
 
@@ -891,10 +698,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Muster | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Muster** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/80/2607/36/299 | 30.06.2029 | eAU |  |
+|  | Y/80/2607/36/278 | 30.06.2029 | eAU |  |
+|  | Y/80/2610/36/487 | 30.09.2029 | eAU |  |
+|  | Y/80/2609/37/208 | 30.09.2029 | eAU |  |
 
 **SMARTY**
 
@@ -912,19 +721,7 @@ Windows
 
 **NEXUS AG** Irmastraße 1 78166 Donaueschingen Internet: www.nexus-ag.de
 
-Seite 21 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 19. Dezember 2026
-
-Y/80/2607/36/299
-
-Y/80/2607/36/278
-
-|  | Y/80/2610/36/487 | 30.09.2029 | eAU |  |
-|---|---|---|---|---|
-|  | Y/80/2609/37/208 | 30.09.2029 | eAU |  |
-
-30.06.2029 eAU
-
-30.06.2029 eAU
+Seite 21 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 26. Dezember 2026
 
 Windows
 
@@ -937,10 +734,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Muster | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Muster** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/80/2610/36/775 | 30.09.2029 | eAU |  |
+|  | Y/80/2609/37/083 | 30.09.2029 | eAU |  |
+|  | Y/80/2607/36/247 | 30.06.2029 | eAU |  |
+|  | Y/80/2609/37/348 | 30.09.2029 | eAU |  |
 
 **ClinicOS**
 
@@ -958,19 +757,7 @@ Windows
 
 **psyprax GmbH** Landsberger Straße 308 80687 München Internet: www.psyprax.de
 
-Seite 22 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 19. Dezember 2026
-
-Y/80/2610/36/775 30.09.2029
-
-Y/80/2609/37/083 30.09.2029
-
-|  | Y/80/2607/36/247 | 30.06.2029 | eAU |  |
-|---|---|---|---|---|
-|  | Y/80/2609/37/348 | 30.09.2029 | eAU |  |
-
-eAU
-
-eAU
+Seite 22 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 26. Dezember 2026
 
 Linux Mac OS Windows
 
@@ -983,10 +770,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Muster | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Muster** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/80/2609/37/456 | 30.09.2029 | eAU |  |
+|  | Y/80/2608/35/626 | 30.06.2029 | eAU |  |
+|  | Y/80/2507/24/308 | 30.06.2027 | eAU |  |
+|  | Y/80/2609/37/261 | 30.09.2029 | eAU |  |
 
 **RED medical classic**
 
@@ -1004,23 +793,11 @@ Windows
 
 **S3 Praxiscomputer GmbH / Maximilian** **Flender** Lorscher Straße 2 69469 Weinheim Internet: [http://www.praxiscomputer.de](http://www.praxiscomputer.de)
 
-Seite 23 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 19. Dezember 2026
-
-Y/80/2609/37/456 30.09.2029
-
-Y/80/2608/35/626 30.06.2029
-
-|  | Y/80/2507/24/308 | 30.06.2027 | eAU |  |
-|---|---|---|---|---|
-|  | Y/80/2609/37/261 | 30.09.2029 | eAU |  |
-
-eAU
+Seite 23 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 26. Dezember 2026
 
 iOS/Android Linux Mac OS Sonstige Windows
 
-iOS/Android Linux eAU
-
-Mac OS Sonstige Windows
+iOS/Android Linux Mac OS Sonstige Windows
 
 Windows
 
@@ -1029,10 +806,12 @@ Sonstige Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Muster | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Muster** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/80/2607/36/343 | 30.06.2029 | eAU |  |
+|  | Y/80/2609/37/171 | 30.09.2029 | eAU |  |
+|  | Y/80/2607/36/230 | 30.06.2029 | eAU |  |
+|  | Y/80/2608/35/458 | 30.06.2029 | eAU |  |
 
 **SAP Ambulatory Care Management**
 
@@ -1050,23 +829,7 @@ Sonstige Windows
 
 **SIEGELE Software GmbH** Wehrgasse 28/3+4 A-1050 Wien
 
-Seite 24 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 19. Dezember 2026
-
-Y/80/2607/36/343
-
-Y/80/2609/37/171
-
-|  | Y/80/2607/36/230 | 30.06.2029 | eAU |  |
-|---|---|---|---|---|
-|  | Y/80/2608/35/458 | 30.06.2029 | eAU |  |
-
-30.06.2029
-
-30.09.2029
-
-eAU
-
-eAU
+Seite 24 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 26. Dezember 2026
 
 Sonstige Windows
 
@@ -1079,10 +842,12 @@ Linux Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Muster | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **zertifizierte Muster** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/80/2608/35/498 | 30.06.2029 | eAU |  |
+|  | Y/80/2602/11/747 | 31.12.2026 | eAU |  |
+|  | Y/80/2607/36/313 | 30.06.2029 | eAU |  |
+|  | Y/80/2610/36/205 | 30.09.2029 | eAU |  |
 
 **T2med**
 
@@ -1100,19 +865,7 @@ Linux Windows
 
 **UNISOLO® GmbH** Gaußstr. 7 38106 Braunschweig Internet: www.unisolo.de
 
-Seite 25 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 19. Dezember 2026
-
-Y/80/2608/35/498 30.06.2029
-
-Y/80/2602/11/747 31.12.2026
-
-|  | Y/80/2607/36/313 | 30.06.2029 | eAU |  |
-|---|---|---|---|---|
-|  | Y/80/2610/36/205 | 30.09.2029 | eAU |  |
-
-eAU
-
-eAU
+Seite 25 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 26. Dezember 2026
 
 iOS/Android Linux Mac OS Windows
 
@@ -1125,35 +878,21 @@ Windows
 
 ---
 
-|  | Kontaktdaten |  |
-|---|---|---|
-| **tomedo** |  |  |
-| **Zollsoft** | **GmbH** |  |
-|  | Ernst-Haeckel-Platz | 5/6 |
-| 07745 | Jena |  |
-|  | Internet: | www.zollsoft.de |
-|  | **tomedo.air** |  |
-| **Zollsoft** | **GmbH** |  |
-|  | Ernst-Haeckel-Platz | 5/6 |
-| 07745 | Jena |  |
-|  | Internet: | www.zollsoft.de |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | zertifizierte Muster | unterstützte Betriebssysteme |
+|---|---|---|---|---|
+|  | Y/80/2608/35/457 | 30.06.2029 | eAU |  |
+|  | Y/80/2509/37/768 | 30.09.2028 | eAU |  |
 
-Y/80/2608/35/457
+**tomedo**
 
-Y/80/2509/37/768
+**Zollsoft GmbH** Ernst-Haeckel-Platz 5/6 07745 Jena Internet: www.zollsoft.de
 
-**Prüfnummer** **Prüfnummer**
+**tomedo.air**
 
-**zertifizierte Muster** **gültig bis**
+**Zollsoft GmbH** Ernst-Haeckel-Platz 5/6 07745 Jena Internet: www.zollsoft.de
 
-30.06.2029 eAU
-
-30.09.2028 eAU
-
-Seite 26 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 19. Dezember 2026
-
-**unterstützte** **Betriebssysteme**
+Seite 26 / KBV / Verzeichnis zertifizierter Software für Digitale Muster / 26. Dezember 2026
 
 Mac OS
 
-Zollsoft GmbH Ernst-Haeckel-Platz 5/6 07745 Jena Internet: www.zollsoft.de Zollsoft GmbH Ernst-Haeckel-Platz 5/6 07745 Jena Internet: www.zollsoft.deMac OS Windows
+Mac OS Windows

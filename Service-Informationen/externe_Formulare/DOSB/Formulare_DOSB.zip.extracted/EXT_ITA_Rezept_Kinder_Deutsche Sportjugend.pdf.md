@@ -1,90 +1,62 @@
-Name, Vorname der des Versicherten
+Name, Vorname der\*des Versicherten
 
 geb. am
 
 Datum
 
-**Ich empfehle Ihrem Kind:**
-
-mehr Alltagsbewegung  (z. B. zu Fuß, mit dem Rad zur Kita, zur Schule),
-
-regelmäßige Bewegung durch ein  Sport- und Bewegungsangebot,
-
-regelmäßiges Schwimmen  zur Absicherung der Schwimmfähigkeit.
+**Ich empfehle Ihrem Kind:** [ ] mehr Alltagsbewegung (z. B. zu Fuß, mit dem Rad zur Kita, zur Schule), [ ] regelmäßige Bewegung durch ein Sport- und Bewegungsangebot, [ ] regelmäßiges Schwimmen zur Absicherung der Schwimmfähigkeit.
 
 **Hinweise an den Sportverein:**
 
-# REZEPT FÜR  BEWEGUNG
+# REZEPT FÜR BEWEGUNG
 
-Regelmäßige Bewegung ist  wichtig für eine gesunde und  ganzheitliche Entwicklung von  Kindern und Jugendlichen!
+Regelmäßige Bewegung ist wichtig für eine gesunde und ganzheitliche Entwicklung von Kindern und Jugendlichen!
 
-Regelmäßige Bewegung hilft  dabei, Muskeln, Knochen, Herz  und Kreislauf stark zu machen.  Bewegung ist auch gut für die  Entwicklung Ihres Kindes und  fördert die Selbstwirksamkeit  und das Selbstvertrauen. Kinder,  die sich regelmäßig bewegen,  können sich besser konzentrieren,  sind entspannter und trainieren  soziale Kompetenzen.
+Regelmäßige Bewegung hilft dabei, Muskeln, Knochen, Herz und Kreislauf stark zu machen. Bewegung ist auch gut für die Entwicklung Ihres Kindes und fördert die Selbstwirksamkeit und das Selbstvertrauen. Kinder, die sich regelmäßig bewegen, können sich besser konzentrieren, sind entspannter und trainieren soziale Kompetenzen.
 
-Stempel und Unterschrift Arzt Ärztin
+Stempel und Unterschrift Arzt\*Ärztin
 
 
 ---
 
-Sie haben die ärztliche Empfehlung, dass Ihr Kind an einem  Bewegungsangebot teilnimmt. Angebote in Ihrer Nähe finden Sie  im Internet unter:
+Sie haben die ärztliche Empfehlung, dass Ihr Kind an einem Bewegungsangebot teilnimmt. Angebote in Ihrer Nähe finden Sie im Internet unter:
 
 www.bewegungslandkarte.de
 
 Bei Fragen wenden Sie sich bitte an:
 
-Deutscher Olympischer Sportbund
-
-E-Mail: [gesundheit@dosb.de](mailto:gesundheit@dosb.de)
+Deutscher Olympischer Sportbund / Deutsche Sportjugend E-Mail: [gesundheit@dosb.de](mailto:gesundheit@dosb.de) Internet: www.dosb.de/rezept-fuer-bewegung
 
 ## BEWEGUNGSEMPFEHLUNG FÜR KINDER UND JUGENDLICHE
 
-Grundsätzlich gilt: So viel Alltags- und kindgerechte Bewegung wie möglich!  Bewegungsarme Kinder schrittweise an Bewegung heranführen!
+Grundsätzlich gilt: So viel Alltags- und kindgerechte Bewegung wie möglich! Bewegungsarme Kinder schrittweise an Bewegung heranführen!
 
 **Säuglinge und**
 
-Soviel  wie möglich
+Soviel Alle Arten kindgemäßer Bewegung **Kleinkinder** wie möglich
 
-**Kleinkinder**
+Alle Arten von Alltagsaktivität, Spiel **Kindergarten- *≥ 180*** Minuten und Sport, die etwas anstrengend bis
 
-**Kindergarten-** ***≥ 180*** **kinder**
+**kinder**
 
-Minuten
+pro Tag anstrengend sind
 
-pro Tag
+***≥ 90*** Minuten Bewegungszeiten mit Beanspruchung **Grundschul-**
 
-***≥ 90***
-
-**Grundschul-** **kinder und**  **Jugendliche**
-
-**Sitzen**
-
-Quelle: modifiziert nach BZgA: Menschen in Bewegung bringen, 2019
-
-**Mitteilung des Sportvereins an den**
-
-Minuten pro Tag ***2-3*** Mal
+pro Tag größerer Muskelgruppen **kinder und** **Jugendliche *2-3*** Mal Kraft und Ausdauer stärken
 
 pro Woche
 
-**Sitzzeiten – insbesondere vor Bildschirmmedien –**  sollten auf ein Minimum reduziert werden. Kinder
+**Sitzzeiten – insbesondere vor Bildschirmmedien –**
 
-brauchen jedoch Räume und Zeiten, in denen sie zur  Ruhe kommen und sich erholen können.
+sollten auf ein Minimum reduziert werden. Kinder
 
-**die Arzt**
+**Sitzen**
 
-Deutsche Sportjugend
+brauchen jedoch Räume und Zeiten, in denen sie zur Ruhe kommen und sich erholen können. Quelle: modifiziert nach BZgA: Menschen in Bewegung bringen, 2019
 
-Internet: www.dosb.de/rezept-fuer-bewegung
+**Mitteilung des Sportvereins an den\*die Arzt\*Ärztin:**
 
-Alle Arten kindgemäßer Bewegung
-
-Alle Arten von Alltagsaktivität, Spiel  und Sport, die etwas anstrengend bis  anstrengend sind
-
-Bewegungszeiten mit Beanspruchung  größerer Muskelgruppen
-
-Kraft und Ausdauer stärken
-
-**Ärztin:**
-
-**Ihr e Patient in hat an unserem** **Bewegungsangebot teilgenommen.**
+**Ihr\*e Patient\*in hat an unserem** **Bewegungsangebot teilgenommen.**
 
 Stempel und Unterschrift des Vereins

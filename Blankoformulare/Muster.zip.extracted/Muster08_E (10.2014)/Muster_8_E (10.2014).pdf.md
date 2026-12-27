@@ -1,155 +1,133 @@
-**geb. am**
+Krankenkasse bzw. Kostenträger
 
-**Krankenkasse bzw. Kostenträger**
+Name, Vorname des Versicherten
 
-**Status**
+Kostenträgerkennung Versicherten-Nr.
 
-**Name, Vorname des Versicherten**
+Betriebsstätten-Nr. Arzt-Nr.
 
-**Datum**
-
-**Kostenträgerkennung**
-
-**Versicherten-Nr. Arzt-Nr.**
+Datum
 
 **Befund:**
 
-**ja**
+Änderung um mindestens 0,5 Dioptrien
 
-**Erst-**
+ja
 
-**nein** **Betriebsstätten-Nr.**
+Wenn nein, wird eine Verbesserung der Sehschärfe um mindestens 20% erzielt?
 
-**ja**
+ja
 
-**0,5 Dioptrien**
+#### Menge und Art der Verordnung:
 
-**Änderung um mindestens**
+Diagnose/Begründung:
 
-**schärfe um mindestens 20% erzielt?**
+Sphäre
 
-**Wenn nein, wird eine Verbesserung der Seh-**
+**R** **F** **L**
 
-**Diagnose/Begründung:**
-
-**Menge und Art der Verordnung:**
-
-**Achse**
-
-**Basis**
-
-**Scheitel-**
-
-**Prisma**
-
-**Sphäre**
-
-**10-stellige**
-
-**Zylinder** **R**
-
-**abstand** **FL**
-
-**R** **NL**
+**R** **N** **L**
 
 **R**
 
+Vertragsarztstempel / Unterschrift des Arztes
+
+Zylinder Achse Prisma Basis
+
+°
+
+°
+
+°
+
+°
+
 **L**
 
-**Vertragsarztstempel / Unterschrift des Arztes**
+# Sehhilfenverordnung
 
-**IK des Leistungserbringers** **Rechnungsnummer** **Sehhilfenverordnung**
+IK des Leistungserbringers geb. am
 
-**Belegnummer**
+Rechnungsnummer
 
-**versorgung Unfall,**
+Status
 
-**versorgung**
+Belegnummer
 
-**Versorgungs-**
+Erst-
 
-**Unfallfolgen**
+Folgenein
 
-**leiden (BVG)**
+versorgung
 
-**Sehbehinderung**
+versorgung
 
-**Reparatur** **mindestens WHO 1**
+Unfall, Versorgungs-
 
-**Hilfsmittelpositionsnummer**
+Unfallfolgen
 
-**Kostenrechnung des Leistungserbringers**
+leiden (BVG)
+
+Sehbehinderung mindestens WHO 1
+
+Reparatur
+
+Ersatz
+
+#### Kostenrechnung des Leistungserbringers
+
+Scheitel- 10-stellige
+
+Betrag Euro abstand Hilfsmittelpositionsnummer
 
 **Rechnungsbetrag**
 
-**Ich erkläre,** **Datum**
-
-**Folge-**
-
-**Erklärung des Versicherten**
-
-**Datum**
-
-**dass ich bisher noch keine Sehhilfe gehabt habe**
-
-**Ersatz**
-
-**in Höhe von**
-
-**dass meine bisherige Sehhilfe verlorengegangen ist**
-
-**Die Kosten werden übernommen**
-
-**Entscheidung der Krankenkasse in Höhe des geltenden Festbetrages**
-
-**DatumSonstiges:**
-
-**Betrag Euro**
-
-**Empfangsbestätigung**
-
-**Glas / Gläser bzw. Kontaktlinsen**
-
-**ang e**
-
-**passt.**
-
-**igung ab**
-
-**Empfangsbestät** **Datum**
-
-**der Verordnung entspricht.**
-
-**Die Sehhilfe wurde gemäß vorstehender** **Die**
-
-**Ich versichere, dass die gelieferte Sehhilfe**
-
-**Bescheinigung des Leistungserbringers** **Lieferung anderer Ware**
-
-**Der Barcode enthält keine auf dem Formular nicht le** **Diese Verordnung ist kein Gutschein für einen bestiZur Beachtung für den Versicherten**
-
 **8**
 
-**Unterschrift des Versicherten**
+# Erklärung des Versicherten (bei Erstversorgung oder Verlust der Sehhilfe)
 
-**(bei Erstversorgung oder Verlust der Sehhilfe)**
+Ich erkläre, dass ich bisher noch keine Sehhilfe gehabt habe
 
-**Euro**
+dass meine bisherige Sehhilfe verlorengegangen ist
 
-**Stempel der Krankenkasse und Unterschrift**
+Datum
 
-**gegeben und**
+# Entscheidung der Krankenkasse
 
-**Unterschrift des Empfängers (Vor- und Zuname)**
+Die Kosten werden übernommen
 
-**Stempel und Unterschrift des Leistungserbringers**
+in Höhe des geltenden Festbetrages
 
-**mmten Betrag.**
+in Höhe von
 
-**PRF.NR.**
+Euro Datum
 
-**nicht gestattet.** **sbaren Daten.**
+Unterschrift des Versicherten
 
-**Muster 8/E (10.2014)**
+Stempel der Krankenkasse und Unterschrift
 
-**anstelle der verordneten Sehhilfen ist**
+# Empfangsbestätigung
+
+Glas / Gläser bzw. Kontaktlinsen
+
+Sonstiges:
+
+Datum
+
+# Bescheinigung des Leistungserbringers
+
+Die Sehhilfe wurde gemäß vorstehender Empfangsbestät igung ab gegeben und ang epasst. Ich versichere, dass die gelieferte Sehhilfe der Verordnung entspricht.
+
+Datum
+
+Unterschrift des Empfängers (Vor- und Zuname)
+
+Stempel und Unterschrift des Leistungserbringers
+
+# Zur Beachtung für den Versicherten
+
+Diese Verordnung ist kein Gutschein für einen bestimmten Betrag. Die **Lieferung anderer Ware** anstelle der verordneten Sehhilfen ist **nicht gestattet.**
+
+PRF.NR. Der Barcode enthält keine auf dem Formular nicht lesbaren Daten.
+
+Muster 8/E (10.2014)

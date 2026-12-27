@@ -1,25 +1,22 @@
-\|  |
-\|---|
+|  |
+|---|
 
-\|  |
-\|---|
+|  |
+|---|
 
-|  | **KASSENÄRZTLICHE  DEZERNAT DIGITALISIERUNG UND IT  13. OKTOBER 2026   VERSION: 3.02   DOKUMENTENSTATUS: IN KRAFT** |
+|  | **KASSENÄRZTLICHE BUNDESVEREINIGUNG   DEZERNAT DIGITALISIERUNG UND IT IT IN DER ARZTPRAXIS   13. OKTOBER 2026  VERSION: 3.02  DOKUMENTENSTATUS: IN KRAFT** |
 |---|---|
 
-# PRUEFPAKET QS  HÖRGERÄTEVERSORGUNG-KINDER
+# PRUEFPAKET QS HÖRGERÄTEVERSORGUNG-KINDER
 
 ## [KBV_ITA_AHEX_PRUEFPAKET_QSHGVK]
 
 Seite 1 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung-Kinder / Version: 3.02 / 13. Oktober 2026
 
-BUNDESVEREINIGUNG   IT IN DER ARZTPRAXIS   
-
 
 ---
 
-INHALT
-
+- INHALT
 | 1 | ALLGEMEINES | 5 |
 |---|---|---|
 | 1.1 | Rechtsgrundlage | 5 |
@@ -29,214 +26,151 @@ INHALT
 | 1.5 | Prüfunterlagen | 6 |
 | 1.6 | Prüfvorgaben | 7 |
 | 1.7 | Praxisdaten/ Arztstempel | 7 |
+| **2** | **PRÜFFÄLLE** | **8** |
+| 2.1 | Prüffall 5801 | 8 |
+| 2.2 | Prüffall 5802 | 10 |
+| 2.3 | Prüffall 5803 | 12 |
+| 2.4 | Prüffall 5804 | 14 |
+| 2.5 | Prüffall 5805 | 16 |
+| 2.6 | Prüffall 5806 | 19 |
+| 2.7 | Prüffall 5807 (optional) | 20 |
+| **3** | **TESTDATENVALIDIERUNG** | **21** |
+- **4 REFERENZIERTE DOKUMENTE**
+- **22**
 
-| 2 |  | PRÜFFÄLLE | 8 |
-|---|---|---|---|
-| 2.1 | Prüffall | 5801 | 8 |
-| 2.2 | Prüffall | 5802 | 10 |
-| 2.3 | Prüffall | 5803 | 12 |
-| 2.4 | Prüffall | 5804 | 14 |
-| 2.5 | Prüffall | 5805 | 16 |
-| 2.6 | Prüffall | 5806 | 19 |
-| 2.7 | Prüffall | 5807 (optional) | 20 |
-
-**3** **TESTDATENVALIDIERUNG**
-
-**21**
-
-**4** **REFERENZIERTE DOKUMENTE**
-
-**22**
-
-Seite 2 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung
-
--Kinder / Version: 3.02 / 13. Oktober 2026
-
-Prüffall 5801 Prüffall 5802 Prüffall 5803 Prüffall 5804 Prüffall 5805 Prüffall 5806 Prüffall 5807 (optional) 
+Seite 2 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung-Kinder / Version: 3.02 / 13. Oktober 2026
 
 
 ---
 
 # ABBILDUNGSVERZEICHNIS
 
-Abbildung 1: Struktur des ZIP-Archives für die Zertifizierung anhand von Beispieldateien 7
-
-Abbildung 2: Testdatenvalidierung 21
-
-Abbildung 3: Struktur des ZIP-Archives für die Testdatenvalidierung anhand von Beispieldateien 21
+- Abbildung 1: Struktur des ZIP-Archives für die Zertifizierung anhand von Beispieldateien 7
+- Abbildung 2: Testdatenvalidierung 21
+- Abbildung 3: Struktur des ZIP-Archives für die Testdatenvalidierung anhand von Beispieldateien 21
 
 Seite 3 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung-Kinder / Version: 3.02 / 13. Oktober 2026
+
 
 ---
 
 # DOKUMENTENHISTORIE
 
-**Version**
-
-3.02
-
-3.01
-
-3.00
-
-2.03
-
-**Datum**
-
-**Autor**
-
-13.10.2026 KBV
-
-12.08.2021 KBV
-
-15.08.2019 KBV
-
-12.03.2018 KBV
+| Version | Datum | Autor | Änderung | Begründung | Seite |
+|---|---|---|---|---|---|
+| 3.02 | 13.10.2026 | KBV | Datumsanpassungen der Prüffälle |  | Alle |
+| 3.01 | 12.08.2021 | KBV | Überarbeitung der Links | Austausch des FTP-Servers durch neuen „Update-Server“ der KBV: [https://update.kbv.de](https://update.kbv.de/) | Alle |
+| 3.00 | 15.08.2019 | KBV | Aktualisierung der Prüffälle auf die Schnittstellenversion 1.12  Überarbeitung des Layouts | Schnittstellenversion 1.12 ist ab 01.10.2019 zu verwenden  Überführung ins neue Corporate Design | 8ff |
+| 2.03 | 12.03.2018 | KBV | Einreichung des Antrages auf Zertifizierung | Anpassung des Zertifizierungsportals | 8ff |
 
 Seite 4 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung-Kinder / Version: 3.02 / 13. Oktober 2026
-
-**Änderung**
-
-**Begründung**
-
-**Seite**
-
-Datumsanpassungen der
-
-Alle
-
-Prüffälle
-
-Überarbeitung der Links
-
-Aktualisierung der  Prüffälle auf die  Schnittstellenversion 1.12
-
-Überarbeitung des  Layouts
-
-Einreichung des Antrages  auf Zertifizierung
-
-Austausch des FTP-Servers durch neuen  „Update-Server“ der  KBV:  [https://update.kbv.de](https://update.kbv.de/)
-
-Schnittstellenversion  1.12 ist ab 01.10.2019 zu  verwenden
-
-Überführung ins neue  Corporate Design
-
-Anpassung des  Zertifizierungsportals
-
-Alle
-
-```
-[](https://update.kbv.de/)
-```
-
-8ff
-
-8ff
 
 
 ---
 
 # 1 ALLGEMEINES
 
-Dieses Dokument beschreibt das allgemeine Vorgehen und beinhaltet Prüffälle für die Zertifizierung eines  Zertifizierungsgegenstandes im Bereich der Qualitätssicherung „Hörgeräteversorgung-Kinder“.
+Dieses Dokument beschreibt das allgemeine Vorgehen und beinhaltet Prüffälle für die Zertifizierung eines Zertifizierungsgegenstandes im Bereich der Qualitätssicherung „Hörgeräteversorgung-Kinder“.
 
-Die Zertifizierungsrichtlinie der KBV, welche die Rechte und Pflichten des Antragstellers definiert, bildet den  Rahmen der Zertifizierung und ist zu beachten.
+Die Zertifizierungsrichtlinie der KBV, welche die Rechte und Pflichten des Antragstellers definiert, bildet den Rahmen der Zertifizierung und ist zu beachten.
 
-Des Weiteren können dem Antrag auf Zertifizierung neben Zertifizierungskosten und Laufzeit der Zulassung  weitere wichtige Informationen entnommen werden, die nicht Bestandteil dieses Prüfpaketes sind.
+Des Weiteren können dem Antrag auf Zertifizierung neben Zertifizierungskosten und Laufzeit der Zulassung weitere wichtige Informationen entnommen werden, die nicht Bestandteil dieses Prüfpaketes sind.
 
 ## 1.1 RECHTSGRUNDLAGE
 
-Rechtliche Grundlage bildet hier die „Vereinbarung von Qualitätssicherungsmaßnahmen nach § 135 Abs. 2  SGB V zur Hörgeräteversorgung bei Säuglingen, Kleinkindern und Kindern“.
+Rechtliche Grundlage bildet hier die „Vereinbarung von Qualitätssicherungsmaßnahmen nach § 135 Abs. 2 SGB V zur Hörgeräteversorgung bei Säuglingen, Kleinkindern und Kindern“.
 
 ## 1.2 ZERTIFIZIERUNGSABLAUF
 
-Die Zertifizierung erfolgt mit Unterstützung des Zertifizierungsportals der KBV im Rahmen einer  Ergebnisprüfung. Dabei ist folgendes Vorgehen einzuhalten:
+Die Zertifizierung erfolgt mit Unterstützung des Zertifizierungsportals der KBV im Rahmen einer Ergebnisprüfung. Dabei ist folgendes Vorgehen einzuhalten:
 
-- 1. Der Antragsteller muss im Zertifizierungsportal den entsprechenden Prüfvorgang initiieren. Nach  Einleitung des Prüfvorganges wird im Zertifizierungsportal der Antrag auf Zertifizierung mit den der KBV  bisher bekannten Daten vorausgefüllt bereitgestellt. Dieser muss vollständig ausgefüllt und  unterschrieben als PDF-Dokument über das Zertifizierungsportal bei der KBV eingereicht werden.  Antragsteller, die keine Benutzerdaten für das Zertifizierungsportal besitzen, müssen zunächst den  [Antrag auf Zertifizierung eingescannt per E-Mail (](mailto:pruefstelle@kbv.de)[pruefstelle@kbv.de](mailto:pruefstelle@kbv.de)[) einreichen und erst nach Erhalt](mailto:pruefstelle@kbv.de) [der Zugangsdaten den Prüfvorgang im Zertifizierungsportal initiieren und dort den vorab via E-Mail](mailto:pruefstelle@kbv.de) eingereichten Antrag auf Zertifizierung hochladen.
-- 2. Eine Verzeichnis- bzw. Ordnerstruktur mit den erstellten und für die Zertifizierung erforderlichen  Prüfunterlagen muss als ZIP-Datei über das Zertifizierungsportal hochgeladen werden. Erst wenn alle  Unterlagen vollständig eingereicht und von der Prüfautomatisierung des Zertifizierungsportals als  fehlerfrei erkannt wurden, erfolgt eine manuelle Prüfung durch das Referat Zertifizierung.
-- 3. Werden bei der Prüfung Fehler in den eingereichten Prüfunterlagen festgestellt, wird der Antragsteller  mit einem Fehlerbrief aufgefordert, eine Korrekturlieferung im Zertifizierungsportal hochzuladen. Bei  Vorliegen von schwerwiegenden Fehlern kann die KBV den Antragsteller zur Sichtprüfung auffordern.
-- 4. Erst nach einem fehlerfreien Prüflauf (dieser schließt die manuelle Prüfung der eingereichten  Unterlagen durch das Referat Zertifizierung mit ein) kann dem Zertifizierungsgegenstand die  entsprechende Zulassung ausgesprochen werden.
+1. Der Antragsteller muss im Zertifizierungsportal den entsprechenden Prüfvorgang initiieren. Nach Einleitung des Prüfvorganges wird im Zertifizierungsportal der Antrag auf Zertifizierung mit den der KBV bisher bekannten Daten vorausgefüllt bereitgestellt. Dieser muss vollständig ausgefüllt und unterschrieben als PDF-Dokument über das Zertifizierungsportal bei der KBV eingereicht werden. Antragsteller, die keine Benutzerdaten für das Zertifizierungsportal besitzen, müssen zunächst den Antrag auf Zertifizierung eingescannt per E-Mail [(pruefstelle@kbv.de)](mailto:pruefstelle@kbv.de) einreichen und erst nach Erhalt der Zugangsdaten den Prüfvorgang im Zertifizierungsportal initiieren und dort den vorab via E-Mail eingereichten Antrag auf Zertifizierung hochladen.
+2. Eine Verzeichnis- bzw. Ordnerstruktur mit den erstellten und für die Zertifizierung erforderlichen Prüfunterlagen muss als ZIP-Datei über das Zertifizierungsportal hochgeladen werden. Erst wenn alle Unterlagen vollständig eingereicht und von der Prüfautomatisierung des Zertifizierungsportals als fehlerfrei erkannt wurden, erfolgt eine manuelle Prüfung durch das Referat Zertifizierung.
+3. Werden bei der Prüfung Fehler in den eingereichten Prüfunterlagen festgestellt, wird der Antragsteller mit einem Fehlerbrief aufgefordert, eine Korrekturlieferung im Zertifizierungsportal hochzuladen. Bei Vorliegen von schwerwiegenden Fehlern kann die KBV den Antragsteller zur Sichtprüfung auffordern.
+4. Erst nach einem fehlerfreien Prüflauf (dieser schließt die manuelle Prüfung der eingereichten Unterlagen durch das Referat Zertifizierung mit ein) kann dem Zertifizierungsgegenstand die entsprechende Zulassung ausgesprochen werden.
+
+Nach Bestätigung des Eingangs und der Korrektheit des Antrags auf Zertifizierung bei der KBV oder des Fehlerbriefes beim Antragsteller, müssen der KBV innerhalb von vier Wochen die Prüfunterlagen vorliegen. Nach Ablauf dieser Frist, kann die KBV das Zertifizierungsverfahren einstellen.
 
 **HINWEIS**
 
-Nach Bestätigung des Eingangs und der Korrektheit des Antrags auf Zertifizierung bei der KBV oder des  Fehlerbriefes beim Antragsteller, müssen der KBV innerhalb von vier Wochen die Prüfunterlagen vorliegen.  Nach Ablauf dieser Frist, kann die KBV das Zertifizierungsverfahren einstellen.
-
 Seite 5 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung-Kinder / Version: 3.02 / 13. Oktober 2026
+
 
 ---
 
 ## 1.3 ZERTIFIZIERUNGSPORTAL
 
-[Das Zertifizierungsportal ist über](https://zertifizierungsportal2.kbv.de/)[https://zertifizierungsportal2.kbv.de/](https://zertifizierungsportal2.kbv.de/)[zu erreichen.](https://zertifizierungsportal2.kbv.de/)
+Das Zertifizierungsportal ist über [https://zertifizierungsportal2.kbv.de/](https://zertifizierungsportal2.kbv.de/) zu erreichen.
 
-[Die vorliegende Ergebnisprüfung besteht sowohl aus einer automatisierten als auch aus einer daran](https://zertifizierungsportal2.kbv.de/) anschließenden manuellen Prüfung durch das Referat Zertifizierung.
+Die vorliegende Ergebnisprüfung besteht sowohl aus einer automatisierten als auch aus einer daran anschließenden manuellen Prüfung durch das Referat Zertifizierung.
 
-[Die Zugangsdaten können direkt über das Portal oder beim Referat Zertifizierung (](mailto:pruefstelle@kbv.de)[pruefstelle@kbv.de](mailto:pruefstelle@kbv.de) [unter Angabe der System-ID (die letzten drei Stellen der Prüfnummer) oder des Systemnamens angefordert](mailto:pruefstelle@kbv.de) werden. Bitte beachten Sie, dass pro System bzw. System-ID nur ein Account vergeben wird.
+Die Zugangsdaten können direkt über das Portal oder beim Referat Zertifizierung [(pruefstelle@kbv.de)](mailto:pruefstelle@kbv.de) unter Angabe der System-ID (die letzten drei Stellen der Prüfnummer) oder des Systemnamens angefordert werden. Bitte beachten Sie, dass pro System bzw. System-ID nur ein Account vergeben wird.
 
-Der Zertifizierungsprozess beginnt, sobald Sie das Zertifizierungsthema initiiert und den Antrag auf  Zertifizierung hochgeladen haben. Das Portal zeigt Ihnen in Form von Aufgaben (Menüpunkt: „Meine  Aufgaben“) die nächsten Arbeiten an, die von Ihnen durchzuführen sind. Immer wenn Aktivitäten der  Zertifizierungsstelle abgeschlossen wurden, wird für Sie eine neue Aufgabe generiert.
+Der Zertifizierungsprozess beginnt, sobald Sie das Zertifizierungsthema initiiert und den Antrag auf Zertifizierung hochgeladen haben. Das Portal zeigt Ihnen in Form von Aufgaben (Menüpunkt: „Meine Aufgaben“) die nächsten Arbeiten an, die von Ihnen durchzuführen sind. Immer wenn Aktivitäten der Zertifizierungsstelle abgeschlossen wurden, wird für Sie eine neue Aufgabe generiert.
 
-Alle erforderlichen Prüfunterlagen sind für die Zertifizierung zu übermitteln. Vor jedem Upload im  Zertifizierungsportal muss die komplette vorgegebene Verzeichnisstruktur mit den von Ihnen erstellten  Prüfunterlagen in Form einer ZIP-Datei archiviert werden.
+Alle erforderlichen Prüfunterlagen sind für die Zertifizierung zu übermitteln. Vor jedem Upload im Zertifizierungsportal muss die komplette vorgegebene Verzeichnisstruktur mit den von Ihnen erstellten Prüfunterlagen in Form einer ZIP-Datei archiviert werden.
 
-Die in das Portal integrierte Prüfautomatisierung führt neben einer inhaltlichen Prüfung auch eine Prüfung  auf Vollständigkeit der eingereichten Prüfunterlagen durch.
+Die in das Portal integrierte Prüfautomatisierung führt neben einer inhaltlichen Prüfung auch eine Prüfung auf Vollständigkeit der eingereichten Prüfunterlagen durch.
 
-Solange fehlerhafte Dateien vorhanden sind oder die Lieferung als unvollständig eingestuft wird, werden  Sie vom Zertifizierungsportal in Form einer neuen Aufgabe aufgefordert, den gemeldeten Fehler zu  beheben bzw. die Lieferung zu vervollständigen.
+Solange fehlerhafte Dateien vorhanden sind oder die Lieferung als unvollständig eingestuft wird, werden Sie vom Zertifizierungsportal in Form einer neuen Aufgabe aufgefordert, den gemeldeten Fehler zu beheben bzw. die Lieferung zu vervollständigen.
 
-Zwar werden auch unvollständige Lieferungen inhaltlich geprüft und entsprechende  Fehlermeldungsbenachrichtigungen (sogenannte Log-Dateien im HTML oder XML-Format) erzeugt und  Ihnen zur Verfügung gestellt, jedoch werden nur vollständige und fehlerfrei eingereichte Lieferungen durch  das Referat Zertifizierung geprüft. Erst wenn alle Prüfunterlagen vorliegen und von der Prüfautomatisierung  als fehlerfrei erkannt wurden, erfolgt die Prüfung durch das Referat Zertifizierung. Wird hierbei festgestellt,  dass Dateien fehlerhaft sind, werden Sie aufgefordert eine Korrekturlieferung hochzuladen.
+Zwar werden auch unvollständige Lieferungen inhaltlich geprüft und entsprechende Fehlermeldungsbenachrichtigungen (sogenannte Log-Dateien im HTML oder XML-Format) erzeugt und Ihnen zur Verfügung gestellt, jedoch werden nur vollständige und fehlerfrei eingereichte Lieferungen durch das Referat Zertifizierung geprüft. Erst wenn alle Prüfunterlagen vorliegen und von der Prüfautomatisierung als fehlerfrei erkannt wurden, erfolgt die Prüfung durch das Referat Zertifizierung. Wird hierbei festgestellt, dass Dateien fehlerhaft sind, werden Sie aufgefordert eine Korrekturlieferung hochzuladen.
 
-Für das vorliegende Zertifizierungsthema kann auch die Testdatenvalidierung des Zertifizierungsportals  genutzt werden. Bitte beachten Sie, dass hierfür eine anschließende Prüfung durch das Referat  Zertifizierung nicht stattfindet. Des Weiteren müssen für die Testdatenvalidierung die Hinweise in Kapitel 3  berücksichtigt werden.
+Für das vorliegende Zertifizierungsthema kann auch die Testdatenvalidierung des Zertifizierungsportals genutzt werden. Bitte beachten Sie, dass hierfür eine anschließende Prüfung durch das Referat Zertifizierung nicht stattfindet. Des Weiteren müssen für die Testdatenvalidierung die Hinweise in Kapitel 3 berücksichtigt werden.
 
 ## 1.4 ZERTIFIZIERUNGSDOKUMENTE
 
-[Alle erforderlichen Unterlagen stehen im Internet zum Download unter](https://update.kbv.de/ita-update/)[ITA-Update](https://update.kbv.de/ita-update/)[bereit. In diesem](https://update.kbv.de/ita-update/) Zusammenhang berücksichtigen Sie bitte das fünfte Kapitel [Referenzierte Dokumente](https://update.kbv.de/ita-update/)
+Alle erforderlichen Unterlagen stehen im Internet zum Download unter [ITA-Update](https://update.kbv.de/ita-update/) bereit. In diesem Zusammenhang berücksichtigen Sie bitte das fünfte Kapitel Referenzierte Dokumente.
 
 ## 1.5 PRÜFUNTERLAGEN
 
 Für das Zertifizierungsverfahren werden als Nachweis folgende Unterlagen erwartet:
 
-- Eine Archivdatei (*.zip.XKM)
-- KBV_ITA_VGEX_XML-Schnittstellen] (im Archiv  „Austausch von XML-Daten“) Kapitel 3.4 „Dateinamen“. Die XML-Dateien müssen fehlerfrei gegen das
-- 1, welche die einzelnen XML-Dateien im entsprechenden Verzeichnis  enthält. Die Vorgaben für die Bildung der Dateinamen, die Verzeichnisstruktur und die weiteren  Angaben entnehmen Sie bitte folgender Quelle: [
+- › Eine Archivdatei (\*.zip.XKM)
+- KBV_ITA_VGEX_XML-Schnittstellen] (im Archiv „Austausch von XML-Daten“) Kapitel 3.4 „Dateinamen“. Die XML-Dateien müssen fehlerfrei gegen das
+- 1, welche die einzelnen XML-Dateien im entsprechenden Verzeichnis enthält. Die Vorgaben für die Bildung der Dateinamen, die Verzeichnisstruktur und die weiteren Angaben entnehmen Sie bitte folgender Quelle: [
 
-1 Mit XKM verschlüsseltes Zip-Archiv. Das Sternchen ist als Wildcard zu verstehen und stellt eine „beliebige“ Zeichenfolge dar.  (Namensvergabekonventionen beachten!)
+1 Mit XKM verschlüsseltes Zip-Archiv. Das Sternchen ist als Wildcard zu verstehen und stellt eine „beliebige“ Zeichenfolge dar. (Namensvergabekonventionen beachten!)
 
-________________
+\________________
 
 Seite 6 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung-Kinder / Version: 3.02 / 13. Oktober 2026
 
+
 ---
 
-- jeweils aktuelle, von der KBV vorgegebene, Prüfschema validierbar sein. Die Daten können nur über das  Zertifizierungsportal (siehe Kapitel 1.3) hochgeladen und geprüft werden.
-- Die geforderten Screenshots sind in einem gesonderten Ordner „Screenshots“ zur Verfügung zu stellen.  Bitte speichern Sie jeden Screenshot in einer PDF-Datei mit folgender Namenskonvention:
+- jeweils aktuelle, von der KBV vorgegebene, Prüfschema validierbar sein. Die Daten können nur über das Zertifizierungsportal (siehe Kapitel 1.3) hochgeladen und geprüft werden.
+- › Die geforderten Screenshots sind in einem gesonderten Ordner „Screenshots“ zur Verfügung zu stellen. Bitte speichern Sie jeden Screenshot in einer PDF-Datei mit folgender Namenskonvention:
 
 *Screenshot_P_K.pdf*
 
-wobei „P“ für den Prüffall und „K“ für die Konstellation bzw. das Szenario steht. Beispielsweise lautet  der Dateiname für Konstellation 1 aus Prüffall 5805 „Screenshot_5805_1.pdf“. Sollte es keine  Konstellation in diesem Prüffall geben, so entfällt dieser Teil des Namens, z.B. lautet der geforderte  Dateiname bei Prüffall 5801 „Screenshot_5801.pdf“.
+wobei „P“ für den Prüffall und „K“ für die Konstellation bzw. das Szenario steht. Beispielsweise lautet der Dateiname für Konstellation 1 aus Prüffall 5805 „Screenshot_5805_1.pdf“. Sollte es keine Konstellation in diesem Prüffall geben, so entfällt dieser Teil des Namens, z.B. lautet der geforderte Dateiname bei Prüffall 5801 „Screenshot_5801.pdf“.
 
 #### Ordnerstruktur
 
 Ihre Prüfunterlagen sind von Ihnen gemäß der nachfolgenden Ordnerstruktur zur Verfügung zu stellen:
 
-Name
+Name                  Typ
 
-Zert_58_SystemID.zip
+Zert_58_SystemID.zip              ZIP-komprimierter Ordner
 
-Dokumentation
+Dokumentation             Dateiordner
 
-QSHGVK
+QSHGVK              Dateiordner
 
-Screenshots
+Screenshots            Dateiordner
 
-391234511_20250630101010_1_ QSHGVK.zip.XKM
+391234511_20250630101010_1_ QSHGVK.zip.XKM XKM-Datei
 
 Abbildung 1: Struktur des ZIP-Archives für die Zertifizierung anhand von Beispieldateien
 
 ## 1.6 PRÜFVORGABEN
 
-Die geforderten Prüffälle sind zu bearbeiten. Die Daten sind anschließend mit dem KBV-Kryptomodul (XKM)  unter Nutzung des öffentlichen Testschlüssels zu verschlüsseln.
+Die geforderten Prüffälle sind zu bearbeiten. Die Daten sind anschließend mit dem KBV-Kryptomodul (XKM) unter Nutzung des öffentlichen Testschlüssels zu verschlüsseln.
 
-Die Angaben für die hier beschriebenen und für die Zertifizierung erforderlichen Unterlagen finden Sie in  Kapitel 1.4 – Zertifizierungsdokumente.
+Die Angaben für die hier beschriebenen und für die Zertifizierung erforderlichen Unterlagen finden Sie in Kapitel 1.4 – Zertifizierungsdokumente.
 
-Der 5807 ist nur dann verpflichtend zu bearbeiten und einzureichen, wenn im Antrag auf Zertifizierung die  optionalen Funktionen als realisiert angegeben wurden.
+Der 5807 ist nur dann verpflichtend zu bearbeiten und einzureichen, wenn im Antrag auf Zertifizierung die optionalen Funktionen als realisiert angegeben wurden.
 
 ## 1.7 PRAXISDATEN/ ARZTSTEMPEL
 
@@ -254,34 +188,22 @@ Folgende Angaben sind für die Zertifizierung zu verwenden:
 
 Seite 7 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung-Kinder / Version: 3.02 / 13. Oktober 2026
 
-Typ
-
-ZIP-komprimierter Ordner
-
-Dateiordner
-
-Dateiordner
-
-Dateiordner
-
-XKM-Datei
-
 
 ---
 
 # 2 PRÜFFÄLLE
 
-**2.1** **PRÜFFALL 5801**
+## 2.1 PRÜFFALL 5801
 
 |  |  |
 |---|---|
 | **Prüffall-ID** | 5801 |
-| **Testziel** | Anlage einer Vor Verordnung, einer Verordnung und einer Nachsorge |
+| **Testziel** | Anlage einer Vor Verordnung, einer Verordnung und einer Nachsorge Dokumentation |
 | **Voraussetzung** |  |
 | **Prüfunterlagen** | QSHGVK-Dokumentationsunterlagen |
 | **Hinweis** |  |
 
-- 1. Anlegen einer Vor Verordnung und einer Verordnung:
+1. Anlegen einer Vor Verordnung und einer Verordnung:
 
 |  |  |
 |---|---|
@@ -295,7 +217,7 @@ XKM-Datei
 | Hörgeräteerstversorgung | nicht bekannt |
 | Wenn Vorversorgung, wann |  |
 | Sprachentwicklungsstörung | nein |
-|  |  |
+| andere Ursache |  |
 | **Verordnung** | |
 | Schallempfindungsschwerhörigkeit | links |
 | Schallleitungsschwerhörigkeit |  |
@@ -303,17 +225,15 @@ XKM-Datei
 | Schweregrad der Hörstörung (WHO 2001): rechts | normalhörig |
 | Schweregrad der Hörstörung (WHO 2001): links | geringgradig schwerhörig |
 | Ärztlicher Vorschlag zur Gerätetechnik: Luftleitung |  |
-|  |  |
+| andere |  |
 | Ärztlicher Vorschlag zur Gerätetechnik: Knochenleitung |  |
 
 Seite 8 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung-Kinder / Version: 3.02 / 13. Oktober 2026
 
-andere Ursache  andere 
-
 
 ---
 
-- 2. Anlegen einer Nachsorge Dokumentation:
+2. Anlegen einer Nachsorge Dokumentation:
 
 |  |  |
 |---|---|
@@ -324,35 +244,31 @@ andere Ursache  andere
 | Geschlecht | männlich |
 | **Nachsorge** | |
 | Untersuchungsdatum (Nachsorge) | 20-09-2025 |
-| Die Hörgeräteversorgung entspricht dem aufgestellten  Versorgungskonzept | ja |
+| Die Hörgeräteversorgung entspricht dem aufgestellten Versorgungskonzept | ja |
 | Abweichung in Luftleitung |  |
-|  |  |
+| andere |  |
 | Abweichung in Knochenleitung |  |
 | War der Hörgeräte-Versorgungserfolg ermittelbar | nein |
 | Hörgeräte-Versorgungserfolg ermittelt durch |  |
 | Versorgung erfolgte zuzahlungsfrei |  |
 | Kooperation erfolgt mit |  |
 
-Seite 9 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung-Kinder / Version: 3.02 /
-
-13. Oktober 2026
-
-andere 
+Seite 9 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung-Kinder / Version: 3.02 / 13. Oktober 2026
 
 
 ---
 
-**2.2** **PRÜFFALL 5802**
+## 2.2 PRÜFFALL 5802
 
 |  |  |
 |---|---|
 | **Prüffall-ID** | 5802 |
-| **Testziel** | Anlage einer Vor Verordnung, einer Verordnung und einer Nachsorge |
+| **Testziel** | Anlage einer Vor Verordnung, einer Verordnung und einer Nachsorge Dokumentation |
 | **Voraussetzung** |  |
 | **Prüfunterlagen** | QSHGVK-Dokumentationsunterlagen |
 | **Hinweis** |  |
 
-- 1. Anlegen einer Vor Verordnung und einer Verordnung:
+1. Anlegen einer Vor Verordnung und einer Verordnung:
 
 |  |  |
 |---|---|
@@ -366,7 +282,7 @@ andere
 | Hörgeräteerstversorgung | ja |
 | Wenn Vorversorgung, wann |  |
 | Sprachentwicklungsstörung | nicht beurteilbar |
-|  |  |
+| andere Ursache |  |
 | **Verordnung** | |
 | Schallempfindungsschwerhörigkeit |  |
 | Schallleitungsschwerhörigkeit | rechts |
@@ -374,17 +290,15 @@ andere
 | Schweregrad der Hörstörung (WHO 2001): rechts | mittelgradig schwerhörig |
 | Schweregrad der Hörstörung (WHO 2001): links | normalhörig |
 | Ärztlicher Vorschlag zur Gerätetechnik: Luftleitung | CROS; andere |
-|  |  |
+| andere |  |
 | Ärztlicher Vorschlag zur Gerätetechnik: Knochenleitung |  |
 
 Seite 10 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung-Kinder / Version: 3.02 / 13. Oktober 2026
 
-andere Ursache 
-
 
 ---
 
-- 2. Anlegen einer Nachsorge Dokumentation:
+2. Anlegen einer Nachsorge Dokumentation:
 
 |  |  |
 |---|---|
@@ -395,35 +309,31 @@ andere Ursache
 | Geschlecht | männlich |
 | **Nachsorge** | |
 | Untersuchungsdatum (Nachsorge) | 30-09-2025 |
-| Die Hörgeräteversorgung entspricht dem aufgestellten  Versorgungskonzept | ja |
+| Die Hörgeräteversorgung entspricht dem aufgestellten Versorgungskonzept | ja |
 | Abweichung in Luftleitung |  |
-|  |  |
+| andere |  |
 | Abweichung in Knochenleitung |  |
 | War der Hörgeräte-Versorgungserfolg ermittelbar | ja |
 | Hörgeräte-Versorgungserfolg ermittelt durch |  |
 | Versorgung erfolgte zuzahlungsfrei | ja |
 | Kooperation erfolgt mit | Pädagoge |
 
-Seite 11 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung-Kinder / Version: 3.02 /
-
-13. Oktober 2026
-
-andere 
+Seite 11 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung-Kinder / Version: 3.02 / 13. Oktober 2026
 
 
 ---
 
-**2.3** **PRÜFFALL 5803**
+## 2.3 PRÜFFALL 5803
 
 |  |  |
 |---|---|
 | **Prüffall-ID** | 5803 |
-| **Testziel** | Anlage einer Vor Verordnung, einer Verordnung und einer Nachsorge |
+| **Testziel** | Anlage einer Vor Verordnung, einer Verordnung und einer Nachsorge Dokumentation |
 | **Voraussetzung** |  |
 | **Prüfunterlagen** | QSHGVK-Dokumentationsunterlagen |
 | **Hinweis** |  |
 
-- 1. Anlegen einer Vor Verordnung und einer Verordnung:
+1. Anlegen einer Vor Verordnung und einer Verordnung:
 
 |  |  |
 |---|---|
@@ -437,7 +347,7 @@ andere
 | Hörgeräteerstversorgung | nein |
 | Wenn Vorversorgung, wann | 2017 |
 | Sprachentwicklungsstörung | ja, andere Ursache |
-|  | *Andere Ursache* |
+| andere Ursache | *Andere Ursache* |
 | **Verordnung** | |
 | Schallempfindungsschwerhörigkeit |  |
 | Schallleitungsschwerhörigkeit |  |
@@ -445,15 +355,15 @@ andere
 | Schweregrad der Hörstörung (WHO 2001): rechts | hochgradig schwerhörig |
 | Schweregrad der Hörstörung (WHO 2001): links | Hörreste oder Taubheit |
 | Ärztlicher Vorschlag zur Gerätetechnik: Luftleitung | HdO; CROS; BiCROS; andere |
-|  | *Andere Gerätetechnik Luftleitung* |
-| Ärztlicher Vorschlag zur Gerätetechnik: Knochenleitung | Kopfbügel / Stirnband;  teilimplantiertes Knochenleitungsgerät |
+| andere | *Andere Gerätetechnik Luftleitung* |
+| Ärztlicher Vorschlag zur Gerätetechnik: Knochenleitung | Kopfbügel / Stirnband; teilimplantiertes Knochenleitungsgerät |
 
 Seite 12 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung-Kinder / Version: 3.02 / 13. Oktober 2026
 
 
 ---
 
-- 2. Anlegen einer Nachsorge Dokumentation:
+2. Anlegen einer Nachsorge Dokumentation:
 
 |  |  |
 |---|---|
@@ -464,32 +374,31 @@ Seite 12 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung-Kinder / Version: 3.
 | Geschlecht | weiblich |
 | **Nachsorge** | |
 | Untersuchungsdatum (Nachsorge) | 25-09-2025 |
-| Die Hörgeräteversorgung entspricht dem aufgestellten  Versorgungskonzept | nein |
+| Die Hörgeräteversorgung entspricht dem aufgestellten Versorgungskonzept | nein |
 | Abweichung in Luftleitung | HdO; CROS; BiCROS; andere |
-|  | *Andere Luftleitung* |
-| Abweichung in Knochenleitung | Kopfbügel / Stirnband;  teilimplantiertes  Knochenleitungsgerät |
+| andere | *Andere Luftleitung* |
+| Abweichung in Knochenleitung | Kopfbügel / Stirnband; teilimplantiertes Knochenleitungsgerät |
 | War der Hörgeräte-Versorgungserfolg ermittelbar | ja |
-| Hörgeräte-Versorgungserfolg ermittelt durch | Sprachaudiometrie;  Spielaudiometrie; andere  altersgerechte Testverfahren |
+| Hörgeräte-Versorgungserfolg ermittelt durch | Sprachaudiometrie; Spielaudiometrie; andere altersgerechte Testverfahren |
 | Versorgung erfolgte zuzahlungsfrei | nein |
-| Kooperation erfolgt mit | Logopäde; Pädagoge;  Betreuungseinrichtung |
+| Kooperation erfolgt mit | Logopäde; Pädagoge; Betreuungseinrichtung |
 
-Seite 13 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung-Kinder / Version: 3.02 /
+Seite 13 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung-Kinder / Version: 3.02 / 13. Oktober 2026
 
-13. Oktober 2026
 
 ---
 
-**2.4** **PRÜFFALL 5804**
+## 2.4 PRÜFFALL 5804
 
 |  |  |
 |---|---|
 | **Prüffall-ID** | 5804 |
-| **Testziel** | Anlage einer Vor Verordnung, einer Verordnung und einer Nachsorge |
+| **Testziel** | Anlage einer Vor Verordnung, einer Verordnung und einer Nachsorge Dokumentation |
 | **Voraussetzung** |  |
 | **Prüfunterlagen** | QSHGVK-Dokumentationsunterlagen |
 | **Hinweis** |  |
 
-- 1. Anlegen einer Vor Verordnung und einer Verordnung:
+1. Anlegen einer Vor Verordnung und einer Verordnung:
 
 |  |  |
 |---|---|
@@ -503,7 +412,7 @@ Seite 13 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung-Kinder / Version: 3.
 | Hörgeräteerstversorgung | nein |
 | Wenn Vorversorgung, wann | 2024 |
 | Sprachentwicklungsstörung | ja, audiogen |
-|  |  |
+| andere Ursache |  |
 | **Verordnung** | |
 | Schallempfindungsschwerhörigkeit |  |
 | Schallleitungsschwerhörigkeit | links |
@@ -511,17 +420,15 @@ Seite 13 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung-Kinder / Version: 3.
 | Schweregrad der Hörstörung (WHO 2001): rechts | Hörreste oder Taubheit |
 | Schweregrad der Hörstörung (WHO 2001): links | mittelgradig schwerhörig |
 | Ärztlicher Vorschlag zur Gerätetechnik: Luftleitung | HdO |
-|  | ** |
+| andere |  |
 | Ärztlicher Vorschlag zur Gerätetechnik: Knochenleitung | teilimplantiertes Knochenleitungsgerät |
 
 Seite 14 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung-Kinder / Version: 3.02 / 13. Oktober 2026
 
-andere Ursache andere 
-
 
 ---
 
-- 2. Anlegen einer Nachsorge Dokumentation:
+2. Anlegen einer Nachsorge Dokumentation:
 
 |  |  |
 |---|---|
@@ -532,30 +439,29 @@ andere Ursache andere
 | Geschlecht | weiblich |
 | **Nachsorge** | |
 | Untersuchungsdatum (Nachsorge) | 26-09-2025 |
-| Die Hörgeräteversorgung entspricht dem aufgestellten  Versorgungskonzept | nein |
+| Die Hörgeräteversorgung entspricht dem aufgestellten Versorgungskonzept | nein |
 | Abweichung in Luftleitung | andere |
-|  | ** |
+| andere |  |
 | Abweichung in Knochenleitung | Kopfbügel / Stirnband |
 | War der Hörgeräte-Versorgungserfolg ermittelbar | ja |
-| Hörgeräte-Versorgungserfolg ermittelt durch | andere altersgerechte  Testverfahren |
+| Hörgeräte-Versorgungserfolg ermittelt durch | andere altersgerechte Testverfahren |
 | Versorgung erfolgte zuzahlungsfrei | ja |
 | Kooperation erfolgt mit | Betreuungseinrichtung |
 
-Seite 15 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung-Kinder / Version: 3.02 /
+Seite 15 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung-Kinder / Version: 3.02 / 13. Oktober 2026
 
-13. Oktober 2026
 
 ---
 
-**2.5** **PRÜFFALL 5805**
+## 2.5 PRÜFFALL 5805
 
 |  |  |
 |---|---|
 | **Prüffall-ID** | 5805 |
 | **Testziel** | Kontrolle der softwareseitigen Erkennung von Fehleingaben |
 | **Voraussetzung** |  |
-| **Prüfunterlagen** | Screenshots oder Erläuterungen, wie das Softwaresystem die Eingabefehler |
-| **Hinweis** | Konkrete Dokumentationsdaten sind frei wählbar, sofern diese nicht vorgegeben |
+| **Prüfunterlagen** | Screenshots oder Erläuterungen, wie das Softwaresystem die Eingabefehler verhindert |
+| **Hinweis** | Konkrete Dokumentationsdaten sind frei wählbar, sofern diese nicht vorgegeben sind |
 
 | KONSTELLATION 5805-1 |  |
 |---|---|
@@ -572,7 +478,7 @@ Seite 15 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung-Kinder / Version: 3.
 | Hörgeräteerstversorgung | nicht bekannt |
 | Wenn Vorversorgung, wann | 2017 |
 | Sprachentwicklungsstörung | ja, audiogen |
-|  | *Andere Ursache* |
+| andere Ursache | *Andere Ursache* |
 
 | KONSTELLATION 5805-3 |  |
 |---|---|
@@ -581,11 +487,10 @@ Seite 15 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung-Kinder / Version: 3.
 | Hörgeräteerstversorgung | ja |
 | Wenn Vorversorgung, wann |  |
 | Sprachentwicklungsstörung | nein; nicht beurteilbar |
-|  | ** |
+| andere Ursache |  |
 
 Seite 16 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung-Kinder / Version: 3.02 / 13. Oktober 2026
 
-verhindert andere Ursache andere Ursache
 
 ---
 
@@ -603,7 +508,7 @@ verhindert andere Ursache andere Ursache
 | Schallleitungsschwerhörigkeit | links |
 | Kombinierte Schwerhörigkeit |  |
 | Schweregrad der Hörstörung (WHO 2001): rechts |  |
-| Schweregrad der Hörstörung (WHO 2001): links | hochgradig schwerhörig; Hörreste oder  Taubheit |
+| Schweregrad der Hörstörung (WHO 2001): links | hochgradig schwerhörig; Hörreste oder Taubheit |
 | Ärztlicher Vorschlag zur Gerätetechnik: Luftleitung |  |
 | andere | *Andere Gerätetechnik Luftleitung* |
 | Ärztlicher Vorschlag zur Gerätetechnik: Knochenleitung |  |
@@ -612,20 +517,16 @@ verhindert andere Ursache andere Ursache
 |---|---|
 | **Nachsorge** | |
 | Untersuchungsdatum (Nachsorge) | 17-09-2025 |
-| Der Hörgeräteversorgungsvorschlag entspricht dem  aufgestellten Versorgungskonzept |  |
+| Der Hörgeräteversorgungsvorschlag entspricht dem aufgestellten Versorgungskonzept |  |
 | Abweichung in Luftleitung |  |
-|  |  |
+| andere |  |
 | Abweichung in Knochenleitung | Kopfbügel / Stirnband |
 | War der Hörgeräte-Versorgungserfolg ermittelbar | ja |
 | Hörgeräte-Versorgungserfolg ermittelt durch | Spielaudiometrie |
 | Versorgung erfolgte zuzahlungsfrei | nein |
 | Kooperation erfolgt mit |  |
 
-Seite 17 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung-Kinder /
-
-Version: 3.02 / 13. Oktober 2026
-
-andere 
+Seite 17 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung-Kinder / Version: 3.02 / 13. Oktober 2026
 
 
 ---
@@ -634,63 +535,57 @@ andere
 |---|---|
 | **Nachsorge** | |
 | Untersuchungsdatum (Nachsorge) |  |
-| Der Hörgeräteversorgungsvorschlag entspricht dem  aufgestellten Versorgungskonzept | nein |
+| Der Hörgeräteversorgungsvorschlag entspricht dem aufgestellten Versorgungskonzept | nein |
 | Abweichung in Luftleitung |  |
-|  |  |
+| andere |  |
 | Abweichung in Knochenleitung |  |
 | War der Hörgeräte-Versorgungserfolg ermittelbar | nein |
 | Hörgeräte-Versorgungserfolg ermittelt durch | Sprachaudiometrie |
 | Versorgung erfolgte zuzahlungsfrei |  |
 | Kooperation erfolgt mit | Logopäde |
 
-Seite 18 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung-Kinder /
-
-Version: 3.02 / 13. Oktober 2026
-
-andere 
+Seite 18 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung-Kinder / Version: 3.02 / 13. Oktober 2026
 
 
 ---
 
-**2.6** **PRÜFFALL 5806**
+## 2.6 PRÜFFALL 5806
 
 |  |  |
 |---|---|
 | **Prüffall-ID** | 5806 |
-| **Testziel** | Kontrolle der korrekten Umsetzung von Teilen des Anforderungskataloges QS  KBV_ITA_VGEX_Anforderungskatalog_QSHGVK) |
+| **Testziel** | Kontrolle der korrekten Umsetzung von Teilen des Anforderungskataloges QS Hörgeräteversorgung Kinder (s. KBV_ITA_VGEX_Anforderungskatalog_QSHGVK) |
 | **Voraussetzung** |  |
 | **Prüfunterlagen** | Screenshots / PDFs zum Nachweis der korrekten Systemfunktionalität |
 | **Hinweis** | Dieser Testfall ist unterteilt in vier Szenarien |
 
-\| SZENARIEN |
-\|---|
-\| **Szenario 1** |
-\| Es wird eine „(Vor) Verordnung“ für einen noch nicht im System existierenden Patienten angelegt. Bei |
-\| **Szenario 2** |
-\| Weisen Sie die korrekte Systemfunktionalität nach P1-170 bis P1-190 nach. Es werden Screenshots vom |
-\| **Szenario 3** |
-\| Für eine der Dokumentationen der Prüffälle 5801 bis 5804 ist per Screenshot oder als PDF-Dokument |
-\| **Szenario 4** |
-\| Zeigen Sie mittels Screenshots, dass eine Korrektur/Änderung der im Prüffall 5802 erstellten  Dokumentation am 01.01.2026 (nach Ende des Melde-/Prüfquartals) nicht mehr möglich ist (P1-20). |
+| SZENARIEN |
+|---|
+| **Szenario 1** |
+| Es wird eine „(Vor) Verordnung“ für einen noch nicht im System existierenden Patienten angelegt. Bei Angabe der Patienten-ID ist eine bereits existierende Nummer (z.B. Ac13762434) einzugeben. Das System darf entsprechend den Anforderungen P1-40, P1-200 die bereits vergebene Patienten-ID nicht akzeptieren. Für den Nachweis der korrekten Systemfunktionalität werden ein oder mehrere Screenshots erwartet. |
+| **Szenario 2** |
+| Weisen Sie die korrekte Systemfunktionalität nach P1-170 bis P1-190 nach. Es werden Screenshots vom Speichern und Archivieren von Dokumentationsdaten erwartet. Insbesondere soll der Nachweis erbracht werden, dass es möglich ist, eine nicht vollständige und/oder fehlerhafte Dokumentation zu speichern, so dass diese erhalten bleibt und erweiterbar ist. Ein Screenshot soll den erneuten Aufruf dieser Dokumentation zur nachträglichen Bearbeitung belegen (möglichst an einem anderen Datum). |
+| **Szenario 3** |
+| Für eine der Dokumentationen der Prüffälle 5801 bis 5804 ist per Screenshot oder als PDF-Dokument nachzuweisen, dass der Bogen der „(Vor) Verordnung“ und „Nachsorge“ ausgedruckt werden kann (P1-160). |
+| **Szenario 4** |
+| Zeigen Sie mittels Screenshots, dass eine Korrektur/Änderung der im Prüffall 5802 erstellten Dokumentation am 01.01.2026 (nach Ende des Melde-/Prüfquartals) nicht mehr möglich ist (P1-20). |
 
 Seite 19 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung-Kinder / Version: 3.02 / 13. Oktober 2026
-
-Hörgeräteversorgung Kinder (s. Angabe der Patienten-ID ist eine bereits existierende Nummer (z.B. Ac13762434) einzugeben. Das System darf entsprechend den Anforderungen P1-40, P1-200 die bereits vergebene Patienten-ID nicht akzeptieren. Für den Nachweis der korrekten Systemfunktionalität werden ein oder mehrere Screenshots erwartet. Speichern und Archivieren von Dokumentationsdaten erwartet. Insbesondere soll der Nachweis erbracht werden, dass es möglich ist, eine nicht vollständige und/oder fehlerhafte Dokumentation zu speichern, so dass diese erhalten bleibt und erweiterbar ist. Ein Screenshot soll den erneuten Aufruf dieser Dokumentation zur nachträglichen Bearbeitung belegen (möglichst an einem anderen Datum). nachzuweisen, dass der Bogen der „(Vor) Verordnung“ und „Nachsorge“ ausgedruckt werden kann (P1- 160).  
 
 
 ---
 
-**2.7** **PRÜFFALL 5807 (OPTIONAL)**
+## 2.7 PRÜFFALL 5807 (OPTIONAL)
 
 |  |  |
 |---|---|
 | **Prüffall-ID** | 5807 |
-| **Testziel** | Kontrolle der korrekten Erkennung von Verletzungen gegen optionale |
+| **Testziel** | Kontrolle der korrekten Erkennung von Verletzungen gegen optionale Plausibilitäten, die anhand der Berechnungsvorschriften und Plausibilitäten erkannt werden müssen, wenn Sie diese umgesetzt haben. |
 | **Voraussetzung** |  |
-| **Prüfunterlagen** | Screenshots von den Warnmeldungen sowie die im Anschluss erzeugte XML |
+| **Prüfunterlagen** | Screenshots von den Warnmeldungen sowie die im Anschluss erzeugte XML-Datei |
 | **Hinweis** |  |
 
-- 1. Anlegen einer Vor Verordnung und einer Verordnung:
+1. Anlegen einer Vor Verordnung und einer Verordnung:
 
 |  |  |
 |---|---|
@@ -704,7 +599,7 @@ Hörgeräteversorgung Kinder (s. Angabe der Patienten-ID ist eine bereits existi
 | Hörgeräteerstversorgung | ja |
 | Wenn Vorversorgung, wann |  |
 | Sprachentwicklungsstörung | ja, andere Ursache |
-|  |  |
+| andere Ursache |  |
 | **Verordnung** | |
 | Schallempfindungsschwerhörigkeit | links |
 | Schallleitungsschwerhörigkeit | links |
@@ -712,19 +607,17 @@ Hörgeräteversorgung Kinder (s. Angabe der Patienten-ID ist eine bereits existi
 | Schweregrad der Hörstörung (WHO 2001): rechts | geringgradig schwerhörig |
 | Schweregrad der Hörstörung (WHO 2001): links | mittelgradig schwerhörig |
 | Ärztlicher Vorschlag zur Gerätetechnik: Luftleitung | BiCROS |
-|  | ** |
+| andere |  |
 | Ärztlicher Vorschlag zur Gerätetechnik: Knochenleitung |  |
 
 Seite 20 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung-Kinder / Version: 3.02 / 13. Oktober 2026
-
-Plausibilitäten, die anhand der Berechnungsvorschriften und Plausibilitäten erkannt werden müssen, wenn Sie diese umgesetzt haben. -Datei  
 
 
 ---
 
 # 3 TESTDATENVALIDIERUNG
 
-Alle in Kapitel 2 beschriebenen Prüffälle, bei welchen eine XML-Dokumentation das Ergebnis ist, können  auch in der Testdatenvalidierung des Zertifizierungsportals genutzt werden. Die übermittelten Testdaten  werden auf Vollständigkeit und Korrektheit automatisiert geprüft. Eine manuelle Prüfung der eingereichten  Unterlagen durch Mitarbeitende der KBV findet nicht statt, demzufolge ist der Ordner „Dokumentation“ im  Gegensatz zur Zertifizierung nicht Gegenstand der Testvalidierung. Nach dem das Thema ausgewählt  wurde, kann die Verzeichnisstruktur mit den Prüfunterlagen hochgeladen werden. Die Testergebnisse  werden an die angegebene E-Mail-Adresse gesendet.
+Alle in Kapitel 2 beschriebenen Prüffälle, bei welchen eine XML-Dokumentation das Ergebnis ist, können auch in der Testdatenvalidierung des Zertifizierungsportals genutzt werden. Die übermittelten Testdaten werden auf Vollständigkeit und Korrektheit automatisiert geprüft. Eine manuelle Prüfung der eingereichten Unterlagen durch Mitarbeitende der KBV findet nicht statt, demzufolge ist der Ordner „Dokumentation“ im Gegensatz zur Zertifizierung nicht Gegenstand der Testvalidierung. Nach dem das Thema ausgewählt wurde, kann die Verzeichnisstruktur mit den Prüfunterlagen hochgeladen werden. Die Testergebnisse werden an die angegebene E-Mail-Adresse gesendet.
 
 Abbildung 2: Testdatenvalidierung
 
@@ -734,30 +627,29 @@ Abbildung 3: Struktur des ZIP-Archives für die Testdatenvalidierung anhand von 
 
 Seite 21 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung-Kinder / Version: 3.02 / 13. Oktober 2026
 
+
 ---
 
-4 REFERENZIERTE DOKUMENTE
+# 4 REFERENZIERTE DOKUMENTE
 
 |  |  |
 |---|---|
 | **Referenz** | **Dokument** |
-| KBV_ITA_AHEX_Ausfuellhinweise_QSHGVK | Ausfüllhinweise zum Dokumentationsbogen |
-| KBV_ITA_FMEX_AAZ_QSHGVK | Antrag auf Zertifizierung QSHGVK |
-| KBV_ITA_RLEX_Zert | Zertifizierungsrichtlinie der KBV |
-| KBV_ITA_VGEX_Anforderungskatalog_QSHGVK | Anforderungskatalog QS Hörgeräteversorgung |
-| KBV_ITA_VGEX_Plausi_QSHGVK | Plausibilitäten und Berechnungsvorschrift QS |
-| KBV_ITA_VGEX_Schnittstelle_QSHGVK | Schnittstellenbeschreibung QS |
-| KBV_ITA_VGEX_XML-Schnittstellen | Austausch von XML-Daten in der Vertragsärztlichen |
-| KBV-Kryptomodul (XKM) und öffentlicher | KBV-Kryptomodul |
+| [KBV_ITA_AHEX_Ausfuellhinweise_QSHGVK](https://update.kbv.de/ita-update/Medizinische-Dokumentationen/Hoergeraeteversorgung-Kinder) | Ausfüllhinweise zum Dokumentationsbogen QSHGVK |
+| [KBV_ITA_FMEX_AAZ_QSHGVK](https://update.kbv.de/ita-update/Medizinische-Dokumentationen/Hoergeraeteversorgung-Kinder) | Antrag auf Zertifizierung QSHGVK |
+| [KBV_ITA_RLEX_Zert](https://update.kbv.de/ita-update/Allgemein/) | Zertifizierungsrichtlinie der KBV |
+| [KBV_ITA_VGEX_Anforderungskatalog_QSHGVK](https://update.kbv.de/ita-update/Medizinische-Dokumentationen/Hoergeraeteversorgung-Kinder) | Anforderungskatalog QS Hörgeräteversorgung Kinder |
+| [KBV_ITA_VGEX_Plausi_QSHGVK](https://update.kbv.de/ita-update/Medizinische-Dokumentationen/Hoergeraeteversorgung-Kinder) | Plausibilitäten und Berechnungsvorschrift QS Hörgeräteversorgung Kinder |
+| [KBV_ITA_VGEX_Schnittstelle_QSHGVK](https://update.kbv.de/ita-update/Medizinische-Dokumentationen/Hoergeraeteversorgung-Kinder) | Schnittstellenbeschreibung QS Hörgeräteversorgung Kinder |
+| [KBV_ITA_VGEX_XML-Schnittstellen](https://update.kbv.de/ita-update/Medizinische-Dokumentationen/Leitfaeden/) | Austausch von XML-Daten in der Vertragsärztlichen Versorgung |
+| [KBV-Kryptomodul (XKM) und öffentlicher Testschlüssel](https://update.kbv.de/ita-update/KBV-Software/Kryptomodul/) | KBV-Kryptomodul |
 
 **Ansprechpartner:**
 
 Dezernat Digitalisierung und IT
 
-IT in der Arztpraxis  Tel.: 030 4005-2077, [pruefstelle@kbv.de](mailto:pruefstelle@kbv.de)
+IT in der Arztpraxis Tel.: 030 4005-2077, [pruefstelle@kbv.de](mailto:pruefstelle@kbv.de)
 
-Kassenärztliche Bundesvereinigung  Herbert-Lewin-Platz 2, 10623 Berlin  [pruefstelle@kbv.de,](http://www.kbv.de/)[www.kbv.de](http://www.kbv.de/)[](http://www.kbv.de/)
+Kassenärztliche Bundesvereinigung Herbert-Lewin-Platz 2, 10623 Berlin [pruefstelle@kbv.de](mailto:pruefstelle@kbv.de), [www.kbv.de](http://www.kbv.de/)
 
 Seite 22 von 22 / KBV / Pruefpaket QS Hörgeräteversorgung-Kinder / Version: 3.02 / 13. Oktober 2026
-
-Kinder Hörgeräteversorgung Kinder Hörgeräteversorgung Kinder Versorgung Testschlüssel

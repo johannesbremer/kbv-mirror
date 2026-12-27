@@ -1,30 +1,24 @@
-Zuzah- Krankenkasse bzw. Kostenträger lungs-
+IK des Leistungserbringers
 
-frei
+Gesamt-Zuzahlung
 
-Zuzah- Name, Vorname des Versicherten lungs-pflicht
+Gesamt-Brutto
 
-Unfall-folgen
+Heilmittel-Pos.-Nr.
 
-Kostenträgerkennung  BVG
+Heilmittel-Pos.-Nr.
 
-Betriebsstätten-Nr.
+Faktor
 
-geb. am
+Faktor
 
-Versicherten-Nr.
+Rechnungsnummer
 
-Status
+Belegnummer
 
-Arzt-Nr.
+Geschlecht weiblich [ ] männlich [ ]
 
-Datum
-
-Geschlecht weiblich
-
-männlich
-
-#### Förder- und Behandlungsplan gemäß Rahmenvertrag für medizinisch therapeutische Leistungen
+**Förder- und Behandlungsplan** gemäß Rahmenvertrag für medizinisch therapeutische Leistungen
 
 zur Behandlung von behinderten oder von Behinderung bedrohten Kindern und Jugendlichen in
 
@@ -36,11 +30,43 @@ ICD 10 (Bitte stets angeben):
 
 Die Behandlung ist wie folgt durchzuführen:
 
-Physiotherapie
+Gruppenbehandlung
 
-Sprachtherapie
+Einzelbehandlung
 
-Ergotherapie
+BE [ ]
+
+BE [ ]
+
+[ ] Physiotherapie
+
+Woche
+
+Woche [ ] Monat [ ] Monat
+
+[ ] Sprachtherapie
+
+BE [ ]
+
+BE [ ] Woche
+
+Woche [ ] Monat
+
+[ ] Monat
+
+BE [ ]
+
+BE [ ]
+
+Woche
+
+Woche
+
+[ ] Ergotherapie
+
+[ ] Monat [ ] Monat
+
+bis:
 
 Voraussichtliche Behandlungsdauer von:
 
@@ -56,56 +82,20 @@ Stempel und Unterschrift des Arztes
 
 Ergänzende Anmerkungen des Therapeuten im Sinne des § 12 Rahmenvertrag vom 01.09.2010
 
-IK des Leistungserbringers
+Zuzah- [ ] Krankenkasse bzw. Kostenträger lungs-frei
 
-Gesamt-Zuzahlung
+Zuzah- [ ] Name, Vorname des Versicherten lungs-pflicht
 
-Gesamt-Brutto
+geb. am
 
-Heilmittel-Pos.-Nr.
+Unfall- [ ] folgen
 
-Faktor
+Kostenträgerkennung Versicherten-Nr.
 
-Rechnungsnummer
+Status
 
-Belegnummer
+[ ] BVG
 
-Einzelbehandlung
+Betriebsstätten-Nr. Arzt-Nr.
 
-BE Woche
-
-Monat
-
-BE Woche
-
-Monat
-
-BE Woche
-
-Monat
-
-Heilmittel-Pos.-Nr.
-
-Gruppenbehandlung
-
-BE
-
-BE
-
-BE
-
-bis:
-
-Faktor
-
-Woche
-
-Monat
-
-Woche
-
-Monat
-
-Woche
-
-Monat
+Datum

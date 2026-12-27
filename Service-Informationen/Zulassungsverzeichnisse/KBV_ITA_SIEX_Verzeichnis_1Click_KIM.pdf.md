@@ -4,19 +4,17 @@
 
 **DEZERNAT DIGITALISIERUNG UND IT**
 
-**19. DEZEMBER 2026**
-
-**KENNZEICHNUNG: ÖFFENTLICH**
-
-**STATUS: IN KRAFT**
+**26. DEZEMBER 2026** **KENNZEICHNUNG: ÖFFENTLICH** **STATUS: IN KRAFT**
 
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | Sammelerklärung | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **Sammelerklärung** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/169/2407/36/395 | 30.06.2027 | nicht umgesetzt |  |
+|  | Y/169/2409/36/062 | 31.08.2027 | nicht umgesetzt |  |
+|  | Y/169/2406/36/416 | 31.05.2027 | nicht umgesetzt |  |
+|  | Y/169/2409/36/031 | 31.08.2027 | nicht umgesetzt |  |
 
 **LIS++**
 
@@ -34,19 +32,11 @@
 
 **APRIS Praxiscomputer GmbH** Wetterkreuz 19 91058 Erlangen Internet: www.apris.de
 
-Seite 2 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 19. Dezember 2026
+Seite 2 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 26. Dezember 2026
 
-Y/169/2407/36/395
+Linux Windows
 
-Y/169/2409/36/062
-
-|  | Y/169/2406/36/416 | 31.05.2027 | nicht umgesetzt |  |
-|---|---|---|---|---|
-|  | Y/169/2409/36/031 | 31.08.2027 | nicht umgesetzt |  |
-
-Linux 30.06.2027 nicht umgesetzt Windows
-
-31.08.2027 nicht umgesetzt Windows
+Windows
 
 Linux Windows
 
@@ -55,10 +45,12 @@ iOS/Android Linux Mac OS Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | Sammelerklärung | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **Sammelerklärung** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/169/2402/36/081 | 31.01.2027 | umgesetzt |  |
+|  | Y/169/2409/36/078 | 31.08.2027 | nicht umgesetzt |  |
+|  | Y/169/2408/36/636 | 31.07.2027 | nicht umgesetzt |  |
+|  | Y/169/2411/36/525 | 31.10.2027 | nicht umgesetzt |  |
 
 **Arztpraxis Wiegand**
 
@@ -74,37 +66,27 @@ iOS/Android Linux Mac OS Windows
 
 **QuickCON**
 
-**BS software development GmbH & Co.KG** Blaubeurer Straße 71 89077 Ulm
+**BS software development GmbH & Co.KG** Blaubeurer Straße 71 89077 Ulm Internet: www.bs-sd.de
 
-Y/169/2402/36/081 31.01.2027
-
-umgesetzt
+Seite 3 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 26. Dezember 2026
 
 Windows
 
-Y/169/2409/36/078 31.08.2027 nicht umgesetzt Windows
+Windows
 
-Linux
-
-|  | Y/169/2408/36/636 | 31.07.2027 | nicht umgesetzt |  |
-|---|---|---|---|---|
-|  | Y/169/2411/36/525 | 31.10.2027 | nicht umgesetzt |  |
+Linux Mac OS Windows
 
 Mac OS Windows
-
-Mac OS Windows
-
-Internet: www.bs-sd.de
-
-Seite 3 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 19. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | Sammelerklärung | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **Sammelerklärung** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/169/2407/36/323 | 30.06.2027 | nicht umgesetzt |  |
+|  | Y/169/2406/36/459 | 31.05.2027 | nicht umgesetzt |  |
+|  | Y/169/2407/36/226 | 30.06.2027 | nicht umgesetzt |  |
+|  | Y/169/2504/36/466 | 31.03.2028 | nicht umgesetzt |  |
 
 **amasys**
 
@@ -120,29 +102,27 @@ Seite 3 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung 
 
 **CGM VT**
 
-**CGM LAB International GmbH** Gesundheitscampus-Süd 17
-
-Y/169/2407/36/323 30.06.2027 nicht umgesetzt Windows
-
-Y/169/2406/36/459 31.05.2027 nicht umgesetzt Windows
-
-|  | Y/169/2407/36/226 | 30.06.2027 | nicht umgesetzt |  |
-|---|---|---|---|---|
-|  | Y/169/2504/36/466 | 31.03.2028 | nicht umgesetzt |  |
+**CGM LAB International GmbH** Gesundheitscampus-Süd 17 44801 Bochum Internet: www.cgm.com
 
 Windows
 
-Windows 44801 Bochum Internet: www.cgm.com
+Windows
 
-Seite 4 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 19. Dezember 2026
+Windows
+
+Windows
+
+Seite 4 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | Sammelerklärung | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **Sammelerklärung** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/169/2408/36/706 | 31.07.2027 | nicht umgesetzt |  |
+|  | Y/169/2408/36/263 | 31.07.2027 | nicht umgesetzt |  |
+|  | Y/169/2409/36/704 | 31.08.2027 | nicht umgesetzt |  |
+|  | Y/169/2410/36/729 | 30.09.2027 | nicht umgesetzt |  |
 
 **MOLIS**
 
@@ -158,31 +138,27 @@ Seite 4 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung 
 
 **GLIMS**
 
-**Clinisys Deutschland GmbH** Am Klingenweg 6
+**Clinisys Deutschland GmbH** Am Klingenweg 6 65396 Walluf Internet: www.clinisys.com
 
-Linux Y/169/2408/36/706 31.07.2027 nicht umgesetzt Windows
+Linux Windows
 
-Y/169/2408/36/263 31.07.2027 nicht umgesetzt Windows
+Windows
 
-Linux
+Linux Sonstige
 
-|  | Y/169/2409/36/704 | 31.08.2027 | nicht umgesetzt |  |
-|---|---|---|---|---|
-|  | Y/169/2410/36/729 | 30.09.2027 | nicht umgesetzt |  |
+Windows
 
-Sonstige
-
-Windows 65396 Walluf Internet: www.clinisys.com
-
-Seite 5 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 19. Dezember 2026
+Seite 5 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | Sammelerklärung | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **Sammelerklärung** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/169/2501/36/702 | 31.12.2027 | nicht umgesetzt |  |
+|  | Y/169/2409/36/346 | 31.08.2027 | nicht umgesetzt |  |
+|  | Y/169/2411/36/332 | 31.10.2027 | nicht umgesetzt |  |
+|  | Y/169/2407/36/112 | 30.06.2027 | umgesetzt |  |
 
 **Co-Fox Pathologie (LIMS)**
 
@@ -198,29 +174,27 @@ Seite 5 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung 
 
 **TURBOMED**
 
-**CompuGroup Medical Deutschland AG** Maria Trost 23
+**CompuGroup Medical Deutschland AG** Maria Trost 23 56070 Koblenz Internet: www.turbomed.de
 
-iOS/Android Linux Y/169/2501/36/702 31.12.2027 nicht umgesetzt Mac OS Windows
-
-Y/169/2409/36/346 31.08.2027 nicht umgesetzt Windows
-
-|  | Y/169/2411/36/332 | 31.10.2027 | nicht umgesetzt |  |
-|---|---|---|---|---|
-|  | Y/169/2407/36/112 | 30.06.2027 | umgesetzt |  |
+iOS/Android Linux Mac OS Windows
 
 Windows
 
-Windows 56070 Koblenz Internet: www.turbomed.de
+Windows
 
-Seite 6 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 19. Dezember 2026
+Windows
+
+Seite 6 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | Sammelerklärung | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **Sammelerklärung** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/169/2410/36/203 | 30.09.2027 | nicht umgesetzt |  |
+|  | Y/169/2409/36/023 | 31.08.2027 | umgesetzt |  |
+|  | Y/169/2411/36/252 | 31.10.2027 | umgesetzt |  |
+|  | Y/169/2501/36/280 | 31.12.2027 | umgesetzt |  |
 
 **ALBIS**
 
@@ -240,33 +214,27 @@ Softwarevariante(n): - CGM M1 PRO NEXT
 
 **CompuGroup Medical Deutschland AG** Karl-Wiechert-Allee 64 30625 Hannover Internet: www.medistar.de und www.cgm.com/de
 
-Y/169/2410/36/203 30.09.2027 nicht umgesetzt Windows
+Softwarevariante(n): - CGM MEDISTAR - CGM MEDISTAR BLACK
 
-Y/169/2409/36/023 31.08.2027
-
-umgesetzt
+Windows
 
 Linux
 
-|  | Y/169/2411/36/252 | 31.10.2027 | umgesetzt |  |
-|---|---|---|---|---|
-|  | Y/169/2501/36/280 | 31.12.2027 | umgesetzt |  |
-
 Windows
 
 Windows
 
-Softwarevariante(n): - CGM MEDISTAR - CGM MEDISTAR BLACK
-
-Seite 7 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 19. Dezember 2026
+Seite 7 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | Sammelerklärung | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **Sammelerklärung** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/169/2603/36/774 | 28.02.2029 | nicht umgesetzt |  |
+|  | Y/169/2505/36/752 | 30.04.2028 | nicht umgesetzt |  |
+|  | Y/169/2409/36/262 | 31.08.2027 | nicht umgesetzt |  |
+|  | Y/169/2312/37/060 | 31.12.2026 | umgesetzt |  |
 
 **CGM Praxis**
 
@@ -282,29 +250,27 @@ Seite 7 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung 
 
 **Data-AL**
 
-**Data-AL GmbH** Edisonallee 25
+**Data-AL GmbH** Edisonallee 25 89231 Neu-Ulm Internet: www.data-al.de
 
-Mac OS Y/169/2603/36/774 28.02.2029 nicht umgesetzt Windows
-
-Y/169/2505/36/752 30.04.2028 nicht umgesetzt Windows
-
-|  | Y/169/2409/36/262 | 31.08.2027 | nicht umgesetzt |  |
-|---|---|---|---|---|
-|  | Y/169/2312/37/060 | 31.12.2026 | umgesetzt |  |
+Mac OS Windows
 
 Windows
 
-Windows 89231 Neu-Ulm Internet: www.data-al.de
+Windows
 
-Seite 8 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 19. Dezember 2026
+Windows
+
+Seite 8 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | Sammelerklärung | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **Sammelerklärung** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/169/2411/36/238 | 31.10.2027 | nicht umgesetzt |  |
+|  | Y/169/2407/36/254 | 30.06.2027 | nicht umgesetzt |  |
+|  | Y/169/2410/36/347 | 30.09.2027 | nicht umgesetzt |  |
+|  | Y/169/2409/36/314 | 31.08.2027 | nicht umgesetzt |  |
 
 **InterMediNet**
 
@@ -320,31 +286,27 @@ Seite 8 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung 
 
 **IMedOne**
 
-**Deutsche Telekom Clinical Solutions GmbH** Sternengasse 14-16
+**Deutsche Telekom Clinical Solutions GmbH** Sternengasse 14-16 50676 Köln Internet: www.telekom-healthcare.com
 
-Y/169/2411/36/238 31.10.2027 nicht umgesetzt Windows
+Windows
 
-Y/169/2407/36/254 30.06.2027 nicht umgesetzt Windows
+Windows
 
-Linux
+Linux Sonstige Windows
 
-|  | Y/169/2410/36/347 | 30.09.2027 | nicht umgesetzt |  |
-|---|---|---|---|---|
-|  | Y/169/2409/36/314 | 31.08.2027 | nicht umgesetzt |  |
+Windows
 
-Sonstige Windows
-
-Windows 50676 Köln Internet: www.telekom-healthcare.com
-
-Seite 9 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 19. Dezember 2026
+Seite 9 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | Sammelerklärung | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **Sammelerklärung** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/169/2408/36/488 | 31.07.2027 | nicht umgesetzt |  |
+|  | Y/169/2409/36/677 | 31.08.2027 | nicht umgesetzt |  |
+|  | Y/169/2406/36/673 | 31.05.2027 | nicht umgesetzt |  |
+|  | Y/169/2408/36/602 | 31.07.2027 | umgesetzt |  |
 
 **ETERNO Cloud**
 
@@ -362,21 +324,13 @@ Seite 9 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung 
 
 **Dr. Claudia Neumann** Herderstr. 7 26169 Friesoythe Internet: www.apraxos.de
 
-Seite 10 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 19. Dezember 2026
+Seite 10 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 26. Dezember 2026
 
-Y/169/2408/36/488
-
-Y/169/2409/36/677
-
-|  | Y/169/2406/36/673 | 31.05.2027 | nicht umgesetzt |  |
-|---|---|---|---|---|
-|  | Y/169/2408/36/602 | 31.07.2027 | umgesetzt |  |
-
-Linux Mac OS 31.07.2027 nicht umgesetzt Sonstige Windows
+Linux Mac OS Sonstige Windows
 
 iOS/Android
 
-Linux 31.08.2027 nicht umgesetzt Mac OS Sonstige Windows
+Linux Mac OS Sonstige Windows
 
 Windows
 
@@ -385,10 +339,12 @@ Linux
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | Sammelerklärung | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **Sammelerklärung** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/169/2401/36/086 | 31.12.2026 | umgesetzt |  |
+|  | Y/169/2407/36/276 | 30.06.2027 | nicht umgesetzt |  |
+|  | Y/169/2501/36/637 | 31.12.2027 | nicht umgesetzt |  |
+|  | Y/169/2407/36/561 | 30.06.2027 | nicht umgesetzt |  |
 
 **DURIA**
 
@@ -404,33 +360,27 @@ Linux
 
 **EISHISTO**
 
-**EI Systems, Andreas Eicker** Keltenring 210
-
-Y/169/2401/36/086 31.12.2026
-
-umgesetzt
+**EI Systems, Andreas Eicker** Keltenring 210 79199 Kirchzarten
 
 Windows
 
-Y/169/2407/36/276 30.06.2027 nicht umgesetzt Windows
-
-|  | Y/169/2501/36/637 | 31.12.2027 | nicht umgesetzt |  |
-|---|---|---|---|---|
-|  | Y/169/2407/36/561 | 30.06.2027 | nicht umgesetzt |  |
+Windows
 
 Windows
 
-Windows 79199 Kirchzarten
+Windows
 
-Seite 11 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 19. Dezember 2026
+Seite 11 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | Sammelerklärung | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **Sammelerklärung** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/169/2507/36/769 | 30.06.2028 | nicht umgesetzt |  |
+|  | Y/169/2407/36/295 | 30.06.2027 | umgesetzt |  |
+|  | Y/169/2402/36/253 | 31.01.2027 | umgesetzt |  |
+|  | Y/169/2409/36/223 | 31.08.2027 | nicht umgesetzt |  |
 
 **Elea Lab**
 
@@ -446,33 +396,27 @@ Seite 11 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung
 
 **INDICATION**
 
-**ET Software Developments GmbH** Hebelstraße 7
+**ET Software Developments GmbH** Hebelstraße 7 69214 Eppelheim Internet: www.indication.com
 
-iOS/Android Y/169/2507/36/769 30.06.2028 nicht umgesetzt Mac OS Windows
+iOS/Android Mac OS Windows
 
-Linux Y/169/2407/36/295 30.06.2027
-
-umgesetzt
-
-Mac OS Windows
-
-|  | Y/169/2402/36/253 | 31.01.2027 | umgesetzt |  |
-|---|---|---|---|---|
-|  | Y/169/2409/36/223 | 31.08.2027 | nicht umgesetzt |  |
+Linux Mac OS Windows
 
 Windows
 
-Windows 69214 Eppelheim Internet: www.indication.com
+Windows
 
-Seite 12 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 19. Dezember 2026
+Seite 12 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | Sammelerklärung | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **Sammelerklärung** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/169/2408/36/421 | 31.07.2027 | nicht umgesetzt |  |
+|  | Y/169/2407/36/034 | 30.06.2027 | nicht umgesetzt |  |
+|  | Y/169/2409/36/403 | 31.08.2027 | nicht umgesetzt |  |
+|  | Y/169/2505/36/478 | 30.04.2028 | nicht umgesetzt |  |
 
 **EVIDENT**
 
@@ -488,29 +432,27 @@ Seite 12 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung
 
 **PathoFlow**
 
-**Florian Kaiser** Klosteranger 15
-
-Y/169/2408/36/421 31.07.2027 nicht umgesetzt Windows
-
-Y/169/2407/36/034 30.06.2027 nicht umgesetzt Windows
-
-|  | Y/169/2409/36/403 | 31.08.2027 | nicht umgesetzt |  |
-|---|---|---|---|---|
-|  | Y/169/2505/36/478 | 30.04.2028 | nicht umgesetzt |  |
+**Florian Kaiser** Klosteranger 15 83629 Weyarn
 
 Windows
 
-Windows 83629 Weyarn
+Windows
 
-Seite 13 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 19. Dezember 2026
+Windows
+
+Windows
+
+Seite 13 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | Sammelerklärung | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **Sammelerklärung** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/169/2504/36/630 | 31.03.2028 | nicht umgesetzt |  |
+|  | Y/169/2411/36/244 | 31.10.2027 | umgesetzt |  |
+|  | Y/169/2411/36/616 | 31.10.2027 | nicht umgesetzt |  |
+|  | Y/169/2407/36/417 | 30.06.2027 | nicht umgesetzt |  |
 
 **theHub**
 
@@ -528,21 +470,11 @@ Seite 13 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung
 
 **GE Healthcare Information Technologies GmbH & Co. KG** Peter-Müller-Straße 24-26 40468 Düsseldorf Internet: www.gehealthcare.com
 
-Seite 14 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 19. Dezember 2026
-
-Y/169/2504/36/630
-
-Y/169/2411/36/244
-
-|  | Y/169/2411/36/616 | 31.10.2027 | nicht umgesetzt |  |
-|---|---|---|---|---|
-|  | Y/169/2407/36/417 | 30.06.2027 | nicht umgesetzt |  |
+Seite 14 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 26. Dezember 2026
 
 iOS/Android
 
-Linux 31.03.2028 nicht umgesetzt Mac OS Sonstige Windows 31.10.2027
-
-umgesetzt
+Linux Mac OS Sonstige Windows
 
 Windows
 
@@ -553,10 +485,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | Sammelerklärung | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **Sammelerklärung** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/169/2501/36/195 | 31.12.2027 | umgesetzt |  |
+|  | Y/169/2409/36/298 | 31.08.2027 | umgesetzt |  |
+|  | Y/169/2404/36/400 | 31.03.2027 | umgesetzt |  |
+|  | Y/169/2409/36/451 | 31.08.2027 | nicht umgesetzt |  |
 
 **J-MED**
 
@@ -572,37 +506,27 @@ Windows
 
 **ifa|NX-NEXT Generation AIS**
 
-**ifa systems AG** Augustinusstraße 11b 50226 Frechen
-
-Y/169/2501/36/195 31.12.2027
-
-umgesetzt
+**ifa systems AG** Augustinusstraße 11b 50226 Frechen Internet: www.ifasystems.de
 
 Windows
 
-Y/169/2409/36/298 31.08.2027
-
-umgesetzt
+Windows
 
 Windows
 
-|  | Y/169/2404/36/400 | 31.03.2027 | umgesetzt |  |
-|---|---|---|---|---|
-|  | Y/169/2409/36/451 | 31.08.2027 | nicht umgesetzt |  |
+Linux Mac OS Windows
 
-Windows
-
-Linux Mac OS Windows Internet: www.ifasystems.de
-
-Seite 15 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 19. Dezember 2026
+Seite 15 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | Sammelerklärung | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **Sammelerklärung** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/169/2502/36/473 | 31.01.2028 | nicht umgesetzt |  |
+|  | Y/169/2411/36/455 | 31.10.2027 | nicht umgesetzt |  |
+|  | Y/169/2503/36/642 | 29.02.2028 | nicht umgesetzt |  |
+|  | Y/169/2409/36/210 | 31.08.2027 | umgesetzt |  |
 
 **KVDT (ADT)**
 
@@ -618,29 +542,27 @@ Seite 15 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung
 
 **Medical Office**
 
-**INDAMED EDV-Entwicklung und Vertrieb GmbH** Ziegeleiweg 1
-
-Y/169/2502/36/473 31.01.2028 nicht umgesetzt Windows
-
-Linux Y/169/2411/36/455 31.10.2027 nicht umgesetzt Sonstige Windows
-
-|  | Y/169/2503/36/642 | 29.02.2028 | nicht umgesetzt |  |
-|---|---|---|---|---|
-|  | Y/169/2409/36/210 | 31.08.2027 | umgesetzt |  |
+**INDAMED EDV-Entwicklung und Vertrieb GmbH** Ziegeleiweg 1 19057 Schwerin Internet: www.indamed.de
 
 Windows
 
-Windows 19057 Schwerin Internet: www.indamed.de
+Linux Sonstige Windows
 
-Seite 16 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 19. Dezember 2026
+Windows
+
+Windows
+
+Seite 16 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | Sammelerklärung | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **Sammelerklärung** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/169/2410/36/136 | 30.09.2027 | nicht umgesetzt |  |
+|  | Y/169/2410/36/406 | 30.09.2027 | nicht umgesetzt |  |
+|  | Y/169/2408/36/320 | 31.07.2027 | umgesetzt |  |
+|  | Y/169/2407/36/385 | 30.06.2027 | nicht umgesetzt |  |
 
 **InterARZT**
 
@@ -658,19 +580,11 @@ Seite 16 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung
 
 **KHP Kelm & Homberg Produktionsgesellschaft GmbH & Co.KG** Friedrich-Ebert-Str. 85 58454 Witten Internet: www.khp-informatik.de
 
-Seite 17 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 19. Dezember 2026
+Seite 17 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 26. Dezember 2026
 
-Y/169/2410/36/136
+Mac OS Windows
 
-Y/169/2410/36/406
-
-|  | Y/169/2408/36/320 | 31.07.2027 | umgesetzt |  |
-|---|---|---|---|---|
-|  | Y/169/2407/36/385 | 30.06.2027 | nicht umgesetzt |  |
-
-Mac OS 30.09.2027 nicht umgesetzt Windows
-
-iOS/Android Linux 30.09.2027 nicht umgesetzt Mac OS Windows
+iOS/Android Linux Mac OS Windows
 
 Windows
 
@@ -679,10 +593,12 @@ Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | Sammelerklärung | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **Sammelerklärung** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/169/2409/36/741 | 31.08.2027 | nicht umgesetzt |  |
+|  | Y/169/2502/36/643 | 31.01.2028 | umgesetzt |  |
+|  | Y/169/2408/36/703 | 31.07.2027 | nicht umgesetzt |  |
+|  | Y/169/2412/36/065 | 30.11.2027 | nicht umgesetzt |  |
 
 **LINA**
 
@@ -698,33 +614,27 @@ Windows
 
 **MELOS MeCom Arzt & Labor**
 
-**LABLIONS software & solutions GmbH** Franz-Beer-Straße 6
+**LABLIONS software & solutions GmbH** Franz-Beer-Straße 6 86459 Gessertshausen Internet: www.mdn.de
 
-Y/169/2409/36/741 31.08.2027 nicht umgesetzt Windows
+Windows
 
-Linux Y/169/2502/36/643 31.01.2028
-
-umgesetzt
-
-Mac OS Windows
-
-|  | Y/169/2408/36/703 | 31.07.2027 | nicht umgesetzt |  |
-|---|---|---|---|---|
-|  | Y/169/2412/36/065 | 30.11.2027 | nicht umgesetzt |  |
+Linux Mac OS Windows
 
 Linux
 
-Windows 86459 Gessertshausen Internet: www.mdn.de
+Windows
 
-Seite 18 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 19. Dezember 2026
+Seite 18 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | Sammelerklärung | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **Sammelerklärung** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/169/2501/36/409 | 31.12.2027 | nicht umgesetzt |  |
+|  | Y/169/2409/36/716 | 31.08.2027 | nicht umgesetzt |  |
+|  | Y/169/2501/36/730 | 31.12.2027 | nicht umgesetzt |  |
+|  | Y/169/2503/36/493 | 29.02.2028 | nicht umgesetzt |  |
 
 **DORNER i/med**
 
@@ -740,29 +650,27 @@ Seite 18 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung
 
 **LX**
 
-**labsolution S.à.r.l & Co.KG** Hauptstrooss 22 L-9753 Heinerscheid
+**labsolution S.à.r.l & Co.KG** Hauptstrooss 22 L-9753 Heinerscheid Internet: www.labsolution.lu
 
-Y/169/2501/36/409 31.12.2027 nicht umgesetzt Windows
+Windows
 
-Linux Y/169/2409/36/716 31.08.2027 nicht umgesetzt Windows
-
-|  | Y/169/2501/36/730 | 31.12.2027 | nicht umgesetzt |  |
-|---|---|---|---|---|
-|  | Y/169/2503/36/493 | 29.02.2028 | nicht umgesetzt |  |
+Linux Windows
 
 Linux
 
-Linux Sonstige Windows Internet: www.labsolution.lu
+Linux Sonstige Windows
 
-Seite 19 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 19. Dezember 2026
+Seite 19 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | Sammelerklärung | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **Sammelerklärung** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/169/2409/36/375 | 31.08.2027 | nicht umgesetzt |  |
+|  | Y/169/2412/36/721 | 30.11.2027 | umgesetzt |  |
+|  | Y/169/2407/36/135 | 30.06.2027 | nicht umgesetzt |  |
+|  | Y/169/2408/36/216 | 31.07.2027 | umgesetzt |  |
 
 **H&S Laborsoftware**
 
@@ -778,35 +686,27 @@ Seite 19 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung
 
 **x.isynet**
 
-**medatixx GmbH & Co. KG** Im Kappelhof 1 65343 Eltville
+**medatixx GmbH & Co. KG** Im Kappelhof 1 65343 Eltville Internet: www.medatixx.de Softwarevariante(n): - x.vianova
 
-Linux Y/169/2409/36/375 31.08.2027 nicht umgesetzt Sonstige Windows
+Linux Sonstige Windows
 
-Linux Y/169/2412/36/721 30.11.2027
-
-umgesetzt
-
-Sonstige Windows
-
-|  | Y/169/2407/36/135 | 30.06.2027 | nicht umgesetzt |  |
-|---|---|---|---|---|
-|  | Y/169/2408/36/216 | 31.07.2027 | umgesetzt |  |
+Linux Sonstige Windows
 
 Windows
 
-Windows Internet: www.medatixx.de
+Windows
 
-Softwarevariante(n): - x.vianova
-
-Seite 20 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 19. Dezember 2026
+Seite 20 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | Sammelerklärung | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **Sammelerklärung** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/169/2406/36/243 | 31.05.2027 | umgesetzt |  |
+|  | Y/169/2405/36/266 | 30.04.2027 | umgesetzt |  |
+|  | Y/169/2409/36/462 | 31.08.2027 | nicht umgesetzt |  |
+|  | Y/169/2408/36/256 | 31.07.2027 | nicht umgesetzt |  |
 
 **x.concept**
 
@@ -824,45 +724,31 @@ Softwarevariante(n): - psyx - xentro
 
 **medavis RIS**
 
-**medavis GmbH** Bannwaldallee 60
-
-Y/169/2406/36/243 31.05.2027
-
-umgesetzt
+**medavis GmbH** Bannwaldallee 60 76185 Karlsruhe Internet: www.medavis.de
 
 Windows
 
-Y/169/2405/36/266 30.04.2027
-
-umgesetzt
+Windows
 
 Windows
 
-|  | Y/169/2409/36/462 | 31.08.2027 | nicht umgesetzt |  |
-|---|---|---|---|---|
-|  | Y/169/2408/36/256 | 31.07.2027 | nicht umgesetzt |  |
-
 Windows
 
-Windows 76185 Karlsruhe Internet: www.medavis.de
-
-Seite 21 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 19. Dezember 2026
+Seite 21 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | Sammelerklärung | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **Sammelerklärung** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/169/2407/36/439 | 30.06.2027 | nicht umgesetzt |  |
+|  | Y/169/2410/36/446 | 30.09.2027 | nicht umgesetzt |  |
+|  | Y/169/2611/36/030 | 31.10.2029 | nicht umgesetzt |  |
+|  | Y/169/2412/36/087 | 30.11.2027 | nicht umgesetzt |  |
 
 **eRIS**
 
 **medavis GmbH** Bannwaldallee 60 76185 Karlsruhe Internet: www.medavis.de
-
-**Ashvins xIS**
-
-**MedicalCommunications GmbH** Max-Jarecki-Str. 8 69115 Heidelberg Internet: www.medicalcommunications.com
 
 **WIN-RADIOLOG**
 
@@ -870,33 +756,30 @@ Seite 21 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung
 
 **Praxis-Programm**
 
-**medisoftware GmbH & Co. KG** Steinstraße 1
-
-Y/169/2407/36/439 30.06.2027 nicht umgesetzt Windows
-
-Y/169/2411/36/433 31.10.2027 nicht umgesetzt Windows
-
-|  | Y/169/2410/36/446 | 30.09.2027 | nicht umgesetzt |  |
-|---|---|---|---|---|
-|  | Y/169/2611/36/030 | 31.10.2029 | nicht umgesetzt |  |
-
-Windows
-
-Windows 24118 Kiel Internet: www.medisoftware.de
-
-Seite 22 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 19. Dezember 2026
-
-
----
-
-|  |  | Prüfnummer |  | unterstützte |
-|---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **Sammelerklärung** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+**medisoftware GmbH & Co. KG** Steinstraße 1 24118 Kiel Internet: www.medisoftware.de
 
 **MEDIPX**
 
 **MEDITEC Medizinische Datentechnologie GmbH** Griesbergstraße 1B-C 31162 Bad Salzdetfurth Internet: www.meditec-gmbh.com
+
+Windows
+
+Windows
+
+Windows
+
+Linux Windows
+
+Seite 22 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 26. Dezember 2026
+
+
+---
+
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | Sammelerklärung | unterstützte Betriebssysteme |
+|---|---|---|---|---|
+|  | Y/169/2612/36/701 | 30.11.2029 | nicht umgesetzt |  |
+|  | Y/169/2501/36/728 | 31.12.2027 | nicht umgesetzt |  |
+|  | Y/169/2410/36/192 | 30.09.2027 | umgesetzt |  |
 
 **garrioPRO**
 
@@ -908,29 +791,24 @@ Seite 22 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung
 
 **MEDICUSplus**
 
-**MEDNET Service für Ärzte AG** Prälat-van-Acken-Straße 14
+**MEDNET Service für Ärzte AG** Prälat-van-Acken-Straße 14 50935 Köln Internet: www.mednet.de
 
-Linux Y/169/2412/36/087 30.11.2027 nicht umgesetzt Windows
-
-Linux Y/169/2612/36/701 30.11.2029 nicht umgesetzt Mac OS Windows
-
-|  | Y/169/2501/36/728 | 31.12.2027 | nicht umgesetzt |  |
-|---|---|---|---|---|
-|  | Y/169/2410/36/192 | 30.09.2027 | umgesetzt |  |
+Linux Mac OS Windows
 
 Windows
 
-Windows 50935 Köln Internet: www.mednet.de
+Windows
 
-Seite 23 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 19. Dezember 2026
+Seite 23 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | Sammelerklärung | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **Sammelerklärung** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/169/2312/37/251 | 31.12.2026 | umgesetzt |  |
+|  | Y/169/2409/36/015 | 31.08.2027 | nicht umgesetzt |  |
+|  | Y/169/2612/36/290 | 30.11.2029 | nicht umgesetzt |  |
 
 **MEDVISION**
 
@@ -944,33 +822,25 @@ Softwarevariante(n): - medvisionAMBULANZ - medvisionMVZ - medvisionPRAXIS - NEPH
 
 **M-KIS**
 
-**Meierhofer AG** Einsteinring 30
-
-Y/169/2312/37/251 31.12.2026
-
-umgesetzt
+**Meierhofer AG** Einsteinring 30 85609 Aschheim Internet: www.meierhofer.com
 
 Windows
 
-Mac OS
-
-|  | Y/169/2409/36/015 | 31.08.2027 | nicht umgesetzt |  |
-|---|---|---|---|---|
-|  | Y/169/2612/36/290 | 30.11.2029 | nicht umgesetzt |  |
+Mac OS Windows
 
 Windows
 
-Windows 85609 Aschheim Internet: www.meierhofer.com
-
-Seite 24 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 19. Dezember 2026
+Seite 24 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | Sammelerklärung | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **Sammelerklärung** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/169/2407/36/422 | 30.06.2027 | nicht umgesetzt |  |
+|  | Y/169/2409/36/740 | 31.08.2027 | nicht umgesetzt |  |
+|  | Y/169/2609/36/781 | 31.08.2029 | umgesetzt |  |
+|  | Y/169/2407/36/494 | 30.06.2027 | nicht umgesetzt |  |
 
 **ClinicCentre Billing (OPD)**
 
@@ -986,31 +856,27 @@ Seite 24 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung
 
 **Med4WinPlus**
 
-**Müritz COMP Greifswald Computersystemhaus GmbH** An der Jungfernwiese 2
+**Müritz COMP Greifswald Computersystemhaus GmbH** An der Jungfernwiese 2 17489 Greifswald Internet: www.med4win.de
 
-Y/169/2407/36/422 30.06.2027 nicht umgesetzt Windows
+Windows
 
-Linux Y/169/2409/36/740 31.08.2027 nicht umgesetzt Sonstige Windows
+Linux Sonstige Windows
 
-Linux
+Linux Mac OS Windows
 
-|  | Y/169/2609/36/781 | 31.08.2029 | umgesetzt |  |
-|---|---|---|---|---|
-|  | Y/169/2407/36/494 | 30.06.2027 | nicht umgesetzt |  |
+Windows
 
-Mac OS Windows
-
-Windows 17489 Greifswald Internet: www.med4win.de
-
-Seite 25 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 19. Dezember 2026
+Seite 25 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | Sammelerklärung | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **Sammelerklärung** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/169/2404/36/043 | 31.03.2027 | nicht umgesetzt |  |
+|  | Y/169/2403/36/299 | 28.02.2027 | umgesetzt |  |
+|  | Y/169/2403/36/278 | 28.02.2027 | nicht umgesetzt |  |
+|  | Y/169/2412/36/487 | 30.11.2027 | nicht umgesetzt |  |
 
 **Pro_Medico**
 
@@ -1026,33 +892,27 @@ Seite 25 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung
 
 **NEXUS RIS**
 
-**NEXUS / CHILI GmbH** Friedrich-Ebert-Str. 2
-
-Y/169/2404/36/043 31.03.2027 nicht umgesetzt Windows
-
-Y/169/2403/36/299 28.02.2027
-
-umgesetzt
+**NEXUS / CHILI GmbH** Friedrich-Ebert-Str. 2 69221 Dossenheim Internet: [https://www.nexus-chili.com](https://www.nexus-chili.com)
 
 Windows
 
-|  | Y/169/2403/36/278 | 28.02.2027 | nicht umgesetzt |  |
-|---|---|---|---|---|
-|  | Y/169/2412/36/487 | 30.11.2027 | nicht umgesetzt |  |
+Windows
 
 Windows
 
-Windows 69221 Dossenheim Internet: [https://www.nexus-chili.com](https://www.nexus-chili.com)
+Windows
 
-Seite 26 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 19. Dezember 2026
+Seite 26 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | Sammelerklärung | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **Sammelerklärung** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/169/2412/36/345 | 30.11.2027 | nicht umgesetzt |  |
+|  | Y/169/2501/36/441 | 31.12.2027 | nicht umgesetzt |  |
+|  | Y/169/2503/36/208 | 29.02.2028 | nicht umgesetzt |  |
+|  | Y/169/2502/36/725 | 31.01.2028 | nicht umgesetzt |  |
 
 **NEXUS / PATHOLOGIE und NEXUS / ZYTOLOGIE**
 
@@ -1068,29 +928,27 @@ Seite 26 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung
 
 **NEXUS / SWISSLAB**
 
-**NEXUS SWISSLAB GmbH** Sachsendamm 2-7
-
-Y/169/2412/36/345 30.11.2027 nicht umgesetzt Windows
-
-Sonstige Y/169/2501/36/441 31.12.2027 nicht umgesetzt Windows
-
-|  | Y/169/2503/36/208 | 29.02.2028 | nicht umgesetzt |  |
-|---|---|---|---|---|
-|  | Y/169/2502/36/725 | 31.01.2028 | nicht umgesetzt |  |
+**NEXUS SWISSLAB GmbH** Sachsendamm 2-7 10829 Berlin Internet: [http://www.nexus-swisslab.de](http://www.nexus-swisslab.de)
 
 Windows
 
-Windows 10829 Berlin Internet: [http://www.nexus-swisslab.de](http://www.nexus-swisslab.de)
+Sonstige Windows
 
-Seite 27 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 19. Dezember 2026
+Windows
+
+Windows
+
+Seite 27 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | Sammelerklärung | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **Sammelerklärung** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/169/2610/36/775 | 30.09.2029 | umgesetzt |  |
+|  | Y/169/2611/36/083 | 31.10.2029 | nicht umgesetzt |  |
+|  | Y/169/2409/36/475 | 31.08.2027 | nicht umgesetzt |  |
+|  | Y/169/2409/36/609 | 31.08.2027 | nicht umgesetzt |  |
 
 **ClinicOS**
 
@@ -1106,33 +964,27 @@ Seite 27 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung
 
 **GenLAB8**
 
-**projodis GmbH** Gebrüder-Freitag-Straße 1
+**projodis GmbH** Gebrüder-Freitag-Straße 1 35510 Butzbach Internet: [http://www.projodis.com](http://www.projodis.com)
 
-Linux Y/169/2610/36/775 30.09.2029
-
-umgesetzt
-
-Mac OS Windows
-
-Y/169/2611/36/083 31.10.2029 nicht umgesetzt Windows
-
-|  | Y/169/2409/36/475 | 31.08.2027 | nicht umgesetzt |  |
-|---|---|---|---|---|
-|  | Y/169/2409/36/609 | 31.08.2027 | nicht umgesetzt |  |
+Linux Mac OS Windows
 
 Windows
 
-Windows 35510 Butzbach Internet: [http://www.projodis.com](http://www.projodis.com)
+Windows
 
-Seite 28 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 19. Dezember 2026
+Windows
+
+Seite 28 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | Sammelerklärung | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **Sammelerklärung** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/169/2401/36/247 | 31.12.2026 | umgesetzt |  |
+|  | Y/169/2403/36/348 | 28.02.2027 | umgesetzt |  |
+|  | Y/169/2405/36/456 | 30.04.2027 | nicht umgesetzt |  |
+|  | Y/169/2404/36/626 | 31.03.2027 | nicht umgesetzt |  |
 
 **PROFIMED**
 
@@ -1150,21 +1002,9 @@ Seite 28 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung
 
 **RED Medical Systems GmbH** Lutzstraße 2 80687 München Internet: www.REDMEDICAL.DE
 
-Y/169/2401/36/247
+Seite 29 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 26. Dezember 2026
 
-Y/169/2403/36/348
-
-|  | Y/169/2405/36/456 | 30.04.2027 | nicht umgesetzt |  |
-|---|---|---|---|---|
-|  | Y/169/2404/36/626 | 31.03.2027 | nicht umgesetzt |  |
-
-Seite 29 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 19. Dezember 2026 31.12.2026
-
-umgesetzt
-
-Windows 28.02.2027
-
-umgesetzt
+Windows
 
 Windows
 
@@ -1179,10 +1019,12 @@ Linux Mac OS Sonstige Windows
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | Sammelerklärung | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **Sammelerklärung** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/169/2503/36/308 | 29.02.2028 | nicht umgesetzt |  |
+|  | Y/169/2411/36/261 | 31.10.2027 | nicht umgesetzt |  |
+|  | Y/169/2407/36/343 | 30.06.2027 | nicht umgesetzt |  |
+|  | Y/169/2409/36/171 | 31.08.2027 | nicht umgesetzt |  |
 
 **RescuePro**
 
@@ -1198,31 +1040,27 @@ Linux Mac OS Sonstige Windows
 
 **ARZT 2000**
 
-**Schmidt Computersysteme** Chrysanthemenweg 4
-
-Y/169/2503/36/308 29.02.2028 nicht umgesetzt Windows
-
-Sonstige Y/169/2411/36/261 31.10.2027 nicht umgesetzt Windows
-
-Sonstige
-
-|  | Y/169/2407/36/343 | 30.06.2027 | nicht umgesetzt |  |
-|---|---|---|---|---|
-|  | Y/169/2409/36/171 | 31.08.2027 | nicht umgesetzt |  |
+**Schmidt Computersysteme** Chrysanthemenweg 4 02827 Görlitz Internet: www.arzt2000.de
 
 Windows
 
-Windows 02827 Görlitz Internet: www.arzt2000.de
+Sonstige Windows
 
-Seite 30 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 19. Dezember 2026
+Sonstige Windows
+
+Windows
+
+Seite 30 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | Sammelerklärung | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **Sammelerklärung** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/169/2502/36/230 | 31.01.2028 | nicht umgesetzt |  |
+|  | Y/169/2407/36/458 | 30.06.2027 | nicht umgesetzt |  |
+|  | Y/169/2601/36/770 | 31.12.2028 | nicht umgesetzt |  |
+|  | Y/169/2410/36/454 | 30.09.2027 | nicht umgesetzt |  |
 
 **QMED.PRAXIS**
 
@@ -1238,31 +1076,27 @@ Seite 30 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung
 
 **PalliDoc**
 
-**Statconsult GmbH** Am Fuchsberg 11
+**Statconsult GmbH** Am Fuchsberg 11 39112 Magdeburg Internet: [http://www.pallidoc.de/](http://www.pallidoc.de/)
 
-Y/169/2502/36/230 31.01.2028 nicht umgesetzt Windows
+Windows
 
-Linux Y/169/2407/36/458 30.06.2027 nicht umgesetzt Windows
+Linux Windows
 
-Linux
+Linux Mac OS Windows
 
-|  | Y/169/2601/36/770 | 31.12.2028 | nicht umgesetzt |  |
-|---|---|---|---|---|
-|  | Y/169/2410/36/454 | 30.09.2027 | nicht umgesetzt |  |
+Windows
 
-Mac OS Windows
-
-Windows 39112 Magdeburg Internet: [http://www.pallidoc.de/](http://www.pallidoc.de/)
-
-Seite 31 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 19. Dezember 2026
+Seite 31 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 26. Dezember 2026
 
 
 ---
 
-|  |  | Prüfnummer |  | unterstützte |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | Sammelerklärung | unterstützte Betriebssysteme |
 |---|---|---|---|---|
-| **Kontaktdaten** | **Prüfnummer** |  | **Sammelerklärung** |  |
-|  |  | **gültig bis** |  | **Betriebssysteme** |
+|  | Y/169/2501/36/818 | 31.12.2027 | nicht umgesetzt |  |
+|  | Y/169/2410/36/498 | 30.09.2027 | nicht umgesetzt |  |
+|  | Y/169/2409/36/313 | 31.08.2027 | nicht umgesetzt |  |
+|  | Y/169/2410/36/205 | 30.09.2027 | umgesetzt |  |
 
 **proLAB**
 
@@ -1278,56 +1112,36 @@ Seite 31 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung
 
 **UNISOLO®-POESY**
 
-**UNISOLO® GmbH** Gaußstr. 7
-
-Y/169/2501/36/818 31.12.2027 nicht umgesetzt Windows
-
-iOS/Android Linux Y/169/2410/36/498 30.09.2027 nicht umgesetzt Mac OS Windows
-
-|  | Y/169/2409/36/313 | 31.08.2027 | nicht umgesetzt |  |
-|---|---|---|---|---|
-|  | Y/169/2410/36/205 | 30.09.2027 | umgesetzt |  |
+**UNISOLO® GmbH** Gaußstr. 7 38106 Braunschweig Internet: www.unisolo.de
 
 Windows
 
-Windows 38106 Braunschweig Internet: www.unisolo.de
+iOS/Android Linux Mac OS Windows
 
-Seite 32 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 19. Dezember 2026
+Windows
+
+Windows
+
+Seite 32 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 26. Dezember 2026
 
 
 ---
 
-|  | Kontaktdaten |  |
-|---|---|---|
-| **tomedo** |  |  |
-| **Zollsoft** | **GmbH** |  |
-|  | Ernst-Haeckel-Platz | 5/6 |
-| 07745 | Jena |  |
-|  | Internet: | www.zollsoft.de |
-|  | **tomedo.air** |  |
-| **Zollsoft** | **GmbH** |  |
-|  | Ernst-Haeckel-Platz | 5/6 |
-| 07745 | Jena |  |
-|  | Internet: | www.zollsoft.de |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis | Sammelerklärung | unterstützte Betriebssysteme |
+|---|---|---|---|---|
+|  | Y/169/2611/36/457 | 31.10.2029 | umgesetzt |  |
+|  | Y/169/2509/36/768 | 31.08.2028 | nicht umgesetzt |  |
 
-Seite 33 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 19. Dezember 2026
+**tomedo**
 
-**Prüfnummer** **Prüfnummer**
+**Zollsoft GmbH** Ernst-Haeckel-Platz 5/6 07745 Jena Internet: www.zollsoft.de
 
-**gültig bis**
+**tomedo.air**
 
-Y/169/2611/36/457 31.10.2029
+**Zollsoft GmbH** Ernst-Haeckel-Platz 5/6 07745 Jena Internet: www.zollsoft.de
 
-Y/169/2509/36/768 31.08.2028
-
-**Sammelerklärung**
-
-umgesetzt
-
-nicht umgesetzt
-
-**unterstützte** **Betriebssysteme**
+Seite 33 / KBV / Verzeichnis zertifizierter Software für die 1-Click Abrechnung mittels KIM / 26. Dezember 2026
 
 Mac OS
 
-Zollsoft GmbH Ernst-Haeckel-Platz 5/6 07745 Jena Internet: www.zollsoft.de Zollsoft GmbH Ernst-Haeckel-Platz 5/6 07745 Jena Internet: www.zollsoft.deMac OS Windows
+Mac OS Windows

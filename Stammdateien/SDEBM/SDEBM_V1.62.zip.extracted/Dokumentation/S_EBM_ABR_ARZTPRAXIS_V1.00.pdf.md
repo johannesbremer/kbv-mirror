@@ -14,12 +14,9 @@
 
 **01.07.2013**
 
-**Code**
-
-**Bezeichnung**
-
-| false | nicht abrechnungsfähig in der Arztpraxis |
+| Code | Bezeichnung |
 |---|---|
+| false | nicht abrechnungsfähig in der Arztpraxis |
 | true | abrechnungsfähig in der Arztpraxis |
 
 Schlüsseltabelle: S_EBM_ABR_ARZTPRAXIS 1

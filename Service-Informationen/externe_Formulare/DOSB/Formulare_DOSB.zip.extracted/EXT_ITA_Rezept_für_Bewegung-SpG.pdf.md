@@ -1,100 +1,84 @@
-Name, Vorname der des Versicherten
+Name, Vorname der\*des Versicherten
 
 geb. am
 
+# REZEPT FÜR BEWEGUNG
+
+**Regelmäßige körperliche** **Aktivität tut Ihnen und Ihrer** **Gesundheit gut!**
+
 Datum
 
-Ich empfehle Ihnen ein Training mit folgendem Schwerpunkt:
+Ich empfehle Ihnen ein Training mit folgendem Schwerpunkt: [ ] Herz-Kreislaufsystem
 
-Herz-Kreislaufsystem
+[ ] Haltungs- und Bewegungssystem
 
-Haltungs- und Bewegungssystem
+[ ] Stressbewältigung und Entspannung
 
-Stressbewältigung und Entspannung
-
-Allgemeines Gesundheitstraining
+[ ] Allgemeines Gesundheitstraining
 
 Hinweise an die Übungsleitung:
 
-# REZEPT FÜR  BEWEGUNG
+Bewegung kann Krankheiten des Herz-Kreislauf- und des Stoffwechselsystems sowie des Bewegungsapparates verhindern. Zudem reduziert Bewegung das Risiko für Krebs, Diabetes Typ II und Demenz und trägt zur Entspannung bei. Daher empfehle ich Ihnen die Teilnahme an einem Bewegungsangebot in einem Sportverein. Das kann ein Angebot sein, dass mit dem Qualitätssiegel **SPORT PRO** **GESUNDHEIT** zertifiziert ist, oder ein anderes gesundheitsorientiertes, auch sportartspezifisches Angebot. Teilweise besteht die Möglichkeit der finanziellen Förderung durch die Krankenkassen.
 
-**Regelmäßige körperliche**  **Aktivität tut Ihnen und Ihrer**  **Gesundheit gut!**
+Darüber hinaus empfehle ich, täglich mehr Bewegung in Ihren Alltag zu integrieren!
 
-Bewegung kann Krankheiten  des Herz-Kreislauf- und des Stoff-
-
-wechselsystems sowie des Bewe-gungsapparates verhindern. Zudem
-
-reduziert Bewegung das Risiko für  Krebs, Diabetes Typ II und Demenz  und trägt zur Entspannung bei.
-
-Daher empfehle ich Ihnen die  Teilnahme an einem Bewegungs-angebot in einem Sportverein. Das  kann ein Angebot sein, dass mit  dem Qualitätssiegel **SPORT PRO**  **GESUNDHEIT** zertifiziert ist, oder ein  anderes gesundheitsorientiertes,  auch sportartspezifisches Angebot.  Teilweise besteht die Möglichkeit  der finanziellen Förderung durch die
-
-Krankenkassen.
-
-Darüber hinaus empfehle ich,  täglich mehr Bewegung in  Ihren Alltag zu integrieren!
-
-Stempel und Unterschrift Arzt Ärztin
+Stempel und Unterschrift Arzt\*Ärztin
 
 
 ---
 
-Sie haben die ärztliche Empfehlung, an einem Bewegungsangebot teilzu- nehmen. Sämtliche Angebote in Ihrer Nähe ﬁnden Sie im Internet unter:
+Sie haben die ärztliche Empfehlung, an einem Bewegungsangebot teilzunehmen. Sämtliche Angebote in Ihrer Nähe ﬁnden Sie im Internet unter:
 
 www.bewegungslandkarte.de
 
 Bei Fragen wenden Sie sich bitte an:
 
-Deutscher Olympischer Sportbund  Ressort Breiten- und Gesundheitssport
+Deutscher Olympischer Sportbund Ressort Breiten- und Gesundheitssport
 
 #### Wöchentliche Bewegungsempfehlungen für Erwachsene und ältere Erwachsene
 
-**Ausdauer**
-
-***150 – 300*** Minuten pro Woche
+**Ausdauer** ***150 – 300*** Minuten pro Woche
 
 ***75 – 150*** Minuten pro Woche
 
-**Kraft**
-
-Lange Sitzphasen vermeiden und Sitzen durch körperliche Aktivitäten unterbrechen – z.  Quelle: modifiziert nach WHO: Bull et al., 2020
-
-Mitteilung der Übungsleitung an den
-
 ZUSÄTZLICH
-
-pro Woche Muskelkräftigende
-
-Aktivitäten, z. B. funktionsgymnastische Übungen  oder Bewegen von Lasten
-
-die Arzt
-
-Tage
 
 E-Mail: [gesundheit@dosb.de](mailto:gesundheit@dosb.de)
 
 Internet: gesundheit.dosb.de
 
-Ausdauerorientierte Bewegung,   die etwas anstrengend ist, z. B. Nordic Walking, Tanzen,  Skilanglauf
+Ausdauerorientierte Bewegung,
 
-ODER EINE KOMBINATION
+z. B. Nordic Walking, Tanzen, die etwas anstrengend ist, Skilanglauf ODER EINE KOMBINATION Ausdauerorientierte Bewegung,
 
-Ausdauerorientierte Bewegung,  strengend ist,  die anz. B. Laufen, schnelles Rad­fahren,  schnelles Schwimmen
+strengend ist, die an ­ z. B. Laufen, schnelles Rad­fahren,
 
-**Koordination**
+schnelles Schwimmen
 
-Ärztin:
+**Kraft**
+
+**Koordination** pro Woche Muskelkräftigende Aktivitäten, z. B. funktionsgymnastische Übungen
+
+Tage
+
+oder Bewegen von Lasten Lange Sitzphasen vermeiden und Sitzen durch körperliche Aktivitäten unterbrechen – z. B. kleine Spaziergänge, Arbeiten im Stehen
+
+Quelle: modifiziert nach WHO: Bull et al., 2020
+
+Mitteilung der Übungsleitung an den\*die Arzt\*Ärztin:
 
 ZUSÄTZLICH
 
 pro Woche Gleichge­wichts­übungen,
 
-für ältere Erwachsene  ab 65 Jahren zur Sturz­
+für ältere Erwachsene ab 65 Jahren zur Sturz­-
 
 Tage
 
 prä­vention
 
-B. kleine Spaziergänge, Arbeiten im Stehen Piktogramme: © DOSB/Sportdeutschland
+Piktogramme: © DOSB/Sportdeutschland
 
-Ihr e Patient in hat an unserem  Bewegungsangebot teilgenommen.
+Ihr\*e Patient\*in hat an unserem Bewegungsangebot teilgenommen.
 
 Stempel und Unterschrift des Vereins

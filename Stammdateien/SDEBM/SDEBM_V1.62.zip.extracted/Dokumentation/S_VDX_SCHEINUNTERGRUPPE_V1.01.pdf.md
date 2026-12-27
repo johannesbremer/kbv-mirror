@@ -8,29 +8,25 @@
 
 **gültig ab:**
 
-**Code** 00 20 21 23
-
+| Code | Bezeichnung |
+|---|---|
+| 00 | Ambulante Behandlung (Defaultwert) |
+| 20 | Selbstausstellung |
+| 21 | Auftragsleistungen (Defaultwert bei Einsendepraxen) |
+| 23 | Konsiliaruntersuchung |
 | 24 | Mit-/Weiterbehandlung (Defaultwert; außer bei Einsendepraxen) |
-|---|---|
-| 26 | Stationäre Mitbehandlung, Vergütung nach ambulanten |
-
-27
-
-28
-
-30
-
+| 26 | Stationäre Mitbehandlung, Vergütung nach ambulanten Grundsätzen |
+| 27 | Überweisungs-/Abrechnungsschein für Laboratoriumsuntersuchungen als Auftragsleistung |
+| 28 | Anforderungschein für Laboratoriumsuntersuchungen bei Laborgemeinschaften |
+| 30 | Belegärztliche Behandlung (Defaultwert) |
 | 31 | Belegärztliche Mitbehandlung |
-|---|---|
-| 32 | Urlaubs- bzw. Krankheitsvertretung bei belegärztlicher |
-
-41 42 43 44
-
+| 32 | Urlaubs- bzw. Krankheitsvertretung bei belegärztlicher Behandlung |
+| 41 | Ärztlicher Notfalldienst (Defaultwert) |
+| 42 | Urlaubs-/bzw. Krankheitsvertretung |
+| 43 | Notfall |
+| 44 | Notfalldienst mit Taxi |
 | 45 | Notarzt-/Rettungswagen (Rettungsdienst) |
-|---|---|
 | 46 | Zentraler Notfalldienst |
-
-Schlüsseltabelle: S_VDX_SCHEINUNTERGRUPPE
 
 **1.2.276.0.76.3.1.1.5.1.19**
 
@@ -38,8 +34,4 @@ Schlüsseltabelle: S_VDX_SCHEINUNTERGRUPPE
 
 **01.10.2008**
 
-**Bezeichnung** Ambulante Behandlung (Defaultwert) Selbstausstellung Auftragsleistungen (Defaultwert bei Einsendepraxen) Konsiliaruntersuchung
-
-Grundsätzen Überweisungs-/Abrechnungsschein für Laboratoriumsuntersuchungen als Auftragsleistung Anforderungschein für Laboratoriumsuntersuchungen bei Laborgemeinschaften Belegärztliche Behandlung (Defaultwert)
-
-Behandlung Ärztlicher Notfalldienst (Defaultwert) Urlaubs-/bzw. Krankheitsvertretung Notfall Notfalldienst mit Taxi 1
+Schlüsseltabelle: S_VDX_SCHEINUNTERGRUPPE 1

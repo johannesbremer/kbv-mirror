@@ -1,4 +1,4 @@
-**Ausfertigung Versicherte*r**
+**Ausfertigung Versicherte\*r**
 
 ## PTV 1
 
@@ -64,23 +64,23 @@ Kombinationsbehandlung
 
 aus Einzel- und Gruppentherapie
 
-Bei mir ist ggf. ein anderer Kostenträger zuständig  (z. B. Unfallversicherung).
+Bei mir ist ggf. ein anderer Kostenträger zuständig (z. B. Unfallversicherung).
 
-Unterschrift Versicherte*r,
+Unterschrift Versicherte\*r,
 
-ggf. der gesetzlichen Vertreter*innen
+ggf. der gesetzlichen Vertreter\*innen
 
 Um sachgerecht über Ihren Antrag entscheiden zu können,
 
 benötigt die Krankenkasse von Ihnen einige wichtige
 
-Informationen. Ihre Mitwirkung ist in den Paragraphen 60 bis 65  Erstes Buch Sozialgesetzbuch (SGB I) ausdrücklich vorgesehen.  Bitte füllen Sie daher alle Felder sorgfältig aus, da bei fehlender  Mitwirkung die Leistung ganz oder teilweise versagt
+Informationen. Ihre Mitwirkung ist in den Paragraphen 60 bis 65 Erstes Buch Sozialgesetzbuch (SGB I) ausdrücklich vorgesehen. Bitte füllen Sie daher alle Felder sorgfältig aus, da bei fehlender Mitwirkung die Leistung ganz oder teilweise versagt
 
-werden kann (§ 66 SGB I). Ihr*e Therapeut*in und Ihre
+werden kann (§ 66 SGB I). Ihr\*e Therapeut\*in und Ihre
 
 Krankenkasse unterstützen Sie gerne bei der Antragstellung.
 
-In bestimmten Fällen übernimmt nicht die  Krankenkasse, sondern ein anderer Kostenträger die  Psychotherapie (z. B. bei Folgen eines Unfalls).
+In bestimmten Fällen übernimmt nicht die Krankenkasse, sondern ein anderer Kostenträger die Psychotherapie (z. B. bei Folgen eines Unfalls).
 
 **Hinweise zur Mitwirkungspflicht**
 

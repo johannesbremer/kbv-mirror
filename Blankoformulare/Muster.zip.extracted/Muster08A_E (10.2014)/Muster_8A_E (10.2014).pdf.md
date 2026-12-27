@@ -1,149 +1,135 @@
-**geb. am**
+Krankenkasse bzw. Kostenträger
 
-**Krankenkasse bzw. Kostenträger**
+Name, Vorname des Versicherten
 
-**Status**
+Kostenträgerkennung Versicherten-Nr.
 
-**Name, Vorname des Versicherten**
+Betriebsstätten-Nr. Arzt-Nr.
 
-**Datum**
+**Befund:**
 
-**Kostenträgerkennung**
+Bestkorrigierter Fernvisus rechts
 
-**Versicherten-Nr. Arzt-Nr.**
+Sehbehinderung mindestens WHO 1
 
-**Betriebsstätten-Nr. Befund:**
+#### Menge und Art der Verordnung:
 
-**Versorgungs-fach**
+Diagnose/Begründung:
 
-**mit**
-
-**Unfallfolgen** **Bestkorrigierter**
-
-**Bestkorrigierter**
-
-**leiden (BVG)**
-
-**Brille**
-
-**Fernvisus rechts**
-
-**bedarf**
-
-**Fernvisus links**
-
-**mindestens WHO 1**
-
-**Sehbehinderung**
-
-**Kontaktlinsen**
-
-**Diagnose/Begründung:**
-
-**Menge und Art der Verordnung:**
-
-**Zylinder**
-
-**Achse**
-
-**Basis**
-
-**Scheitel-**
-
-**Prisma**
-
-**Sphäre** **R**
-
-**abstand** **FL**
-
-**R** **NL**
+Sphäre Zylinder
 
 **R**
 
+**F** **L**
+
+**R** **N** **L**
+
+**R**
+
+Vertragsarztstempel / Unterschrift des Arztes
+
+Bestkorrigierter Fernvisus links
+
+mit Brille
+
+Achse Prisma Basis
+
+°
+
+°
+
+°
+
+°
+
+# Verordnung von vergrößernden Sehhilfen
+
+IK des Leistungserbringers geb. am
+
+Rechnungsnummer
+
+Status
+
+Datum
+
+Belegnummer
+
+Erst-
+
+Folgeversorgung
+
+versorgung
+
+Unfall, Versorgungs-
+
+Unfallfolgen
+
+leiden (BVG)
+
+Vergrößerungs-Kontaktlinsen
+
+bedarf
+
+fach
+
+Reparatur
+
+Ersatz
+
+#### Kostenrechnung des Leistungserbringers
+
+Scheitel- 10-stellige
+
+Betrag Euro abstand Hilfsmittelpositionsnummer
+
 **L**
-
-**Vertragsarztstempel / Unterschrift des Arztes**
-
-**Verordnung von** **IK des Leistungserbringers** **Rechnungsnummer**
-
-**Belegnummer** **vergrößernden Sehhilfen Erst-**
-
-**versorgung Unfall,**
-
-**versorgung**
-
-**Vergrößerungs-**
-
-**Reparatur**
-
-**10-stellige**
-
-**Hilfsmittelpositionsnummer**
-
-**Kostenrechnung des Leistungserbringers**
 
 **Rechnungsbetrag**
 
-**Ich erkläre,** **Datum**
-
-**Folge-**
-
-**Erklärung des Versicherten**
-
-**Datum**
-
-**Ersatz**
-
-**in Höhe von**
-
-**Die Kosten werden übernommen**
-
-**Entscheidung der Krankenkasse in Höhe des geltenden Festbetrages** **Datum**
-
-**Betrag Euro**
-
-**vergrößernde Sehhilfen** **Empfangsbestätigung**
-
-**Datum**
-
-**abgegeben und angepasst.**
-
-**vorstehender Empfangsbestätigung** **Die vergrößernde Sehhilfe wurde gemäß**
-
-**Die Sehhilfe der Verordnung entspricht.**
-
-**Ich versichere, dass die gelieferte vergrößernde**
-
-**Bescheinigung des Leistungserbringers** **Lieferung anderer Ware**
-
-**Der Barcode enthält keine auf dem Formular nicht le** **Diese Verordnung ist kein Gutschein für einen bestiZur Beachtung für den Versicherten**
-
-**Euro**
-
-**dass ich bisher noch keine Sehhilfe gehabt habe**
-
-**dass meine bisherige Sehhilfe verlorengegangen ist**
-
-**anstelle der verordneten vergrößernden Sehhilfen i**
-
 **8A**
 
-**Unterschrift des Versicherten**
+# Erklärung des Versicherten (bei Erstversorgung oder Verlust der Sehhilfe)
 
-**(bei Erstversorgung oder Verlust der Sehhilfe)**
+Ich erkläre, dass ich bisher noch keine Sehhilfe gehabt habe
 
-**Stempel der Krankenkasse und Unterschrift**
+dass meine bisherige Sehhilfe verlorengegangen ist Datum
 
-**Unterschrift des Empfängers (Vor- und Zuname)**
+Unterschrift des Versicherten
 
-**st**
+# Entscheidung der Krankenkasse
 
-**Stempel und Unterschrift des Leistungserbringers**
+Die Kosten werden übernommen
 
-**mmten Betrag.**
+Stempel der Krankenkasse und Unterschrift in Höhe des geltenden Festbetrages
 
-**PRF.NR.**
+in Höhe von
 
-**nicht gestattet.** **sbaren Daten.**
+Euro Datum
 
-**Muster 8A/E (10.2014)**
+# Empfangsbestätigung
+
+vergrößernde Sehhilfen
+
+Datum
+
+Unterschrift des Empfängers (Vor- und Zuname)
+
+# Bescheinigung des Leistungserbringers
+
+Die vergrößernde Sehhilfe wurde gemäß vorstehender Empfangsbestätigung abgegeben und angepasst.
+
+Stempel und Unterschrift des Leistungserbringers
+
+Ich versichere, dass die gelieferte vergrößernde Sehhilfe der Verordnung entspricht.
+
+Datum
+
+# Zur Beachtung für den Versicherten
+
+Diese Verordnung ist kein Gutschein für einen bestimmten Betrag.
+
+Die **Lieferung anderer Ware** anstelle der verordneten vergrößernden Sehhilfen ist **nicht gestattet.**
+
+PRF.NR. Der Barcode enthält keine auf dem Formular nicht lesbaren Daten.
+
+Muster 8A/E (10.2014)

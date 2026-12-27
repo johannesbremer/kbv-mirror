@@ -1,137 +1,117 @@
-**Krankenkasse bzw. Kostenträger**
+Krankenkasse bzw. Kostenträger
 
-**Name, Vorname des Versicherten**
+Name, Vorname des Versicherten
 
-**geb. am**
+geb. am
 
-**Versicherten-Nr.**
+Kostenträgerkennung Versicherten-Nr.
 
-**Kostenträgerkennung**
+Status
 
-**Status**
+| Betriebsstätten-Nr. | Arzt-Nr. Datum | |
+|---|---|---|
+|  |  | geb. am Status |
 
-**Betriebsstätten-Nr.** **Arzt-Nr.**
+Krankenkasse bzw. Kostenträger
 
-**Datum**
+Name, Vorname des Versicherten
 
-**Krankenkasse bzw. Kostenträger**
+Kostenträgerkennung Versicherten-Nr.
 
-**Name, Vorname des Versicherten**
+Betriebsstätten-Nr. Arzt-Nr.
 
-**geb. am**
-
-**Kostenträgerkennung** **Versicherten-Nr.**
-
-**Status**
-
-**Betriebsstätten-Nr.** **Arzt-Nr.**
-
-**Datum**
+Datum
 
 ### III Kostenschätzung
-
-**Alle Angaben stehen unter dem Vorbehalt einer nachträglichen Änderung der diagnostischen und therapeutischen Einzelfallerfordernisse.** **Auflistung der Positionen ggf. auf separatem Beiblatt. Kostenschätzungen sind als durchschnittliche Kostenspanne in Euro anzugeben.**
-
-**a Kosten für einmalig im Reproduktionsfall** **anfallende Leistungen**
-
-**Ärztliche Behandlung (EBM-Positionen)**
-
-**Summe Ärztliche**  **Behandlung** **(Euro)**
-
-**(Euro)**
-
-**Sachkosten und** **Sprechstunden-**
-
-**kosten** **bedarf (Euro)**
-
-**Gesamtsumme** **für einmalig im** **Reproduktionsfall** **anfallende** **Leistungen (Euro)** **Ort**
-
-**Datum**
-
-**pro Zyklusfall** **(Euro)**
-
-### IV Genehmigung durch die Krankenkasse(n)
-
-**Die** **auf** **die** **jeweils** **zulässige** **Höchstzahl** **anzurechnenden** **Vorbehandlungen** **sind** **zu** **berücksichtigen** **und** **verringern** **die** **Anzahl** **der** **genehmigten** **Zyklen.**
-
-**Bei** **einer** **Genehmigung** **für** **3** **IVF-** **oder** **ICSI-Zyklen** **steht** **der** **3.** **IVF-** **oder** **ICSI-Zyklus** **unter** **dem** **Vorbehalt,** **dass** **in** **einem** **von** **2** **Behandlungszyklen** **eine** **Befruchtung** **statt-** **gefunden** **hat.** **Bei** **Inseminationen** **im** **Spontanzyklus** **kann** **die** **Genehmigung** **für** **bis** **zu** **8** **in** **Folge** **geplante** **Zyklen**
-
-**auf beiden Ausfertigungen**
-
-**erteilt werden.**
-
-**Nach**  **27a** **SGB** **V** **sind** **50%** **der** **entstehenden** **Kosten** **(inklusive** **Medikamentenkosten,** **siehe** **Abschnitt** **III** **b)** **Eigenanteil** **des** **Patienten.** **Eine** **abschließende** **Berech-** **nung** **der** **Gesamtkosten** **kann**  **u.** **a.** **in** **Abhängigkeit** **des** **vertraglich** **vereinbarten** **Punktwertes** **in** **Cent** **bzw.** **Euro**  **erst** **nach** **Beendigung** **der** **Behandlung** **erfolgen.**
-
-**Bei** **Änderungen** **der** **Behandlungsmethode** **(siehe** **Abschnitt** **II)** **sowie** **spätestens** **nach** **Ablauf** **eines** **Jahres** **seit** **der** **Genehmigung** **ist** **ein** **neuer** **Behandlungsplan** **vorzulegen.**
-
-**Ausfertigung für die Kassenärztliche Vereinigung**
-
-**Der Barcode enthält keine auf dem Formular nicht lesbaren Daten.**
 
 ## Behandlungsplan
 
 **70** **für Maßnahmen zur künstlichen Befruchtung gemäß § 27a SGB V** **sowie der ,,Richtlinien über künstliche Befruchtung" des** **Gemeinsamen Bundesausschusses für die hier genannten Ehegatten**
 
-### Indikation(en) I
-
-**gemäß Nummern 11.1-11.5 der Richtlinien über künstliche Befruchtung**
+**I Indikation(en)** gemäß Nummern 11.1-11.5 der Richtlinien über künstliche Befruchtung
 
 ### II Geplante Behandlungsmaßnahme
 
-**Insemination im Spontanzyklus (gemäß Nr. 10.1)**
+Insemination im Spontanzyklus (gemäß Nr. 10.1)
 
-**Insemination nach hormoneller Stimulation (gemäß Nr. 10.2)**
+Insemination nach hormoneller Stimulation (gemäß Nr. 10.2)
 
-**In-Vitro-Fertilisation mit Embryotransfer (gemäß Nr. 10.3)**
+In-Vitro-Fertilisation mit Embryotransfer (gemäß Nr. 10.3)
 
-**Intratubarer-Gameten-Transfer (gemäß Nr. 10.4)**
+Intratubarer-Gameten-Transfer (gemäß Nr. 10.4)
 
-**Intracytoplasmatische Spermieninjektion (gemäß Nr. 10.5)**
+Intracytoplasmatische Spermieninjektion (gemäß Nr. 10.5)
 
-**Anzahl und Art bereits erfolgter** **Behandlungen (gemäß Nr. 10.1-10.5)**
+Anzahl und Art bereits erfolgter Behandlungen (gemäß Nr. 10.1-10.5)
+
+Alle Angaben stehen unter dem Vorbehalt einer nachträglichen Änderung der diagnostischen und therapeutischen Einzelfallerfordernisse. Auflistung der Positionen ggf. auf separatem Beiblatt. Kostenschätzungen sind als durchschnittliche Kostenspanne in Euro anzugeben.
+
+**a Kosten für einmalig im Reproduktionsfall** **anfallende Leistungen**
+
+Ärztliche Behandlung (EBM-Positionen)
+
+Summe Ärztliche Behandlung (Euro)
+
+Sachkosten und Sprechstundenbedarf (Euro)
+
+**Gesamtsumme** für einmalig im Reproduktionsfall anfallende Leistungen (Euro) Ort
+
+Datum
+
+### IV Genehmigung durch die
+
+### Krankenkasse(n)
+
+Die auf die jeweils zulässige Höchstzahl anzurechnenden Vorbehandlungen sind zu berücksichtigen und verringern die Anzahl der genehmigten Zyklen.
+
+Bei einer Genehmigung für 3 IVF- oder ICSI-Zyklen steht der 3. IVF- oder ICSI-Zyklus unter dem Vorbehalt, dass in einem von 2 Behandlungszyklen eine Befruchtung stattgefunden hat. Bei Inseminationen im Spontanzyklus kann die Genehmigung für bis zu 8 in Folge geplante Zyklen erteilt werden.
+
+Nach § 27a SGB V sind 50% der entstehenden Kosten (inklusive Medikamentenkosten, siehe Abschnitt III b) Eigenanteil des Patienten. Eine abschließende Berechnung der Gesamtkosten kann - u. a. in Abhängigkeit des vertraglich vereinbarten Punktwertes in Cent bzw. Euro - erst nach Beendigung der Behandlung erfolgen.
+
+Bei Änderungen der Behandlungsmethode (siehe Abschnitt
+
+II) sowie spätestens nach Ablauf eines Jahres seit der Genehmigung ist ein neuer Behandlungsplan vorzulegen.
+
+**Ausfertigung für die Kassenärztliche Vereinigung**
+
+Der Barcode enthält keine auf dem Formular nicht lesbaren Daten.
 
 **b Kosten pro Zyklusfall (ohne einmalig im** **Reproduktionsfall anfallende Leistungen)**
 
-**Ärztliche Behandlung (EBM-Positionen)**
+Ärztliche Behandlung (EBM-Positionen)
 
-**Summe Ärztliche** **Behandlung**
+Summe Ärztliche Behandlung (Euro)
 
-**Medikamenten-**
+Medikamentenkosten (Euro)
 
-**(Euro)**
+Sachkosten und Sprechstundenbedarf (Euro)
 
-**Sachkosten und** **Sprechstunden-** **bedarf (Euro)**
+**Gesamtsumme** pro Zyklusfall (Euro)
 
-**Gesamtsumme**
-
-**Vertragsarztstempel / Unterschrift des Arztes**
+Vertragsarztstempel / Unterschrift des Arztes
 
 **Der Behandlungs-/Kostenplan wird**
 
-**für maximal**
+für maximal
 
-**Zyklen/Zyklus genehmigt**
+Zyklen/Zyklus **genehmigt**
 
-**nicht genehmigt** **(separate Begründung** **anbei)**
+**nicht genehmigt** (separate Begründung anbei) Ort
 
-**Ort**
+Datum
 
-**Datum**
+Stempel und Unterschrift der Krankenkasse, **auf beiden Ausfertigungen**
 
-**Stempel und Unterschrift der Krankenkasse,**
+für maximal
 
-**für maximal**
+Zyklen/Zyklus **genehmigt**
 
-**Zyklen/Zyklus**
+**nicht genehmigt** (separate Begründung anbei) Ort
 
-**nicht genehmigt** **(separate Begründung** **anbei)** **Ort**
+Datum
 
-**PRF.NR.**
+Stempel und Unterschrift der Krankenkasse, **auf beiden Ausfertigungen**
 
-**genehmigt**
+PRF.NR.
 
-**Datum**
-
-**Stempel und Unterschrift der Krankenkasse,** **auf beiden Ausfertigungen**
-
-**Muster 70b/E (10.2014)**
+Muster 70b/E (10.2014)

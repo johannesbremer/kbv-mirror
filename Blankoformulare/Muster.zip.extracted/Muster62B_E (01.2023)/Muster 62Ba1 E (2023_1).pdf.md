@@ -1,19 +1,15 @@
-**I.** **Klinischer Status**
+**I. Klinischer Status**
 
-III. Weitere Hinweise
+### III. Weitere Hinweise
 
-II. Erforderlicher Leistungsumfang der AKI
+### II. Erforderlicher Leistungsumfang der AKI
 
 ## Verordnung außerklinischer Intensivpflege
 Verordnungsrelevante Diagnose(n) ***(ICD-10-Code)***
 
-Erst-
+Erst- verordnung
 
-verordnung
-
-Folge-
-
-verordnung
+Folge- verordnung
 
 Unfall
 
@@ -37,49 +33,13 @@ Voraussichtliches Entlassdatum
 
 ***(nur durch Krankenhaus anzugeben)***
 
-Vorabinformation aus dem Krankenhaus vor Entlassung gemäß § 10  Abs. 4 Satz 1 AKI-Richtlinie*** (fakultativ I bis III)***
+Vorabinformation aus dem Krankenhaus vor Entlassung gemäß § 10 Abs. 4 Satz 1 AKI-Richtlinie ***(fakultativ I bis III)***
 
 **Bewusstseinsstörung**, Art
 
-uneingeschränkt
-
-eingeschränkt
-
-nicht möglich
-
-uneingeschränkt
-
-eingeschränkt
-
-nicht möglich
-
-Ort
-
-Zeit
-
-Person
-
-Situation
-
-nicht vor handen
-
-uneingeschränkt
-
-bis an die Bettkante
-
-in den Rollstuhl
-
-stehfähig, gehfähig
-
-immobil
-
-Nackengriff
-
-Schürzengriff
-
-Faustschluss
-
-Pinzettengriff
+| Mitwirkung bei AKI | Kommunikation Verständigung | Orientierung vorhanden, zu | Mobilität vorhanden |
+|---|---|---|---|
+| uneingeschränkt eingeschränkt nicht möglich | uneingeschränkt eingeschränkt nicht möglich | Ort Zeit Person Situation nicht vor-handen | uneingeschränkt Nackengriff bis an die Bettkante in den Rollstuhl Schürzengriff stehfähig, gehfähig Faustschluss immobil Pinzettengriff |
 
 nein
 
@@ -87,21 +47,13 @@ ja
 
 teilweise
 
-Mitwirkung bei AKI Kommunikation
-
-Verständigung
-
-Orientierung
-
-vorhanden, zu Mobilität vorhanden
-
-Orale  Ernährung
+Orale Ernährung
 
 Sonstige Hinweise ***(z.B. zu Kommunikation, Mitwirkung, Mobilität, Ernährung)***
 
 Konsilpartner bei nicht beatmungspflichtigen oder nicht trachealkanülierten Versicherten,
 
-wenn die Verordnung durch eine nicht auf die Erkrankung spezialisierte Fachärztin oder  Facharzt erfolgt
+wenn die Verordnung durch eine nicht auf die Erkrankung spezialisierte Fachärztin oder Facharzt erfolgt
 
 Weitere Erläuterungen
 
@@ -109,21 +61,11 @@ Erhebungen nach Muster 62A zum Zwecke der Therapieoptimierung und zur Verbesseru
 
 der Lebensqualität
 
-Innerhalb von mindestens zwei Jahren wurde zweimal in Folge im Rahmen einer unmittelbar persönlichen Erhebung fest gestellt, dass keine Aussicht auf nachhaltige Besserung der zu Grunde liegenden Funktionsstörung besteht und eine  Entwöhnung oder Dekanülierung dauerhaft nicht möglich ist. Eine regelmäßige Erhebung des Beatmungsentwöhnungs- bzw. Dekanülierungspotenzials ist nicht mehr angezeigt.
+Innerhalb von mindestens zwei Jahren wurde zweimal in Folge im Rahmen einer unmittelbar persönlichen Erhebung fest gestellt, dass keine Aussicht auf nachhaltige Besserung der zu Grunde liegenden Funktionsstörung besteht und eine Entwöhnung oder Dekanülierung dauerhaft nicht möglich ist. Eine regelmäßige Erhebung des Beatmungsentwöhnungs- bzw. Dekanülierungspotenzials ist nicht mehr angezeigt.
 
-invasiv
-
-nicht
-
-invasiv, Maskentyp
-
-Stunden
-
-pro Tag
-
-Stunden
-
-pro Nacht
+| Beatmungsform | Beatmungsdauer |
+|---|---|
+| invasiv nicht invasiv, Maskentyp | Stunden pro Tag Stunden pro Nacht |
 
 **Tracheostoma, seit**
 
@@ -163,11 +105,7 @@ pro Nacht
 
 Spontanatmungszeit
 
-Beatmungsform
-
 Trachealkanüle
-
-Beatmungsdauer
 
 sind weiterhin
 
@@ -192,5 +130,7 @@ des verordnenden Arztes
 PRF.NR.
 
 Muster 62Ba.1/E (1.2023)
+
+­
 
 Der Barcode enthält keine auf dem Formular nicht lesbaren Daten.

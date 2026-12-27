@@ -1,28 +1,26 @@
-# Mehrbedarf für kostenaufwändige Ernährung aus medizinischen Gründen (i. S. d. § 21 Abs. 5  SGB II) – BEFUNDBERICHT FÜR DEN ÄRZTLICHEN DIENST DER BUNDESAGENTUR FÜR  ARBEIT
+# Mehrbedarf für kostenaufwändige Ernährung aus medizinischen Gründen (i. S. d. § 21 Abs. 5 SGB II) – BEFUNDBERICHT FÜR DEN ÄRZTLICHEN DIENST DER BUNDESAGENTUR FÜR ARBEIT
 
 Name, Vorname, Geburtsdatum der Patientin / des Patienten
 
-Kundennummer:
+Kundennummer:  BGL-Nummer:
 
 Liquidations-ID:
 
-Patient/in befindet sich seit
+Patient/in befindet sich seit [ ] regelmäßig [ ] gelegentlich [ ] nicht in meiner Behandlung
 
 # Letzte Behandlung am
 
-regelmäßig
-
 # Relevante Diagnose(n) in Bezug auf ernährungsbedingten Mehrbedarf:
-
-BGL-Nummer:
-
-gelegentlich  nicht in meiner Behandlung
 
 # Krankheitsverlauf (insbesondere bei Mangelernährung):
 
 **Größe:**
 
+cm
+
 **Gewicht:**
+
+kg vom (Datum):
 
 **BMI:**
 
@@ -30,55 +28,51 @@ kg/m²
 
 **Gewichtsverlauf (in den letzten 12 Monaten):**
 
-AM 6 ÄD – 1900.8_Befundbericht_BÄK_MEB_21.
-
-cm
-
-kg vom (Datum): 12
+AM 6 ÄD – 1900.8_Befundbericht_BÄK_MEB_21.12
 
 
 ---
 
 # Medizinisch indizierte Ernährungsweise/Kostform:
 
-# Erfordert die Erkrankung eine über dem üblichen Bedarf liegende Energiezufuhr und/oder Proteinzufuhr  und/oder Fettzufuhr?
+# Erfordert die Erkrankung eine über dem üblichen Bedarf liegende Energiezufuhr und/oder Proteinzufuhr und/oder Fettzufuhr?
 
-# Wenn ja, geben Sie bitte nach Möglichkeit ca. den individuellen Bedarf pro Tag an (in kcal/kg KG/Tag  bzw. g/kg KG/Tag bzw. Energieprozent En%).
+# Wenn ja, geben Sie bitte nach Möglichkeit ca. den individuellen Bedarf pro Tag an (in kcal/kg KG/Tag bzw. g/kg KG/Tag bzw. Energieprozent En%).
 
-# Ist es aufgrund der Erkrankung aus medizinischen Gründen erforderlich bestimmte Lebensmittel zu  meiden und diese durch teurere Lebensmittel bzw. nicht verordnungsfähige diätetische Spezialprodukte  (z.B. eiweißreduzierte Diätnahrung, phenylalaninfreie Fertigprodukte, etc.) zu ersetzen, um den  individuellen Energie- und Nährstoffbedarf zu decken?
+# Ist es aufgrund der Erkrankung aus medizinischen Gründen erforderlich bestimmte Lebensmittel zu meiden und diese durch teurere Lebensmittel bzw. nicht verordnungsfähige diätetische Spezialprodukte (z.B. eiweißreduzierte Diätnahrung, phenylalaninfreie Fertigprodukte, etc.) zu ersetzen, um den individuellen Energie- und Nährstoffbedarf zu decken?
 
 # Wenn ja, um welche Lebensmittel/Spezialprodukte handelt es sich dabei?
 
-# Ist es aufgrund der Erkrankung medizinisch notwendig den individuellen Nährstoffbedarf zusätzlich  durch nicht verordnungsfähige Nahrungsergänzungsmittel zu decken?
+# Ist es aufgrund der Erkrankung medizinisch notwendig den individuellen Nährstoffbedarf zusätzlich durch nicht verordnungsfähige Nahrungsergänzungsmittel zu decken?
 
 # Wenn ja, um welche(s) Nahrungsergänzungsmittel, in welcher Dosierung, handelt es sich?
 
-AM 6 ÄD – 1900.8_Befundbericht_BÄK_MEB_21. 12
+AM 6 ÄD – 1900.8_Befundbericht_BÄK_MEB_21.12
 
 
 ---
 
-**Liegt aufgrund der Erkrankung eine Schluckstörung vor, welche eine Andickung von Getränken mit**  **sog. Andickungspulvern medizinisch erforderlich macht?**
+**Liegt aufgrund der Erkrankung eine Schluckstörung vor, welche eine Andickung von Getränken mit** **sog. Andickungspulvern medizinisch erforderlich macht?**
 
-# Wenn ja, geben Sie bitte die monatlich benötigte Menge des Andickungspulvers, entsprechend der  individuell benötigten Flüssigkeitszufuhr und Konsistenzstufe an.
+**Wenn ja, geben Sie bitte die monatlich benötigte Menge des Andickungspulvers, entsprechend der** **individuell benötigten Flüssigkeitszufuhr und Konsistenzstufe an.**
 
-**Bitte fügen Sie diesem Befundbericht relevante medizinische Unterlagen (Arztbriefe, Befundberichte,**  **Laborbefunde, Krankenhaus-Entlassungsberichte, Reha-Entlassungsberichte, Gutachten u. ä.) als**  **Kopie bei, vielen Dank.**
+**Bitte fügen Sie diesem Befundbericht relevante medizinische Unterlagen (Arztbriefe, Befundberichte,** **Laborbefunde, Krankenhaus-Entlassungsberichte, Reha-Entlassungsberichte, Gutachten u. ä.) als** **Kopie bei, vielen Dank.**
 
-Medizinische Unterlagen liegen in Kopie bei
+[ ] Medizinische Unterlagen liegen in Kopie bei
 
-Medizinische Unterlagen können ggf. angefordert werden bei:
+[ ] Medizinische Unterlagen können ggf. angefordert werden bei:
 
-___________________________
+\___________________________
 
 Ort, Datum
 
 Stempel und Unterschrift
 
-AM 6 ÄD – 1900.8_Befundbericht_BÄK_MEB_21. 12
+AM 6 ÄD – 1900.8_Befundbericht_BÄK_MEB_21.12
 
-**Rückruf erbeten**
+[ ] **Rückruf erbeten**
 
-**Bitte senden Sie mir Ihr Gutachten / Ihre gutachterliche Äußerung zu** (Eine Erklärung der Patientin / des Patienten über die Entbindung des Ärztlichen Dienstes der  Bundesagentur für Arbeit von der ärztlichen Schweigepflicht lege ich bei oder reiche ich nach)
+[ ] **Bitte senden Sie mir Ihr Gutachten / Ihre gutachterliche Äußerung zu** (Eine Erklärung der Patientin / des Patienten über die Entbindung des Ärztlichen Dienstes der Bundesagentur für Arbeit von der ärztlichen Schweigepflicht lege ich bei oder reiche ich nach)
 
 
 ---
@@ -87,12 +81,12 @@ AM 6 ÄD – 1900.8_Befundbericht_BÄK_MEB_21. 12
 
 **Eingang ÄD**
 
-An den
+# An den
 
 | ¹Rechnungsnummer: |  |
 |---|---|
 | Rechnungsdatum: |  |
-| Steuernummer/   Ust-Id-Nr.: |  |
+| Steuernummer/  Ust-Id-Nr.: |  |
 | ¹Liquidations-ID ÄD: |  |
 
 Ärztlichen Dienst der
@@ -103,21 +97,21 @@ Agentur für Arbeit
 
 Für meine Bemühungen erlaube ich mir zu berechnen:
 
-| Fotokopierkosten:   0,50 € 0,15 € | ____  Seiten á  ____  Seiten á | =  = | __________  €     __ |
+| Fotokopierkosten:  0,50 € für die ersten 50 Seiten 0,15 € für jede weitere Seite | ____  Seiten á 0,50 € ____  Seiten á 0,15 € | = = | __________  €    __________  € |
 |---|---|---|---|
-| Ausstellung des vollständigen Befundberichts und  Übermittlung an den Ärztlichen Dienst: | **32,50 €** | = | **€** |
+| Ausstellung des vollständigen Befundberichts und Übermittlung an den Ärztlichen Dienst: | **32,50 €** | = | **€** |
 | Portokosten: |  | = | **€** |
 | **Gesamtsumme:** |  | = | **€** |
 |  |  |  |  |
 
 Ich bitte um Überweisung auf das folgende Konto:
 
-AM 6 ÄD – 1900.8_Befundbericht_BÄK_MEB_21. 12
+AM 6 ÄD – 1900.8_Befundbericht_BÄK_MEB_21.12
 
-\| Kontoinhaber/in |
-\|---|
-\| IBAN:   D  E  1  2  3  4  5  6  7  8  9  10  11  12  13  14  15  16  17  18  19  20 |
-\| BIC: |
-\| Bank/Sparkasse: |
+| Kontoinhaber/in |
+|---|
+| IBAN:  D E 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 |
+| BIC: |
+| Bank/Sparkasse: |
 
-für die ersten 50 Seiten für jede weitere Seite¹ Bitte geben Sie für die Bezahlung der Rechnung Ihre Rechnungs-Nummer und die vom Ärztlichen Dienst vergebene Liquidations-ID an.
+¹ Bitte geben Sie für die Bezahlung der Rechnung Ihre Rechnungs-Nummer und die vom Ärztlichen Dienst vergebene Liquidations-ID an.

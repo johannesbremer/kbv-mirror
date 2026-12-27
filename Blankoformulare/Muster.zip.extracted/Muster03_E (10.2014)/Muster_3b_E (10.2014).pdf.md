@@ -1,29 +1,35 @@
-\| Krankenkasse bzw. Kostenträger | | |
-\| Name, Vorname des Versicherten | | |
-| Kostenträgerkennung | Versicherten-Nr. | |
-|---|---|---|
-| **Betriebsstätten-Nr.** | **Arzt-Nr.** | |
+Krankenkasse bzw. Kostenträger
 
-**Datum**
+Name, Vorname des Versicherten
 
-**Hiermit bescheinige ich,** **dass die oben bezeichnete Versicherte** **voraussichtlich** **entbinden** **wird** **am**
+Kostenträgerkennung Versicherten-Nr.
 
-**Die Bescheinigung erteile ich auf Grund der** **von mir vorgenommenen Untersuchung am**
+Betriebsstätten-Nr.
 
-**Ggf. besondere Feststellungen**
+Arzt-Nr.
 
-**Der Barcode enthält keine auf dem Formular nicht lesbaren Daten.**
+Datum
 
-**Zeugnis über den**
+Hiermit bescheinige ich, dass die oben bezeichnete Versicherte voraussichtlich entbinden wird am
+
+Die Bescheinigung erteile ich auf Grund der von mir vorgenommenen Untersuchung am
+
+Ggf. besondere Feststellungen
+
+Der Barcode enthält keine auf dem Formular nicht lesbaren Daten.
+
+## Zeugnis über den
 
 **3**
 
-**mutmaßlichen Tag** **der Entbindung**
+## mutmaßlichen Tag der Entbindung
 
-**Ausfertigung für die Versicherte** **geb. am**
+#### Ausfertigung für die Versicherte
 
-**(z.B. zur Vorlage beim Arbeitgeber)**
+geb. am
 
-**Vertragsarztstempel / Unterschrift des Arztes**
+(z.B. zur Vorlage beim Arbeitgeber)
 
-**PRF.NR.** **Muster 3b/E (10.2014)**
+Vertragsarztstempel / Unterschrift des Arztes
+
+PRF.NR. Muster 3b/E (10.2014)

@@ -1,6 +1,6 @@
-**61 Teil E**
+## 61 Teil E
 
-VIII. Inhalt der abgegebenen Einwilligungserklärungen und Angaben der/des Versicherten
+### VIII. Inhalt der abgegebenen Einwilligungserklärungen und Angaben der/des Versicherten
 
 Datum
 
@@ -12,7 +12,7 @@ Unterschrift der oder des Versicherten (des gesetzlichen Vertreters,
 
 des Betreuers, des Bevollmächtigten)
 
-Für das Ausstellen der ärztlichen  Verordnung (Teil B-E)
+Für das Ausstellen der ärztlichen Verordnung (Teil B-E)
 
 ist die Nr. 01611 EBM berechnungsfähig
 
@@ -56,15 +56,13 @@ nein
 
 Einwilligung der/des Versicherten zur Übermittlung der Leistungsentscheidung der
 
-Krankenkasse an Angehörige und Vertrauenspersonen sowie Pflege- und Betreuungs-
+Krankenkasse an Angehörige und Vertrauenspersonen sowie Pflege- und Betreuungs- einrichtungen wurde erteilt.
 
-einrichtungen wurde erteilt.
+**A. Erteilte Einwillligungserklärungen**
 
-**A.** **Erteilte Einwillligungserklärungen**
+**B. Angaben der/des Versicherten**
 
-**B.** **Angaben der/des Versicherten**
-
-Angaben durch die Versicherte/den Versicherten zu Angehörigen und Vertrauenspersonen sowie Pflege- und  Betreuungseinrichtungen, denen die Leistungsentscheidung durch die Krankenkasse übermittelt werden soll (VIII. A. 2.).
+Angaben durch die Versicherte/den Versicherten zu Angehörigen und Vertrauenspersonen sowie Pflege- und Betreuungseinrichtungen, denen die Leistungsentscheidung durch die Krankenkasse übermittelt werden soll (VIII. A. 2.).
 
 ***Vor der Weiterleitung des Vordrucks an die Krankenkasse von der/dem Versicherten auszufüllen,***
 

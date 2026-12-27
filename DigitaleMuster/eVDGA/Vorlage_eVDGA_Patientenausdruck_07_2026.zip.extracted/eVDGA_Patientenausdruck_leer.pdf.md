@@ -1,4 +1,4 @@
-**Informationen zur**  **DiGA-Einlösung**
+**Informationen zur** **DiGA-Einlösung**
 
 Weitere Informationen zur Einlösung finden Sie unter: www.das-e-rezept-fuer-deutschland.de/diga
 
@@ -6,7 +6,7 @@ Weitere Informationen zur Einlösung finden Sie unter: www.das-e-rezept-fuer-deu
 
 Patientenausdruck DIN A5 (7.2026)
 
-**ausgestellt von** **ausgestellt am**
+**ausgestellt von ausgestellt am**
 
 ### Ausdruck zur Einlösung Ihrer Verordnung:
 

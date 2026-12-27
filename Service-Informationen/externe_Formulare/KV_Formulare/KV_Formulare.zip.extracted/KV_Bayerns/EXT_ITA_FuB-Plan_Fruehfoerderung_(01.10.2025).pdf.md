@@ -1,18 +1,22 @@
-Zuzah- Krankenkasse bzw. Kostenträger lungs-
+Zuzah- Krankenkasse bzw. Kostenträger lungsfrei
 
-frei
+Zuzah- Name, Vorname des Versicherten lungspflicht
 
-Zuzah- Name, Vorname des Versicherten lungs-
+Unfallfolgen
 
-pflicht
+Kostenträgerkennung Versicherten-Nr. BVG
+
+Für die Abrechnung IK-Kennzeichen Leistungserbringer
 
 geb. am
 
-Unfall-folgen
+Gesamt-Brutto
 
-Kostenträgerkennung Versicherten-Nr.
+Positionsnummer Status
 
-Status BVG
+Rechnungsnummer Beleg Nr.
+
+Faktor/Anzahl
 
 Betriebsstätten-Nr. Arzt-Nr.
 
@@ -26,23 +30,23 @@ Name, Vorname
 
 Telefonnummer
 
-## Förder- und Behandlungsplan für Komplexleistungen
+Abweichende Adresse von Versichertendaten
 
-und Frühförderung behinderter und von Behinderung bedrohter Kinder in interdisziplinären Frühförderstellen in Bayern (RV IFS)  - für **Ärztin / Arzt** / Frühförderstelle / Personensorgeberechtigte / Kostenträger
+**Förder- und Behandlungsplan für Komplexleistungen** gemäß Rahmenvertrag zur Früherkennung und Frühförderung behinderter und von Behinderung bedrohter Kinder in interdisziplinären Frühförderstellen in Bayern (RV IFS) - für **Ärztin / Arzt** / Frühförderstelle / Personensorgeberechtigte / Kostenträger -
 
-o Erstausstellung  o Folgeplanung o Änderungsplanung voraussichtliche Behandlungsdauer in Monaten: _______________ voraussichtlicher
+o Erstausstellung  o Folgeplanung o Änderungsplanung voraussichtliche Behandlungsdauer in Monaten: _______________ voraussichtlicher **Beginn**: ________________________ (Datum)
 
 **Zusammenfassendes Ergebnis der (Eingangs-) Diagnostik und Bedarfsermittlung**
 
-**Ärztin / Arzt:** Diagnose/Befund (unter Angabe der Leitsymptomatik und Beschreibung der betroffenen/relevanten  Körperfunktionen und –strukturen):  ________________________________________________________________________________________________________________________________
+**Ärztin / Arzt:** Diagnose/Befund (unter Angabe der Leitsymptomatik und Beschreibung der betroffenen/relevanten Körperfunktionen und –strukturen): ________________________________________________________________________________________________________________________________
 
-________________________________________________________________________________________________________________________________
+\________________________________________________________________________________________________________________________________
 
 **ICD 10** (Bitte stets angeben): _______________________________________________________________________________________________________
 
 **IFS** Diagnose/Befund (unter Angabe Fähigkeitsstörungen/Auswirkungen): ________________________________________________________________________________________________________________________________
 
-Eine Behinderung der Selbstbestimmung und/oder gleichberechtigten Teilhabe an der Gesellschaft im Sinne von §§ 1, 2 SGB IX als Wechselwirkung zwischen  einstellungs- und umweltbedingten Barrieren und einer
+Eine Behinderung der Selbstbestimmung und/oder gleichberechtigten Teilhabe an der Gesellschaft im Sinne von §§ 1, 2 SGB IX als Wechselwirkung zwischen einstellungs- und umweltbedingten Barrieren und einer
 
 droht
 
@@ -64,77 +68,73 @@ o
 
 o
 
-Offenes Beratungsangebot wurde durchgeführt o ja Komplexleistung ist notwendig
+o Behandlung SIFS\* erforderlich
+
+Offenes Beratungsangebot wurde durchgeführt o ja
+
+o nein Komplexleistung ist notwendig
 
 o ja
 
+o nein
+
 Form und Umfang der Behandlung:
 
-ambulante  **Einzel**behandlung
+ambulante
+
+ambulante
+
+**mobile**
+
+kann als **Einzel**behandlung
+
+**Gruppen**behandlung
+
+**Einzel**behandlung
+
+**Doppel-BE** er-
+
+gemäß § 6a FrühV
+
+bracht werden
 
 o Physiotherapie
 
 __ BE o je Monat
 
-o Stimm-, Sprech-, Sprach- und Schlucktherapie o Ergotherapie
+__ BE o je Monat
 
-o psychologische/  heilpädagogische Leistungen  (incl. evtl. psychosozialer Leistungen)
+__ BE o je Monat
 
-* SIFS = sinnesbehinderungsspezifische, überregionale interdisziplinäre Frühförderstellen
+o o Stimm-, Sprech-,
 
 __ BE o je Monat
 
 __ BE o je Monat
 
-__ BE (im Bewilligungszeitraum)
+__ BE o je Monat
 
-Für die Abrechnung IK-Kennzeichen Leistungserbringer
-
-Gesamt-Brutto
-
-Positionsnummer
-
-**Beginn**: ________________________ (Datum)
-
-o nein o nein
-
-ambulante  **Gruppen**behandlung
-
-__ BE o je Monat  __ BE o je Monat
+o Sprach- und Schlucktherapie o Ergotherapie
 
 __ BE o je Monat
 
-__ BE (im Bewilligungszeitraum)
-
-Rechnungsnummer Beleg Nr.
-
-Faktor/Anzahl
-
-Abweichende Adresse von Versichertendaten
-
-gemäß Rahmenvertrag zur Früherkennung
-
-o Behandlung SIFS* erforderlich
-
-**mobile**  **Einzel**behandlung  gemäß § 6a FrühV
-
-__ BE o je Monat  __ BE o je Monat
-
 __ BE o je Monat
 
-__ BE (im Bewilligungszeitraum)
-
-kann als  **Doppel-BE** er-bracht werden
-
-o o
+__ BE o je Monat
 
 o
+
+o psychologische/
+
+__ BE (im Bewilligungszeitraum) __ BE (im Bewilligungszeitraum) __ BE (im Bewilligungszeitraum) heilpädagogische Leistungen (incl. evtl. psychosozialer Leistungen)
+
+\* SIFS = sinnesbehinderungsspezifische, überregionale interdisziplinäre Frühförderstellen
 
 
 ---
 
-___________________________________  **Ärztin / Arzt** (Stempel, Unterschrift, Datum)
+___________________________________ **Ärztin / Arzt** (Stempel, Unterschrift, Datum)
 
-* SIFS = sinnesbehinderungsspezifische, überregionale interdisziplinäre Frühförderstellen
+\* SIFS = sinnesbehinderungsspezifische, überregionale interdisziplinäre Frühförderstellen
 
-_______________________________________________________________ **Interdisziplinäre Frühförderstelle / SIFS*** (Stempel, Unterschrift, Datum)
+_______________________________________________________________ **Interdisziplinäre Frühförderstelle / SIFS\*** (Stempel, Unterschrift, Datum)

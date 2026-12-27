@@ -1,231 +1,149 @@
-\|  |
-\|---|
+|  |
+|---|
 
-\|  |
-\|---|
+|  |
+|---|
 
-|  | **KASSENÄRZTLICHE  DEZERNAT DIGITALISIERUNG UND IT  8. DEZEMBER 2020   VERSION: 1.2.0  STATUS: IN KRAFT** |
+|  | **KASSENÄRZTLICHE  BUNDESVEREINIGUNG   DEZERNAT DIGITALISIERUNG UND IT IT IN DER ARZTPRAXIS   8. DEZEMBER 2020  VERSION: 1.2.0 STATUS: IN KRAFT** |
 |---|---|
 
-# FESTLEGUNG DER ARCHIV- UND  WECHSELSCHNITTSTELLE NACH § 371  ABS. 1 SGB V
+# FESTLEGUNG DER ARCHIV- UND WECHSELSCHNITTSTELLE NACH § 371 ABS. 1 SGB V
 
 ## [KBV_ITA_VGEX_FESTLEGUNG_AW_SST]
 
-BUNDESVEREINIGUNG   IT IN DER ARZTPRAXIS   Seite 1 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
+Seite 1 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
 
 
 ---
 
-## INHALT
-
-**1** **EINLEITUNG**
-
-**5**
-
-**2.** **UMSETZUNG DER ARCHIV- UND WECHSELSCHNITTSTELLE**
-
-**6**
-
-2.1 Einsatzzwecke
-
-7
-
-2.1.1 Wechsel des Praxisverwaltungssystems 7
-
-2.1.2 Archivierung der Daten des Praxisverwaltungssystems 7
-
-2.2 Abgrenzung der Schnittstelle 7
-
-**3.** **UMSETZUNG DER VERSION**
-
-**8**
-
-3.1 Fachliches Informationsmodell der Schnittstelle 9
-
-3.2 FHIR®-Definition
-
-10
-
-3.3 Begriffsbestimmungen und Dateinamen 10
-
-3.3.1 Ressourcen und Profile
-
-10
-
-3.3.2 Instanzen
-
-10
-
-3.3.3 Dateinamen für Profil, Extension, CodeSystem, ValueSet, NamingSystem 10
-
-3.4 FHIR®-Informationsmodell der Schnittstelle 11
-
-3.5 KBV-Profile
-
-12
-
-3.6 KBV-Extensions
-
-19
-
-3.7 KBV-CodeSystems
-
-22
-
-3.8 KBV-ValueSets
-
-25
-
-3.9 KBV-NamingSystems
-
-28
-
-3.10 KBV-Bundle
-
-29
-
-3.11 KBV-Bundles für Datenbereiche 29
-
-**4.** **ANFORDERUNGEN AN DIE PRAXISVERWALTUNGSSYSTEME**
-
-**30**
-
-4.1 Dateikonvention
-
-30
-
-4.2 Ordnerstruktur
-
-31
-
-4.2.1 Root-Element
-
-31
-
-4.2.2 Adressen
-
-32
-
-4.2.3 Anlage bzw. Dokumente
-
-32
-
-4.2.4 Behandlungsbausteine
-
-33
-
-4.2.5 Patientenakten
-
-33
-
-4.2.6 Termine
-
-34
-
-4.2.7 Sprechstundenbedarf
-
-34
-
-4.2.8 System
-
-35
-
-4.3 Datenbereiche der Schnittstelle 36
-
-4.3.1 Vollständig
-
-36
-
-4.3.2 Termine
-
-36
-
-4.3.3 Adressen
-
-36
-
-4.3.4 Behandlungsbausteine
-
-36
-
-4.3.5 Patientenakten
-
-37
-
-4.4 Export der Daten
-
-38
-
-4.5 Import der Daten
-
-39
-
-Seite 2 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2. 0 / 8. Dezember 2020
+- INHALT
+- **1 EINLEITUNG**
+- **5**
+- **2. UMSETZUNG DER ARCHIV- UND WECHSELSCHNITTSTELLE**
+- **6**
+- 2.1 Einsatzzwecke
+- 7
+- 2.1.1 Wechsel des Praxisverwaltungssystems 7
+- 2.1.2 Archivierung der Daten des Praxisverwaltungssystems 7
+- 2.2 Abgrenzung der Schnittstelle 7
+- **3. UMSETZUNG DER VERSION**
+- **8**
+- 3.1 Fachliches Informationsmodell der Schnittstelle 9
+- 3.2 FHIR®-Definition
+- 10
+- 3.3 Begriffsbestimmungen und Dateinamen 10
+- 3.3.1 Ressourcen und Profile
+- 10
+- 3.3.2 Instanzen
+- 10
+- 3.3.3 Dateinamen für Profil, Extension, CodeSystem, ValueSet, NamingSystem 10
+- 3.4 FHIR®-Informationsmodell der Schnittstelle 11
+- 3.5 KBV-Profile
+- 12
+- 3.6 KBV-Extensions
+- 19
+- 3.7 KBV-CodeSystems
+- 22
+- 3.8 KBV-ValueSets
+- 25
+- 3.9 KBV-NamingSystems
+- 28
+- 3.10 KBV-Bundle
+- 29
+- 3.11 KBV-Bundles für Datenbereiche 29
+- **4. ANFORDERUNGEN AN DIE PRAXISVERWALTUNGSSYSTEME**
+- **30**
+- 4.1 Dateikonvention
+- 30
+- 4.2 Ordnerstruktur
+- 31
+- 4.2.1 Root-Element
+- 31
+- 4.2.2 Adressen
+- 32
+- 4.2.3 Anlage bzw. Dokumente
+- 32
+- 4.2.4 Behandlungsbausteine
+- 33
+- 4.2.5 Patientenakten
+- 33
+- 4.2.6 Termine
+- 34
+- 4.2.7 Sprechstundenbedarf
+- 34
+- 4.2.8 System
+- 35
+- 4.3 Datenbereiche der Schnittstelle 36
+- 4.3.1 Vollständig
+- 36
+- 4.3.2 Termine
+- 36
+- 4.3.3 Adressen
+- 36
+- 4.3.4 Behandlungsbausteine
+- 36
+- 4.3.5 Patientenakten
+- 37
+- 4.4 Export der Daten
+- 38
+- 4.5 Import der Daten
+- 39
+
+Seite 2 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
 
 
 ---
 
-4.6 Verwendung der Schnittstelle 39
-
-4.7 Verschlüsselung, Komprimierung 39
-
-4.8 Aufbewahrung
-
-39
-
-**5.** **UMSETZUNG DER SYSTEMEIGENEN SCHNITTSTELLE**
-
-**40**
-
-5.1 Individualsoftware
-
-40
-
-**6.** **UMSETZUNGSFRIST**
-
-**40**
-
-**7.** **GÜLTIGKEIT**
-
-**40**
-
-**8.** **REFERENZIERTE DOKUMENTE**
-
-**41**
+| 4.6 | Verwendung der Schnittstelle |
+|---|---|
+| 4.7 | Verschlüsselung, Komprimierung |
+| 4.8 | Aufbewahrung |
+| **5.** | **UMSETZUNG DER SYSTEMEIGENEN SCHNITTSTELLE** |
+| 5.1 | Individualsoftware |
+| **6.** | **UMSETZUNGSFRIST** |
+| **7.** | **GÜLTIGKEIT** |
+| **8.** | **REFERENZIERTE DOKUMENTE** |
+- 39
+- 39
+- 39
+- **40**
+- 40
+- **40**
+- **40**
+- **41**
 
 Seite 3 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
 
 
 ---
 
-DOKUMENTENHISTORIE
+# DOKUMENTENHISTORIE
 
 | Version | Datum | Autor | Änderung | Begründung | Seite |
 |---|---|---|---|---|---|
-| 1.2.0 | 08.12.2020 |  | 1. 2. 3. 4. 5. 6. 7. | Harmonisierun | 5      8    40    40    12-28                19 &  28 |
+| 1.2.0 | 08.12.2020 |  | 1. Änderung der gesetzlichen Grundlage in § 371 und § 372 2. Umsetzung einer Basisversion in Kapitel 3 aufgenommen 3. Neues Kapitel 5 „Umsetzung der systemeigenen Schnittstelle“ eingefügt 4. Neue Kapitel 6 „Umsetzungsfrist“ und 7 „Gültigkeit“ eingefügt 5. Umstellung aller FHIR Ressourcen von STU3 auf R4. Dadurch Änderung aller Modelle und Ressourcen inkl. der Dateinamen von 74_* in KBV_*. 6. Div. kleinere redaktionelle Änderungen in den gelb markierten Kapitelüberschriften 7. Entfernen der Extension und Namingsystem für die VKNR | Harmonisierun g | 5   8  40  40  12-28        19 & 28 |
 
-Änderung der gesetzlichen Grundlage in § 371 und § 372 Umsetzung einer Basisversion in Kapitel 3 aufgenommen Neues Kapitel 5 „Umsetzung der systemeigenen Schnittstelle“ eingefügt Neue Kapitel 6 „Umsetzungsfrist“ und 7 „Gültigkeit“ eingefügt Umstellung aller FHIR Ressourcen von STU3 auf R4. Dadurch Änderung aller Modelle und Ressourcen inkl. der Dateinamen von 74_* in KBV_*. Div. kleinere redaktionelle Änderungen in den gelb markierten Kapitelüberschriften Entfernen der Extension und Namingsystem für die VKNR Seite 4 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
+Seite 4 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
 
 
 ---
 
 # 1 EINLEITUNG
 
-Nach § 371 Absatz 1 SGB V sind in informationstechnische Systeme der vertragsärztlichen Versorgung, die  zum Erheben, Verarbeiten und Nutzen von personenbezogenen Patientendaten eingesetzt werden, offene  und standardisierte Schnittstellen zu integrieren. Diese Schnittstellen sollen eine systemneutrale  Archivierung sowie die Übertragung von Patientendaten beim Systemwechsel ermöglichen. Die KBV ist zur  Festlegung dieser Schnittstellen gesetzlich nach § 372 Absatz 1 SGB V verpflichtet. Zusätzlich ist die KBV  gesetzlich verpflichtet, ein Zulassungsverfahren anzubieten, in dem die informationstechnischen Systeme die  korrekte Umsetzung der Schnittstelle gegenüber der KBV nachweisen.
+Nach § 371 Absatz 1 SGB V sind in informationstechnische Systeme der vertragsärztlichen Versorgung, die zum Erheben, Verarbeiten und Nutzen von personenbezogenen Patientendaten eingesetzt werden, offene und standardisierte Schnittstellen zu integrieren. Diese Schnittstellen sollen eine systemneutrale Archivierung sowie die Übertragung von Patientendaten beim Systemwechsel ermöglichen. Die KBV ist zur Festlegung dieser Schnittstellen gesetzlich nach § 372 Absatz 1 SGB V verpflichtet. Zusätzlich ist die KBV gesetzlich verpflichtet, ein Zulassungsverfahren anzubieten, in dem die informationstechnischen Systeme die korrekte Umsetzung der Schnittstelle gegenüber der KBV nachweisen.
 
-Aus technischer Sicht handelt es sich um eine Schnittstelle, welche im Rahmen der verschiedenen  Anwendungsfälle (Archivierung und Systemwechsel) zum Einsatz kommt und wird daher folgend im  Dokument als Schnittstelle bezeichnet.
+Aus technischer Sicht handelt es sich um eine Schnittstelle, welche im Rahmen der verschiedenen Anwendungsfälle (Archivierung und Systemwechsel) zum Einsatz kommt und wird daher folgend im Dokument als Schnittstelle bezeichnet.
 
-Des Weiteren wird im Folgenden der Begriff Praxisverwaltungssystem (PVS) für IT-Systeme in der  vertragsärztlichen Versorgung verwendet, welche für die primäre Speicherung personenbezogener  Patientendaten einer Arztpraxis vorgesehen sind. Dieses sind mindestens alle Systeme, die eine KVDT-Zulassung haben.
+Des Weiteren wird im Folgenden der Begriff Praxisverwaltungssystem (PVS) für IT-Systeme in der vertragsärztlichen Versorgung verwendet, welche für die primäre Speicherung personenbezogener Patientendaten einer Arztpraxis vorgesehen sind. Dieses sind mindestens alle Systeme, die eine KVDT-Zulassung haben.
 
-Der Umfang der Umsetzung der Schnittstelle richtet sich nach dem Entwicklungs- und Einsatzzweck des  Systems. Es werden die grundsätzlich unterschieden:
+Der Umfang der Umsetzung der Schnittstelle richtet sich nach dem Entwicklungs- und Einsatzzweck des Systems. Es werden die grundsätzlich unterschieden:
 
-- PVS, für die primäre Speicherung personenbezogener Patientendaten einer Arztpraxis (Kapitel 2, 3 und 4)
-- Individualsoftware (Kapitel 5)
+- › PVS, für die primäre Speicherung personenbezogener Patientendaten einer Arztpraxis (Kapitel 2, 3 und 4)
+- › Individualsoftware (Kapitel 5)
 
-```
--
--
-```
+\-
+
+\-
 
 Seite 5 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
 
@@ -234,15 +152,15 @@ Seite 5 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 3
 
 # 2. UMSETZUNG DER ARCHIV- UND WECHSELSCHNITTSTELLE
 
-Sowohl für Systemwechsel als auch Archivierung wird eine einheitliche, dateibasierte Schnittstelle auf FHIR®-Basis (Fast Healthcare Interoperability Resources) im XML-Format spezifiziert. Mit FHIR® kommt eine  zukunftsorientierte Technologie zum Einsatz, mit der die Interoperabilität zwischen den  Praxisverwaltungssystemen ermöglicht wird.
+Sowohl für Systemwechsel als auch Archivierung wird eine einheitliche, dateibasierte Schnittstelle auf FHIR®-Basis (Fast Healthcare Interoperability Resources) im XML-Format spezifiziert. Mit FHIR® kommt eine zukunftsorientierte Technologie zum Einsatz, mit der die Interoperabilität zwischen den Praxisverwaltungssystemen ermöglicht wird.
 
 Abbildung 1 Überblick
 
-Grundsätzlich muss das exportierende PVS 1 die in ihm vorliegenden Daten in die vorgegebene Struktur der  Schnittstelle generieren. Dabei werden die PVS-Daten (Patientenakten/ Behandlungsdokumentation,  Termine, Adresse usw.) in FHIR®-Ressourcen überführt. Dokumente, die im PVS 1 vorliegen, bleiben im  Ursprungsformat enthalten und werden in diesem Format über die Schnittstelle transportiert. Sowohl die  FHIR®-Dateien als auch die exportierten Dokumente sind in einer vorgegebenen Ordnerstruktur abzulegen.
+Grundsätzlich muss das exportierende PVS 1 die in ihm vorliegenden Daten in die vorgegebene Struktur der Schnittstelle generieren. Dabei werden die PVS-Daten (Patientenakten/ Behandlungsdokumentation, Termine, Adresse usw.) in FHIR®-Ressourcen überführt. Dokumente, die im PVS 1 vorliegen, bleiben im Ursprungsformat enthalten und werden in diesem Format über die Schnittstelle transportiert. Sowohl die FHIR®-Dateien als auch die exportierten Dokumente sind in einer vorgegebenen Ordnerstruktur abzulegen.
 
-Bei einem Systemwechsel importiert das PVS 2 die Daten aus den FHIR®-Dateien und übernimmt diese, wenn  immer möglich in strukturierter Form. Die Dokumente wie z. B. Bilder, PDFs sind zu übernehmen und für eine  mögliche Nachbearbeitung bzw. Zuordnung im Zielsystem anzuzeigen.
+Bei einem Systemwechsel importiert das PVS 2 die Daten aus den FHIR®-Dateien und übernimmt diese, wenn immer möglich in strukturierter Form. Die Dokumente wie z. B. Bilder, PDFs sind zu übernehmen und für eine mögliche Nachbearbeitung bzw. Zuordnung im Zielsystem anzuzeigen.
 
-Bei der Archivierung werden die FHIR®-Dateien und Dokumente der Schnittstelle auf den entsprechenden  Datenträgern (Festplatte, CD, DVD etc.) abgelegt und können von dort eingesehen werden.
+Bei der Archivierung werden die FHIR®-Dateien und Dokumente der Schnittstelle auf den entsprechenden Datenträgern (Festplatte, CD, DVD etc.) abgelegt und können von dort eingesehen werden.
 
 Seite 6 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
 
@@ -255,29 +173,29 @@ Mit der Schnittstelle werden die im nachfolgenden skizzierten Einsatzzwecke unte
 
 ### 2.1.1 Wechsel des Praxisverwaltungssystems
 
-Die Schnittstelle ermöglicht den Datenexport aus einem Praxisverwaltungssystem in eine maschinenlesbare,  strukturierte und vom Praxisverwaltungssystem unabhängige Struktur. Über die Schnittstelle kann sowohl  die Gesamtheit als auch eine Teilmenge der Informationen aus dem Praxisverwaltungssystem exportiert  werden. Die Teilmenge der Daten kann beispielsweise auf Basis von Patientendaten oder  Behandlungszeiträumen selektiert werden.
+Die Schnittstelle ermöglicht den Datenexport aus einem Praxisverwaltungssystem in eine maschinenlesbare, strukturierte und vom Praxisverwaltungssystem unabhängige Struktur. Über die Schnittstelle kann sowohl die Gesamtheit als auch eine Teilmenge der Informationen aus dem Praxisverwaltungssystem exportiert werden. Die Teilmenge der Daten kann beispielsweise auf Basis von Patientendaten oder Behandlungszeiträumen selektiert werden.
 
-Auf Basis der exportierten Struktur ermöglicht die Schnittstelle den Import dieser Daten, in ein anderes  Praxisverwaltungssystem. Beim Import muss immer der gesamte exportierte Umfang der Schnittstelle  berücksichtigt werden.
+Auf Basis der exportierten Struktur ermöglicht die Schnittstelle den Import dieser Daten, in ein anderes Praxisverwaltungssystem. Beim Import muss immer der gesamte exportierte Umfang der Schnittstelle berücksichtigt werden.
 
 ### 2.1.2 Archivierung der Daten des Praxisverwaltungssystems
 
-Die Schnittstelle ermöglicht den Datenexport aus einem Praxisverwaltungssystems in eine vom  Praxisverwaltungssystem unabhängige und menschenlesbare Form u.A. als PDF-Datei, welche auf einer  maschinenlesbaren Struktur aufbaut. Steht nach Beendigung der Tätigkeit als Behandelnder bpsw. kein PVS  für Auskünfte, die die Dokumentaionspflicht nach gemäß § 630f BGB betreffen, zur Verfügung, kann dies  mittels dem erzeugten menschenlesbaren PDF erfolgen.
+Die Schnittstelle ermöglicht den Datenexport aus einem Praxisverwaltungssystems in eine vom Praxisverwaltungssystem unabhängige und menschenlesbare Form u.A. als PDF-Datei, welche auf einer maschinenlesbaren Struktur aufbaut. Steht nach Beendigung der Tätigkeit als Behandelnder bpsw. kein PVS für Auskünfte, die die Dokumentaionspflicht nach gemäß § 630f BGB betreffen, zur Verfügung, kann dies mittels dem erzeugten menschenlesbaren PDF erfolgen.
 
-Über die Schnittstelle kann sowohl die Gesamtheit als auch eine Teilmenge der Informationen aus dem  Praxisverwaltungssystem exportiert werden. Die Teilmenge der Daten kann beispielsweise auf Basis von  Patientendaten oder Behandlungszeiträumen selektiert werden.
+Über die Schnittstelle kann sowohl die Gesamtheit als auch eine Teilmenge der Informationen aus dem Praxisverwaltungssystem exportiert werden. Die Teilmenge der Daten kann beispielsweise auf Basis von Patientendaten oder Behandlungszeiträumen selektiert werden.
 
-Grundsätzlich erfolgt die Archivierung als Export der Datei auf ein Speichermedium ohne den Import in ein  anderes oder das gleiche PVS. Ein Import der archivierten Struktur in ein leeres PVS wäre unter Umständen  möglich, ist aber nicht primärer Einsatzzweck.
+Grundsätzlich erfolgt die Archivierung als Export der Datei auf ein Speichermedium ohne den Import in ein anderes oder das gleiche PVS. Ein Import der archivierten Struktur in ein leeres PVS wäre unter Umständen möglich, ist aber nicht primärer Einsatzzweck.
 
 ## 2.2  ABGRENZUNG DER SCHNITTSTELLE
 
-Es wird davon ausgegangen, dass die Schnittstelle nicht als dauerhafter Kommunikationsweg zwischen zwei  Praxisverwaltungssystemen etabliert wird, sondern nur für den Systemwechsel eingesetzt wird.
+Es wird davon ausgegangen, dass die Schnittstelle nicht als dauerhafter Kommunikationsweg zwischen zwei Praxisverwaltungssystemen etabliert wird, sondern nur für den Systemwechsel eingesetzt wird.
 
 Die Schnittstelle ist nicht als Ersatz eines Systembackups des PVS konzipiert.
 
 Die revisionssichere Aufbewahrung der exportierten Dateien ist nicht Bestandteil der Schnittstelle.
 
-Inhalt der Schnittstelle sind nur solche Informationen und Dokumente, die sich in der Hoheit des  exportierenden PVS befinden. Hinsichtlich der im PVS verwalteten Dokumente bedeutet dies, sobald das PVS  Ablageort und Ablagestruktur der Dokumente bestimmt und verwaltet, sind diese Dokumente Teil der  vorliegenden Schnittstelle.
+Inhalt der Schnittstelle sind nur solche Informationen und Dokumente, die sich in der Hoheit des exportierenden PVS befinden. Hinsichtlich der im PVS verwalteten Dokumente bedeutet dies, sobald das PVS Ablageort und Ablagestruktur der Dokumente bestimmt und verwaltet, sind diese Dokumente Teil der vorliegenden Schnittstelle.
 
-Bei der Nutzung der Schnittstelle im Rahmen des Einsatzszenarios „Wechsel des Praxisverwaltungssystems“  wird davon ausgegangen, dass der Import in ein leeres PVS ohne weitere Rahmenbindungen erfolgt. Beim  Import in ein bereits genutztes PVS muss zusätzliche eine Migration (Zusammenführen der Daten von  Behandelnden- und/oder Behandlungsdokumentation etc.) durchgeführt werden. Dies ist nicht Bestandteil  der vorliegenden Schnittstellenfestlegung.
+Bei der Nutzung der Schnittstelle im Rahmen des Einsatzszenarios „Wechsel des Praxisverwaltungssystems“ wird davon ausgegangen, dass der Import in ein leeres PVS ohne weitere Rahmenbindungen erfolgt. Beim Import in ein bereits genutztes PVS muss zusätzliche eine Migration (Zusammenführen der Daten von Behandelnden- und/oder Behandlungsdokumentation etc.) durchgeführt werden. Dies ist nicht Bestandteil der vorliegenden Schnittstellenfestlegung.
 
 Seite 7 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
 
@@ -286,13 +204,13 @@ Seite 7 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 3
 
 # 3. UMSETZUNG DER VERSION
 
-Die Hersteller müssen die Version 1.2.0 nicht vollständig bis zur Umsetzungsfrist nach Kapitel 6 umsetzen. Es  sind im ersten Schritt in der Basisversion die administrativen Profile verpflichtend (Markierung siehe Spalte  „Umsetzung zum“ Kapitel 3.5 umzusetzen. Die verpflichtenden Profile der Basisversion sind vollständig mit  allen Elementen, Extensions, ValueSets, CodeSets und NamingSystems umzusetzen. Dieser Funktionsumfang  wird nach Erreichen der Umsetzungsfrist sukzessive durch die KBV erweitert. Eine erneute Zertifizierung ist  nicht notwendig.
+Die Hersteller müssen die Version 1.2.0 nicht vollständig bis zur Umsetzungsfrist nach Kapitel 6 umsetzen. Es sind im ersten Schritt in der Basisversion die administrativen Profile verpflichtend (Markierung siehe Spalte „Umsetzung zum“ Kapitel 3.5 umzusetzen. Die verpflichtenden Profile der Basisversion sind vollständig mit allen Elementen, Extensions, ValueSets, CodeSets und NamingSystems umzusetzen. Dieser Funktionsumfang wird nach Erreichen der Umsetzungsfrist sukzessive durch die KBV erweitert. Eine erneute Zertifizierung ist nicht notwendig.
 
-Hintergrund dieser Vorgehensweise ist der enorme Umfang der Schnittstelle mit einer neuen Technologie.  Nicht alle Hersteller können diese im definierten Umfang im vorgegebenen Zeitrahmen vollständig umsetzen.  Dieses Vorgehen lehnt sich auch die Vorgaben der anderen Sektoren an, die ein stufenweises Vorgehen der  Schnittstellen wählen werden.
+Hintergrund dieser Vorgehensweise ist der enorme Umfang der Schnittstelle mit einer neuen Technologie. Nicht alle Hersteller können diese im definierten Umfang im vorgegebenen Zeitrahmen vollständig umsetzen. Dieses Vorgehen lehnt sich auch die Vorgaben der anderen Sektoren an, die ein stufenweises Vorgehen der Schnittstellen wählen werden.
 
-Dadurch das ggf. bei der Umsetzung einer Basisversion nicht alle Informationen strukturiert abgebildet  werden können, sind diese zwingend als Anlage im ursprünglichen Format oder als PDF bereitzustellen.
+Dadurch das ggf. bei der Umsetzung einer Basisversion nicht alle Informationen strukturiert abgebildet werden können, sind diese zwingend als Anlage im ursprünglichen Format oder als PDF bereitzustellen.
 
-Die Elemente mit der FHIR-Eigenschaft "mustSupport" müssen bei der Umsetzung des geringeren  Funktionsumfangs nur für die Elemente die die verpflichtenden Profile betreffen implementiert werden.  Werden weitere optionale Profile umgesetzt sind die Elemente die mit "mustSupport" gekennzeichnet sind  immer umzusetzen.
+Die Elemente mit der FHIR-Eigenschaft "mustSupport" müssen bei der Umsetzung des geringeren Funktionsumfangs nur für die Elemente die die verpflichtenden Profile betreffen implementiert werden. Werden weitere optionale Profile umgesetzt sind die Elemente die mit "mustSupport" gekennzeichnet sind immer umzusetzen.
 
 Seite 8 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
 
@@ -301,61 +219,125 @@ Seite 8 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 3
 
 ## 3.1 FACHLICHES INFORMATIONSMODELL DER SCHNITTSTELLE
 
-In der Schnittstelle ist grundsätzlich die Gesamtheit der Informationsobjekte abgebildet, die für die primäre  Speicherung personenbezogener Patientendaten einer Arztpraxis vorliegen. Neben der Dokumentation der  Behandlung (z. B. gemäß § 630f BGB) und Abrechnungsdaten (z. B. gemäß § 295 SGB V) gehören dazu auch  die Patientenstamm-Daten, die KBV-Muster sowie die Inhalte möglicher Schnittstellen für den Austausch  bzw. die Dokumentation von speziellen Behandlungen wie z. B. DMPs. Des Weiteren werden die  administrativen Daten (Termine, Adressen, Behandlungsbausteine etc.) im Informationsmodell  berücksichtigt.
+In der Schnittstelle ist grundsätzlich die Gesamtheit der Informationsobjekte abgebildet, die für die primäre Speicherung personenbezogener Patientendaten einer Arztpraxis vorliegen. Neben der Dokumentation der Behandlung (z. B. gemäß § 630f BGB) und Abrechnungsdaten (z. B. gemäß § 295 SGB V) gehören dazu auch die Patientenstamm-Daten, die KBV-Muster sowie die Inhalte möglicher Schnittstellen für den Austausch bzw. die Dokumentation von speziellen Behandlungen wie z. B. DMPs. Des Weiteren werden die administrativen Daten (Termine, Adressen, Behandlungsbausteine etc.) im Informationsmodell berücksichtigt.
 
-Die erste Ebene des Informationsmodells kann der Abbildung 1 entnommen werden. Eine detaillierte  Darstellung des Informationsmodells befindet sich in [KBV_ITA_VGEX_Informationsmodell_AW_SST].
+Die erste Ebene des Informationsmodells kann der Abbildung 1 entnommen werden. Eine detaillierte Darstellung des Informationsmodells befindet sich in [KBV_ITA_VGEX_Informationsmodell_AW_SST].
 
-|  | 1 0..* |  | -enhält -wird abgerechnet |  |
-|---|---|---|---|---|
-| **Behandelnder** |  | **Begegnung/Hausbesuch** |  | **Abrechnung** |
-|  | -wird durchgeführt -führt |  | 1..* 0..* |  |
+-hat 1
+
+0..\*
+
+-enthält **Termin**
+
+**Patient**
+
+-findet statt
+
+0..\*
+
+0..\*
+
+1
+
+-zugeordnet
+
+| -zugeordnet | 0..* 0..1 |
+|---|---|
+
+1 -erfolgt an
+
+0..\* 0..\* -hat
+
+**Leistungsgenehmigung**
+
+**Krankenversicherungsverhältnis**
+
+0..1
+
+0..1
+
+0..\* -erhält
+
+0..\* -enthält
+
+1
+
+0..\*
+
+-enhält -wird abgerechnet
+
+-hat **Behandelnder**
+
+**Begegnung/Hausbesuch**
+
+**Abrechnung**
+
+-wird durchgeführt -führt
+
+1..\*
+
+0..\*
+
+0..\*
+
+-arbeiten
+
+| -arbeiten | 1..* |
+|---|---|
+| in | 0..* |
+
+-hat 0..\* 0..\* -finden statt
+
+0..\*
+
+**Ringversuchszertifikat** -arbeitet in 0..1 **Betriebsstätte**
+
+0..1
+
+-findet statt
 
 Abbildung 2 Ebene 1 des fachlichen Informationsmodells
 
--hat -enthält Te rmin Patie nt -findet statt -zugeordnet -erfolgt an -hat Leis tungsge hmigung Krankenversicherungsverhältnis 0..1 0..1 0..1 -erhält -enthält -hat -arbeiten -hat -finden statt Ringversuchszertifikat -arbeitet in 0..1 Betriebsstätte 0..1 -findet stattSeite 9 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
+Seite 9 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
 
 
 ---
 
 ## 3.2 FHIR®-DEFINITION
 
-Die FHIR®-Spezifikation definiert eine Reihe von Basis-Ressourcen, welche in verschiedenen Bereichen des  Gesundheitswesens eingesetzt werden können. Die FHIR®-Ressourcen und eine Zusammenstellung der  FHIR®-Notation spezifizierten Elemente befinden sich in der [FHIR®]-Spezifikation.
+Die FHIR®-Spezifikation definiert eine Reihe von Basis-Ressourcen, welche in verschiedenen Bereichen des Gesundheitswesens eingesetzt werden können. Die FHIR®-Ressourcen und eine Zusammenstellung der FHIR®-Notation spezifizierten Elemente befinden sich in der [FHIR®]-Spezifikation.
 
-Die Schnittstelle gemäß § 371 Absatz 1 SGB V wird mittels spezifischen KBV-Profilen definiert. D. h. es werden  die vorhandenen FHIR®-Ressourcen für die Schnittstelle angepasst und als KBV-Profile veröffentlicht.
+Die Schnittstelle gemäß § 371 Absatz 1 SGB V wird mittels spezifischen KBV-Profilen definiert. D. h. es werden die vorhandenen FHIR®-Ressourcen für die Schnittstelle angepasst und als KBV-Profile veröffentlicht.
 
-Eine wichtige Eigenschaft von Attributen in den KBV-Profilen bildet "must-support". Hierbei handelt es sich  um Attribute, welche unterstützt werden müssen, wenn das entsprechende FHIR®-Profil in der Schnittstelle  genutzt wird.
+Eine wichtige Eigenschaft von Attributen in den KBV-Profilen bildet "must-support". Hierbei handelt es sich um Attribute, welche unterstützt werden müssen, wenn das entsprechende FHIR®-Profil in der Schnittstelle genutzt wird.
 
-Die Elemente in den KBV-Profilen sowie deren Kardinalitäten, Datentypen und weitere Eigenschaften sind  [den FHIR®-XML-Definitionsdateien zu entnehmen. Diese sind zu finden unter:](ftp://ftp.kbv.de/ita-update/371-Schnittstellen/PVS-Archivierungs-Wechsel-Schnittstelle/)[ftp://ftp.kbv.de/ita-](ftp://ftp.kbv.de/ita-update/371-Schnittstellen/PVS-Archivierungs-Wechsel-Schnittstelle/) [update/371-Schnittstellen/PVS-Archivierungs-Wechsel-Schnittstelle/](ftp://ftp.kbv.de/ita-update/371-Schnittstellen/PVS-Archivierungs-Wechsel-Schnittstelle/)
-
-```
-[](ftp://ftp.kbv.de/ita-update/371-Schnittstellen/PVS-Archivierungs-Wechsel-Schnittstelle/)
-```
+Die Elemente in den KBV-Profilen sowie deren Kardinalitäten, Datentypen und weitere Eigenschaften sind den FHIR®-XML-Definitionsdateien zu entnehmen. Diese sind zu finden unter: [ftp://ftp.kbv.de/ita- update/371-Schnittstellen/PVS-Archivierungs-Wechsel-Schnittstelle/.](ftp://ftp.kbv.de/ita-update/371-Schnittstellen/PVS-Archivierungs-Wechsel-Schnittstelle/)
 
 ## 3.3 BEGRIFFSBESTIMMUNGEN UND DATEINAMEN
 
 ### 3.3.1 Ressourcen und Profile
 
-Alle für die Schnittstelle verwendeten übergeordneten FHIR®-Ressourcen (von HL7 International sowie HL7  Deutschland e. V.) werden in KBV-Profilen abgeleitet und ggf. zusätzlich mit FHIR®-Extensions erweitert.
+Alle für die Schnittstelle verwendeten übergeordneten FHIR®-Ressourcen (von HL7 International sowie HL7 Deutschland e. V.) werden in KBV-Profilen abgeleitet und ggf. zusätzlich mit FHIR®-Extensions erweitert.
 
 ### 3.3.2 Instanzen
 
-Die im Export erzeugten FHIR®-XML-Dateien mit den realen Daten, werden folgend als FHIR®-Instanzen  bezeichnet.
+Die im Export erzeugten FHIR®-XML-Dateien mit den realen Daten, werden folgend als FHIR®-Instanzen bezeichnet.
 
 ### 3.3.3 Dateinamen für Profil, Extension, CodeSystem, ValueSet, NamingSystem
 
 Die Dateinamen für die Elemente der FHIR®-Spezifikationsdateien setzen sich wie folgt zusammen:
 
-- Kürzel_Kategorie_Thema_Bezeichnung
+- › Kürzel_Kategorie_Thema_Bezeichnung
 
 **Bedeutung**
 
-- Kürzel - KBV (ist ein fester Wert)
-- Kategorie - PR (Profil), EX (Extension), VS (ValueSet), CS (CodeSystem) und NS (NamingSystem)
-- Thema - AW (steht für Archiv- und Wechselschnittstelle und ist ein fester Wert)
-- Bezeichnung - Bezeichnung der entsprechenden Fachlichkeit
+- › Kürzel - KBV (ist ein fester Wert)
+- › Kategorie - PR (Profil), EX (Extension), VS (ValueSet), CS (CodeSystem) und NS (NamingSystem)
+- › Thema - AW (steht für Archiv- und Wechselschnittstelle und ist ein fester Wert)
+- › Bezeichnung - Bezeichnung der entsprechenden Fachlichkeit
 
-\| **Beispiel:  ** Dateiname: KBV_PR_AW_System |
-\|---|
+| **Beispiel:**  Dateiname: KBV_PR_AW_System |
+|---|
 
 Seite 10 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
 
@@ -364,7 +346,7 @@ Seite 10 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 
 
 ## 3.4 FHIR®-INFORMATIONSMODELL DER SCHNITTSTELLE
 
-Das FHIR®-Informationsmodell bildet das fachliche Informationsmodell in der konkreten FHIR®-Struktur ab.  Eine detaillierte Darstellung des FHIR®- Informationsmodells befindet sich in [KBV_ITA_VGEX_FHIR-Informationsmodell_AW_SST].
+Das FHIR®-Informationsmodell bildet das fachliche Informationsmodell in der konkreten FHIR®-Struktur ab. Eine detaillierte Darstellung des FHIR®- Informationsmodells befindet sich in [KBV_ITA_VGEX_FHIR-Informationsmodell_AW_SST].
 
 Provenienz
 
@@ -372,21 +354,17 @@ Abbildung 3 Ebene 1 des FHIR-Informationsmodells
 
 Die Attribute in den Klassen bezeichnen Referenzen. Der Name des Attributs ist die Zielklasse.
 
-Die hier modellierten Profile werden beim Export in Form von einzelnen Dateien (Instanzen) im XML-Format  erzeugt. Die Beziehungen zu den anderen Instanzen werden in den Dateien durch URLs gehalten.
+Die hier modellierten Profile werden beim Export in Form von einzelnen Dateien (Instanzen) im XML-Format erzeugt. Die Beziehungen zu den anderen Instanzen werden in den Dateien durch URLs gehalten.
 
 **Begegnung**
 
-Begegnung:: **Behandlung_im_Auf** **trag_Überweisung(ServiceRequest)**
+Begegnung:: **Behandlung_im_Auftrag_Überweisung(ServiceRequest)**
 
--Patient Behandelnder -Betriebsstaette Medikament
+-Patient -Behandelnder -Betriebsstaette -Medikament
 
-Begegnung:: **Koerpergewicht(KBV-Basis), Koerpergroesse (KBV-Basis), Koerpertemperatur,** Begegnung:: **Dia**
+Begegnung:: **Koerpergewicht(KBV-Basis), Koerpergroesse (KBV-Basis), Koerpertemperatur,** **Hueftumfang,Bauchumfang,Raucherstatus,Puls,** Begegnung:: **Diagnose(Condition)**
 
--Patient
-
-**gnose(Condition)**
-
-**Hueftumfang,Bauchumfang,Raucherstatus,Puls,** **Blutdruck(Obse** **rva** **tion)**
+-Patient **Blutdruck(Observation)**
 
 -Patient
 
@@ -394,9 +372,9 @@ Begegnung:: **Koerpergewicht(KBV-Basis), Koerpergroesse (KBV-Basis), Koerpertemp
 
 Begegnung:: **Allergie(AllergyIntolerance)**
 
-Begegnung:: **Anamnese(Obse** **rva** **tion)**
+Begegnung:: **Anamnese(Observation)**
 
-Abrechnung Begegnung:: **Bef** **und(Obse** **rva** **tion)**
+Abrechnung Begegnung:: **Befund(Observation)**
 
 -Patient
 
@@ -404,47 +382,37 @@ Leistungsgenehmigung -Patient
 
 Begegnung:: **Ueberweisung_KH-Einweisung (ServiceRequest)**
 
--BehandelnderFunktion
+Begegnung:: **Notfall(ServiceRequest)** Begegnung:: **Abrechnung_vorläufig(Claim)**
 
-Begegnung:: **Notf** **all(ServiceRequest)** Begegnung:: **Abrechnung_vorläufig(Claim)**
+Sonstige:: **Abrechnung_Privat(Claim)** Sonstige:: **Abrechnung_BG(Claim)** Sonstige:: **Abrechnung_HzV_BesondereVersorgung_Selektiv(** **Claim)** Sonstige:: **Abrechnung_Vertragsaerztlich(Claim)**
 
-Sonstige:: **Abrechnung_Privat(Claim)** -Organisation
-
-Sonstige:: **Abrechnung_BG(Claim)** -Organisation
-
-Sonstige:: **Abrechnung_HzV_BesondereVersorgung_Selektiv(** **Claim)** Sonstige:: **Abrechnung_Vertragsaerztlich(Claim)**
-
-Sonstige:: **Leis** **tungsge** **ne** **hmigung_Heilmittel(Elig** **ibilityresponse)**
+Sonstige:: **Leistungsgenehmigung_Heilmittel(Eligibilityresponse)**
 
 -Betriebsstaette
 
-Behandelnder -Patient
+-BehandelnderFunktion -Behandelnder -Patient
 
--Organisation Betriebsstaette Betriebsstaette -Weiterbehandlung_durch -Patient Organisation
+-Organisation -Organisation -Betriebsstaette -Organisation -Betriebsstaette -Weiterbehandlung_durch -Patient
 
--Betriebsstaette Organisation
+Sonstige:: **Leistungsgenehmigung_Psychotherapie(Eligibilityresponse)**
 
--Behandelnder Patient -Patient -Weiterbehandlung_durch Patient
+-Organisation -Patient
 
-Patient
+-Betriebsstaette -Organisation
 
-Sonstige:: **Leis** **tungsge** **ne** **hmigung_Psychothe** **ra** **pie(Elig** **ibilityresponse)**
+-Patient -Behandelnder -Patient -Weiterbehandlung_durch -Patient -Behandelnder -Diagnose -Medikament -Patient
 
--Diagnos e Behandelnder
+Begegnung:: **Material_Sache(Device)**
 
--Medikament Patient
+Begegnung::Therapie(Procedure)
 
-Begegnung:: **Ma** **te** **rial_Sache(Device)**
+Sonstige:: **Leistungsanfrage_Psychotherapie(EligibilityRequest)** Sonstige:: **Leistungsanfrage_Heilmittel(EligibilityRequest)**
 
-Begegnung::Therapie(Proce dure)
-
-Sonstige:: **Leistungsanfrage_Psychothe** **ra** **pie(Elig** **ibilityRequest)** Sonstige:: **Leistungsanfrage_Heilmittel(Elig** **ibilityRequest)**
-
--Diagnos e Patient
+-Diagnose -Patient
 
 -Behandelnder
 
-Sonstige:: **Weite** **rbe** **ha** **ndlung_durch(ServiceRequest)**
+Sonstige:: **Weiterbehandlung_durch(ServiceRequest)**
 
 -Patient
 
@@ -452,29 +420,35 @@ Sonstige:: **Weite** **rbe** **ha** **ndlung_durch(ServiceRequest)**
 
 -Organisation -Betriebsstaette -Patient
 
-Begegnung:: **Untersuchung(Procedure)** Begegnung:: **Begegnung(Encounter)** -Patient -Behandelnder -Betriebsstaette -Diagnos e
+Begegnung:: **Untersuchung(Procedure)** Begegnung:: **Begegnung(Encounter)** -Patient -Behandelnder -Betriebsstaette -Diagnose
 
 Begegnung:: **Hausbesuch(Encounter)**
 
 -Patient
 
-Begegnung::Unf all(Condition) -Anamnese -Allergie -Patient
+Begegnung::Unfall(Condition) -Anamnese -Allergie
 
--Te rmin
+-Patient
+
+-Termin
 
 Sonstige:: **Ringversuchszertifikat(Device)**
 
-Begegnung:: **Me** **dikament(Medication)** Begegnung:: **Verordnung Arzneimittel(Medicationrequest)**
+Begegnung:: **Medikament(Medication)** Begegnung:: **Verordnung Arzneimittel(Medicationrequest)**
 
 Begegnung:: **Hausbesuch_Ort(Location)**
 
 -Patient
 
-Ringversuchs-Begegnung:: **Genetische Untersuchung(Procedure)**
+Ringversuchs-zertifikate
 
-zertifikate Begegnung:: **Verordnung Heilmittel(ServiceRequest)**
+Begegnung:: **Genetische Untersuchung(Procedure)**
 
--Patient -Vertragsaerztliche Abrechnung -Diagnos e -Patient
+Begegnung:: **Verordnung Heilmittel(ServiceRequest)**
+
+-Patient -Vertragsaerztliche Abrechnung
+
+-Diagnose -Patient
 
 -Privatabrechnung -HzV_BesondereVersorgung_Selektiv -BG-Abrechnung
 
@@ -486,7 +460,7 @@ Begegnung:: **Hilfsmittel(Device)** Begegnung:: **Verordnung Hilfsmittel(Service
 
 -Patient
 
-Sonstige:: **Krankenversicherungsverhaeltnis(Cove** **rage)**
+Sonstige:: **Krankenversicherungsverhaeltnis(Coverage)**
 
 Begegnung:: **Verordnung Arbeitsunfähigkeit(ServiceRequest)**
 
@@ -494,37 +468,35 @@ Begegnung:: **Ambulante_Operation(Procedure)**
 
 -Organisation
 
-Sonstige:: **Bez** **ugs** **pe** **rson(RelatedPerson)**
+Sonstige:: **Bezugsperson(RelatedPerson)**
 
 -Patient
 
 -Patient
 
-Begegnung:: **Kurgenehmigung, Kurverlaengerung(Elig** **ibilityResponse)** Begegnung:: **Kur_Antrag(Elig** **ibilityRequest)** Begegnung:: **Kur(Procedure)**
+Begegnung:: **Kurgenehmigung, Kurverlaengerung(EligibilityResponse)** Begegnung:: **Kur_Antrag(EligibilityRequest)** Begegnung:: **Kur(Procedure)**
 
-Begegnung:: **Impf** **ung(Immunization)**
+Begegnung:: **Impfung(Immunization)**
 
 Krankenversicherungsverhaeltnis
 
--Krankenversicherungsverhaeltnis -Patient
+-Krankenversicherungsverhaeltnis
+
+-Patient
 
 -Patient
 
 -Begegnung
 
-Begegnung:: **Krankenbefoederung_Bef** **Location)** **oe** **rde** **rungsmittel_Loka** **tion(** Begegnung:: **Krankenbefoederung_Bef** **oe** **rde** **rungsmittel(Device)**
+Begegnung:: **Krankenbefoederung_Befoerderungsmittel_Lokation(** **Location)** Begegnung:: **Krankenbefoederung_Befoerderungsmittel(Device)** Begegnung:: **Krankenbefoerderung, Krankenbefoerderung-** **42019(ServiceRequest)** -Patient
 
 -Patient
 
-Begegnung:: **Krankenbefoerderung, Krankenbefoerderung-** **42019(ServiceRequest)**
+Begegnung:: **Schwangerschaft(Observation)**
 
--Patient
+Sonstige:: **Vorsorgevollmacht(Consent )** Patient Sonstige:: **Dauermedikation (MedicationStatement)** -Organisation -Medikament -Bezugsperson
 
-Begegnung:: **Schwangerschaft(Obse** **rva** **tion)**
-
-Sonstige:: **Vorsorgevollmacht(Conse** **nt )** Patient Sonstige:: **Dauermedikation (Medica** **tionSta** **tement)** -Organisation -Medikament -Bezugsperson
-
-Sonstige:: **Notf** **allberechtigter(Conse** **nt )** Sonstige:: **Patie** **nt(** **nt)** Sonstige:: **Selektivvertrag(Contract)**
+Sonstige:: **Notfallberechtigter(Consent )** Sonstige:: **Patient(Patient)** Sonstige:: **Selektivvertrag(Contract)**
 
 -Bezugsperson
 
@@ -532,7 +504,7 @@ Sonstige:: **Notf** **allberechtigter(Conse** **nt )** Sonstige:: **Patie** **nt
 
 -Organisation
 
-Begegnung:: **Krebsfrueherkennung_Frauen_Auf** **trag(ServiceRequest)**
+Begegnung:: **Krebsfrueherkennung_Frauen_Auftrag(ServiceRequest)**
 
 -Behandelnder
 
@@ -540,69 +512,71 @@ Begegnung:: **Krebsfrueherkennung_Frauen_Auf** **trag(ServiceRequest)**
 
 -Patient -Begegnung
 
-Sonstige:: **Patie** **ntenve** **rf** **üg** **ung(Conse** **nt )**
+Sonstige:: **Patientenverfügung(Consent )**
 
-Sonstige:: **Gesundheitspass(DocumentReference)** Sonstige::Anlage(DocumentReference) -Bezugsperson -Person
+Sonstige:: **Gesundheitspass(DocumentReference)**
 
-Termin Begegnung:: **Krebsfrueherkennung_Frauen_Gynaekologische_Operation(**
+Begegnung:: **Krebsfrueherkennung_Frauen_Gynaekologische_Operation(**
 
 -Patient
+
+Sonstige::Anlage(DocumentReference) -Bezugsperson -Person
+
+Termin
 
 -Patient **Procedure)**
 
 -Begegnung -Betriebsstaette
 
-Sonstige:: **Te** **rmin(Appointment)**
+Sonstige:: **Termin(Appointment)**
 
-Begegnung:: **Krebsfrueherkennung_Bef** **und_Rektum_Kolon(Obse** **rva** **tion)**
+Begegnung:: **Krebsfrueherkennung_Befund_Rektum_Kolon(Observation)**
 
--Abrechnung_BG _HzV_BesondereVersorgung_Selektiv -Organisation
+-Abrechnung_BG -Abrechnung_HzV_BesondereVersorgung_Selektiv -Organisation
 
 Sonstige:: **Betriebsstaette_Ort(Location)**
 
-Begegnung:: **Krebsfrueherkennung_Frauen_Anamese_Diverse(** **Obse** **rva** **tion)**
+Begegnung:: **Krebsfrueherkennung_Frauen_Anamese_Diverse(** **Observation)**
 
--Abrechnung_privat
+-Abrechnung_privat -Abrechnung_vertragsaerztlich -Behandlungsbaustein_Textvorlage -Patient
 
--Behandlungsbaustein_Te xtvorlage _vertragsaerztlich -Patient
+-Observation_Anamnese -Observation_Bauchumfang
 
--Observation_Anamnese _Bauchumfang
+Begegnung:: **Krebsfrueherkennung_Frauen_Anamese_Hormonanwendung(**
 
-Begegnung:: **Krebsfrueherkennung_Frauen_Anamese_Hormona** **nwe** **ndung(**
+Begegnung:: **Krebsfrueherkennung_Maenner_Auftrag(ServiceRequest)**
 
-Begegnung:: **Krebsfrueherkennung_Ma** **enne** **r_Auf** **trag(ServiceRequest)**
+-Observation_Befund -Observation_Blutdruck
 
--Observation_Befund _Blutdruck
+**Observation)**
 
-**Obse** **rva** **tion)**
+Begegnung:: **Krebsfrüherkennung_Männer(Composition)** -Observation_Hueftumfang -Observation_Koerpergewicht -Patient
 
-Begegnung:: **Krebsfrüherkennung_Mä** **nner(Composition)** -Observation_Hueftumfang _Koerpergewicht -Patient
-
-Begegnung:: **Krebsfrueherkennung_Ma** **enne** **r_Anamese_Diverse(**
+Begegnung:: **Krebsfrueherkennung_Maenner_Anamese_Diverse(**
 
 -Patient -Behandelnder
 
--Observation_Koerpergroesse _Koerpertemperatur
+-Observation_Koerpergroesse -Observation_Koerpertemperatur
 
-Begegnung:: **Krebsfrueherkennung_Frauen_Bef** **und_Diverse(**
+Begegnung:: **Krebsfrueherkennung_Frauen_Befund_Diverse(**
 
-**Obse** **rva** **tion)** -Blutdruck
+**Observation)** -Blutdruck
 
--Observation_Puls _Raucherstatus Sonstige:: **Behandlungsbaustein_Definition(PlanDefinition)** Sonstige:: **Behandlungsbaustein_Baustein_Dia** **OM** **IM_G_Code, Sonstige(ActivityDefinition)** **gnose, Leistungsziffer,**
+-Observation_Puls -Observation_Raucherstatus Sonstige:: **Behandlungsbaustein_Definition(PlanDefinition)** Sonstige:: **Behandlungsbaustein_Baustein_Diagnose, Leistungsziffer,** **OMIM_G_Code, Sonstige(ActivityDefinition)**
 
--Patient **Obse** **rva** **tion)**
+-Patient **Observation)**
 
 Begegnung:: **Krebsfrüherkennung_Frauen(Composition)**
 
--Observation_Schwangers chaft -Diagnos e
+-Observation_Schwangerschaft -Diagnose
 
-Begegnung:: **Krebsfrueherkennung_Frauen_Bef** **und_Diverse_Ab30 (** -Patient -Blutdruck
+Begegnung:: **Krebsfrueherkennung_Frauen_Befund_Diverse_Ab30 (** -Patient -Blutdruck
 
-Begegnung:: **Krebsfrueherkennung_Ma** **Obse** **rva** **tion)** **enne** **r_Bef** **und_Diverse(**
+Begegnung:: **Krebsfrueherkennung_Maenner_Befund_Diverse(** **Observation)**
 
--Allergie -Behandlung_im_Auftrag_Ueberweisung -Unf all
+-Allergie -Behandlung_im_Auftrag_Ueberweisung -Unfall
 
--Patient **Obse** **rva** **tion)**
+-Patient **Observation)**
 
 -Ueberweisung_KH-Einweisung -Notfall
 
@@ -610,13 +584,13 @@ Sonstige:: **Behandlungsbaustein_Baustein_Verordnung(ActivityDefinition)** -Ther
 
 Sonstige:: **Betriebsstaette(Organization)**
 
-Begegnung:: **Krebsfrueherkennung_Frauen_Gynaekologische_Dia** **Obse** **rva** **tion)** **gnose(**
+Begegnung:: **Krebsfrueherkennung_Frauen_Gynaekologische_Diagnose(** **Observation)**
 
--Verordnung_Arbeitsunfa ehigkeit _Arzneimittel -Patient
+-Verordnung_Arbeitsunfaehigkeit -Verordnung_Arzneimittel
 
--Verordnung_Heilmittel
+-Patient
 
--Kur _Hilfsmittel
+-Verordnung_Heilmittel -Verordnung_Hilfsmittel -Kur
 
 Sonstige:: **Behandlungsbaustein_Baustein_Textvorlage(**
 
@@ -624,43 +598,41 @@ Sonstige:: **Behandlungsbaustein_Baustein_Textvorlage(**
 
 **ActivityDefinition)**
 
--Krebsfrueherkennung_Frauen
-
--Haus bes uch _Maenner
+-Krebsfrueherkennung_Frauen -Krebsfrueherkennung_Maenner -Hausbesuch
 
 Sonstige:: **Anforderung_Sprechstundenbedarf(SupplyRequest)** -Genetische_untersuchung -Ambulante_Operation_Genereal
 
 -Behandelnder -Ringversuchszertifikat -Medikament
 
-Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Bef** **Obse** **rva** **tion)** **und_Diverse(**
+Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Befund_Diverse(** **Observation)**
 
 Sonstige:: **Behandelnder(Practitioner)** Sonstige:: **BehandeldnerFunktion(PractitionerRole)**
 
-Betriebsstätte Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Bef** **e_Zellen(Obse** **rva** **tion)** **und_Endozervikal**
+Betriebsstätte Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Befund_Endozervikal** **e_Zellen(Observation)**
 
-Begegnung:: **Krebsfrueherkennung_Frauen_Auf** **trag_2020 (ServiceRequest)**
+Begegnung:: **Krebsfrueherkennung_Frauen_Auftrag_2020 (ServiceRequest)**
 
 Behandelnder -Patient
 
-Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Bef** **und_Gruppe(**
+Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Befund_Gruppe(**
 
 -Begegnung
 
-**Obse** **rva** **tion)**
+**Observation)**
 
-Begegnung:: **Krebsfrueherkennung_Frauen_HPV_Testergebnis_2020 (Obse** **rva** **tion)**
+Begegnung:: **Krebsfrueherkennung_Frauen_HPV_Testergebnis_2020 (Observation)**
 
-Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Bef** **und_Bemerkungen(**
+Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Befund_Bemerkungen(**
 
 -Patient
 
 **Oberservation)**
 
-Begegnung:: **Zytologischer_Bef** **und(DiagnosticReport)**
+Begegnung:: **Zytologischer_Befund(DiagnosticReport)**
 
-Begegnung:: **Krebsfrueherkennung_Frauen_HPV_Impf** **ung_2020 (Obse** **rva** **tion)**
+Begegnung:: **Krebsfrueherkennung_Frauen_HPV_Impfung_2020 (Observation)**
 
-Sonstige:: **Prove** **nienz(Prove** **na** **nce)**
+Sonstige:: **Provenienz(Provenance)**
 
 Sonstige:: **Personen(Person)** Sonstige:: **Organisation(Organization)**
 
@@ -668,13 +640,15 @@ Sonstige:: **Personen(Person)** Sonstige:: **Organisation(Organization)**
 
 -Behandelnder Sonstige:: **Mitarbeiter(Practitioner)**
 
-Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Bef** **und_Kontrolle(**
+Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Befund_Kontrolle(**
 
-Begegnung:: -Betriebsstaette -...
+Begegnung:: **Krebsfrüherkennung_Frauen_2020 (Composition)**
 
-**Krebsfrüherkennung_Frauen_2020 (Composition)**
+-Betriebsstaette -...
 
-**Obse** **rva** **tion)**
+Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Befund_Kontrolle_na**
+
+**Observation)**
 
 -Patient -Blutdruck
 
@@ -682,45 +656,49 @@ Begegnung:: -Betriebsstaette -...
 
 Begegnung:: **Krebsfrueherkennung_Frauen_Gynaekologische_Operation(** **Procedure)**
 
--Jedes KBV-Profil*
+-Jedes KBV-Profil\*
 
-Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Bef** **ch_EntzuendungsBehandlung(Obse** **rva** **tion)** **und_Kontrolle_na**
+Adressbuch
 
-Begegnung:: **Krebsfrueherkennung_Frauen_Anamese_Diverse(** **Obse** **rva**
+**ch_EntzuendungsBehandlung(Observation)**
 
-Adressbuch -Patient **tion)**
+Begegnung:: **Krebsfrueherkennung_Frauen_Anamese_Diverse(**
 
-Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Bef** **und_Kontrolle_na** **ch_Freitext(Obse** **rva** **tion)**
+Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Befund_Kontrolle_na**
 
-Begegnung:: **Krebsfrueherkennung_Frauen_Anamese_Hormona** **nwe** **ndung(**
+-Patient **Observation)**
 
-Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Bef** **und_Kontrolle_na**
+**ch_Freitext(Observation)**
 
--Patient **Obse** **rva** **tion)**
+Begegnung:: **Krebsfrueherkennung_Frauen_Anamese_Hormonanwendung(**
 
-**ch_Oe** **strogenBe** **ha** **ndlung(Obse** **rva** **tion)**
+Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Befund_Kontrolle_na**
 
-Begegnung:: **Krebsfrueherkennung_Frauen_Bef** **und_Diverse(**
+-Patient **Observation)**
 
-Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Bef** **und_histologisch**
+**ch_OestrogenBehandlung(Observation)**
 
-Begegnung:: **Zytologischer_Bef** **und_2020 (DiagnosticReport)**
+Begegnung:: **Krebsfrueherkennung_Frauen_Befund_Diverse(**
 
--Patient **Obse** **rva** **tion)**
+Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Befund_histologisch**
 
-*In der Klasse Provenienz wird nicht jede Klasse als Attribut explizit aufgeführt,  **e_Kla** **erung(Obse** **rva** **tion)**
+Begegnung:: **Zytologischer_Befund_2020 (DiagnosticReport)**
+
+-Patient **Observation)**
+
+\*In der Klasse Provenienz wird nicht jede Klasse als Attribut explizit aufgeführt, **e_Klaerung(Observation)**
 
 jedoch könnte jedes beliebige KBV-Profil referenziert werden.
 
--Patient
+Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Befund_Empfehlung(Se** **rviceRequest)**
 
-Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Bef** **rviceRequest)** **und_Empfehlung(Se** Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Bef** **Obse** **rva** **tion)** **und_Gruppe(**
+Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Befund_Gruppe(** **Observation)** -Patient
 
-Begegnung:: **Krebsfrueherkennung_Frauen_HPV_Testergebnis_2020 (Obse** **rva** **tion)** Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Bef** **und_Diverse(** -Patient
+Begegnung:: **Krebsfrueherkennung_Frauen_HPV_Testergebnis_2020 (Observation)** Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Befund_Diverse(** -Patient
 
-**Obse** **rva** **tion)**
+**Observation)**
 
-Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Bef** **Oberservation)** **und_Bemerkungen(** Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Bef** **e_Zellen(Obse** **rva** **tion)** **und_Endozervikal**
+Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Befund_Bemerkungen(** **Oberservation)** Begegnung:: **Krebsfrueherkennung_Frauen_Zytologischer_Befund_Endozervikal** **e_Zellen(Observation)**
 
 Seite 11 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
 
@@ -729,174 +707,174 @@ Seite 11 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 
 
 ## 3.5 KBV-PROFILE
 
-Die KBV-Profile geben Auskunft darüber, wie die Elemente und mit welchen Erweiterungen sowie  Einschränkungen diese zu verwenden sind. Die Identifikation der KBV-Profile erfolgt durch die Angabe einer  kanonischen URI.
+Die KBV-Profile geben Auskunft darüber, wie die Elemente und mit welchen Erweiterungen sowie Einschränkungen diese zu verwenden sind. Die Identifikation der KBV-Profile erfolgt durch die Angabe einer kanonischen URI.
 
 | Name | URI | Umsetzung (zum) |
 |---|---|---|
-| KBV_PR_AW_Abrechnung_BG | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Abr | Optional |
-| KBV_PR_AW_Abrechnung_HzV | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Abr | Optional |
-| KBV_PR_AW_Abrechnung_priv | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Abr | Optional |
-| KBV_PR_AW_Abrechnung_vert | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Abr | Verpflichtung |
-| KBV_PR_AW_Abrechnung_vorl | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Abr | 06.06.2021 |
-| KBV_PR_AW_Allergie | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Aller | Optional |
-| KBV_PR_AW_Ambulante_Oper | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Amb | Optional |
-| KBV_PR_AW_Ambulante_Oper | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Amb | Optional |
-| KBV_PR_AW_Anforderung_Spr | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Anfo | Optional |
-| KBV_PR_AW_Anlage | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Anla | 06.06.2021 |
-| KBV_PR_AW_Begegnung | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Beg | 06.06.2021 |
-| KBV_PR_AW_Behandelnder | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Beh | 06.06.2021 |
-| KBV_PR_AW_BehandelnderFun | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Beh | 06.06.2021 |
-| KBV_PR_AW_Behandlung_im_ | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Beh | Optional |
-| KBV_PR_AW_Behandlungsbaus | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Beh | Optional |
-| KBV_PR_AW_Behandlungsbaus | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Beh | Optional |
-| KBV_PR_AW_Behandlungsbaus | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Beh | Optional |
+| KBV_PR_AW_Abrechnung_BG | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Abr echnung_BG](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Abrechnung_BG) | Optional |
+| KBV_PR_AW_Abrechnung_HzV _BesondereVersorgung_Selekti v | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Abr echnung_HzV_BesondereVersorgung_Selektiv](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Abrechnung_HzV_BesondereVersorgung_Selektiv) | Optional |
+| KBV_PR_AW_Abrechnung_priv at | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Abr echnung_privat](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Abrechnung_privat) | Optional |
+| KBV_PR_AW_Abrechnung_vert ragsaerztlich | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Abr echnung_vertragsaerztlich](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Abrechnung_vertragsaerztlich) | Verpflichtung geplant zur nächsten Version |
+| KBV_PR_AW_Abrechnung_vorl aeufig | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Abr echnung_vorlaeufig](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Abrechnung_vorlaeufig) | 06.06.2021 |
+| KBV_PR_AW_Allergie | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Aller gie](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Allergie) | Optional |
+| KBV_PR_AW_Ambulante_Oper ation | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Amb ulante_Operation](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Ambulante_Operation) | Optional |
+| KBV_PR_AW_Ambulante_Oper ation_General | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Amb ulante_Operation_General](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Ambulante_Operation_General) | Optional |
+| KBV_PR_AW_Anforderung_Spr echstundenbedarf | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Anfo rderung_Sprechstundenbedarf](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Anforderung_Sprechstundenbedarf) | Optional |
+| KBV_PR_AW_Anlage | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Anla ge](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Anlage) | 06.06.2021 |
+| KBV_PR_AW_Begegnung | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Beg egnung](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Begegnung) | 06.06.2021 |
+| KBV_PR_AW_Behandelnder | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Beh andelnder](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Behandelnder) | 06.06.2021 |
+| KBV_PR_AW_BehandelnderFun ktion | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Beh andelnderFunktion](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_BehandelnderFunktion) | 06.06.2021 |
+| KBV_PR_AW_Behandlung_im_ Auftrag_Ueberweisung | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Beh andlung_im_Auftrag_Ueberweisung](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Behandlung_im_Auftrag_Ueberweisung) | Optional |
+| KBV_PR_AW_Behandlungsbaus tein_Definition | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Beh andlungsbaustein_Definition](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Behandlungsbaustein_Definition) | Optional |
+| KBV_PR_AW_Behandlungsbaus tein_Diagnose | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Beh andlungsbaustein_Diagnose](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Behandlungsbaustein_Diagnose) | Optional |
+| KBV_PR_AW_Behandlungsbaus tein_Leistungsziffern | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Beh andlungsbaustein_Leistungsziffern](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Behandlungsbaustein_Leistungsziffern) | Optional |
 
-_BesondereVersorgung_Selekti at ragsaerztlich aeufig ation ation_General echstundenbedarf ktion Auftrag_Ueberweisung tein_Definition tein_Diagnose tein_Leistungsziffern echnung_HzV_BesondereVersorgung_Selektiv echnung_privat echnung_vertragsaerztlich geplant zur nächsten Version echnung_vorlaeufig ulante_Operation ulante_Operation_General rderung_Sprechstundenbedarf andelnderFunktion andlung_im_Auftrag_Ueberweisung andlungsbaustein_Definition andlungsbaustein_Diagnose andlungsbaustein_LeistungsziffernSeite 12 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
+Seite 12 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
 
 
 ---
 
 | Name | URI | Umsetzung (zum) |
 |---|---|---|
-| KBV_PR_AW_Behandlungsbaus | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Beh | Optional |
-| KBV_PR_AW_Behandlungsbaus | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Beh | Optional |
-| KBV_PR_AW_Behandlungsbaus | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Beh | Optional |
-| KBV_PR_AW_Behandlungsbaus | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Beh | Optional |
-| KBV_PR_AW_Betriebsstaette | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Betr | 06.06.2021 |
-| KBV_PR_AW_Betriebsstaette_ | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Betr | Optional |
-| KBV_PR_AW_Bezugsperson | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Bez | Verpflichtung |
-| KBV_PR_AW_Dauermedikation | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Dau | Optional |
-| KBV_PR_AW_Diagnose | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Diag | Optional |
-| KBV_PR_AW_Genetische_Unte | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Gen | Optional |
-| KBV_PR_AW_Gesundheitspass | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Ges | Optional |
-| KBV_PR_AW_Hausbesuch | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Hau | Optional |
-| KBV_PR_AW_Hausbesuch_Ort | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Hau | Optional |
-| KBV_PR_AW_Hersteller_Softwa | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Hers | 06.06.2021 |
-| KBV_PR_AW_Hilfsmittel | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Hilfs | Optional |
-| KBV_PR_AW_Impfung | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Impf | Optional |
-| KBV_PR_AW_Krankenbefoerde | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kran | Optional |
-| KBV_PR_AW_Krankenbefoerde | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kran | Optional |
-| KBV_PR_AW_Krankenbefoerde | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kran | Optional |
+| KBV_PR_AW_Behandlungsbaus tein_OMIMCode | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Beh andlungsbaustein_OMIMCode](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Behandlungsbaustein_OMIMCode) | Optional |
+| KBV_PR_AW_Behandlungsbaus tein_Sonstige | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Beh andlungsbaustein_Sonstige](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Behandlungsbaustein_Sonstige) | Optional |
+| KBV_PR_AW_Behandlungsbaus tein_Textvorlage | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Beh andlungsbaustein_Textvorlage](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Behandlungsbaustein_Textvorlage) | Optional |
+| KBV_PR_AW_Behandlungsbaus tein_Verordnung | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Beh andlungsbaustein_Verordnung](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Behandlungsbaustein_Verordnung) | Optional |
+| KBV_PR_AW_Betriebsstaette | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Betr iebsstaette](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Betriebsstaette) | 06.06.2021 |
+| KBV_PR_AW_Betriebsstaette_ Ort | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Betr iebsstaette_Ort](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Betriebsstaette_Ort) | Optional |
+| KBV_PR_AW_Bezugsperson | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Bez ugsperson](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Bezugsperson) | Verpflichtung geplant zur nächsten Version |
+| KBV_PR_AW_Dauermedikation | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Dau ermedikation](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Dauermedikation) | Optional |
+| KBV_PR_AW_Diagnose | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Diag nose](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Diagnose) | Optional |
+| KBV_PR_AW_Genetische_Unte rsuchung | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Gen etische_Untersuchung](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Genetische_Untersuchung) | Optional |
+| KBV_PR_AW_Gesundheitspass | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Ges undheitspass](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Gesundheitspass) | Optional |
+| KBV_PR_AW_Hausbesuch | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Hau sbesuch](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Hausbesuch) | Optional |
+| KBV_PR_AW_Hausbesuch_Ort | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Hau sbesuch_Ort](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Hausbesuch_Ort) | Optional |
+| KBV_PR_AW_Hersteller_Softwa re | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Hers teller_Software](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Hersteller_Software) | 06.06.2021 |
+| KBV_PR_AW_Hilfsmittel | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Hilfs mittel](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Hilfsmittel) | Optional |
+| KBV_PR_AW_Impfung | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Impf ung](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Impfung) | Optional |
+| KBV_PR_AW_Krankenbefoerde rung | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kran kenbefoerderung](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krankenbefoerderung) | Optional |
+| KBV_PR_AW_Krankenbefoerde rung_42019 | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kran kenbefoerderung_42019](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krankenbefoerderung_42019) | Optional |
+| KBV_PR_AW_Krankenbefoerde rung_Befoerderungsmittel | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kran kenbefoerderung_Befoerderungsmittel](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krankenbefoerderung_Befoerderungsmittel) | Optional |
 
-tein_OMIMCode tein_Sonstige tein_Textvorlage tein_Verordnung rsuchung rung rung_42019 rung_Befoerderungsmittel andlungsbaustein_OMIMCode andlungsbaustein_Sonstige andlungsbaustein_Textvorlage andlungsbaustein_Verordnung iebsstaette_Ort geplant zur nächsten Version etische_Untersuchung teller_Software kenbefoerderung kenbefoerderung_42019 kenbefoerderung_BefoerderungsmittelSeite 13 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
-
-
----
-
-| Name | URI | Umsetzung (zum) |
-|---|---|---|
-| KBV_PR_AW_Krankenversicher | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kran | Verpflichtung |
-| KBV_PR_AW_Krebsfrueherkenn | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb | Optional |
-| KBV_PR_AW_Krebsfrueherkenn | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb | Optional |
-| KBV_PR_AW_Krebsfrueherkenn | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb | Optional |
-| KBV_PR_AW_Krebsfrueherkenn | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb | Optional |
-| KBV_PR_AW_Krebsfrueherkenn | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb | Optional |
-| KBV_PR_AW_Krebsfrueherkenn | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb | Optional |
-| KBV_PR_AW_Krebsfrueherkenn | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb | Optional |
-| KBV_PR_AW_Krebsfrueherkenn | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb | Optional |
-| KBV_PR_AW_Krebsfrueherkenn | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb | Optional |
-| KBV_PR_AW_Krebsfrueherkenn | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb | Optional |
-| KBV_PR_AW_Krebsfrueherkenn | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb | Optional |
-| KBV_PR_AW_Krebsfrueherkenn | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb | Optional |
-| KBV_PR_AW_Krebsfrueherkenn | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb | Optional |
-| KBV_PR_AW_Krebsfrueherkenn | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb | Optional |
-| KBV_PR_AW_Krebsfrueherkenn | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb | Optional |
-
-ungsverhaeltnis ung_Befund_Rektum_Kolon ung_Frauen ung_Frauen_2020 ung_Frauen_Anamese_Diverse ung_Frauen_Anamnese_Hormo nanwendung ung_Frauen_Anamnese_Hormo nanwendung_2020 ung_Frauen_Auftrag ung_Frauen_Auftrag_2020 ung_Frauen_Befund_Diverse ung_Frauen_Befund_Diverse_A b30 ung_Frauen_Gynaekologische_ Diagnose ung_Frauen_Gynaekologische_ Operation ung_Frauen_Zytologischer_Bef und ung_Frauen_Zytologischer_Bef und_2020 ung_Frauen_Zytologischer_Em pfehlung kenversicherungsverhaeltnis sfrueherkennung_Befund_Rektum_Kolon sfrueherkennung_Frauen sfrueherkennung_Frauen_2020 sfrueherkennung_Frauen_Anamese_Diverse sfrueherkennung_Frauen_Anamnese_Hormonanwendun sfrueherkennung_Frauen_Anamnese_Hormonanwendun g_2020 sfrueherkennung_Frauen_Auftrag sfrueherkennung_Frauen_Auftrag_2020 sfrueherkennung_Frauen_Befund_Diverse sfrueherkennung_Frauen_Befund_Diverse_Ab30 sfrueherkennung_Frauen_Gynaekologische_Diagnose sfrueherkennung_Frauen_Gynaekologische_Operation sfrueherkennung_Frauen_Zytologischer_Befund sfrueherkennung_Frauen_Zytologischer_Befund_2020 sfrueherkennung_Frauen_Zytologischer_Befund_Empfehl geplant zur nächsten Version Seite 14 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
+Seite 13 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
 
 
 ---
 
 | Name | URI | Umsetzung (zum) |
 |---|---|---|
-| KBV_PR_AW_Krebsfrueherkenn | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb | Optional |
-| KBV_PR_AW_Krebsfrueherkenn | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb | Optional |
-| KBV_PR_AW_Krebsfrueherkenn | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb | Optional |
-| KBV_PR_AW_Krebsfrueherkenn | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb | Optional |
-| KBV_PR_AW_Krebsfrueherkenn | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb | Optional |
-| KBV_PR_AW_Krebsfrueherkenn | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb | Optional |
-| KBV_PR_AW_Krebsfrueherkenn | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb | Optional |
-| KBV_PR_AW_Krebsfrueherkenn | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb | Optional |
-| KBV_PR_AW_Krebsfrueherkenn | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb | Optional |
-| KBV_PR_AW_Krebsfrueherkenn | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb | Optional |
-| KBV_PR_AW_Krebsfrueherkenn | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb | Optional |
-| KBV_PR_AW_Krebsfrueherkenn | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb | Optional |
-| KBV_PR_AW_Krebsfrueherkenn | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb | Optional |
-| KBV_PR_AW_Krebsfrueherkenn | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb | Optional |
+| KBV_PR_AW_Krankenversicher ungsverhaeltnis | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kran kenversicherungsverhaeltnis](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krankenversicherungsverhaeltnis) | Verpflichtung geplant zur nächsten Version |
+| KBV_PR_AW_Krebsfrueherkenn ung_Befund_Rektum_Kolon | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb sfrueherkennung_Befund_Rektum_Kolon](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krebsfrueherkennung_Befund_Rektum_Kolon) | Optional |
+| KBV_PR_AW_Krebsfrueherkenn ung_Frauen | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb sfrueherkennung_Frauen](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krebsfrueherkennung_Frauen) | Optional |
+| KBV_PR_AW_Krebsfrueherkenn ung_Frauen_2020 | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb sfrueherkennung_Frauen_2020](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krebsfrueherkennung_Frauen_2020) | Optional |
+| KBV_PR_AW_Krebsfrueherkenn ung_Frauen_Anamese_Diverse | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb sfrueherkennung_Frauen_Anamese_Diverse](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krebsfrueherkennung_Frauen_Anamese_Diverse) | Optional |
+| KBV_PR_AW_Krebsfrueherkenn ung_Frauen_Anamnese_Hormo nanwendung | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb sfrueherkennung_Frauen_Anamnese_Hormonanwendun g](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krebsfrueherkennung_Frauen_Anamnese_Hormonanwendung) | Optional |
+| KBV_PR_AW_Krebsfrueherkenn ung_Frauen_Anamnese_Hormo nanwendung_2020 | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb sfrueherkennung_Frauen_Anamnese_Hormonanwendun g_2020](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krebsfrueherkennung_Frauen_Anamnese_Hormonanwendung_2020) | Optional |
+| KBV_PR_AW_Krebsfrueherkenn ung_Frauen_Auftrag | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb sfrueherkennung_Frauen_Auftrag](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krebsfrueherkennung_Frauen_Auftrag) | Optional |
+| KBV_PR_AW_Krebsfrueherkenn ung_Frauen_Auftrag_2020 | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb sfrueherkennung_Frauen_Auftrag_2020](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krebsfrueherkennung_Frauen_Auftrag_2020) | Optional |
+| KBV_PR_AW_Krebsfrueherkenn ung_Frauen_Befund_Diverse | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb sfrueherkennung_Frauen_Befund_Diverse](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krebsfrueherkennung_Frauen_Befund_Diverse) | Optional |
+| KBV_PR_AW_Krebsfrueherkenn ung_Frauen_Befund_Diverse_A b30 | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb sfrueherkennung_Frauen_Befund_Diverse_Ab30](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krebsfrueherkennung_Frauen_Befund_Diverse_Ab30) | Optional |
+| KBV_PR_AW_Krebsfrueherkenn ung_Frauen_Gynaekologische_ Diagnose | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb sfrueherkennung_Frauen_Gynaekologische_Diagnose](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krebsfrueherkennung_Frauen_Gynaekologische_Diagnose) | Optional |
+| KBV_PR_AW_Krebsfrueherkenn ung_Frauen_Gynaekologische_ Operation | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb sfrueherkennung_Frauen_Gynaekologische_Operation](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krebsfrueherkennung_Frauen_Gynaekologische_Operation) | Optional |
+| KBV_PR_AW_Krebsfrueherkenn ung_Frauen_Zytologischer_Bef und | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb sfrueherkennung_Frauen_Zytologischer_Befund](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krebsfrueherkennung_Frauen_Zytologischer_Befund) | Optional |
+| KBV_PR_AW_Krebsfrueherkenn ung_Frauen_Zytologischer_Bef und_2020 | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb sfrueherkennung_Frauen_Zytologischer_Befund_2020](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krebsfrueherkennung_Frauen_Zytologischer_Befund_2020) | Optional |
+| KBV_PR_AW_Krebsfrueherkenn ung_Frauen_Zytologischer_Em pfehlung | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb sfrueherkennung_Frauen_Zytologischer_Befund_Empfehl ung](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krebsfrueherkennung_Frauen_Zytologischer_Befund_Empfehlung) | Optional |
 
-ung_Frauen_Zytologischer_Bef sfrueherkennung_Frauen_Zytologischer_Befund_Diverse_ und_Diverse_2020 2020 ung_Frauen_Zytologischer_Bef sfrueherkennung_Frauen_Zytologischer_Befund_Bemerk und_Bemerkungen ungen ung_Frauen_Zytologischer_Bef sfrueherkennung_Frauen_Zytologischer_Befund_Diverse und_Diverse ung_Frauen_Zytologischer_Bef sfrueherkennung_Frauen_Zytologischer_Endozervikale_Z und_Endozervikale_Zellen ellen ung_Frauen_Zytologischer_Bef sfrueherkennung_Frauen_Zytologischer_Befund_Gruppe und_Gruppe ung_Frauen_Zytologischer_Bef sfrueherkennung_Frauen_Zytologischer_Befund_histologi und_histologische_Klaerung sche_Klaerung ung_Frauen_Zytologischer_Bef sfrueherkennung_Frauen_Zytologischer_Befund_Kontroll und_Kontrolle ung_Frauen_Zytologischer_Bef sfrueherkennung_Frauen_Zytologischer_Befund_Kontroll und_Kontrolle_nach_Entzuend e_nach_Entzuendungsbehandlung ungsbehandlung ung_Frauen_Zytologischer_Bef sfrueherkennung_Frauen_Zytologischer_Befund_Kontroll und_Kontrolle_nach_Freitext e_nach_Freitext ung_Frauen_Zytologischer_Bef sfrueherkennung_Frauen_Zytologischer_Befund_Kontroll und_Kontrolle_nach_Oestrogen e_nach_Oestrogenbehandlung behandlung ung_Frauen_HPV_HR_Impfung sfrueherkennung_Frauen_HPV_HR_Impfung_2020 _2020 ung_Frauen_HPV_HR_Testerge sfrueherkennung_Frauen_HPV_HR_Testergebnis_2020 bnis_2020 ung_Maenner sfrueherkennung_Maenner ung_Maenner_Anamnese_Dive sfrueherkennung_Maenner_Anamnese_Diverse rse Seite 15 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
-
-
----
-
-| Name | URI | Umsetzung (zum) |
-|---|---|---|
-| KBV_PR_AW_Krebsfrueherkenn | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb | Optional |
-| KBV_PR_AW_Krebsfrueherkenn | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb | Optional |
-| KBV_PR_AW_Kur | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kur | Optional |
-| KBV_PR_AW_Kur_Antrag | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kur_ | Optional |
-| KBV_PR_AW_Kur_Kurgenehmig | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kur_ | Optional |
-| KBV_PR_AW_Kur_Kurverlaenge | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kur_ | Optional |
-| KBV_PR_AW_Leistungsanfrage | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Leist | Optional |
-| KBV_PR_AW_Leistungsanfrage | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Leist | Optional |
-| KBV_PR_AW_Leistungsgenehmi | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Leist | Optional |
-| KBV_PR_AW_Leistungsgenehmi | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Leist | Optional |
-| KBV_PR_AW_Material_Sache | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Mat | Optional |
-| KBV_PR_AW_Medikament | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Med | Optional |
-| KBV_PR_AW_Mitarbeiter | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Mita | 06.06.2021 |
-| KBV_PR_AW_Notfall | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Notf | Optional |
-| KBV_PR_AW_Notfallbenachrich | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Notf | Optional |
-| KBV_PR_AW_Observation_Ana | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Obs | Optional |
-| KBV_PR_AW_Observation_Bau | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Obs | Optional |
-| KBV_PR_AW_Observation_Befu | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Obs | Optional |
-| KBV_PR_AW_Observation_Blut | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Obs | Optional |
-| KBV_PR_AW_Observation_Hue | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Obs | Optional |
-
-ung_Maenner_Auftrag ung_Maenner_Befund_Diverse rung _Heilmittel _Psychotherapie gung_Heilmittel gung_Psychotherapie tigter mnese chumfang nd druck ftumfang sfrueherkennung_Maenner_Auftrag sfrueherkennung_Maenner_Befund_Diverse Kurgenehmigung Kurverlaengerung ungsanfrage_Heilmittel ungsanfrage_Psychotherapie ungsgenehmigung_Heilmittel ungsgenehmigung_Psychotherapie allbenachrichtigter ervation_Anamnese ervation_Bauchumfang ervation_Befund ervation_Blutdruck ervation_HueftumfangSeite 16 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
+Seite 14 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
 
 
 ---
 
 | Name | URI | Umsetzung (zum) |
 |---|---|---|
-| KBV_PR_AW_Observation_Koer | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Obs | Optional |
-| KBV_PR_AW_Observation_Puls | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Obs | Optional |
-| KBV_PR_AW_Observation_Rau | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Obs | Optional |
-| KBV_PR_AW_Observation_Sch | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Obs | Optional |
-| KBV_PR_AW_Organisation | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Org | Optional |
-| KBV_PR_AW_Patient | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Pati | 06.06.2021 |
-| KBV_PR_AW_Patientenverfueg | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Pati | Optional |
-| KBV_PR_AW_Person | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Pers | Optional |
-| KBV_PR_AW_Provenienz | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Prov | 06.06.2021 |
-| KBV_PR_AW_Ringversuchszerti | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Ring | Optional |
-| KBV_PR_AW_Selektivvertrag | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Sele | Optional |
-| KBV_PR_AW_Stationaere_Beha | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Stati | Optional |
-| KBV_PR_AW_Termin | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Ter | Optional |
-| KBV_PR_AW_Therapie | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Ther | Optional |
-| KBV_PR_AW_Ueberweisung_K | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Ueb | Optional |
-| KBV_PR_AW_Unfall | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Unf | Optional |
-| KBV_PR_AW_Unfall_Ort | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Unf | Optional |
-| KBV_PR_AW_Untersuchung | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Unt | Optional |
-| KBV_PR_AW_Verordnung_Arbe | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Vero | Optional |
-| KBV_PR_AW_Verordnung_Arzn | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Vero | Optional |
+| KBV_PR_AW_Krebsfrueherkenn ung_Frauen_Zytologischer_Bef und_Diverse_2020 | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb sfrueherkennung_Frauen_Zytologischer_Befund_Diverse_ 2020](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krebsfrueherkennung_Frauen_Zytologischer_Befund_Diverse_2020) | Optional |
+| KBV_PR_AW_Krebsfrueherkenn ung_Frauen_Zytologischer_Bef und_Bemerkungen | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb sfrueherkennung_Frauen_Zytologischer_Befund_Bemerk ungen](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krebsfrueherkennung_Frauen_Zytologischer_Befund_Bemerkungen) | Optional |
+| KBV_PR_AW_Krebsfrueherkenn ung_Frauen_Zytologischer_Bef und_Diverse | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb sfrueherkennung_Frauen_Zytologischer_Befund_Diverse](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krebsfrueherkennung_Frauen_Zytologischer_Befund_Diverse) | Optional |
+| KBV_PR_AW_Krebsfrueherkenn ung_Frauen_Zytologischer_Bef und_Endozervikale_Zellen | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb sfrueherkennung_Frauen_Zytologischer_Endozervikale_Z ellen](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krebsfrueherkennung_Frauen_Zytologischer_Endozervikale_Zellen) | Optional |
+| KBV_PR_AW_Krebsfrueherkenn ung_Frauen_Zytologischer_Bef und_Gruppe | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb sfrueherkennung_Frauen_Zytologischer_Befund_Gruppe](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krebsfrueherkennung_Frauen_Zytologischer_Befund_Gruppe) | Optional |
+| KBV_PR_AW_Krebsfrueherkenn ung_Frauen_Zytologischer_Bef und_histologische_Klaerung | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb sfrueherkennung_Frauen_Zytologischer_Befund_histologi sche_Klaerung](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krebsfrueherkennung_Frauen_Zytologischer_Befund_histologische_Klaerung) | Optional |
+| KBV_PR_AW_Krebsfrueherkenn ung_Frauen_Zytologischer_Bef und_Kontrolle | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb sfrueherkennung_Frauen_Zytologischer_Befund_Kontroll e](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krebsfrueherkennung_Frauen_Zytologischer_Befund_Kontrolle) | Optional |
+| KBV_PR_AW_Krebsfrueherkenn ung_Frauen_Zytologischer_Bef und_Kontrolle_nach_Entzuend ungsbehandlung | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb sfrueherkennung_Frauen_Zytologischer_Befund_Kontroll e_nach_Entzuendungsbehandlung](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krebsfrueherkennung_Frauen_Zytologischer_Befund_Kontrolle_nach_Entzuendungsbehandlung) | Optional |
+| KBV_PR_AW_Krebsfrueherkenn ung_Frauen_Zytologischer_Bef und_Kontrolle_nach_Freitext | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb sfrueherkennung_Frauen_Zytologischer_Befund_Kontroll e_nach_Freitext](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krebsfrueherkennung_Frauen_Zytologischer_Befund_Kontrolle_nach_Freitext) | Optional |
+| KBV_PR_AW_Krebsfrueherkenn ung_Frauen_Zytologischer_Bef und_Kontrolle_nach_Oestrogen behandlung | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb sfrueherkennung_Frauen_Zytologischer_Befund_Kontroll e_nach_Oestrogenbehandlung](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krebsfrueherkennung_Frauen_Zytologischer_Befund_Kontrolle_nach_Oestrogenbehandlung) | Optional |
+| KBV_PR_AW_Krebsfrueherkenn ung_Frauen_HPV_HR_Impfung _2020 | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb sfrueherkennung_Frauen_HPV_HR_Impfung_2020](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krebsfrueherkennung_Frauen_HPV_HR_Impfung_2020) | Optional |
+| KBV_PR_AW_Krebsfrueherkenn ung_Frauen_HPV_HR_Testerge bnis_2020 | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb sfrueherkennung_Frauen_HPV_HR_Testergebnis_2020](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krebsfrueherkennung_Frauen_HPV_HR_Testergebnis_2020) | Optional |
+| KBV_PR_AW_Krebsfrueherkenn ung_Maenner | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb sfrueherkennung_Maenner](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krebsfrueherkennung_Maenner) | Optional |
+| KBV_PR_AW_Krebsfrueherkenn ung_Maenner_Anamnese_Dive rse | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb sfrueherkennung_Maenner_Anamnese_Diverse](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krebsfrueherkennung_Maenner_Anamnese_Diverse) | Optional |
 
-pertemperatur cherstatus wangerschaft fikat ndlung H-Einweisung itsunfaehigkeit eimittel ervation_Koerpertemperatur ervation_Raucherstatus ervation_Schwangerschaft entenverfuegung versuchszertifikat onaere_Behandlung erweisung_KH-Einweisung rdnung_Arbeitsunfaehigkeit rdnung_ArzneimittelSeite 17 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
+Seite 15 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
 
 
 ---
 
 | Name | URI | Umsetzung (zum) |
 |---|---|---|
-| KBV_PR_AW_Verordnung_Heil | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Vero | Optional |
-| KBV_PR_AW_Verordnung_Hilfs | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Vero | Optional |
-| KBV_PR_AW_Vorsorgevollmach | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Vors | Optional |
-| KBV_PR_AW_Weiterbehandlun | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Wei | Verpflichtung |
-| KBV_PR_AW_Report_Export | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Rep | 06.06.2021 |
-| KBV_PR_AW_Report_Import | https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Rep | 06.06.2021 |
+| KBV_PR_AW_Krebsfrueherkenn ung_Maenner_Auftrag | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb sfrueherkennung_Maenner_Auftrag](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krebsfrueherkennung_Maenner_Auftrag) | Optional |
+| KBV_PR_AW_Krebsfrueherkenn ung_Maenner_Befund_Diverse | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kreb sfrueherkennung_Maenner_Befund_Diverse](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Krebsfrueherkennung_Maenner_Befund_Diverse) | Optional |
+| KBV_PR_AW_Kur | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kur](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kur) | Optional |
+| KBV_PR_AW_Kur_Antrag | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kur_ Antrag](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kur_Antrag) | Optional |
+| KBV_PR_AW_Kur_Kurgenehmig ung | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kur_ Kurgenehmigung](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kur_Kurgenehmigung) | Optional |
+| KBV_PR_AW_Kur_Kurverlaenge rung | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kur_ Kurverlaengerung](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Kur_Kurverlaengerung) | Optional |
+| KBV_PR_AW_Leistungsanfrage _Heilmittel | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Leist ungsanfrage_Heilmittel](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Leistungsanfrage_Heilmittel) | Optional |
+| KBV_PR_AW_Leistungsanfrage _Psychotherapie | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Leist ungsanfrage_Psychotherapie](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Leistungsanfrage_Psychotherapie) | Optional |
+| KBV_PR_AW_Leistungsgenehmi gung_Heilmittel | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Leist ungsgenehmigung_Heilmittel](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Leistungsgenehmigung_Heilmittel) | Optional |
+| KBV_PR_AW_Leistungsgenehmi gung_Psychotherapie | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Leist ungsgenehmigung_Psychotherapie](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Leistungsgenehmigung_Psychotherapie) | Optional |
+| KBV_PR_AW_Material_Sache | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Mat erial_Sache](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Material_Sache) | Optional |
+| KBV_PR_AW_Medikament | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Med ikament](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Medikament) | Optional |
+| KBV_PR_AW_Mitarbeiter | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Mita rbeiter](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Mitarbeiter) | 06.06.2021 |
+| KBV_PR_AW_Notfall | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Notf all](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Notfall) | Optional |
+| KBV_PR_AW_Notfallbenachrich tigter | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Notf allbenachrichtigter](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Notfallbenachrichtigter) | Optional |
+| KBV_PR_AW_Observation_Ana mnese | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Obs ervation_Anamnese](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Observation_Anamnese) | Optional |
+| KBV_PR_AW_Observation_Bau chumfang | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Obs ervation_Bauchumfang](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Observation_Bauchumfang) | Optional |
+| KBV_PR_AW_Observation_Befu nd | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Obs ervation_Befund](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Observation_Befund) | Optional |
+| KBV_PR_AW_Observation_Blut druck | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Obs ervation_Blutdruck](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Observation_Blutdruck) | Optional |
+| KBV_PR_AW_Observation_Hue ftumfang | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Obs ervation_Hueftumfang](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Observation_Hueftumfang) | Optional |
+
+Seite 16 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
+
+
+---
+
+| Name | URI | Umsetzung (zum) |
+|---|---|---|
+| KBV_PR_AW_Observation_Koer pertemperatur | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Obs ervation_Koerpertemperatur](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Observation_Koerpertemperatur) | Optional |
+| KBV_PR_AW_Observation_Puls | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Obs ervation_Puls](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Observation_Puls) | Optional |
+| KBV_PR_AW_Observation_Rau cherstatus | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Obs ervation_Raucherstatus](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Observation_Raucherstatus) | Optional |
+| KBV_PR_AW_Observation_Sch wangerschaft | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Obs ervation_Schwangerschaft](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Observation_Schwangerschaft) | Optional |
+| KBV_PR_AW_Organisation | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Org anisation](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Organisation) | Optional |
+| KBV_PR_AW_Patient | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Pati ent](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Patient) | 06.06.2021 |
+| KBV_PR_AW_Patientenverfueg ung | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Pati entenverfuegung](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Patientenverfuegung) | Optional |
+| KBV_PR_AW_Person | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Pers on](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Person) | Optional |
+| KBV_PR_AW_Provenienz | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Prov enienz](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Provenienz) | 06.06.2021 |
+| KBV_PR_AW_Ringversuchszerti fikat | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Ring versuchszertifikat](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Ringversuchszertifikat) | Optional |
+| KBV_PR_AW_Selektivvertrag | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Sele ktivvertrag](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Selektivvertrag) | Optional |
+| KBV_PR_AW_Stationaere_Beha ndlung | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Stati onaere_Behandlung](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Stationaere_Behandlung) | Optional |
+| KBV_PR_AW_Termin | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Ter min](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Termin) | Optional |
+| KBV_PR_AW_Therapie | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Ther apie](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Therapie) | Optional |
+| KBV_PR_AW_Ueberweisung_K H-Einweisung | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Ueb erweisung_KH-Einweisung](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Ueberweisung_KH-Einweisung) | Optional |
+| KBV_PR_AW_Unfall | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Unf all](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Unfall) | Optional |
+| KBV_PR_AW_Unfall_Ort | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Unf all_Ort](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Unfall_Ort) | Optional |
+| KBV_PR_AW_Untersuchung | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Unt ersuchung](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Untersuchung) | Optional |
+| KBV_PR_AW_Verordnung_Arbe itsunfaehigkeit | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Vero rdnung_Arbeitsunfaehigkeit](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Verordnung_Arbeitsunfaehigkeit) | Optional |
+| KBV_PR_AW_Verordnung_Arzn eimittel | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Vero rdnung_Arzneimittel](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Verordnung_Arzneimittel) | Optional |
+
+Seite 17 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
+
+
+---
+
+| Name | URI | Umsetzung (zum) |
+|---|---|---|
+| KBV_PR_AW_Verordnung_Heil mittel | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Vero rdnung_Heilmittel](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Verordnung_Heilmittel) | Optional |
+| KBV_PR_AW_Verordnung_Hilfs mittel | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Vero rdnung_Hilfsmittel](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Verordnung_Hilfsmittel) | Optional |
+| KBV_PR_AW_Vorsorgevollmach t | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Vors orgevollmacht](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Vorsorgevollmacht) | Optional |
+| KBV_PR_AW_Weiterbehandlun g_durch | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Wei terbehandlung_durch](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Weiterbehandlung_durch) | Verpflichtung geplant zur nächsten Version |
+| KBV_PR_AW_Report_Export | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Rep ort_Export](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Report_Export) | 06.06.2021 |
+| KBV_PR_AW_Report_Import | [https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Rep ort_Import](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Report_Import) | 06.06.2021 |
 
 Tabelle 1 FHIR®-Profile der PVS-Archivierungs- und Wechselschnittstelle
 
-mittel rdnung_Heilmittel mittel rdnung_Hilfsmittel orgevollmacht g_durch terbehandlung_durch geplant zur nächsten Version Seite 18 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
+Seite 18 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
 
 
 ---
@@ -907,78 +885,78 @@ Mit den folgenden Extensions wurden notwendige Erweiterungen in den FHIR®-Profi
 
 | Name | Kanonische URL |
 |---|---|
-| KBV_EX_AW_Abrechnung_BG_Unfallbetrieb | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Abrec |
-| KBV_EX_AW_Abrechnungen_Item_Kontext | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Abrec |
-| KBV_EX_AW_Abrechnungen_spezielle_Abrechnu | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Abrec |
-| KBV_EX_AW_Abrechnung_vertragsaerztlich_Zusa | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Abrec |
-| KBV_EX_AW_Abrechnung_Kundennummer_Abre | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Abrec |
-| KBV_EX_AW_Abrechnungen_Mahnung | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Abrec |
-| KBV_EX_AW_Abrechnung_Sonstige_GOP | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Abrec |
-| KBV_EX_AW_Adressbuch_Anrede | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Adres |
-| KBV_EX_AW_Adressbuch_Schlusssatz | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Adres |
-| KBV_EX_AW_Adressbuchzuordnung | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Adres |
-| KBV_EX_AW_Allergie_Erfasser_Befund | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Allergi |
-| KBV_EX_AW_Ambulante_Operation_Zusatzinfo | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Ambu |
-| KBV_EX_AW_Begegnung_Spezielle_Begegnungsin | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Begeg |
-| KBV_EX_AW_Behandlungsbaustein_Contributor | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Behan |
-| KBV_EX_AW_Behandlungsbaustein_Verordnung_ | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Behan |
-| KBV_EX_AW_Diagnose_istDauerdiagnose | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Diagn |
-| KBV_EX_AW_Hausbesuch_Entfernungsinformatio | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Hausb |
-| KBV_EX_AW_istAbrechnungsrelevant | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_istAbr |
+| KBV_EX_AW_Abrechnung_BG_Unfallbetrieb | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Abrec hnung_BG_Unfallbetrieb](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Abrechnung_BG_Unfallbetrieb) |
+| KBV_EX_AW_Abrechnungen_Item_Kontext | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Abrec hnungen_Item_Kontext](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Abrechnungen_Item_Kontext) |
+| KBV_EX_AW_Abrechnungen_spezielle_Abrechnu ngsbegruendung | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Abrec hnungen_spezielle_Abrechnungsbegruendung](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Abrechnungen_spezielle_Abrechnungsbegruendung) |
+| KBV_EX_AW_Abrechnung_vertragsaerztlich_Zusa tzinformation | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Abrec hnung_vertragsaerztlich_Zusatzinformation](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Abrechnung_vertragsaerztlich_Zusatzinformation) |
+| KBV_EX_AW_Abrechnung_Kundennummer_Abre chungsdienst | [https://fhir.kbv.de/StructureDefinition/](https://fhir.kbv.de/StructureDefinition/)KBV_EX_AW_Abrec hnung_Kundennummer_Abrechungsdienst |
+| KBV_EX_AW_Abrechnungen_Mahnung | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Abrec hnungen_Mahnung |
+| KBV_EX_AW_Abrechnung_Sonstige_GOP | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Abrec hnung_Sonstige_GOP](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Abrechnung_Sonstige_GOP) |
+| KBV_EX_AW_Adressbuch_Anrede | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Adres sbuch_Anrede](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Adressbuch_Anrede) |
+| KBV_EX_AW_Adressbuch_Schlusssatz | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Adres sbuch_Schlusssatz](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Adressbuch_Schlusssatz) |
+| KBV_EX_AW_Adressbuchzuordnung | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Adres sbuchzuordnung](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Adressbuchzuordnung) |
+| KBV_EX_AW_Allergie_Erfasser_Befund | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Allergi e_Erfasser_Befund](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Allergie_Erfasser_Befund) |
+| KBV_EX_AW_Ambulante_Operation_Zusatzinfo | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Ambu lante_Operation_Zusatzinfo](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Ambulante_Operation_Zusatzinfo) |
+| KBV_EX_AW_Begegnung_Spezielle_Begegnungsin formationen | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Begeg nung_Spezielle_Begegnungsinformationen](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Begegnung_Spezielle_Begegnungsinformationen) |
+| KBV_EX_AW_Behandlungsbaustein_Contributor | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Behan dlungsbaustein_Contributor](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Behandlungsbaustein_Contributor) |
+| KBV_EX_AW_Behandlungsbaustein_Verordnung_ Typ | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Behan dlungsbaustein_Verordnung_Typ](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Behandlungsbaustein_Verordnung_Typ) |
+| KBV_EX_AW_Diagnose_istDauerdiagnose | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Diagn ose_istDauerdiagnose](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Diagnose_istDauerdiagnose) |
+| KBV_EX_AW_Hausbesuch_Entfernungsinformatio nen | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Hausb esuch_Entfernungsinformationen](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Hausbesuch_Entfernungsinformationen) |
+| KBV_EX_AW_istAbrechnungsrelevant | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_istAbr echnungsrelevant](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_istAbrechnungsrelevant) |
 
-ngsbegruendung tzinformation chungsdienst formationen Typ nen hnungen_spezielle_Abrechnungsbegruendung hnung_vertragsaerztlich_Zusatzinformation hnung_Kundennummer_Abrechungsdienst nung_Spezielle_Begegnungsinformationen dlungsbaustein_Verordnung_Typ esuch_EntfernungsinformationenSeite 19 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
-
-
----
-
-| Name | Kanonische URL |
-|---|---|
-| KBV_EX_AW_Krankenbefoederung_Befoerderung | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Krank |
-| KBV_EX_AW_Krankenbefoederung_Befoerderung | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Krank |
-| KBV_EX_AW_Krankenbefoederung_Befoerderung | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Krank |
-| KBV_EX_AW_Krankenbefoederung_Ort_Zusatzinf | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Krank |
-| KBV_EX_AW_Krankenbefoerderung_Performer_B | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Krank |
-| KBV_EX_AW_Krankenbefoerderung_ReasonCode | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Krank |
-| KBV_EX_AW_Krebsfrueherkennung_Auftrag_Zusa | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Krebsf |
-| KBV_EX_AW_Krebsfrueherkennung_Auftrag_Zusa | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Krebsf |
-| KBV_EX_AW_Kur_Antrag_Zusatzinfo | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Kur_A |
-| KBV_EX_AW_Kur_Zusatzinfo | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Kur_Z |
-| KBV_EX_AW_Patient_Adresse_Diskriminator | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Patien |
-| KBV_EX_AW_Patient_Aktuelle_Taetigkeit | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Patien |
-| KBV_EX_AW_Patient_KostenuebernahmeIgeL | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Patien |
-| KBV_EX_AW_Patient_Vsdm_Zusatzinformationen | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Patien |
-| KBV_EX_AW_Patient_Zusatzinformationen | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Patien |
-| KBV_EX_AW_Privatabrechnung_Kontoverbindung | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Privat |
-| KBV_EX_AW_Privatabrechnung_Rechnungsempfa | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Privat |
-| KBV_EX_AW_Privatabrechnung_Zusatzinformatio | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Privat |
-| KBV_EX_AW_Ringversuchszertifikat_Analyt-ID | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Ringv |
-
-smittel_med_fachliche_Betreuung smittel_med_technische_Ausstattung smittel_Start_Zielort egruednung tzinformation_2020 enger enbefoederung_Befoerderungsmittel_med_fachliche_Betr euung enbefoederung_Befoerderungsmittel_med_technische_Au sstattung enbefoederung_Befoerderungsmittel_Start_Zielort enbefoederung_Ort_Zusatzinformation enbefoerderung_Performer_Begruednung enbefoerderung_ReasonCode_Zusatz rueherkennung_Auftrag_Zusatzinformation rueherkennung_Auftrag_Zusatzinformation_2020 abrechnung_Rechnungsempfaenger abrechnung_ZusatzinformationenSeite 20 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
+Seite 19 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
 
 
 ---
 
 | Name | Kanonische URL |
 |---|---|
-| KBV_EX_AW_Ringversuchszertifikat_Anlage | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Ringv |
-| KBV_EX_AW_Ringversuchszertifikat_pnSD_UU | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Ringv |
-| KBV_EX_AW_Therapie_Dauertherapie | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Thera |
-| KBV_EX_AW_Ueberweisung_KH-Einweisung_AU- | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Ueber |
-| KBV_EX_AW_Ueberweisung_KH- | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Ueber |
-| KBV_EX_AW_Unfall_Zusatzinfo | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Unfall |
-| KBV_EX_AW_Anlage_Version | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Anlag |
-| KBV_EX_AW_Krankenbefoederung_Befoerderung | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Krank |
-| KBV_EX_AW_Krankenbefoerderung_Ambulante_ | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Krank |
-| KBV_EX_AW_Krankenbefoerderung_ICD10_42019 | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Krank |
-| KBV_EX_AW_Report_Import_Information | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Repor |
-| KBV_EX_AW_Verordnung_Arbeitsunfaehigkeit_Fe | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Veror |
-| KBV_EX_AW_Betriebsstaette_Hierarchie | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Betrie |
-| KBV_EX_AW_SKT_Zusatzangabe | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_SKT_Z |
-| KBV_EX_AW_Termin_Terminserie | https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Termi |
+| KBV_EX_AW_Krankenbefoederung_Befoerderung smittel_med_fachliche_Betreuung | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Krank enbefoederung_Befoerderungsmittel_med_fachliche_Betr euung](https://fhir.kbv.de/Profil/KBV_EX_AW_Krankenbefoederung_Befoerderungsmittel_med_fachliche_Betreuung) |
+| KBV_EX_AW_Krankenbefoederung_Befoerderung smittel_med_technische_Ausstattung | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Krank enbefoederung_Befoerderungsmittel_med_technische_Au sstattung](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Krankenbefoederung_Befoerderungsmittel_med_technische_Ausstattung) |
+| KBV_EX_AW_Krankenbefoederung_Befoerderung smittel_Start_Zielort | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Krank enbefoederung_Befoerderungsmittel_Start_Zielort](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Krankenbefoederung_Befoerderungsmittel_Start_Zielort) |
+| KBV_EX_AW_Krankenbefoederung_Ort_Zusatzinf ormation | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Krank enbefoederung_Ort_Zusatzinformation](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Krankenbefoederung_Ort_Zusatzinformation) |
+| KBV_EX_AW_Krankenbefoerderung_Performer_B egruednung | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Krank enbefoerderung_Performer_Begruednung](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Krankenbefoerderung_Performer_Begruednung) |
+| KBV_EX_AW_Krankenbefoerderung_ReasonCode _Zusatz | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Krank enbefoerderung_ReasonCode_Zusatz](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Krankenbefoerderung_ReasonCode_Zusatz) |
+| KBV_EX_AW_Krebsfrueherkennung_Auftrag_Zusa tzinformation | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Krebsf rueherkennung_Auftrag_Zusatzinformation](https://fhir.kbv.de/Profil/KBV_EX_AW_Krebsfrueherkennung_Auftrag_Zusatzinformation) |
+| KBV_EX_AW_Krebsfrueherkennung_Auftrag_Zusa tzinformation_2020 | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Krebsf rueherkennung_Auftrag_Zusatzinformation_2020](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Krebsfrueherkennung_Auftrag_Zusatzinformation_2020) |
+| KBV_EX_AW_Kur_Antrag_Zusatzinfo | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Kur_A ntrag_Zusatzinfo](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Kur_Antrag_Zusatzinfo) |
+| KBV_EX_AW_Kur_Zusatzinfo | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Kur_Z usatzinfo](https://fhir.kbv.de/Profil/KBV_EX_AW_Kur_Zusatzinfo) |
+| KBV_EX_AW_Patient_Adresse_Diskriminator | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Patien t_Adresse_Diskriminator](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Patient_Adresse_Diskriminator) |
+| KBV_EX_AW_Patient_Aktuelle_Taetigkeit | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Patien t_Aktuelle_Taetigkeit](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Patient_Aktuelle_Taetigkeit) |
+| KBV_EX_AW_Patient_KostenuebernahmeIgeL | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Patien t_KostenuebernahmeIgeL](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Patient_KostenuebernahmeIgeL) |
+| KBV_EX_AW_Patient_Vsdm_Zusatzinformationen | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Patien t_Vsdm_Zusatzinformationen](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Patient_Vsdm_Zusatzinformationen) |
+| KBV_EX_AW_Patient_Zusatzinformationen | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Patien t_Zusatzinformationen](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Patient_Zusatzinformationen) |
+| KBV_EX_AW_Privatabrechnung_Kontoverbindung | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Privat abrechnung_Kontoverbindung](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Privatabrechnung_Kontoverbindung) |
+| KBV_EX_AW_Privatabrechnung_Rechnungsempfa enger | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Privat abrechnung_Rechnungsempfaenger](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Privatabrechnung_Rechnungsempfaenger) |
+| KBV_EX_AW_Privatabrechnung_Zusatzinformatio nen | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Privat abrechnung_Zusatzinformationen](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Privatabrechnung_Zusatzinformationen) |
+| KBV_EX_AW_Ringversuchszertifikat_Analyt-ID | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Ringv ersuchszertifikat_Analyt-ID](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Ringversuchszertifikat_Analyt-ID) |
+
+Seite 20 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
+
+
+---
+
+| Name | Kanonische URL |
+|---|---|
+| KBV_EX_AW_Ringversuchszertifikat_Anlage | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Ringv ersuchszertifikat_Anlage](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Ringversuchszertifikat_Anlage) |
+| KBV_EX_AW_Ringversuchszertifikat_pnSD_UU | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Ringv ersuchszertifikat_pnSD_UU](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Ringversuchszertifikat_pnSD_UU) |
+| KBV_EX_AW_Therapie_Dauertherapie | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Thera pie_Dauertherapie](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Therapie_Dauertherapie) |
+| KBV_EX_AW_Ueberweisung_KH-Einweisung_AU-bis | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Ueber weisung_KH-Einweisung_AU-bis](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Ueberweisung_KH-Einweisung_AU-bis) |
+| KBV_EX_AW_Ueberweisung_KH-Einweisung_Operation | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Ueber weisung_KH-Einweisung_Operation](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Ueberweisung_KH-Einweisung_Operation) |
+| KBV_EX_AW_Unfall_Zusatzinfo | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Unfall _Zusatzinfo](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Unfall_Zusatzinfo) |
+| KBV_EX_AW_Anlage_Version | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Anlag e_Version](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Anlage_Version) |
+| KBV_EX_AW_Krankenbefoederung_Befoerderung smittel_Optionen_42019 | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Krank enbefoederung_Befoerderungsmittel_Optionen_42019](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Krankenbefoederung_Befoerderungsmittel_Optionen_42019) |
+| KBV_EX_AW_Krankenbefoerderung_Ambulante_ Operation_Operationsdatum | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Krank enbefoerderung_Ambulante_Operation_Operationsdatum](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Krankenbefoerderung_Ambulante_Operation_Operationsdatum) |
+| KBV_EX_AW_Krankenbefoerderung_ICD10_42019 | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Krank enbefoerderung_ICD10_42019](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Krankenbefoerderung_ICD10_42019) |
+| KBV_EX_AW_Report_Import_Information | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Repor t_Import_Information](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Report_Import_Information) |
+| KBV_EX_AW_Verordnung_Arbeitsunfaehigkeit_Fe ststellungsdatum | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Veror dnung_Arbeitsunfaehigkeit_Feststellungsdatum](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Verordnung_Arbeitsunfaehigkeit_Feststellungsdatum) |
+| KBV_EX_AW_Betriebsstaette_Hierarchie | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Betrie bsstaette_Hierarchie](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Betriebsstaette_Hierarchie) |
+| KBV_EX_AW_SKT_Zusatzangabe | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_SKT_Z usatzangabe](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_SKT_Zusatzangabe) |
+| [KBV_EX_AW_Termin_Terminserie](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Termin_Terminserie) | [https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Termi n_Terminserie](https://fhir.kbv.de/StructureDefinition/KBV_EX_AW_Termin_Terminserie) |
 
 Tabelle 2 FHIR®-Extensions der PVS-Archivierungs- und Wechselschnittstelle
 
-bis Einweisung_Operation smittel_Optionen_42019 Operation_Operationsdatum ststellungsdatum weisung_KH-Einweisung_AU-bis weisung_KH-Einweisung_Operation enbefoederung_Befoerderungsmittel_Optionen_42019 enbefoerderung_Ambulante_Operation_Operationsdatum dnung_Arbeitsunfaehigkeit_FeststellungsdatumSeite 21 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
+Seite 21 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
 
 
 ---
@@ -989,161 +967,158 @@ Die CodeSystems definieren, welche Codes festgelegt wurden und was diese bedeute
 
 | Name Code System | Kanonische URL |
 |---|---|
-| Abrechnung_Art | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Abrechnung_Art |
-| Auslagenart | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Abrechnung_Auslagenart |
-| Identifiertyp | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Abrechnung_Identifiertyp |
-| Abrechnung_Information_Kat | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Abrechnung_Information_ |
-| Abrechnung_Item_Kategorie | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Abrechnung_Item_Katego |
-| Abrechnung_Mahnung | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Abrechnung_Mahnung |
-| Koerperkenngroessen | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Koerperkenngroessen |
-| Anlage_Identifiertyp | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Anlage_Identifiertyp |
-| Anlagetyp | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Anlagetyp |
-| Arzneimittelart | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Arzneimittelart |
-| Befundart | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Befundart |
-| Behandlungsbaustein_Baustei | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Behandlungsbaustein_Bau |
-| Behandlungsbaustein_Verord | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Behandlungsbaustein_Ver |
-| Blutdruck_Typen | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Blutdruck_Typen |
-| Diagnoseart | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Diagnoseart |
-| Diagnosekategorie | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Diagnosekategorie |
-| Entschaedigungsart | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Entschaedigungsart |
-| Gebuehrenordnung | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Gebuehrenordnung |
-| Gesundheitspass_Typ | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Gesundheitspass_Typ |
-| Besuchszonen | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Hausbesuch_Besuchszone |
-| Hilfsmittel_Hilfsmittelart | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Hilfsmittel_Hilfsmittelart |
-| Kostentraeger- | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Kostentraeger- |
-| Krankenbefoederung_Befoerd | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krankenbefoederung_Befo |
-| Krankenbefoerderung_Befoer | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krankenbefoerderung_Bef |
+| Abrechnung_Art | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Abrechnung_Art](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Abrechnung_Art) |
+| Auslagenart | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Abrechnung_Auslagenart](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Abrechnung_Auslagenart) |
+| Identifiertyp | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Abrechnung_Identifiertyp](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Abrechnung_Identifiertyp) |
+| Abrechnung_Information_Kat egorie | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Abrechnung_Information_ Kategorie](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Abrechnung_Information_Kategorie) |
+| Abrechnung_Item_Kategorie | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Abrechnung_Item_Katego rie](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Abrechnung_Item_Kategorie) |
+| Abrechnung_Mahnung | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Abrechnung_Mahnung](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Abrechnung_Mahnung) |
+| Koerperkenngroessen | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Koerperkenngroessen](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Koerperkenngroessen) |
+| Anlage_Identifiertyp | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Anlage_Identifiertyp](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Anlage_Identifiertyp) |
+| Anlagetyp | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Anlagetyp](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Anlagetyp) |
+| Arzneimittelart | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Arzneimittelart](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Arzneimittelart) |
+| Befundart | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Befundart](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Befundart) |
+| Behandlungsbaustein_Baustei ne | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Behandlungsbaustein_Bau steine](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Behandlungsbaustein_Bausteine) |
+| Behandlungsbaustein_Verord nung_Typ | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Behandlungsbaustein_Ver ordnung_Typ](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Behandlungsbaustein_Verordnung_Typ) |
+| Blutdruck_Typen | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Blutdruck_Typen](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Blutdruck_Typen) |
+| Diagnoseart | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Diagnoseart](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Diagnoseart) |
+| Diagnosekategorie | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Diagnosekategorie](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Diagnosekategorie) |
+| Entschaedigungsart | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Entschaedigungsart](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Entschaedigungsart) |
+| Gebuehrenordnung | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Gebuehrenordnung](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Gebuehrenordnung) |
+| Gesundheitspass_Typ | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Gesundheitspass_Typ](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Gesundheitspass_Typ) |
+| Besuchszonen | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Hausbesuch_Besuchszone n](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Hausbesuch_Besuchszonen) |
+| Hilfsmittel_Hilfsmittelart | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Hilfsmittel_Hilfsmittelart](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Hilfsmittel_Hilfsmittelart) |
+| Kostentraeger-Abrechnungsbereich | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Kostentraeger-Abrechnungsbereich](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Kostentraeger-Abrechnungsbereich) |
+| Krankenbefoederung_Befoerd erungsmittel_Von_Nach | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krankenbefoederung_Befo erderungsmittel_Von_Nach](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krankenbefoederung_Befoerderungsmittel_Von_Nach) |
+| Krankenbefoerderung_Befoer derungsmitteltyp | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krankenbefoerderung_Bef oerderungsmitteltyp](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krankenbefoerderung_Befoerderungsmitteltyp) |
 
-nung_Typ Abrechnungsbereich erungsmittel_Von_Nach derungsmitteltyp steine ordnung_Typ Abrechnungsbereich erderungsmittel_Von_Nach oerderungsmitteltypSeite 22 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
-
-
----
-
-| Name Code System | Kanonische URL |
-|---|---|
-| Krankenbefoerderung_Hauptl | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krankenbefoerderung_Ha |
-| Krankenversicherung_ID_Typ | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krankenversicherung_ID_T |
-| Krebsfrueherkennung_Befund | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Bef |
-| Krebsfrueherkennung_Frauen | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Fra |
-| Krebsfrueherkennung_Frauen | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Fra |
-| Krebsfrueherkennung_Teilber | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Teil |
-| Krebsfrueherkennung_Frauen | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Fra |
-| Krebsfrueherkennung_Frauen | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Fra |
-| Krebsfrueherkennung_Frauen | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Fra |
-| Krebsfrueherkennung_Frauen | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Fra |
-| Krebsfrueherkennung_Frauen | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Fra |
-| Krebsfrueherkennung_Frauen | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Fra |
-| Krebsfrueherkennung | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Fra |
-| Krebsfrueherkennung_Maenn | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Ma |
-| Krebsfrueherkennung_Maenn | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Ma |
-| Leistungsart | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Leistungsart |
-| Psychotherapie_Behandlungs | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Psychotherapie_Behandlu |
-| Psychotherapie_Personenbez | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Psychotherapie_Personen |
-| Raucherstatus | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Raucherstatus |
-
-uptleistung yp.xml _Rektum_Kolon und_Rektum_Kolon _Anamnese_Diverse uen_Anamnese_Diverse _Anamnese_Hormonanwend uen_Anamnese_Hormonanwendung eiche bereiche _Befund_Diverse uen_Befund_Diverse _Befund_Diverse_Ab30 uen_Befund_Diverse_Ab30 _Schwangerschaft_Componen uen_Schwangerschaft_Component _Zytologischer_Befund uen_Zytologischer_Befund _HPV_HR_Impfung uen_HPV_HR_Impfung _HPV_HR uen_HPV_HR Frauen_Befund_Diverse _Alterskategorie uen_Auftrag_Alterskategorie er_Anamnese_Diverse enner_Anamnese_Diverse er_Befund_Diverse enner_Befund_Diverse ug bezugSeite 23 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
+Seite 22 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
 
 
 ---
 
 | Name Code System | Kanonische URL |
 |---|---|
-| Ressourcentyp | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Ressourcentyp |
-| Ringversuchszertifikat_pnSD_ | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Ringversuchszertifikat_pnS |
-| Ringversuchszertifikat_RV- | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Ringversuchszertifikat_RV- |
-| Selektivvertrag_Identifiertyp | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Selektivvertrag_Identifiert |
-| Ueberweisung_Auftragsart | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Ueberweisung_Auftragsart |
-| Ueberweisung_KH- | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Ueberweisung_KH- |
-| Ueberweisung_KH- | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Ueberweisung_KH- |
-| Verordnung_Arbeitsunfaehigk | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Verordnung_Arbeitsunfae |
-| Verordnung_Heilmittel_Veror | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Verordnung_Heilmittel_Ve |
-| Verordnung_Kur_Kurart | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Verordnung_Kur_Kurart |
-| Datenbereich | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Datenbereich |
-| Datenbereichparameter | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Datenbereichparameter |
-| Eligibility_Kategorie | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Eligibility_Kategorie |
-| Krankenbefoerderung_Katego | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krankenbefoerderung_Kat |
-| Krebsfrueherkennung_Teilber | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Teil |
+| Krankenbefoerderung_Hauptl eistung | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krankenbefoerderung_Ha uptleistung](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krankenbefoerderung_Hauptleistung) |
+| Krankenversicherung_ID_Typ | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krankenversicherung_ID_T yp.xml](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krankenversicherung_ID_Typ.xml) |
+| Krebsfrueherkennung_Befund _Rektum_Kolon | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Bef und_Rektum_Kolon](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Befund_Rektum_Kolon) |
+| Krebsfrueherkennung_Frauen _Anamnese_Diverse | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Fra uen_Anamnese_Diverse](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Frauen_Anamnese_Diverse) |
+| Krebsfrueherkennung_Frauen _Anamnese_Hormonanwend ung | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Fra uen_Anamnese_Hormonanwendung](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Frauen_Anamnese_Hormonanwendung) |
+| Krebsfrueherkennung_Teilber eiche | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Teil bereiche](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Teilbereiche) |
+| Krebsfrueherkennung_Frauen _Befund_Diverse | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Fra uen_Befund_Diverse](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Frauen_Befund_Diverse) |
+| Krebsfrueherkennung_Frauen _Befund_Diverse_Ab30 | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Fra uen_Befund_Diverse_Ab30](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Frauen_Befund_Diverse_Ab30) |
+| Krebsfrueherkennung_Frauen _Schwangerschaft_Componen t | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Fra uen_Schwangerschaft_Component](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Frauen_Schwangerschaft_Component) |
+| Krebsfrueherkennung_Frauen _Zytologischer_Befund | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Fra uen_Zytologischer_Befund](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Frauen_Zytologischer_Befund) |
+| Krebsfrueherkennung_Frauen _HPV_HR_Impfung | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Fra uen_HPV_HR_Impfung](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Frauen_HPV_HR_Impfung) |
+| Krebsfrueherkennung_Frauen _HPV_HR | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Fra uen_HPV_HR](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Frauen_HPV_HR) |
+| Krebsfrueherkennung Frauen_Befund_Diverse _Alterskategorie | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Fra uen_Auftrag_Alterskategorie](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Frauen_Auftrag_Alterskategorie) |
+| Krebsfrueherkennung_Maenn er_Anamnese_Diverse | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Ma enner_Anamnese_Diverse](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Maenner_Anamnese_Diverse) |
+| Krebsfrueherkennung_Maenn er_Befund_Diverse | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Ma enner_Befund_Diverse](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Maenner_Befund_Diverse) |
+| Leistungsart | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Leistungsart](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Leistungsart) |
+| Psychotherapie_Behandlungs art | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Psychotherapie_Behandlu ngsart](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Psychotherapie_Behandlungsart) |
+| Psychotherapie_Personenbez ug | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Psychotherapie_Personen bezug](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Psychotherapie_Personenbezug) |
+| Raucherstatus | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Raucherstatus](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Raucherstatus) |
+
+Seite 23 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
+
+
+---
+
+| Name Code System | Kanonische URL |
+|---|---|
+| Ressourcentyp | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Ressourcentyp](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Ressourcentyp) |
+| Ringversuchszertifikat_pnSD_ UU | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Ringversuchszertifikat_pnS D_UU](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Ringversuchszertifikat_pnSD_UU) |
+| Ringversuchszertifikat_RV-Zertifikat | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Ringversuchszertifikat_RV-Zertifikat](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Ringversuchszertifikat_RV-Zertifikat) |
+| Selektivvertrag_Identifiertyp | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Selektivvertrag_Identifiert yp](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Selektivvertrag_Identifiertyp) |
+| Ueberweisung_Auftragsart | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Ueberweisung_Auftragsart](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Ueberweisung_Auftragsart) |
+| Ueberweisung_KH-Einweisung_Kategorien | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Ueberweisung_KH-Einweisung_Kategorien](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Ueberweisung_KH-Einweisung_Kategorien) |
+| Ueberweisung_KH-Einweisung_Typ | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Ueberweisung_KH-Einweisung_Typ](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Ueberweisung_KH-Einweisung_Typ) |
+| Verordnung_Arbeitsunfaehigk eit_AU-Art | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Verordnung_Arbeitsunfae higkeit_AU-Art](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Verordnung_Arbeitsunfaehigkeit_AU-Art) |
+| Verordnung_Heilmittel_Veror dnungsart | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Verordnung_Heilmittel_Ve rordnungsart](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Verordnung_Heilmittel_Verordnungsart) |
+| Verordnung_Kur_Kurart | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Verordnung_Kur_Kurart](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Verordnung_Kur_Kurart) |
+| Datenbereich | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Datenbereich](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Datenbereich) |
+| Datenbereichparameter | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Datenbereichparameter](http://www.kbv.de/fhir/CodeSystem/74_CS_AW_Datenbereichparameter) |
+| Eligibility_Kategorie | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Eligibility_Kategorie](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Eligibility_Kategorie) |
+| Krankenbefoerderung_Katego rie_42019 | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krankenbefoerderung_Kat egorie_42019](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krankenbefoerderung_Kategorie_42019) |
+| Krebsfrueherkennung_Teilber eiche | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Teil bereiche](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_Krebsfrueherkennung_Teilbereiche) |
 |  |  |
-| TSVG-Vermittlungsart | https://fhir.kbv.de/CodeSystem/KBV_CS_AW_TSVG_Vermittlungsart |
+| TSVG-Vermittlungsart | [https://fhir.kbv.de/CodeSystem/KBV_CS_AW_TSVG_Vermittlungsart](https://fhir.kbv.de/CodeSystem/KBV_CS_AW_TSVG_Vermittlungsart) |
 
 Tabelle 3 FHIR®-CodeSystems der PVS-Archivierungs- und Wechselschnittstelle
 
 Seite 24 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
 
-UU Zertifikat Einweisung_Kategorien Einweisung_Typ eit_AU-Art dnungsart rie_42019 eiche D_UU Zertifikat Einweisung_Kategorien Einweisung_Typ higkeit_AU-Art rordnungsart egorie_42019 bereiche
 
 ---
 
 ## 3.8 KBV-VALUESETS
 
-ValueSets beinhalten einen Satz von Codes aus einem CodeSystem, um anzugeben, welche Codes in einem  bestimmten Kontext verwendet werden können.
+ValueSets beinhalten einen Satz von Codes aus einem CodeSystem, um anzugeben, welche Codes in einem bestimmten Kontext verwendet werden können.
 
 | Name ValueSet | Kanonische URL |
 |---|---|
-| Kostentraeger_Abrechnungsbereich | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Kostentraeger- |
-| Befoerderung_von_nach | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krankenbefoederun |
-| Befoerderungsmitteltyp | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krankenbefoerderu |
-| Krebsfrueherkennung_Befund_Rektum_ | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennu |
-| Krebsfrueherkennung_Frauen_Anamnes | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennu |
-| Krebsfrueherkennung_Frauen_Befund_ | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennu |
-| Krebsfrueherkennung_Frauen_Befund_ | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennu |
-| Krebsfrueherkennung_Frauen_Zytologis | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennu |
-| Krebsfrueherkennung_Frauen_Zytologis | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennu |
-| Krebsfrueherkennung_Frauen_Zytologis | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennu |
-| Krebsfrueherkennung_Frauen_HPV_HR_ | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennu |
-| Krebsfrueherkennung_Frauen_HPV_HR | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennu |
-| Krebsfrueherkennung_Frauen_Auftrag_ | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennu |
-| Krebsfrueherkennung_Frauen_Zytologis | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennu |
-| Krebsfrueherkennung_Maenner_Anamn | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennu |
-| Krebsfrueherkennung_Maenner_Befund | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennu |
-| Leistungsart | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Leistungsart |
-| Psychotherapie Behandlungsarten | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Psychotherapie_Be |
+| Kostentraeger_Abrechnungsbereich | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Kostentraeger-Abrechnungsbereich](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Kostentraeger-Abrechnungsbereich) |
+| Befoerderung_von_nach | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krankenbefoederun g_Befoerderungsmittel_Von_Nach](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krankenbefoederung_Befoerderungsmittel_Von_Nach) |
+| Befoerderungsmitteltyp | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krankenbefoerderu ng_Befoerderungsmitteltyp](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krankenbefoerderung_Befoerderungsmitteltyp) |
+| Krebsfrueherkennung_Befund_Rektum_ Kolon | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennu ng_Befund_Rektum_Kolon](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennung_Befund_Rektum_Kolon) |
+| Krebsfrueherkennung_Frauen_Anamnes e_Diverse | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennu ng_Frauen_Anamnese_Diverse](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennung_Frauen_Anamnese_Diverse) |
+| Krebsfrueherkennung_Frauen_Befund_ Diverse | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennu ng_Frauen_Befund_Diverse](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennung_Frauen_Befund_Diverse) |
+| Krebsfrueherkennung_Frauen_Befund_ Diverse_Ab30 | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennu ng_Frauen_Befund_Diverse_Ab30](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennung_Frauen_Befund_Diverse_Ab30) |
+| Krebsfrueherkennung_Frauen_Zytologis cher_Befund | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennu ng_Frauen_Zytologischer_Befund](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennung_Frauen_Zytologischer_Befund) |
+| Krebsfrueherkennung_Frauen_Zytologis cher_Befund_Diverse | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennu ng_Frauen_Zytologischer_Befund_Diverse](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennung_Frauen_Zytologischer_Befund_Diverse) |
+| Krebsfrueherkennung_Frauen_Zytologis cher_Befund_Empfehlung_2020 | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennu ng_Frauen_Zytologischer_Befund_Empfehlung_2020](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennung_Frauen_Zytologischer_Befund_Empfehlung_2020) |
+| Krebsfrueherkennung_Frauen_HPV_HR_ Impfung | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennu ng_Frauen_HPV_HR_Impfung](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennung_Frauen_HPV_HR_Impfung) |
+| Krebsfrueherkennung_Frauen_HPV_HR | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennu ng_Frauen_HPV_HR](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennung_Frauen_HPV_HR) |
+| Krebsfrueherkennung_Frauen_Auftrag_ Alterskategorie | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennu ng_Frauen_Auftrag_Alterskategorie](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennung_Frauen_Auftrag_Alterskategorie) |
+| Krebsfrueherkennung_Frauen_Zytologis cher_Befund_Diverse_2020 | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennu ng_Frauen_Zytologischer_Befund_Diverse_2020](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennung_Frauen_Zytologischer_Befund_Diverse_2020) |
+| Krebsfrueherkennung_Maenner_Anamn ese_Diverse | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennu ng_Maenner_Anamnese_Diverse](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennung_Maenner_Anamnese_Diverse) |
+| Krebsfrueherkennung_Maenner_Befund _Diverse | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennu ng_Maenner_Befund_Diverse](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Krebsfrueherkennung_Maenner_Befund_Diverse) |
+| Leistungsart | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Leistungsart](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Leistungsart) |
+| Psychotherapie Behandlungsarten | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Psychotherapie_Be handlungsart](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Psychotherapie_Behandlungsart) |
 
-Kolon e_Diverse Diverse Diverse_Ab30 cher_Befund cher_Befund_Diverse cher_Befund_Empfehlung_2020 Impfung Alterskategorie cher_Befund_Diverse_2020 ese_Diverse _Diverse g_Befoerderungsmittel_Von_Nach ng_Befoerderungsmitteltyp ng_Befund_Rektum_Kolon ng_Frauen_Anamnese_Diverse ng_Frauen_Befund_Diverse ng_Frauen_Befund_Diverse_Ab30 ng_Frauen_Zytologischer_Befund ng_Frauen_Zytologischer_Befund_Diverse ng_Frauen_Zytologischer_Befund_Empfehlung_2020 ng_Frauen_HPV_HR_Impfung ng_Frauen_Auftrag_Alterskategorie ng_Frauen_Zytologischer_Befund_Diverse_2020 ng_Maenner_Anamnese_Diverse ng_Maenner_Befund_DiverseSeite 25 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
+Seite 25 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
 
 
 ---
 
 | Name ValueSet | Kanonische URL |
 |---|---|
-| Personenbezug in der Psychotherapie | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Psychotherapie_Per |
-| Raucherstatus | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Raucherstatus |
-| Ringversuchszertifikat_pnSD_UU | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Ringversuchszertifik |
-| Ringversuchzertifikat_RV-Zertifikat | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Ringversuchzertifik |
-| Auftragsarten | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Ueberweisung_Auft |
-| Ueberweisung_KH-Einweisung_Typ | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Ueberweisung_KH- |
-| AU-Art | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Verordnung_Arbeit |
-| Kurart | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Verordnung_Kur_K |
-| Art_der_privaten_Abrechnung | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Abrechnung_Art_Pr |
-| Auslagenart | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Abrechnung_Auslag |
-| Mahnungsstufe | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Abrechnung_Mahn |
-| Anlagetyp | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Anlagetyp |
-| Arzneimittelart | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Arzneimittelart |
-| Befundart | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Befundart |
-| Verordnungstyp | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Behandlungsbauste |
-| Diagnosekategorie | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Diagnoseart |
-| Diagnosekategorie | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Diagnosekategorie |
-| Entschaedigungsart | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Entschaedigungsart |
-| Diagnosekategorie | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Gebuehrenordnung |
-| Gesundheitspasstyp | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Gesundheitspass_T |
-| Besuchszonen | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Hausbesuch_Besuc |
-| Hilfsmittelart | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Hilfsmittel_Hilfsmit |
-| Datenbereich | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Datenbereich |
+| Personenbezug in der Psychotherapie | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Psychotherapie_Per sonenbezug](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Psychotherapie_Personenbezug) |
+| Raucherstatus | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Raucherstatus](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Raucherstatus) |
+| Ringversuchszertifikat_pnSD_UU | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Ringversuchszertifik at_pnSD_UU](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Ringversuchszertifikat_pnSD_UU) |
+| Ringversuchzertifikat_RV-Zertifikat | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Ringversuchzertifik at_RV-Zertifikat](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Ringversuchzertifikat_RV-Zertifikat) |
+| Auftragsarten | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Ueberweisung_Auft ragsart](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Ueberweisung_Auftragsart) |
+| Ueberweisung_KH-Einweisung_Typ | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Ueberweisung_KH-Einweisung_Typ](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Ueberweisung_KH-Einweisung_Typ) |
+| AU-Art | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Verordnung_Arbeit sunfaehigkeit_AU-Art](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Verordnung_Arbeitsunfaehigkeit_AU-Art) |
+| Kurart | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Verordnung_Kur_K urart](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Verordnung_Kur_Kurart) |
+| Art_der_privaten_Abrechnung | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Abrechnung_Art_Pr ivat](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Abrechnung_Art_Privat) |
+| Auslagenart | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Abrechnung_Auslag enart](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Abrechnung_Auslagenart) |
+| Mahnungsstufe | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Abrechnung_Mahn ung](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Abrechnung_Mahnung) |
+| Anlagetyp | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Anlagetyp](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Anlagetyp) |
+| Arzneimittelart | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Arzneimittelart](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Arzneimittelart) |
+| Befundart | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Befundart](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Befundart) |
+| Verordnungstyp | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Behandlungsbauste in_Verordnung_Typ](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Behandlungsbaustein_Verordnung_Typ) |
+| Diagnosekategorie | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Diagnoseart](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Diagnoseart) |
+| Diagnosekategorie | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Diagnosekategorie](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Diagnosekategorie) |
+| Entschaedigungsart | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Entschaedigungsart](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Entschaedigungsart) |
+| Diagnosekategorie | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Gebuehrenordnung](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Gebuehrenordnung) |
+| Gesundheitspasstyp | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Gesundheitspass_T yp](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Gesundheitspass_Typ) |
+| Besuchszonen | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Hausbesuch_Besuc hszonen](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Hausbesuch_Besuchszonen) |
+| Hilfsmittelart | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Hilfsmittel_Hilfsmit telart](http://www.kbv.de/fhir/ValueSet/74_VS_AW_Hilfsmittel_Hilfsmittelart) |
+| Datenbereich | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Datenbereich](http://www.kbv.de/fhir/ValueSet/74_VS_AW_Datenbereich) |
 
-Seite 26 von 41 / KBV / Festlegung der Archiv-
-
-sunfaehigkeit_AU-Art in_Verordnung_Typund WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
+Seite 26 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
 
 
 ---
 
 | Name ValueSet | Kanonische URL |
 |---|---|
-| Datenbereichparameter | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Datenbereichparam |
-| Vermittlungsart | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Vermittlungsart |
-| TSVG_Vermittlungsart | https://fhir.kbv.de/ValueSet/KBV_VS_AW_TSVG_Vermittlungs |
-| Patient_VSDM_Gender | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Patient_VSDM_Gen |
-| Report_Export_Purpose | https://fhir.kbv.de/ValueSet/KBV_VS_AW_Report_Export_Pur |
+| Datenbereichparameter | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Datenbereich](http://www.kbv.de/fhir/ValueSet/74_VS_AW_Datenbereich)param eter |
+| Vermittlungsart | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Vermittlungsart](http://www.kbv.de/fhir/ValueSet/74_VS_AW_Vermittlungsart) |
+| TSVG_Vermittlungsart | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_TSVG_Vermittlungs art](https://fhir.kbv.de/ValueSet/KBV_VS_AW_TSVG_Vermittlungsart) |
+| Patient_VSDM_Gender | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Patient_VSDM_Gen der](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Patient_VSDM_Gender) |
+| Report_Export_Purpose | [https://fhir.kbv.de/ValueSet/KBV_VS_AW_Report_Export_Pur pose](https://fhir.kbv.de/ValueSet/KBV_VS_AW_Report_Export_Purpose) |
 
 Tabelle 4 FHIR®-ValueSets der PVS-Archivierungs- und Wechselschnittstelle
 
@@ -1158,15 +1133,15 @@ Die NamingSystems definieren konkrete Namensräume für die Elemente.
 
 | Name | Kanonische URL |
 |---|---|
-| BMAE | https://fhir.kbv.de/NamingSystem/KBV_NS_AW_BMAE |
-| EBM | https://fhir.kbv.de/NamingSystem/KBV_NS_AW_EBM |
-| E-GO | https://fhir.kbv.de/NamingSystem/KBV_NS_AW_E-GO |
-| UV-GOAE | https://fhir.kbv.de/NamingSystem/KBV_NS_AW_UV_GOAE |
-| HZV_Selektiv | https://fhir.kbv.de/NamingSystem/KBV_NS_AW_HZV_Selektiv |
-| OMIM_G | https://fhir.kbv.de/NamingSystem/KBV_NS_AW_OMIM_G |
-| OMIM_P | https://fhir.kbv.de/NamingSystem/KBV_NS_AW_OMIM_P |
-| GOAE | https://fhir.kbv.de/NamingSystem/KBV_NS_AW_GOAE |
-| Policy | https://fhir.kbv.de/NamingSystem/KBV_NS_AW_Policy |
+| BMAE | [https://fhir.kbv.de/NamingSystem/KBV_NS_AW_BMAE](http://www.kbv.de/fhir/NamingSystem/74_NS_AW_BMAE) |
+| EBM | [https://fhir.kbv.de/NamingSystem/KBV_NS_AW_EBM](http://www.kbv.de/fhir/NamingSystem/74_NS_AW_EBM) |
+| E-GO | [https://fhir.kbv.de/NamingSystem/KBV_NS_AW_E-GO](http://www.kbv.de/fhir/NamingSystem/74_NS_AW_E-GO) |
+| UV-GOAE | [https://fhir.kbv.de/NamingSystem/KBV_NS_AW_UV_GOAE](http://www.kbv.de/fhir/NamingSystem/74_NS_AW_UV_GOAE) |
+| HZV_Selektiv | [https://fhir.kbv.de/NamingSystem/KBV_NS_AW_HZV_Selektiv](http://www.kbv.de/fhir/NamingSystem/74_NS_AW_HZV_Selektiv) |
+| OMIM_G | [https://fhir.kbv.de/NamingSystem/KBV_NS_AW_OMIM](http://www.kbv.de/fhir/NamingSystem/74_NS_AW_OMIM)_G |
+| OMIM_P | [https://fhir.kbv.de/NamingSystem/KBV_NS_AW_OMIM](http://www.kbv.de/fhir/NamingSystem/74_NS_AW_OMIM)_P |
+| GOAE | [https://fhir.kbv.de/NamingSystem/KBV_NS_AW_GOAE](http://www.kbv.de/fhir/NamingSystem/74_NS_AW_GOAE) |
+| Policy | [https://fhir.kbv.de/NamingSystem/KBV_NS_AW_Policy](https://fhir.kbv.de/NamingSystem/KBV_NS_AW_Policy) |
 
 Tabelle 5 FHIR®-NamingSystems der PVS-Archivierungs- und Wechselschnittstelle
 
@@ -1179,21 +1154,21 @@ Seite 28 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 
 
 In den KBV-Bundles werden mehrere FHIR-Ressourcen in einem Bundle zusammengefasst.
 
-**3.11**  **KBV-BUNDLES FÜR DATENBEREICHE**
+## 3.11  KBV-BUNDLES FÜR DATENBEREICHE
 
-| Name | Kanonische URL | Umzusetzen | Datenbereich |
+| Name | Kanonische URL | Umzusetzen zum | Datenbereich |
 |---|---|---|---|
-| KBV_PR_AW_Bundle_Adressbu | https://fhir.kbv.de/Struc | Optional | Adressen (siehe  4.3.3) |
-| KBV_PR_AW_Bundle_Behandlu | https://fhir.kbv.de/Struc | Optional | Behandlungsba  (siehe  4.3.4) |
-| KBV_PR_AW_Bundle_Patienten | https://fhir.kbv.de/Struc | 06.06.2021 | Patientenakten  4.3.5) |
-| KBV_PR_AW_Bundle_Termin | https://fhir.kbv.de/Struc | Optional | Termin (siehe  4.3.2) |
-| KBV_PR_AW_Bundle_Sprechst | https://fhir.kbv.de/Struc | Optional | Sprechstundenb 4.3.5) |
+| KBV_PR_AW_Bundle_Adressbu ch | [https://fhir.kbv.de/Struc tureDefinition/KBV_PR_ AW_Bundle_Adressbuch](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Bundle_Adressbuch) | Optional | Adressen (siehe Kapitel 4.3.3) |
+| KBV_PR_AW_Bundle_Behandlu ngsbaustein | [https://fhir.kbv.de/Struc tureDefinition/KBV_PR_ AW_Bundle_Behandlung sbaustein](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Bundle_Behandlungsbaustein) | Optional | Behandlungsba ustein (siehe Kapitel 4.3.4) |
+| KBV_PR_AW_Bundle_Patienten akte | [https://fhir.kbv.de/Struc tureDefinition/KBV_PR_ AW_Bundle_Patientena kte](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Bundle_Patientenakte) | 06.06.2021 | Patientenakten (siehe Kapitel 4.3.5) |
+| KBV_PR_AW_Bundle_Termin | [https://fhir.kbv.de/Struc tureDefinition/KBV_PR_ AW_Bundle_Termin](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Bundle_Termin) | Optional | Termin (siehe Kapitel 4.3.2) |
+| KBV_PR_AW_Bundle_Sprechst undenbedarf | [https://fhir.kbv.de/Struc tureDefinition/KBV_PR_ AW_Bundle_Sprechstun denbedarf](https://fhir.kbv.de/StructureDefinition/KBV_PR_AW_Bundle_Sprechstundenbedarf) | Optional | Sprechstundenb edarf (siehe Kapitel 4.3.5) |
 
 Tabelle 6 FHIR®-Bundles Datenbereiche der PVS-Archivierungs- und Wechselschnittstelle
 
-Ein Überblick der Zuordnung zwischen den FHIR®-Bundles und den darin enthaltenen KBV-FHIR®-Profilen  kann [KBV_ITA_VGEX_FHIR-Uebersicht-Bundle-Datenbereiche_AW_SST] entnommen werden.
+Ein Überblick der Zuordnung zwischen den FHIR®-Bundles und den darin enthaltenen KBV-FHIR®-Profilen kann [KBV_ITA_VGEX_FHIR-Uebersicht-Bundle-Datenbereiche_AW_SST] entnommen werden.
 
-zum tureDefinition/KBV_PR_ Kapitel AW_Bundle_Adressbuch ngsbaustein tureDefinition/KBV_PR_ ustein AW_Bundle_Behandlung Kapitel sbaustein tureDefinition/KBV_PR_ (siehe Kapitel AW_Bundle_Patientena tureDefinition/KBV_PR_ Kapitel tureDefinition/KBV_PR_ edarf (siehe AW_Bundle_Sprechstun Kapitel undenbedarf denbedarfSeite 29 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
+Seite 29 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
 
 
 ---
@@ -1202,20 +1177,20 @@ zum tureDefinition/KBV_PR_ Kapitel AW_Bundle_Adressbuch ngsbaustein tureDefiniti
 
 ## 4.1 DATEIKONVENTION
 
-Der Export der Daten erfolgt dateibasiert im XML-Format auf FHIR® -Basis. Die einzelnen FHIR®- Instanzen  werden fachlich in entsprechenden Bundle-Dateien zusammengefasst.
+Der Export der Daten erfolgt dateibasiert im XML-Format auf FHIR® -Basis. Die einzelnen FHIR®- Instanzen werden fachlich in entsprechenden Bundle-Dateien zusammengefasst.
 
-Bei einem vollständigen Export bspw. wird für jeden Patienten mit seiner vollständigen Historie jeweils eine  separate Bundledatei erzeugt. Im Unterschied dazu enthalten die Bundledateien der Adressen, Termine und  Behandlungsbausteine immer alle exportierten Einträge.
+Bei einem vollständigen Export bspw. wird für jeden Patienten mit seiner vollständigen Historie jeweils eine separate Bundledatei erzeugt. Im Unterschied dazu enthalten die Bundledateien der Adressen, Termine und Behandlungsbausteine immer alle exportierten Einträge.
 
-Alle exportierten FHIR®-Instanzen bzw. Bundle-Dateien müssen schreibgeschützt gespeichert werden, um  ein überschreiben oder ändern zu verhindern.
+Alle exportierten FHIR®-Instanzen bzw. Bundle-Dateien müssen schreibgeschützt gespeichert werden, um ein überschreiben oder ändern zu verhindern.
 
-Jede FHIR®-Instanz enthält einen maschinenlesbaren und einen menschenlesbaren Teil. Im  menschenlesbaren Teil werden die Inhalte aus dem maschinenlesbaren Teil formatiert angezeigt. Die  Beziehungen auf andere Ressourcen werden ebenso dargestellt, das direkte Öffnen der zugehörigen  Ressourcen wird über Hyperlinks ermöglicht.
+Jede FHIR®-Instanz enthält einen maschinenlesbaren und einen menschenlesbaren Teil. Im menschenlesbaren Teil werden die Inhalte aus dem maschinenlesbaren Teil formatiert angezeigt. Die Beziehungen auf andere Ressourcen werden ebenso dargestellt, das direkte Öffnen der zugehörigen Ressourcen wird über Hyperlinks ermöglicht.
 
-Jede Instanz einer FHIR®-Ressource enthält ein Element <id> deren Attribut „value“ mit einer eindeutigen ID  gefüllt werden muss. Diese ID muss für jeden Export über alle FHIR®-Instanzen eindeutig vergeben werden.
+Jede Instanz einer FHIR®-Ressource enthält ein Element \<id> deren Attribut „value“ mit einer eindeutigen ID gefüllt werden muss. Diese ID muss für jeden Export über alle FHIR®-Instanzen eindeutig vergeben werden.
 
-\| **Beispiel ** …  <fullUrl value="http://hl7.org/FHIR/Patient/1"/>   <resource>  <Patient>   <id value="1"/>   <meta>  … |
-\|---|
+| **Beispiel** … \<fullUrl value="http://hl7.org/FHIR/Patient/1"/>  \<resource> \<Patient>  \<id value="1"/>  \<meta> … |
+|---|
 
-Die KBV empfiehlt das Element <Ressourcentyp.id> mit einem Universally Unique Identifier (UUID) zu  belegen.
+Die KBV empfiehlt das Element \<Ressourcentyp.id> mit einem Universally Unique Identifier (UUID) zu belegen.
 
 Seite 30 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
 
@@ -1224,21 +1199,21 @@ Seite 30 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 
 
 ## 4.2 ORDNERSTRUKTUR
 
-Die zu exportierenden Dateien (FHIR®-Instanzen und Anlagen) müssen in der folgenden Ordnerstruktur (1.  Ebene) abgelegt werden:
+Die zu exportierenden Dateien (FHIR®-Instanzen und Anlagen) müssen in der folgenden Ordnerstruktur (1. Ebene) abgelegt werden:
 
-Für jeden vom Anwender neu gestarteten Exportvorgang wird eine neue Ordnerstruktur gemäß den  Vorgaben dieses Kapitels vom exportierenden PVS angelegt.
+Für jeden vom Anwender neu gestarteten Exportvorgang wird eine neue Ordnerstruktur gemäß den Vorgaben dieses Kapitels vom exportierenden PVS angelegt.
 
 ### 4.2.1 Root-Element
 
-Die Bezeichnung des Root-Elements setzt sich zusammen aus „Datum_Uhrzeit_Datenbereich_ Schnittstelle“.  Die Elemente in der Bezeichnung haben folgende Bedeutung:
+Die Bezeichnung des Root-Elements setzt sich zusammen aus „Datum_Uhrzeit_Datenbereich_ Schnittstelle“. Die Elemente in der Bezeichnung haben folgende Bedeutung:
 
-- Datum - Datum Beginn der Erstellung im Format JJJJMMTT
-- Uhrzeit - Uhrzeit Beginn der Erstellung im Format HHMMSS
-- Datenbereich – V = Vollständig; E = Eingeschränkt z.B. nur Termin und/oder Adressbuch oder die Daten  eines Arztes
-- Schnittstelle - AW (steht für Archiv- und Wechselschnittstelle und ist ein fester Wert)
+- › Datum - Datum Beginn der Erstellung im Format JJJJMMTT
+- › Uhrzeit - Uhrzeit Beginn der Erstellung im Format HHMMSS
+- › Datenbereich – V = Vollständig; E = Eingeschränkt z.B. nur Termin und/oder Adressbuch oder die Daten eines Arztes
+- › Schnittstelle - AW (steht für Archiv- und Wechselschnittstelle und ist ein fester Wert)
 
-\| **Beispiel **    Vollständiger Export der Archiv und Wechselschnittstelle am 01.08.2018 um 12:00:59 |
-\|---|
+| **Beispiel**   Vollständiger Export der Archiv und Wechselschnittstelle am 01.08.2018 um 12:00:59 |
+|---|
 
 Seite 31 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
 
@@ -1247,22 +1222,22 @@ Seite 31 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 
 
 ### 4.2.2 Adressen
 
-Im Ordner Adressen muss eine Instanz eines FHIR®-Bundles gemäß Tabelle 6 mit allen Adressen gespeichert  werden.
+Im Ordner Adressen muss eine Instanz eines FHIR®-Bundles gemäß Tabelle 6 mit allen Adressen gespeichert werden.
 
-Der Dateiname dieser Bundle-Datei setzt sich zusammen aus „Adressbuch_Datum_Uhrzeit_  Schnittstelle.xml“. Die Elemente in der Bezeichnung haben folgende Bedeutung:
+Der Dateiname dieser Bundle-Datei setzt sich zusammen aus „Adressbuch_Datum_Uhrzeit_ Schnittstelle.xml“. Die Elemente in der Bezeichnung haben folgende Bedeutung:
 
-- Adresse - fester Wert
-- Datum - Datum Beginn der Erstellung im Format JJJJMMTT
-- Uhrzeit - Uhrzeit Beginn der Erstellung im Format HHMMSS
-- Schnittstelle - AW (steht für Archiv- und Wechselschnittstelle und ist ein fester Wert)
+- › Adresse - fester Wert
+- › Datum - Datum Beginn der Erstellung im Format JJJJMMTT
+- › Uhrzeit - Uhrzeit Beginn der Erstellung im Format HHMMSS
+- › Schnittstelle - AW (steht für Archiv- und Wechselschnittstelle und ist ein fester Wert)
 
 ### 4.2.3 Anlage bzw. Dokumente
 
-Die Anlagen bzw. Dokumente, die in der Hoheit des PVS liegen, müssen fachlich geordnet im Ordner Anlage  abgelegt werden. Dokumente liegen in der Hoheit des PVS, wenn das PVS den Ablageort und die  Ablagestruktur bestimmt. Spezifische Dateinamen können vom exportierenden PVS beliebig festgelegt  werden. Die in den FHIR®-Instanzen angegebene Referenz muss eindeutig auf die hier abgelegten Anlage-Dateien referenzieren.
+Die Anlagen bzw. Dokumente, die in der Hoheit des PVS liegen, müssen fachlich geordnet im Ordner Anlage abgelegt werden. Dokumente liegen in der Hoheit des PVS, wenn das PVS den Ablageort und die Ablagestruktur bestimmt. Spezifische Dateinamen können vom exportierenden PVS beliebig festgelegt werden. Die in den FHIR®-Instanzen angegebene Referenz muss eindeutig auf die hier abgelegten Anlage-Dateien referenzieren.
 
-Alle externen Anlagen, die außerhalb der Hoheit des Praxisverwaltungssystems liegen, werden über die  Referenz der Ressource „Anlage“ verknüpft.
+Alle externen Anlagen, die außerhalb der Hoheit des Praxisverwaltungssystems liegen, werden über die Referenz der Ressource „Anlage“ verknüpft.
 
-Die Anlagen werden in fachlich getrennten Unterordnern abgelegt. Die Struktur der Unterordner folgt den  FHIR®-Ressourcen.
+Die Anlagen werden in fachlich getrennten Unterordnern abgelegt. Die Struktur der Unterordner folgt den FHIR®-Ressourcen.
 
 Seite 32 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
 
@@ -1271,27 +1246,27 @@ Seite 32 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 
 
 ### 4.2.4 Behandlungsbausteine
 
-Im Ordner Behandlungsbausteine muss eine Instanz eines FHIR®-Bundles gemäß Tabelle 6 mit allen  Behandlungsbausteinen gespeichert werden.
+Im Ordner Behandlungsbausteine muss eine Instanz eines FHIR®-Bundles gemäß Tabelle 6 mit allen Behandlungsbausteinen gespeichert werden.
 
-Der Dateiname dieser Bundle-Datei setzt sich zusammen aus „Behandlungsbausteine_Datum_Uhrzeit_  Schnittstelle.xml“. Die Elemente in der Bezeichnung haben folgende Bedeutung:
+Der Dateiname dieser Bundle-Datei setzt sich zusammen aus „Behandlungsbausteine_Datum_Uhrzeit_ Schnittstelle.xml“. Die Elemente in der Bezeichnung haben folgende Bedeutung:
 
-- Behandlungsbausteine - Fester Wert
-- Datum - Datum Beginn der Erstellung im Format JJJJMMTT
-- Uhrzeit - Uhrzeit Beginn der Erstellung im Format HHMMSS
-- Schnittstelle - AW (steht für Archiv- und Wechselschnittstelle und ist ein fester Wert)
+- › Behandlungsbausteine - Fester Wert
+- › Datum - Datum Beginn der Erstellung im Format JJJJMMTT
+- › Uhrzeit - Uhrzeit Beginn der Erstellung im Format HHMMSS
+- › Schnittstelle - AW (steht für Archiv- und Wechselschnittstelle und ist ein fester Wert)
 
 ### 4.2.5 Patientenakten
 
 Im Ordner Patientakten wird pro zu exportierenden Patienten eine Instanz eines FHIR®-Bundles gemäß
 
-Tabelle 6 mit allen Informationen (Behandlungsdokumentation, Krankenversicherungsverhältnissen,  Abrechnungen, etc.) als Bundel-Datei erstellt. Die Bundle-Dateien müssen alphabetisch nach dem ersten  Buchstaben des Patienten-Nachnamens in den Unterordnern gespeichert werden.
+Tabelle 6 mit allen Informationen (Behandlungsdokumentation, Krankenversicherungsverhältnissen, Abrechnungen, etc.) als Bundel-Datei erstellt. Die Bundle-Dateien müssen alphabetisch nach dem ersten Buchstaben des Patienten-Nachnamens in den Unterordnern gespeichert werden.
 
-Der Dateiname einer Bundle-Datei setzt sich zusammen aus „Name_Vorname_ID_Schnittstelle.xml“. Die  Elemente in der Bezeichnung haben folgende Bedeutung:
+Der Dateiname einer Bundle-Datei setzt sich zusammen aus „Name_Vorname_ID_Schnittstelle.xml“. Die Elemente in der Bezeichnung haben folgende Bedeutung:
 
-- Name - Nachname des Patienten
-- Vorname - Vorname des Patienten (Default falls nicht vorhanden: Vorname)
-- ID - Eindeutiger Identifier der Ressource (aus dem Element id)
-- Schnittstelle - AW (steht für Archiv- und Wechselschnittstelle und ist ein fester Wert)
+- › Name - Nachname des Patienten
+- › Vorname - Vorname des Patienten (Default falls nicht vorhanden: Vorname)
+- › ID - Eindeutiger Identifier der Ressource (aus dem Element id)
+- › Schnittstelle - AW (steht für Archiv- und Wechselschnittstelle und ist ein fester Wert)
 
 Seite 33 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
 
@@ -1300,25 +1275,25 @@ Seite 33 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 
 
 ### 4.2.6 Termine
 
-Im Ordner Termine muss eine Instanz eines FHIR®-Bundles gemäß Tabelle 6 mit allen Terminen gespeichert  werden.
+Im Ordner Termine muss eine Instanz eines FHIR®-Bundles gemäß Tabelle 6 mit allen Terminen gespeichert werden.
 
-Der Dateiname dieser Bundle-Datei setzt sich zusammen aus „Termin_Datum_Uhrzeit_Schnittstelle.xml“.  Die Elemente in der Bezeichnung haben folgende Bedeutung:
+Der Dateiname dieser Bundle-Datei setzt sich zusammen aus „Termin_Datum_Uhrzeit_Schnittstelle.xml“. Die Elemente in der Bezeichnung haben folgende Bedeutung:
 
-- Termin - Fester Wert
-- Datum - Datum Beginn der Erstellung im Format JJJJMMTT
-- Uhrzeit - Uhrzeit Beginn der Erstellung im Format HHMMSS
-- Schnittstelle - AW (steht für Archiv- und Wechselschnittstelle und ist ein fester Wert)
+- › Termin - Fester Wert
+- › Datum - Datum Beginn der Erstellung im Format JJJJMMTT
+- › Uhrzeit - Uhrzeit Beginn der Erstellung im Format HHMMSS
+- › Schnittstelle - AW (steht für Archiv- und Wechselschnittstelle und ist ein fester Wert)
 
 ### 4.2.7 Sprechstundenbedarf
 
-Im Ordner Sprechstundenbedarf muss eine Instanz eines FHIR®-Bundles gemäß Tabelle 6 mit allen  Sprechstundenbedarfen gespeichert werden.
+Im Ordner Sprechstundenbedarf muss eine Instanz eines FHIR®-Bundles gemäß Tabelle 6 mit allen Sprechstundenbedarfen gespeichert werden.
 
-Der Dateiname dieser Bundle-Datei setzt sich zusammen aus „Sprechstundenbedarf_Datum_Uhrzeit_  Schnittstelle.xml“. Die Elemente in der Bezeichnung haben folgende Bedeutung:
+Der Dateiname dieser Bundle-Datei setzt sich zusammen aus „Sprechstundenbedarf_Datum_Uhrzeit_ Schnittstelle.xml“. Die Elemente in der Bezeichnung haben folgende Bedeutung:
 
-- Sprechstundenbedarf - Fester Wert
-- Datum - Datum Beginn der Erstellung im Format JJJJMMTT
-- Uhrzeit - Uhrzeit Beginn der Erstellung im Format HHMMSS
-- Schnittstelle - AW (steht für Archiv- und Wechselschnittstelle und ist ein fester Wert)
+- › Sprechstundenbedarf - Fester Wert
+- › Datum - Datum Beginn der Erstellung im Format JJJJMMTT
+- › Uhrzeit - Uhrzeit Beginn der Erstellung im Format HHMMSS
+- › Schnittstelle - AW (steht für Archiv- und Wechselschnittstelle und ist ein fester Wert)
 
 Seite 34 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
 
@@ -1327,7 +1302,7 @@ Seite 34 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 
 
 ### 4.2.8 System
 
-Im Ordner _System sollen zusätzliche bzw. erweiterte FHIR-Codesysteme sowie die Report-Dateien in der  vorgegebenen Ordnerstruktur abgelegt werden.
+Im Ordner _System sollen zusätzliche bzw. erweiterte FHIR-Codesysteme sowie die Report-Dateien in der vorgegebenen Ordnerstruktur abgelegt werden.
 
 Seite 35 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
 
@@ -1340,42 +1315,42 @@ Sowohl der Export als auch der Import muss die Verarbeitung der folgenden Datenb
 
 ### 4.3.1 Vollständig
 
-Es sollen alle im PVS gespeicherten Daten transportiert werden. Dazu sind alle vorhandenen Informationen  (nach Informationsmodell) im PVS in den jeweiligen FHIR®-Ressourcen vollständig zu transportieren.
+Es sollen alle im PVS gespeicherten Daten transportiert werden. Dazu sind alle vorhandenen Informationen (nach Informationsmodell) im PVS in den jeweiligen FHIR®-Ressourcen vollständig zu transportieren.
 
-Der Anwender kann beim Export entscheiden, ob er alle Daten exportieren möchte oder die Auswahl über  einen oder mehrere der nachfolgenden Parameter einschränkt:
+Der Anwender kann beim Export entscheiden, ob er alle Daten exportieren möchte oder die Auswahl über einen oder mehrere der nachfolgenden Parameter einschränkt:
 
-- Daten eines bestimmten Zeitraums
-- Daten von einzelnen Ärzten
-- Daten bestimmter Patienten.
+- › Daten eines bestimmten Zeitraums
+- › Daten von einzelnen Ärzten
+- › Daten bestimmter Patienten.
 
 Bei einem vollständigen Export sind alle Datenbereiche gemäß diesem Kapitel zu exportieren.
 
 ### 4.3.2 Termine
 
-Es können die im PVS gespeicherten Termine transportiert werden. Dazu sind die Beziehungen der Termine  zu Patienten, Ärzten und weiteren Personen zu erhalten.
+Es können die im PVS gespeicherten Termine transportiert werden. Dazu sind die Beziehungen der Termine zu Patienten, Ärzten und weiteren Personen zu erhalten.
 
-Der Anwender kann beim Export entscheiden, ob er alle Termine exportieren möchte oder die Auswahl über  einen oder mehrere der nachfolgenden Parameter einschränkt:
+Der Anwender kann beim Export entscheiden, ob er alle Termine exportieren möchte oder die Auswahl über einen oder mehrere der nachfolgenden Parameter einschränkt:
 
-- Termine eines bestimmten Zeitraums
-- Termine von einzelnen Ärzten
-- Termine in einzelnen Betriebsstätten
-- Termine bestimmter Patienten.
+- › Termine eines bestimmten Zeitraums
+- › Termine von einzelnen Ärzten
+- › Termine in einzelnen Betriebsstätten
+- › Termine bestimmter Patienten.
 
 Als Ergebnis eines Terminexports liegen die Dateien gemäß Kapitel 4.2.6 vor.
 
 ### 4.3.3 Adressen
 
-Es können die im PVS gespeicherten Adressen transportiert werden. Dazu sind die Beziehungen der Adressen  zu Personen (Patienten, Behandlern und weiteren Personen) sowie Organisationen zu erhalten.
+Es können die im PVS gespeicherten Adressen transportiert werden. Dazu sind die Beziehungen der Adressen zu Personen (Patienten, Behandlern und weiteren Personen) sowie Organisationen zu erhalten.
 
-Der Anwender kann beim Export entscheiden, ob er alle Adressen exportieren möchte oder die Auswahl über  einen oder mehrere Ärzte einschränkt
+Der Anwender kann beim Export entscheiden, ob er alle Adressen exportieren möchte oder die Auswahl über einen oder mehrere Ärzte einschränkt
 
 Als Ergebnis eines Adressexports liegen die Dateien gemäß Kapitel 4.2.2 vor.
 
 ### 4.3.4 Behandlungsbausteine
 
-Es können die im PVS gespeicherten Behandlungsbausteine transportiert werden. Dazu sind die Beziehungen  der Behandlungsbausteine zum Arzt zu erhalten.
+Es können die im PVS gespeicherten Behandlungsbausteine transportiert werden. Dazu sind die Beziehungen der Behandlungsbausteine zum Arzt zu erhalten.
 
-Der Anwender kann beim Export entscheiden, ob er alle Behandlungsbausteine exportieren möchte oder die  Auswahl über einen oder mehrere Ärzte einschränkt.
+Der Anwender kann beim Export entscheiden, ob er alle Behandlungsbausteine exportieren möchte oder die Auswahl über einen oder mehrere Ärzte einschränkt.
 
 Als Ergebnis eines Behandlungsbausteinexports liegen die Dateien gemäß Kapitel 4.2.4 vor.
 
@@ -1386,14 +1361,14 @@ Seite 36 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 
 
 ### 4.3.5 Patientenakten
 
-Es können die im PVS gespeicherten Patientenakten transportiert werden. Dazu sind die Beziehungen der  Patienten zum Behandelnden, zur Begegnung usw. zu erhalten.
+Es können die im PVS gespeicherten Patientenakten transportiert werden. Dazu sind die Beziehungen der Patienten zum Behandelnden, zur Begegnung usw. zu erhalten.
 
-Der Anwender kann beim Export entscheiden, ob er alle Patientenakten zu allen Patienten exportieren  möchte oder die Auswahl über einen oder mehrere der nachfolgenden Parameter einschränkt:
+Der Anwender kann beim Export entscheiden, ob er alle Patientenakten zu allen Patienten exportieren möchte oder die Auswahl über einen oder mehrere der nachfolgenden Parameter einschränkt:
 
-- definierte Begegnungszeiträume
-- bestimmte Ärzte
-- bestimmte Betriebsstätten
-- bestimmte Patienten
+- › definierte Begegnungszeiträume
+- › bestimmte Ärzte
+- › bestimmte Betriebsstätten
+- › bestimmte Patienten
 
 Wahlweise können die Termine der Patienten gemäß Kapitel 4.3.2 mit übertragen werden.
 
@@ -1406,29 +1381,29 @@ Seite 37 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 
 
 ## 4.4 EXPORT DER DATEN
 
-Vor dem Export muss das PVS dem Anwender eine Auswahlmöglichkeit der definierten Datenbereiche (siehe  Kapitel 4.3) anbieten. Die Auswahl bestimmt den zu exportierenden Umfang der Daten. Es müssen die Daten  für den ausgewählten Zeitraum vollständig exportiert werden. Dies gilt insbesondere für die Daten aus den  zusätzlichen Modulen, auch wenn diese Module zum Zeitpunkt des Exports nicht mehr verwendet werden.
+Vor dem Export muss das PVS dem Anwender eine Auswahlmöglichkeit der definierten Datenbereiche (siehe Kapitel 4.3) anbieten. Die Auswahl bestimmt den zu exportierenden Umfang der Daten. Es müssen die Daten für den ausgewählten Zeitraum vollständig exportiert werden. Dies gilt insbesondere für die Daten aus den zusätzlichen Modulen, auch wenn diese Module zum Zeitpunkt des Exports nicht mehr verwendet werden.
 
-Die Übertragung der Änderungen an gleichen Informationsobjekten, zu unterschiedlichen Zeitpunkten  (Historie), muss für jede Änderung in einer separaten Instanz des jeweils zugeordneten KBV-Profils erfolgen.  Diese Instanzen eines geänderten Informationsobjekts haben dieselbe Ressourcen-ID, werden aber mit einer  fortlaufenden Version-ID, dem Änderungsdatum sowie dem Nutzer der die Änderung durchgeführt hat  erzeugt.
+Die Übertragung der Änderungen an gleichen Informationsobjekten, zu unterschiedlichen Zeitpunkten (Historie), muss für jede Änderung in einer separaten Instanz des jeweils zugeordneten KBV-Profils erfolgen. Diese Instanzen eines geänderten Informationsobjekts haben dieselbe Ressourcen-ID, werden aber mit einer fortlaufenden Version-ID, dem Änderungsdatum sowie dem Nutzer der die Änderung durchgeführt hat erzeugt.
 
-Vor dem Export sind alle Behandlungsfälle mit dem aktuellen Abrechnungsstatus zu markieren, damit im  Zielsystem alle für die Abrechnung relevanten Behandlungsfälle erkennbar sind.
+Vor dem Export sind alle Behandlungsfälle mit dem aktuellen Abrechnungsstatus zu markieren, damit im Zielsystem alle für die Abrechnung relevanten Behandlungsfälle erkennbar sind.
 
 Alle Praxisverwaltungssyteme müssen den Export unterstützen.
 
-Das exportierende PVS muss alle vorhandenen Inhalte, die in seiner Hoheit liegen, inklusive ggf. vorhandener  zusätzlich verwendeter System-Module (z. B. LDT), in die Struktur der Schnittstelle exportieren.
+Das exportierende PVS muss alle vorhandenen Inhalte, die in seiner Hoheit liegen, inklusive ggf. vorhandener zusätzlich verwendeter System-Module (z. B. LDT), in die Struktur der Schnittstelle exportieren.
 
-Die Daten die außerhalb des Verantwortungsbereiches des PVS liegen z. B. externe med. Geräte oder  Bildarchive sind nicht Bestandteil des Exports.
+Die Daten die außerhalb des Verantwortungsbereiches des PVS liegen z. B. externe med. Geräte oder Bildarchive sind nicht Bestandteil des Exports.
 
-Das exportierende PVS muss alle zu exportierenden Inhalte soweit wie möglich in den strukturierten  Attributen der FHIR®-Dateien übertragen. Liegen keine strukturierten Attribute vor, sind die zur Verfügung  gestellten Freitext-Attribute zu verwenden.
+Das exportierende PVS muss alle zu exportierenden Inhalte soweit wie möglich in den strukturierten Attributen der FHIR®-Dateien übertragen. Liegen keine strukturierten Attribute vor, sind die zur Verfügung gestellten Freitext-Attribute zu verwenden.
 
-Für die Daten der zusätzlichen Module mit KBV-Zertifizierung wie z.B. eDMP, LDT und eDoku gibt es keine  Informationsobjekte. Diese Daten sind im Format und Version der jeweiligen Schnittstelle, die zum Zeitpunkt  der Erstellung der Daten gültig war, in Form einer Anlage zu übertragen.
+Für die Daten der zusätzlichen Module mit KBV-Zertifizierung wie z.B. eDMP, LDT und eDoku gibt es keine Informationsobjekte. Diese Daten sind im Format und Version der jeweiligen Schnittstelle, die zum Zeitpunkt der Erstellung der Daten gültig war, in Form einer Anlage zu übertragen.
 
-Weitere Dokumente und Dateien des PVS (wie z. B. Anlagen/ Dokumente zum Patienten oder einer  Begegnung) werden in Struktur, Format und Dateinamen unverändert in den Export übernommen.
+Weitere Dokumente und Dateien des PVS (wie z. B. Anlagen/ Dokumente zum Patienten oder einer Begegnung) werden in Struktur, Format und Dateinamen unverändert in den Export übernommen.
 
-Sie müssen aber in einer FHIR®-Ressource als Anlage eindeutig zum entsprechenden Kontext (z. B. Patient,  Begegnung etc.) referenziert werden.
+Sie müssen aber in einer FHIR®-Ressource als Anlage eindeutig zum entsprechenden Kontext (z. B. Patient, Begegnung etc.) referenziert werden.
 
-Nach dem erfolgreichen Export muss ein PDF-Dokument als Report direkt unter dem Root-Element (siehe  Kapitel 4.2.1) des Exportordners abgelegt werden.
+Nach dem erfolgreichen Export muss ein PDF-Dokument als Report direkt unter dem Root-Element (siehe Kapitel 4.2.1) des Exportordners abgelegt werden.
 
-Bei einem fehlerhaften Export sind alle erzeugten Dateien und Verzeichnisse zu löschen. Der Nutzer ist  entsprechend unter Angabe der Fehlerursache darüber zu informieren. Die Reportdatei darf in diesem Fall  nicht erzeugt werden.
+Bei einem fehlerhaften Export sind alle erzeugten Dateien und Verzeichnisse zu löschen. Der Nutzer ist entsprechend unter Angabe der Fehlerursache darüber zu informieren. Die Reportdatei darf in diesem Fall nicht erzeugt werden.
 
 Seite 38 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
 
@@ -1439,27 +1414,27 @@ Seite 38 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 
 
 Beim Import sind grundsätzlich alle in der Schnittstelle exportierten Daten in das Zielsystem zu übernehmen.
 
-Grundsätzlich soll die Übernahme der Daten, so weit wie möglich in strukturierte Elemente des Zielsystems  erfolgen. Alle Informationen aus der Schnittstelle, die nicht in strukturierte Objekte des Zielsystems  abgebildet werden können, sind unstrukturiert zu übernehmen und im jeweiligen Kontext, in geeigneter  Weise dem Nutzer darzustellen. Eine mögliche Nachbearbeitung bzw. Zuordnung im Zielsystem soll möglich  sein.
+Grundsätzlich soll die Übernahme der Daten, so weit wie möglich in strukturierte Elemente des Zielsystems erfolgen. Alle Informationen aus der Schnittstelle, die nicht in strukturierte Objekte des Zielsystems abgebildet werden können, sind unstrukturiert zu übernehmen und im jeweiligen Kontext, in geeigneter Weise dem Nutzer darzustellen. Eine mögliche Nachbearbeitung bzw. Zuordnung im Zielsystem soll möglich sein.
 
 Alle Praxisverwaltungssysteme müssen den Import unterstützen.
 
 ## 4.6 VERWENDUNG DER SCHNITTSTELLE
 
-Der Nutzer muss den Export, Import und die Archivierung selbständig ohne weitere Hilfestellung durch den  Systemhersteller durchführen können.
+Der Nutzer muss den Export, Import und die Archivierung selbständig ohne weitere Hilfestellung durch den Systemhersteller durchführen können.
 
-Alle für den Nutzer relevanten Vorgaben an der Schnittstelle sind ausführlich in der Benutzer-dokumentation  zu beschreiben.
+Alle für den Nutzer relevanten Vorgaben an der Schnittstelle sind ausführlich in der Benutzer-dokumentation zu beschreiben.
 
 ## 4.7 VERSCHLÜSSELUNG, KOMPRIMIERUNG
 
-Es wird keine Verschlüsselung der exportierten Daten gefordert. Eine Verschlüsselung kann über ein Passwort  geschütztes zip-File angeboten werden. Dabei ist die Bezeichnung des Root-Elements als Dateinamen zu  verwenden. Die vorhandenen Datenschutzmaßnahmen der Praxis sollen die Sicherheit der Dateien  gewährleisten, siehe [Hinweise_DV_Arztpraxis].
+Es wird keine Verschlüsselung der exportierten Daten gefordert. Eine Verschlüsselung kann über ein Passwort geschütztes zip-File angeboten werden. Dabei ist die Bezeichnung des Root-Elements als Dateinamen zu verwenden. Die vorhandenen Datenschutzmaßnahmen der Praxis sollen die Sicherheit der Dateien gewährleisten, siehe [Hinweise_DV_Arztpraxis].
 
-Die Praxisverwaltungssyteme müssen den Nutzer mit einer Meldung zum notwendigen Datenschutz im  Umgang mit den Dateien informieren.
+Die Praxisverwaltungssyteme müssen den Nutzer mit einer Meldung zum notwendigen Datenschutz im Umgang mit den Dateien informieren.
 
 ## 4.8 AUFBEWAHRUNG
 
 Es werden keine gesonderten Anforderungen an die Aufbewahrung der Dateien gestellt.
 
-Die exportierten Dateien der Archivierungs- und Wechselschnittstelle müssen entsprechend den geltenden  Datenschutzmaßnahmen für die Praxis [Hinweise_DV_Arztpraxis] mittels organisatorischer Maßnahmen  außerhalb vom PVS aufbewahrt werden.
+Die exportierten Dateien der Archivierungs- und Wechselschnittstelle müssen entsprechend den geltenden Datenschutzmaßnahmen für die Praxis [Hinweise_DV_Arztpraxis] mittels organisatorischer Maßnahmen außerhalb vom PVS aufbewahrt werden.
 
 Seite 39 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
 
@@ -1470,15 +1445,15 @@ Seite 39 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 
 
 Die Umsetzungspflicht der KBV-Profile (Kapitel 3) gilt nicht für:
 
--  Individualsoftware (Kapitel 5.1
--  Systeme, die nicht primär zur Speicherung von Patientendaten eingesetzt werden; insbesondere  die keine KVDT-Zulassung haben.
+- Individualsoftware (Kapitel 5.1).
+- Systeme, die nicht primär zur Speicherung von Patientendaten eingesetzt werden; insbesondere die keine KVDT-Zulassung haben.
 
 ## 5.1 INDIVIDUALSOFTWARE
 
 Individualsoftware ist eine Eigen- bzw. Speziallösung, die
 
--  nur in einer Betriebsstätte bzw. einem Verbund von zusammenhängenden Betriebsstätten  eingesetzt wird oder
--  im Rahmen des Sicherstellungsauftrages durch die KV, die KBV oder deren Töchter entwickelt oder  bereitgestellt wird.
+- nur in einer Betriebsstätte bzw. einem Verbund von zusammenhängenden Betriebsstätten eingesetzt wird oder
+- im Rahmen des Sicherstellungsauftrages durch die KV, die KBV oder deren Töchter entwickelt oder bereitgestellt wird.
 
 # 6. UMSETZUNGSFRIST
 
@@ -1486,21 +1461,21 @@ Die Integration der Schnittstelle muss spätestens zum 06.06.2021 erfolgt sein.
 
 # 7. GÜLTIGKEIT
 
-Die Schnittstellenfestlegung tritt am Tag nach der Veröffentlichung in Kraft. Sie ersetzt alle vorherigen  Versionen.
+Die Schnittstellenfestlegung tritt am Tag nach der Veröffentlichung in Kraft. Sie ersetzt alle vorherigen Versionen.
 
 Seite 40 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
 
 
 ---
 
-8. REFERENZIERTE DOKUMENTE
+# 8. REFERENZIERTE DOKUMENTE
 
 | Referenz | Dokument |
 |---|---|
-| KBV_ITA_VGEX_Informa | Informationsmodell der PVS-Archivierungs- und Wechselschnittstelle    ftp://ftp.kbv.de/ita-update/371-Schnittstellen/PVS-Archivierungs-Wechsel- |
-| FHIR® | FHIR-Spezifikation Release 4    http://hl7.org/fhir/ |
-| KBV_ITA_VGEX_FHIR- | Modell der Umsetzung der PVS-Archivierungs- und Wechselschnittstelle    ftp://ftp.kbv.de/ita-update/371-Schnittstellen/PVS-Archivierungs-Wechsel- |
-| Hinweise_DV_Arztpraxis | Hinweise und Empfehlungen zur ärztlichen Schweigepflicht, Datenschutz    http://www.bundesaerztekammer.de/fileadmin/user_upload/downloads/p |
-| KBV_ITA_VGEX_FHIR- | Abbildung der Zuordnung zwischen FHIR®-Bundles und zugehörigen KBV- 4.3.    ftp://ftp.kbv.de/ita-update/371-Schnittstellen/PVS-Archivierungs-Wechsel- |
+| KBV_ITA_VGEX_Informa tionsmodell_AW_SST | Informationsmodell der PVS-Archivierungs- und Wechselschnittstelle  [ftp://ftp.kbv.de/ita-update/371-Schnittstellen/PVS-Archivierungs-Wechsel-Schnittstelle/](ftp://ftp.kbv.de/ita-update/371-Schnittstellen/PVS-Archivierungs-Wechsel-Schnittstelle/) |
+| FHIR® | FHIR-Spezifikation Release 4  [http://hl7.org/fhir/](http://hl7.org/fhir/) |
+| KBV_ITA_VGEX_FHIR-Informationsmodell_AW _SST | Modell der Umsetzung der PVS-Archivierungs- und Wechselschnittstelle mit FHIR®-Profilen  [ftp://ftp.kbv.de/ita-update/371-Schnittstellen/PVS-Archivierungs-Wechsel-Schnittstelle/](ftp://ftp.kbv.de/ita-update/291d-Schnittstellen/PVS-Archivierungs-_Wechsel-Schnittstelle/) |
+| Hinweise_DV_Arztpraxis | Hinweise und Empfehlungen zur ärztlichen Schweigepflicht, Datenschutz und Datenverarbeitung in der Arztpraxis:  [http://www.bundesaerztekammer.de/fileadmin/user_upload/downloads/p df-Ordner/Recht/Hinweise_und_Empfehlungen_aerztliche_Schweigepflicht_D atenschutz_Datenverarbeitung_09.03.2018.pdf](http://www.bundesaerztekammer.de/fileadmin/user_upload/downloads/pdf-Ordner/Recht/Hinweise_und_Empfehlungen_aerztliche_Schweigepflicht_Datenschutz_Datenverarbeitung_09.03.2018.pdf) |
+| KBV_ITA_VGEX_FHIR-Uebersicht-Bundle-Datenbereiche_AW_SST | Abbildung der Zuordnung zwischen FHIR®-Bundles und zugehörigen KBV-FHIR®-Profilen zur Abbildung der Datenbereiche gemäß Kapitel 4.3.  [ftp://ftp.kbv.de/ita-update/371-Schnittstellen/PVS-Archivierungs-Wechsel-Schnittstelle/](ftp://ftp.kbv.de/ita-update/371-Schnittstellen/PVS-Archivierungs-Wechsel-Schnittstelle/) |
 
-tionsmodell_AW_SST Schnittstelle/ Informationsmodell_AW _SST mit FHIR®-Profilen Schnittstelle/ und Datenverarbeitung in der Arztpraxis: df- Ordner/Recht/Hinweise_und_Empfehlungen_aerztliche_Schweigepflicht_D atenschutz_Datenverarbeitung_09.03.2018.pdf Uebersicht-Bundle- Datenbereiche_AW_SST FHIR®-Profilen zur Abbildung der Datenbereiche gemäß Kapitel Schnittstelle/Seite 41 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020
+Seite 41 von 41 / KBV / Festlegung der Archiv- und WechselSchnittstelle nach § 371 Abs. 1 SGB V / Version: 1.2.0 / 8. Dezember 2020

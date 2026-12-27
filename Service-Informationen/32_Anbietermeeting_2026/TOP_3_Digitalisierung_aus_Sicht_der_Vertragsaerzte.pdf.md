@@ -1,29 +1,23 @@
-# DIGITALISIERUNG AUS SICHT DER  VERTRAGSÄRZTE UND -PSYCHOTHERAPEUTEN
+# DIGITALISIERUNG AUS SICHT DER VERTRAGSÄRZTE UND -PSYCHOTHERAPEUTEN
 
 # KBV-ANBIETERMEETING,
 
-01. OKTOBER 2026
+# 01. OKTOBER 2026
 
 DR. PHILIPP STACHWITZ
 
-### LEITER STABSBEREICH DIGITALISIERUNG
+## LEITER STABSBEREICH DIGITALISIERUNG
 
 
 ---
 
-# - RÜCKBLICK ePA
-
-# - AUSBLICK ZUR ePA
-
-## - DGMP – KOLLABORATIVES MEDIKATIONSMANAGEMENT
-
-## - DGLP – STRUKTURIERTE LABORDATEN
-
-## - VOLLTEXTSUCHE – DOKUMENTENSUCHE AUF NEUEM LEVEL
-
-# - SCHNITTSTELLE ZU § 370A ABS. 5 SGB V
-
-# - EÜBERWEISUNG – DIGITALES ELEMENT EINES
+- ↗ **RÜCKBLICK ePA**
+- ↗ **AUSBLICK ZUR ePA**
+- ↗ DGMP – KOLLABORATIVES MEDIKATIONSMANAGEMENT
+- ↗ DGLP – STRUKTURIERTE LABORDATEN
+- ↗ VOLLTEXTSUCHE – DOKUMENTENSUCHE AUF NEUEM LEVEL
+- ↗ **SCHNITTSTELLE ZU § 370A ABS. 5 SGB V**
+- ↗ **EÜBERWEISUNG – DIGITALES ELEMENT EINES**
 
 # - PRIMÄRARZTSYSTEMS
 
@@ -34,19 +28,13 @@ SEITE 2 KBV-ANBIETERMEETING | 01. OKTOBER 2026
 
 ---
 
-# - RÜCKBLICK EPA
-
-# - AUSBLICK ZUR EPA
-
-## - DGMP – KOLLABORATIVES MEDIKATIONSMANAGEMENT
-
-## - DGLP – STRUKTURIERTE LABORDATEN
-
-## - VOLLTEXTSUCHE – DOKUMENTENSUCHE AUF NEUEM LEVEL
-
-# - SCHNITTSTELLE ZU § 370A ABS. 5 SGB V
-
-# - EÜBERWEISUNG – DIGITALES ELEMENT EINES
+- ↗ **RÜCKBLICK EPA**
+- ↗ **AUSBLICK ZUR EPA**
+- ↗ DGMP – KOLLABORATIVES MEDIKATIONSMANAGEMENT
+- ↗ DGLP – STRUKTURIERTE LABORDATEN
+- ↗ VOLLTEXTSUCHE – DOKUMENTENSUCHE AUF NEUEM LEVEL
+- ↗ **SCHNITTSTELLE ZU § 370A ABS. 5 SGB V**
+- ↗ **EÜBERWEISUNG – DIGITALES ELEMENT EINES**
 
 # - PRIMÄRARZTSYSTEMS
 
@@ -59,7 +47,7 @@ SEITE 3 KBV-ANBIETERMEETING | 01. OKTOBER 2026
 
 ## Umfrage Anfang 2026 zeigt gemischten Nutzen im Versorgungsalltag
 
-- **RÜCKBLICK EPA**
+- ↗ **RÜCKBLICK EPA**
 
 ## Wie bewerten Sie den Nutzen der ePA für Ihren Versorgungsalltag?
 
@@ -77,7 +65,7 @@ SEITE 3 KBV-ANBIETERMEETING | 01. OKTOBER 2026
 
 0%
 
-**DIGITALISIERUNG AUS SICHT DER VERTRAGSÄRZTE UND -PSYCHOTHERAPEUTEN** KBV-ANBIETERMEETING | 01. OKTOBER 2026 (n=4480)
+(n=4480)
 
 **55%**
 
@@ -86,6 +74,8 @@ SEITE 3 KBV-ANBIETERMEETING | 01. OKTOBER 2026
 **45%**
 
 **gewisser Nutzen - eindeutiger Nutzen**
+
+**DIGITALISIERUNG AUS SICHT DER VERTRAGSÄRZTE UND -PSYCHOTHERAPEUTEN** KBV-ANBIETERMEETING | 01. OKTOBER 2026
 
 SEITE 5
 
@@ -105,8 +95,6 @@ Lesen von Dokumenten aus der ePA
 Lesen/Nutzung der elektronischen Medikationsliste 0%
 
 #### Hilfreich Teils/teils
-
-**DIGITALISIERUNG AUS SICHT DER VERTRAGSÄRZTE UND -PSYCHOTHERAPEUTEN** KBV-ANBIETERMEETING | 01. OKTOBER 2026
 
 **46,9%**
 
@@ -152,12 +140,16 @@ Lesen/Nutzung der elektronischen Medikationsliste 0%
 
 100%
 
+**DIGITALISIERUNG AUS SICHT DER VERTRAGSÄRZTE UND -PSYCHOTHERAPEUTEN** KBV-ANBIETERMEETING | 01. OKTOBER 2026
+
 SEITE 6
 
 
 ---
 
-## Die Zufriedenheit mit der Umsetzung der Funktionen steigt nur teilweise 45%
+## Die Zufriedenheit mit der Umsetzung der Funktionen steigt nur teilweise
+
+45%
 
 40%
 
@@ -177,9 +169,7 @@ SEITE 6
 
 0%
 
-**DIGITALISIERUNG AUS SICHT DER VERTRAGSÄRZTE UND -PSYCHOTHERAPEUTEN** KBV-ANBIETERMEETING | 01. OKTOBER 2026
-
-**Wie zufrieden sind Sie mit der Umsetzung der folgenden ePA-Funktionen in ihrem**
+## Wie zufrieden sind Sie mit der Umsetzung der folgenden ePA-Funktionen in ihrem
 
 **38,8%** **35,6%**
 
@@ -207,6 +197,8 @@ Jan 26 (n=4480)
 
 #### keine Angabe
 
+**DIGITALISIERUNG AUS SICHT DER VERTRAGSÄRZTE UND -PSYCHOTHERAPEUTEN** KBV-ANBIETERMEETING | 01. OKTOBER 2026
+
 SEITE 7
 
 
@@ -214,23 +206,35 @@ SEITE 7
 
 ## Die Rückmeldungen aus den Praxen fallen noch sehr gemischt aus Anekdoten aus den Freitextantworten
 
-- **RÜCKBLICK EPA**
+- ↗ **RÜCKBLICK EPA**
 
-### Erscheint insgesamt wenig  praxisnah, unausgereift, störanfällig
+Erscheint insgesamt **wenig**
 
-und stößt bei den Patienten auf
+### praxisnah, unausgereift, störanfällig
 
-### Desinteresse
+und stößt bei den Patienten auf Desinteresse
 
-### Die hochgeladenen Daten sind  weder geordnet noch gut/sinnvoll  beschriftet. Bislang gleicht die ePA  einem Karton, in den aus allen
+# „
 
-### möglichen Fachrichtungen  Dokumente reingeworfen werden.
+Die hochgeladenen Daten sind
+
+### weder geordnet noch gut/sinnvoll beschriftet. Bislang gleicht die ePA
+
+### einem Karton, in den aus allen
+
+möglichen Fachrichtungen Dokumente reingeworfen werden.
+
+# „
 
 ### Medikationen bei Patienten, die von
 
-mir in Vertretung des eigenen Hausarztes behandelt werden.
+mir in Vertretung des eigenen Hausarztes behandelt werden. **„**
 
-### Zugriff auf Dokumente/  Informationen, die Patienten nicht  parat haben. Keine  Doppeluntersuchungen
+Zugriff auf Dokumente/ Informationen, **die Patienten nicht**
+
+### parat haben. Keine Doppeluntersuchungen.
+
+# „
 
 **DIGITALISIERUNG AUS SICHT DER VERTRAGSÄRZTE UND -PSYCHOTHERAPEUTEN**
 
@@ -241,21 +245,21 @@ SEITE 8 KBV-ANBIETERMEETING | 01. OKTOBER 2026
 
 ## Takeaways für die Weiterentwicklung der ePA
 
-stabil laufen. Es braucht eine Verbesserung der **TI-Betriebsstabilität.**
+**…** stabil laufen. Es braucht eine Verbesserung der **TI-Betriebsstabilität.**
 
-## gut in die Systeme integriert sein.
+**…** gut **in die Systeme integriert** sein.
 
 **… schnelles hoch- und herunterladen** von Dokumenten ermöglichen.
 
-## mit strukturierten Daten befüllt werden können.
+**…** mit **strukturierten Daten** befüllt werden können.
 
-## eine Volltextsuche in jedem System anbieten.
+**…** eine **Volltextsuche** in jedem System anbieten.
 
-## … mobile Szenarien in der Versorgung ermöglichen.
+**… mobile Szenarien** in der Versorgung ermöglichen.
 
 ## Mai 2024
 
-# Die ePA muss…
+**Die ePA muss…**
 
 **DIGITALISIERUNG AUS SICHT DER VERTRAGSÄRZTE UND -PSYCHOTHERAPEUTEN**
 
@@ -264,19 +268,13 @@ SEITE 10 KBV-ANBIETERMEETING | 01. OKTOBER 2026
 
 ---
 
-# - RÜCKBLICK ePA
-
-# - AUSBLICK ZUR ePA
-
-## - DGMP – KOLLABORATIVES MEDIKATIONSMANAGEMENT
-
-## - DGLP – STRUKTURIERTE LABORDATEN
-
-## - VOLLTEXTSUCHE – DOKUMENTENSUCHE AUF NEUEM LEVEL
-
-# - SCHNITTSTELLE ZU § 370A SGB V
-
-# - EÜBERWEISUNG – DIGITALES ELEMENT EINES
+- ↗ **RÜCKBLICK ePA**
+- ↗ **AUSBLICK ZUR ePA**
+- ↗ DGMP – KOLLABORATIVES MEDIKATIONSMANAGEMENT
+- ↗ DGLP – STRUKTURIERTE LABORDATEN
+- ↗ VOLLTEXTSUCHE – DOKUMENTENSUCHE AUF NEUEM LEVEL
+- ↗ **SCHNITTSTELLE ZU § 370A SGB V**
+- ↗ **EÜBERWEISUNG – DIGITALES ELEMENT EINES**
 
 # - PRIMÄRARZTSYSTEMS
 
@@ -287,19 +285,18 @@ SEITE 11 KBV-ANBIETERMEETING | 01. OKTOBER 2026
 
 ---
 
-## dgMP – digital gestützter  Medikationsprozess
+## dgMP – digital gestützter Medikationsprozess
+
 
 ---
 
 ## Die gematik sieht die Pilotierung des dgMP bis Ende Oktober 2026 vor
 
-- **DGMP**
+- ↗ **DGMP**
+
+› **Stufe 1:** Testung des eMP in der eigenen Praxis › **Stufe 2:** Testung im Austausch mit verschiedenen LEI
 
 **DIGITALISIERUNG AUS SICHT DER VERTRAGSÄRZTE UND -PSYCHOTHERAPEUTEN** KBV-ANBIETERMEETING | 01. OKTOBER 2026
-
-## Stufe 1: Testung des eMP in der  eigenen Praxis
-
-## Stufe 2: Testung im Austausch  mit verschiedenen LEI
 
 SEITE 13
 
@@ -308,22 +305,22 @@ SEITE 13
 
 ## Aktuell sind noch zu wenig Systeme an der dgMP Pilotierung beteiligt
 
-| PVS | Marktanteil | Erprobungsbeginn | Praxen gematik- | Praxen KV- |
+| PVS | Marktanteil | Erprobungsbeginn | Praxen gematik-TIMOs | Praxen KV-Region |
 |---|---|---|---|---|
 | MedicalOffice | 4,7 % | Bestätigt für Ende Juli (30.7.) | HÄ und FÄ geplant | 5 HÄ |
-| CGM Medistar | 8,3 % | Bestätigt für Anfang | 2 HÄ, 1 FÄ | |
-| CGM Turbomed | 5,5 % | Bestätigt für Anfang | 6 HÄ | |
-| Medisoftware | 0,6 % | Geplant für Anfang Oktober | 5 HÄ | |
-| Tomedo | 3,6 % | Geplant für Anfang Oktober | 5 HÄ, 2 FÄ | |
-| Medvision | 0,3 % | Modul im August verfügbar | keine Erprobungspraxen vorhanden | |
+| CGM Medistar | 8,3 % | Bestätigt für Anfang September | 2 HÄ, 1 FÄ | |
+| CGM Turbomed | 5,5 % |  | Bestätigt für Anfang September | 6 HÄ |
+| Medisoftware | 0,6 % |  | Geplant für Anfang Oktober | 5 HÄ |
+| Tomedo | 3,6 % |  | Geplant für Anfang Oktober | 5 HÄ, 2 FÄ |
+| Medvision | 0,3 % |  | Modul im August verfügbar | keine Erprobungspraxen vorhanden |
 
-**DIGITALISIERUNG AUS SICHT DER VERTRAGSÄRZTE UND -PSYCHOTHERAPEUTEN** KBV-ANBIETERMEETING | 01. OKTOBER 2026
+- ↗ **DGMP**
+
+**DIGITALISIERUNG AUS SICHT DER VERTRAGSÄRZTE UND -PSYCHOTHERAPEUTEN**
+
+SEITE 14 KBV-ANBIETERMEETING | 01. OKTOBER 2026
 
 HÄ: hausärztliche Arztpraxen, FÄ: fachärztliche Arztpraxen
-
-- **DGMP**
-
-September September TIMOs RegionSEITE 14
 
 
 ---
@@ -332,25 +329,15 @@ September September TIMOs RegionSEITE 14
 
 ## Installation
 
-## - Kaum Aufwand bei der einmaligen Installation des Moduls
-
-## - Häufige Updates
-
-(bereits drei in den ersten zwei Wochen) erzeugen Aufwand, da Updates nur  außerhalb der Sprechzeiten möglich sind
+- › Kaum Aufwand bei der einmaligen Installation des Moduls
+- › **Häufige Updates** (bereits drei in den ersten zwei Wochen) erzeugen Aufwand, da Updates nur außerhalb der Sprechzeiten möglich sind
 
 ## Funktionalitäten
 
-- Grundsätzliche Funktionen (eMP anzeigen, anlegen und aktualisieren) sind nutzbar
-
-## - Noch
-
-**keine Aussagen zur Qualität und Umsetzung** im Versorgungsalltag vorhanden
-
-## - Übernahme des bestehenden BMPs grundsätzlich möglich, aber
-
-**Detailprobleme vorhanden:**
-
-- Übernahme von Einträgen mit der Darreichungsform „Stück“ noch nicht fehlerfrei möglich)
+- › Grundsätzliche Funktionen (eMP anzeigen, anlegen und aktualisieren) sind nutzbar
+- › Noch **keine Aussagen zur Qualität und Umsetzung** im Versorgungsalltag vorhanden
+- › Übernahme des bestehenden BMPs grundsätzlich möglich, aber **Detailprobleme vorhanden:**
+- › Übernahme von Einträgen mit der Darreichungsform „Stück“ noch nicht fehlerfrei möglich)
 
 **DIGITALISIERUNG AUS SICHT DER VERTRAGSÄRZTE UND -PSYCHOTHERAPEUTEN**
 
@@ -361,67 +348,73 @@ SEITE 15 KBV-ANBIETERMEETING | 01. OKTOBER 2026
 
 ## dgLP – Strukturierter Laborbefund
 
+
 ---
 
 ## Im aktuellen Laborprozess werden nur PDFs in die ePA eingestellt
 
-- **FACHKONZEPT DGLP DER GEMATIK**
+- ↗ **FACHKONZEPT DGLP DER GEMATIK**
 
-Übermittlung Abrechnungsinformationen
+€ Übermittlung Abrechnungsinformationen
 
 ## Fachkonzept
 
 LDT 2/3
 
-**DIGITALISIERUNG AUS SICHT DER VERTRAGSÄRZTE UND -PSYCHOTHERAPEUTEN** KBV-ANBIETERMEETING | 01. OKTOBER 2026
-
 Papier
 
-### Quelle: modifiziert nach Fachkonzept gematik dgLP SEITE 17
+**DIGITALISIERUNG AUS SICHT DER VERTRAGSÄRZTE UND -PSYCHOTHERAPEUTEN** KBV-ANBIETERMEETING | 01. OKTOBER 2026
+
+Quelle: modifiziert nach Fachkonzept gematik dgLP SEITE 17
 
 
 ---
 
 ## Im zukünftigen Laborprozess sollen Befunde FHIR-strukturiert werden
 
-- **FACHKONZEPT DGLP DER GEMATIK**
+- ↗ **FACHKONZEPT DGLP DER GEMATIK**
 
-*LOINC = Standardisierte Definition von  Laborergebnissen
+\*LOINC = Standardisierte Definition von Laborergebnissen
 
-**UCUM = Standardisierte Definition von  Maßeinheiten von Untersuchungsergebnissen
+\*\*UCUM = Standardisierte Definition von Maßeinheiten von Untersuchungsergebnissen
 
 LDT 2/3
 
-Übermittlung Abrechnungsinformationen
+€ Übermittlung Abrechnungsinformationen
 
 ## Fachkonzept
 
-### Übertragungswege zwischen Einsender und Labor werden weiterhin nicht
+**Wesentliche Änderungen im**
 
-**DIGITALISIERUNG AUS SICHT DER VERTRAGSÄRZTE UND -PSYCHOTHERAPEUTEN** KBV-ANBIETERMEETING | 01. OKTOBER 2026
+**Prozess**:
 
-## Wesentliche Änderungen im  Prozess
+› Laborbefunde werden
 
-## Laborbefunde werden  strukturiert in LOINC und  UCUM erstellt und an den  Einsender übermittelt
+**strukturiert in LOINC\* und** **UCUM\*\*** erstellt und an den
 
-## Laborbefunde werden vom  Labor strukturiert in einem  FHIR-Profil (MIO-Laborbefund)  und zusätzlich als PDF/A  übermittelt und vom Einsender
+Einsender übermittelt
 
-### vorgegeben
+› Laborbefunde werden vom Labor **strukturiert in einem** **FHIR-Profil** (MIO-Laborbefund) und **zusätzlich als PDF/A**
+
+## übermittelt und vom Einsender
+
+Übertragungswege zwischen Einsender und Labor werden weiterhin nicht vorgegeben
 
 ## in die ePA eingestellt
 
-Quelle: modifiziert nach Fachkonzept gematik dgLP SEITE 18
+KBV-ANBIETERMEETING | 01. OKTOBER 2026 **DIGITALISIERUNG AUS SICHT DER VERTRAGSÄRZTE UND -PSYCHOTHERAPEUTEN**
+
+SEITE 18
+
+Quelle: modifiziert nach Fachkonzept gematik dgLP
 
 
 ---
 
 ## Anforderungen an die Systeme zur Umsetzung des dgLP
 
-- **DGLP – ANFORDERUNG DER KBV**
-
-## - Empfang und Verarbeitung
-
-des
+- ↗ **DGLP – ANFORDERUNG DER KBV**
+- › **Empfang und Verarbeitung** des
 
 ## - MIO-Laborbefund und LDT3
 
@@ -429,9 +422,7 @@ des
 
 ## - System
 
-## - Automatisches hochladen
-
-des MIO-
+- › **Automatisches hochladen** des MIO-
 
 ## - Laborbefund
 
@@ -443,15 +434,13 @@ des MIO-
 
 **die Umsetzung des dgLP in der Versorgung**
 
-## Laborinformationssysteme
+**Laborinformationssysteme**
 
-## Praxisverwaltungssysteme
+**Praxisverwaltungssysteme**
 
-LOINC und UCUM-
+› LOINC und UCUM-**Kodierunterstützung** für Laborärzte
 
-## Kodierunterstützung für Laborärzte
-
-## Senden des MIO-Laborbefund über  etablierte Übertragungswege (LDT3,  etc.)
+› Senden des MIO-Laborbefund über **etablierte Übertragungswege** (LDT3, etc.)
 
 **DIGITALISIERUNG AUS SICHT DER VERTRAGSÄRZTE UND -PSYCHOTHERAPEUTEN**
 
@@ -462,13 +451,14 @@ SEITE 19 KBV-ANBIETERMEETING | 01. OKTOBER 2026
 
 # Volltextsuche
 
+
 ---
 
 ## Die Erprobung der Volltextsuche soll in fünf Wochen starten
 
-- **VOLLTEXTSUCHE – PLANUNGEN GEMATIK**
+- ↗ **VOLLTEXTSUCHE – PLANUNGEN GEMATIK**
 
-## Die genaue Ausgestaltung der  Erprobung ist noch unklar, aber  soll Anfang November starten
+## Die genaue Ausgestaltung der Erprobung ist noch unklar, aber soll Anfang November starten
 
 **DIGITALISIERUNG AUS SICHT DER VERTRAGSÄRZTE UND -PSYCHOTHERAPEUTEN**
 
@@ -479,21 +469,16 @@ SEITE 21 KBV-ANBIETERMEETING | 01. OKTOBER 2026
 
 ## Die Volltextsuche ist wesentlich für den erfolgreichen Einsatz der ePA
 
-## - Nutzung der ePA ohne Volltextsuche nicht leistbar:
-
-- Ohne Volltextsuche ist die ePA aufgrund der Datenmenge langfristig nicht alltagstauglich
-
-## - Eine Kombination mit der Metadatensuche erleichtert die Suche erheblich
-
-- **VOLLTEXTSUCHE – KBV-POSITION**
+- › **Nutzung der ePA ohne Volltextsuche nicht leistbar:**
+- › Ohne Volltextsuche ist die ePA aufgrund der Datenmenge langfristig nicht alltagstauglich
+- › Eine Kombination mit der Metadatensuche erleichtert die Suche erheblich
+- ↗ **VOLLTEXTSUCHE – KBV-POSITION**
 
 ## Unsere Frage an Sie
 
-**Die flächendeckende Umsetzung der Volltextsuche in**
+**Die flächendeckende Umsetzung der Volltextsuche in** **allen Systemen ist notwendig!**
 
-## allen Systemen ist notwendig!
-
-## Planen Sie die Umsetzung der Volltextsuche in ihren Systemen?
+Planen Sie die Umsetzung der Volltextsuche in ihren Systemen?
 
 **DIGITALISIERUNG AUS SICHT DER VERTRAGSÄRZTE UND -PSYCHOTHERAPEUTEN**
 
@@ -502,19 +487,13 @@ SEITE 22 KBV-ANBIETERMEETING | 01. OKTOBER 2026
 
 ---
 
-# - RÜCKBLICK ePA
-
-# - AUSBLICK ZUR EPA
-
-## - DGMP – KOLLABORATIVES MEDIKATIONSMANAGEMENT
-
-## - DGLP – STRUKTURIERTE LABORDATEN
-
-## - VOLLTEXTSUCHE – DOKUMENTENSUCHE AUF NEUEM LEVEL
-
-# - SCHNITTSTELLE ZU § 370A ABS. 5 SGB V
-
-# - EÜBERWEISUNG – DIGITALES ELEMENT EINES
+- ↗ **RÜCKBLICK ePA**
+- ↗ **AUSBLICK ZUR EPA**
+- ↗ DGMP – KOLLABORATIVES MEDIKATIONSMANAGEMENT
+- ↗ DGLP – STRUKTURIERTE LABORDATEN
+- ↗ VOLLTEXTSUCHE – DOKUMENTENSUCHE AUF NEUEM LEVEL
+- ↗ **SCHNITTSTELLE ZU § 370A ABS. 5 SGB V**
+- ↗ **EÜBERWEISUNG – DIGITALES ELEMENT EINES**
 
 # - PRIMÄRARZTSYSTEMS
 
@@ -527,27 +506,23 @@ SEITE 23 KBV-ANBIETERMEETING | 01. OKTOBER 2026
 
 ## Das GeDiG bringt die Verpflichtung zur Schnittstelle nach § 370a Abs. 5
 
-## - Spezifikation der Schnittstelle nach § 370a Abs. 5 SGB V wurde durch die kv.digital veröffentlicht
-
-- KBV erhielt im GVSG den Auftrag die technischen Festlegungen für die Übermittlung von
+- › Spezifikation der Schnittstelle nach § 370a Abs. 5 SGB V wurde durch die kv.digital veröffentlicht
+- › KBV erhielt im GVSG den Auftrag die technischen Festlegungen für die Übermittlung von
 
 ## - Terminen an die TSS zu schaffen
 
-## - Seit
-
-**Beginn 2026** steht für interessierte Software-Hersteller ein Auditverfahren zu Verfügung
-
-## - Im Rahmen des GeDIG (§ 73 Abs. 9b SGB V-E) soll die KBV die Aufgabe bekommen die
+- › Seit **Beginn 2026** steht für interessierte Software-Hersteller ein Auditverfahren zu Verfügung
+- › Im Rahmen des GeDIG (§ 73 Abs. 9b SGB V-E) soll die KBV die Aufgabe bekommen die
 
 ## - Umsetzung der Schnittstelle zu zertifizieren
 
-## - KBV plant Start der Zertifizierung nach Inkrafttreten des GeDIG im Bundesgesetzblatt mithilfe
+- › KBV plant Start der Zertifizierung nach Inkrafttreten des GeDIG im Bundesgesetzblatt mithilfe
 
 ## - des Auditverfahrens der kv.digital
 
-- **SCHNITTSTELLE NACH § 370A ABS. 5 SGB V**
+- ↗ **SCHNITTSTELLE NACH § 370A ABS. 5 SGB V**
 
-## Hersteller müssen diese Schnittstelle nun umsetzen
+**Hersteller müssen diese Schnittstelle nun umsetzen**
 
 **DIGITALISIERUNG AUS SICHT DER VERTRAGSÄRZTE UND -PSYCHOTHERAPEUTEN**
 
@@ -556,19 +531,13 @@ SEITE 24 KBV-ANBIETERMEETING | 01. OKTOBER 2026
 
 ---
 
-# - RÜCKBLICK ePA
-
-# - AUSBLICK ZUR EPA
-
-## - DGMP – KOLLABORATIVES MEDIKATIONSMANAGEMENT
-
-## - DGLP – STRUKTURIERTE LABORDATEN
-
-## - VOLLTEXTSUCHE – DOKUMENTENSUCHE AUF NEUEM LEVEL
-
-# - SCHNITTSTELLE ZU § 370A ABS. 5 SGB V
-
-# - EÜBERWEISUNG – DIGITALES ELEMENT EINES
+- ↗ **RÜCKBLICK ePA**
+- ↗ **AUSBLICK ZUR EPA**
+- ↗ DGMP – KOLLABORATIVES MEDIKATIONSMANAGEMENT
+- ↗ DGLP – STRUKTURIERTE LABORDATEN
+- ↗ VOLLTEXTSUCHE – DOKUMENTENSUCHE AUF NEUEM LEVEL
+- ↗ **SCHNITTSTELLE ZU § 370A ABS. 5 SGB V**
+- ↗ **EÜBERWEISUNG – DIGITALES ELEMENT EINES**
 
 # - PRIMÄRARZTSYSTEMS
 
@@ -581,35 +550,33 @@ SEITE 25 KBV-ANBIETERMEETING | 01. OKTOBER 2026
 
 ## eÜberweisung: Schwerpunkt auf ungerichteten Überweisungsprozesse
 
-### Klassische Überweisung: Ungerichtet –
-
-**freie Arztwahl des Patienten**
-
-**Krankenhauseinweisung: Ungerichtet -**
-
-### Übermittlung i.d.R. über den Patienten
-
-**DIGITALISIERUNG AUS SICHT DER VERTRAGSÄRZTE UND -PSYCHOTHERAPEUTEN** KBV-ANBIETERMEETING | 01. OKTOBER 2026
+- ↗ **ARTEN UND INHALTE VON ÜBERWEISUNGEN**
 
 ### Dringlichkeitsüberweisung:
 
 ### Terminvermittlung durch TSS
 
-Vermittlungscode
-
-XC45-76BV-OI98:
-
-### Konsiliarverfahren vor Aufnahme einer  Psychotherapie
-
-- **ARTEN UND INHALTE VON ÜBERWEISUNGEN**
-
 ### Laborüberweisung:
 
 ### Gerichtet – bereits digital möglich
 
-### Früherkennung Zervix-Karzinom:  Gerichtet – bereits digital möglich
+Vermittlungscode
 
-SEITE 26
+XC45-76BV-OI98:
+
+**Krankenhauseinweisung: Ungerichtet -**
+
+### Übermittlung i.d.R. über den Patienten
+
+### Konsiliarverfahren vor Aufnahme einer Psychotherapie
+
+### Früherkennung Zervix-Karzinom: Gerichtet – bereits digital möglich
+
+**Klassische Überweisung: Ungerichtet –** **freie Arztwahl des Patienten**
+
+**DIGITALISIERUNG AUS SICHT DER VERTRAGSÄRZTE UND -PSYCHOTHERAPEUTEN**
+
+SEITE 26 KBV-ANBIETERMEETING | 01. OKTOBER 2026
 
 
 ---
@@ -633,13 +600,13 @@ SEITE 26
 
 - Qualifizierte medizinische Fragestellung
 - Mit-/Weiterbehandlung oder Auftragsleistung
-- Dringlichkeit  Grundlage Terminvermittlung
-- Übermittlung Vorbefunde/ relevante  Dokumente (inkl. Nachtragsmöglichkeit)
+- Dringlichkeit  Grundlage Terminvermittlung
+- Übermittlung Vorbefunde/ relevante Dokumente (inkl. Nachtragsmöglichkeit)
 - Signatur mit eHBA
 
 ## Überweisungen und Zugang zur ärztlichen Versorgung bleiben in ärztlicher Hand
 
-eÜberweisung unterstützt alle Wege der Terminvereinbarung  nur bei Bedarf Terminvermittlung über  116117
+eÜberweisung unterstützt alle Wege der Terminvereinbarung  nur bei Bedarf Terminvermittlung über 116117
 
 **DIGITALISIERUNG AUS SICHT DER VERTRAGSÄRZTE UND -PSYCHOTHERAPEUTEN**
 
@@ -668,19 +635,19 @@ XC45-76BV-OI98:
 
 wird deutlich **komplexer**
 
-- **Neuer Charakter** der **Überweisung**
+- **Neuer Charakter** der **Überweisung**:
 
 ## - von bisheriger Arzt-zu-Arzt-Kommunikation zum
 
 ## - digitalen Versorgungseinstieg
 
-## eÜberweisung wird zentrales Steuerungsinstrument!
+ **eÜberweisung** wird **zentrales Steuerungsinstrument!**
 
 ## Voraussetzungen für eine gute eÜberweisung:
 
-- 1) Informationsverfügbarkeit
-- 2) Transparenz
-- 3) Verbindlichkeit
+1) Informationsverfügbarkeit
+2) Transparenz
+3) Verbindlichkeit
 
 **DIGITALISIERUNG AUS SICHT DER VERTRAGSÄRZTE UND -PSYCHOTHERAPEUTEN**
 
@@ -691,31 +658,31 @@ SEITE 28 KBV-ANBIETERMEETING | 01. OKTOBER 2026
 
 ## Wie sollten eÜberweisung und Begleitdokumente transportiert werden? KBV-Sicht: TI-Flow-Server und Rückweg über KIM
 
-**Überweisungs-**
+**Überweisungs-annehmende**
 
-### annehmende  Arztpraxis
+### Arztpraxis
 
 ### Patientin
 
-stellt  Überweisung  und Befunde ein
+stellt Überweisung und Befunde ein
 
-ruft  Überweisung  und Befunde  ab
+ruft Überweisung und Befunde ab
 
-sieht ein  und löst  ein
+sieht ein und löst ein
 
-stellt neue  Befunde ein
+stellt neue Befunde ein
 
-### TI-Flow-Server  (Versorgungsfachdienst)
+### TI-Flow-Server (Versorgungsfachdienst)
 
 ### ePA
 
-übermittelt automatisch  Überweisungen und Befunde  zur langfristigen Speicherung
+übermittelt automatisch Überweisungen und Befunde zur langfristigen Speicherung
 
 Übermittelt neue Befunde per eArztbrief via KIM
 
-aktualisiert  Status der  Überweisung
+aktualisiert Status der Überweisung
 
-### Überweisende  Arztpraxis
+**Überweisende** **Arztpraxis**
 
 **DIGITALISIERUNG AUS SICHT DER VERTRAGSÄRZTE UND -PSYCHOTHERAPEUTEN**
 
@@ -726,11 +693,9 @@ SEITE 29 KBV-ANBIETERMEETING | 01. OKTOBER 2026
 
 ## Elektronische Überweisungsliste (eÜL) auf dem TI-Flow-Server (KBV- Sicht)
 
-## - Grundidee: Die eÜL als Übersicht über erfolgte Überweisungen und deren Status
-
-## - Transparenz für Primärärzte und mit- und weiterbehandelnde Ärzte
-
-## - Automatisierte Erstellung mit Inhalten des Versorgungsfachdienstes
+- › Grundidee: Die eÜL als Übersicht über erfolgte Überweisungen und deren Status
+- › Transparenz für Primärärzte und mit- und weiterbehandelnde Ärzte
+- › Automatisierte Erstellung mit Inhalten des Versorgungsfachdienstes
 
 **DIGITALISIERUNG AUS SICHT DER VERTRAGSÄRZTE UND -PSYCHOTHERAPEUTEN**
 
@@ -750,9 +715,10 @@ SEITE 31 KBV-ANBIETERMEETING | 01. OKTOBER 2026
 
 ## WIR SIND FÜR SIE NAH.
 
+
 ---
 
-# VIELEN DANK!
+**VIELEN DANK!**
 
 **DIGITALISIERUNG AUS SICHT DER VERTRAGSÄRZTE UND -PSYCHOTHERAPEUTEN**
 

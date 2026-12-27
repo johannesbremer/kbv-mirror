@@ -1,4 +1,4 @@
-**Informationen zur**  **DiGA-Einlösung**
+**Informationen zur** **DiGA-Einlösung**
 
 Weitere Informationen zur Einlösung finden Sie unter: www.das-e-rezept-fuer-deutschland.de/diga
 
@@ -35,11 +35,20 @@ Dr. Monika Freifrau von Mustermann
 Praxis für Innere Medizin
 030/40052121
 [zukunftspraxis@kbv.de](mailto:zukunftspraxis@kbv.de)
-02.02.2026
-Digitale Gesundheitsanwendung  **HelloBetter Vaginismus 001** PZN:17348623
-13.12.1965
-A123456789
-Prof. Dr. Erika Anna Maria Elisa  Johanna zu Windischgarshausen,  Freifrau von Mustermann
+                                      02.02.2026
+
+
+
+
+           Digitale Gesundheitsanwendung
+           HelloBetter Vaginismus 001
+           PZN:17348623
+                                      13.12.1965
+
+                                      A123456789
+Prof. Dr. Erika Anna Maria Elisa
+Johanna zu Windischgarshausen,
+Freifrau von Mustermann
 ```
 
 **Digitale Gesundheitsanwendung (DiGA)**

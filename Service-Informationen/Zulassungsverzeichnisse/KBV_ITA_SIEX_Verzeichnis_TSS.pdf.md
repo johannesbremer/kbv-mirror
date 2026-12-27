@@ -4,11 +4,7 @@
 
 **DEZERNAT DIGITALISIERUNG UND IT**
 
-**18. DEZEMBER 2026**
-
-**KENNZEICHNUNG: ÖFFENTLICH**
-
-**STATUS: IN KRAFT**
+**26. DEZEMBER 2026** **KENNZEICHNUNG: ÖFFENTLICH** **STATUS: IN KRAFT**
 
 
 ---
@@ -37,9 +33,11 @@
 
 **ergosoft GmbH**
 
-Bahnhofstraße 11 c 67159 Friedelsheim Internet: www.ergosoft.info
+Bahnhofstraße 11 c
 
-Seite 2 / KBV / Verzeichnis zertifizierter Software für 116117 - Terminservice Abrechnungsinformationen / 18. Dezember 2026
+67159 Friedelsheim Internet: www.ergosoft.info
+
+Seite 2 / KBV / Verzeichnis zertifizierter Software für 116117 - Terminservice Abrechnungsinformationen / 26. Dezember 2026
 
 **Prüfnummer**
 
@@ -82,7 +80,7 @@ Y/172/2507/36/253 30.06.2028
 
 Softwarevariante(n): - x.vianova
 
-Seite 3 / KBV / Verzeichnis zertifizierter Software für 116117 - Terminservice Abrechnungsinformationen / 18. Dezember 2026
+Seite 3 / KBV / Verzeichnis zertifizierter Software für 116117 - Terminservice Abrechnungsinformationen / 26. Dezember 2026
 
 **Prüfnummer**
 
@@ -131,7 +129,7 @@ Softwarevariante(n): - psyx
 
 Bannwaldallee 60 76185 Karlsruhe Internet: www.medavis.de
 
-Seite 4 / KBV / Verzeichnis zertifizierter Software für 116117 - Terminservice Abrechnungsinformationen / 18. Dezember 2026
+Seite 4 / KBV / Verzeichnis zertifizierter Software für 116117 - Terminservice Abrechnungsinformationen / 26. Dezember 2026
 
 **Prüfnummer**
 
@@ -156,36 +154,31 @@ Y/172/2509/36/256
 
 ---
 
-|  | Kontaktdaten |  |  |
-|---|---|---|---|
-| **eRIS** |  |  |  |
-| **medavis** | **GmbH** |  |  |
-|  | Bannwaldallee | 60 |  |
-| 76185 | Karlsruhe |  |  |
-| Internet: |  | www.medavis.de |  |
-|  | **Praxis-Programm** |  |  |
-|  | **medisoftware** | **GmbH &** | **Co. KG** |
-|  | Steinstraße 1 |  |  |
-| 24118 | Kiel |  |  |
-| Internet: |  | www.medisoftware.de | |
-| **MEDVISION** | |  |  |
-|  | **MedVision AG** |  |  |
-|  | Heinrich-Hertz-Str. | 9 |  |
-| 59423 | Unna |  |  |
-| Internet: |  | www.medvision.de | |
-|  | Softwarevariante(n): |  |  |
-| - | medvisionAMBULANZ | |  |
-| - | medvisionMVZ |  |  |
-| - | medvisionPRAXIS |  |  |
-| - | NEPHRO |  |  |
-| - | PATIDOK | AMBULANZ |  |
-| **MEDOS** |  |  |  |
-| **NEXUS** | **/ CHILI** | **GmbH** |  |
-|  | Friedrich-Ebert-Str. | 2 |  |
-| 69221 | Dossenheim |  |  |
-| Internet: |  | https://www.nexus-chili.com | |
+**Kontaktdaten**
 
-Seite 5 / KBV / Verzeichnis zertifizierter Software für 116117 - Terminservice Abrechnungsinformationen / 18. Dezember 2026
+**eRIS**
+
+**medavis GmbH** Bannwaldallee 60 76185 Karlsruhe Internet: www.medavis.de
+
+**Praxis-Programm**
+
+**medisoftware GmbH & Co. KG** Steinstraße 1 24118 Kiel Internet: www.medisoftware.de
+
+**MEDVISION**
+
+**MedVision AG** Heinrich-Hertz-Str. 9 59423 Unna Internet: www.medvision.de
+
+Softwarevariante(n): - medvisionAMBULANZ - medvisionMVZ - medvisionPRAXIS - NEPHRO
+
+- PATIDOK AMBULANZ
+
+**MEDOS**
+
+**NEXUS / CHILI GmbH**
+
+Friedrich-Ebert-Str. 2 69221 Dossenheim Internet: [https://www.nexus-chili.com](https://www.nexus-chili.com)
+
+Seite 5 / KBV / Verzeichnis zertifizierter Software für 116117 - Terminservice Abrechnungsinformationen / 26. Dezember 2026
 
 **Prüfnummer**
 
@@ -205,7 +198,7 @@ Y/172/2601/36/278
 
 31.12.2028
 
-medavis GmbH Bannwaldallee 60 76185 Karlsruhe Internet: www.medavis.de medisoftware GmbH & Co. KG 24118 Kiel Internet: www.medisoftware.de Heinrich-Hertz-Str. 9 59423 Unna Internet: www.medvision.de - medvisionAMBULANZ - medvisionMVZ - medvisionPRAXIS - NEPHRO - PATIDOK AMBULANZ NEXUS / CHILI GmbH Friedrich-Ebert-Str. 2 69221 Dossenheim Internet: https://www.nexus-chili.com31.12.2028
+31.12.2028
 
 
 ---
@@ -228,7 +221,7 @@ medavis GmbH Bannwaldallee 60 76185 Karlsruhe Internet: www.medavis.de medisoftw
 
 **Schwerdtner Medizin-Software GmbH** Loebensteinstraße 26 30175 Hannover Internet: www.q-med.de
 
-Seite 6 / KBV / Verzeichnis zertifizierter Software für 116117 - Terminservice Abrechnungsinformationen / 18. Dezember 2026
+Seite 6 / KBV / Verzeichnis zertifizierter Software für 116117 - Terminservice Abrechnungsinformationen / 26. Dezember 2026
 
 **Prüfnummer**
 
@@ -253,32 +246,24 @@ Y/172/2509/36/230
 
 ---
 
-|  | Kontaktdaten |  |  |
-|---|---|---|---|
-| **PDV-FR** |  |  |  |
-|  | **Universitätsklinikum** | | **Freiburg AdöR** |
-|  | Agnesenstraße | 6-8 |  |
-| 79106 | Freiburg |  |  |
-|  | Internet: | www.uniklink-freiburg.de | |
-| **tomedo** |  |  |  |
-| **Zollsoft** | **GmbH** |  |  |
-|  | Ernst-Haeckel-Platz | 5/6 |  |
-| 07745 | Jena |  |  |
-|  | Internet: | www.zollsoft.de |  |
-|  | **tomedo.air** |  |  |
-| **Zollsoft** | **GmbH** |  |  |
-|  | Ernst-Haeckel-Platz | 5/6 |  |
-| 07745 | Jena |  |  |
-|  | Internet: | www.zollsoft.de |  |
+| Kontaktdaten | Prüfnummer | Prüfnummer gültig bis |
+|---|---|---|
+|  | Y/172/2512/36/551 |  |
+|  | Y/172/2507/36/457 |  |
+|  | Y/172/2510/36/768 |  |
 
-**Prüfnummer**
+**PDV-FR**
 
-**Prüfnummer gültig bis**
+**Universitätsklinikum Freiburg AdöR** Agnesenstraße 6-8 79106 Freiburg Internet: www.uniklink-freiburg.de 30.11.2028
 
-Y/172/2512/36/551 30.11.2028
+**tomedo**
 
-Y/172/2507/36/457 30.06.2028
+**Zollsoft GmbH** Ernst-Haeckel-Platz 5/6 07745 Jena Internet: www.zollsoft.de
 
-Y/172/2510/36/768 30.09.2028
+**tomedo.air**
 
-Universitätsklinikum Freiburg AdöR Agnesenstraße 6-8 79106 Freiburg Internet: www.uniklink-freiburg.de Zollsoft GmbH Ernst-Haeckel-Platz 5/6 07745 Jena Internet: www.zollsoft.de Zollsoft GmbH Ernst-Haeckel-Platz 5/6 07745 Jena Internet: www.zollsoft.deSeite 7 / KBV / Verzeichnis zertifizierter Software für 116117 - Terminservice Abrechnungsinformationen / 18. Dezember 2026
+**Zollsoft GmbH** Ernst-Haeckel-Platz 5/6 07745 Jena Internet: www.zollsoft.de 30.06.2028
+
+30.09.2028
+
+Seite 7 / KBV / Verzeichnis zertifizierter Software für 116117 - Terminservice Abrechnungsinformationen / 26. Dezember 2026

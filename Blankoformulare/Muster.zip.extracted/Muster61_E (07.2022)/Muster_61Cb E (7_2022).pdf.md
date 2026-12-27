@@ -1,6 +1,6 @@
 **Ausfertigung für den Vertragsarzt**
 
-**61 Teil C**
+## 61 Teil C
 
 **G. Lebensumstände/Kontextfaktoren**
 
@@ -22,21 +22,19 @@ Medikamente
 
 Nikotin
 
-**Häusliches Leben** ***(z. B. Einkaufen, Mahlzeiten vorbereiten,***
+**Häusliches Leben *(z. B. Einkaufen, Mahlzeiten vorbereiten,***
 
 ***Hausarbeit verrichten, anderen Familienmitgliedern helfen)***
 
-**Interpersonelle Aktivitäten** ***(z. B. Familienbeziehungen aufbauen***
+**Interpersonelle Aktivitäten *(z. B. Familienbeziehungen aufbauen***
 
 ***und aufrechterhalten, soziale Beziehungen aufnehmen)***
 
-**Bedeutende Lebensbereiche** ***(z. B. Arbeit und Beschäftigung,***
+**Bedeutende Lebensbereiche *(z. B. Arbeit und Beschäftigung,***
 
-***Erziehung und Bildung, wirtschaftliche Eigenständigkeit, sich beschäftigen***  ***können)***
+***Erziehung und Bildung, wirtschaftliche Eigenständigkeit, sich beschäftigen*** ***können)***
 
-**Gemeinschaftsleben und soziales Leben** ***(z. B. am Gemeinschafts-***
-
-***leben beteiligen, Erholung und Freizeit***
+**Gemeinschaftsleben und soziales Leben *(z. B. am Gemeinschaftsleben beteiligen, Erholung und Freizeit***)
 
 **F. Nicht nur vorübergehende Beeinträchtigungen der Aktivitäten/Teilhabe**
 
@@ -48,23 +46,19 @@ personelle
 
 Hilfe nötig
 
-Einschrän-
+Einschränkungen
 
-kungen
+keine Beeinträchtigungen
 
-keine Beein-
-
-trächtigungen
-
-**Lernen und Wissensanwendung** ***z. B. Probleme lösen,***
+**Lernen und Wissensanwendung (*z. B. Probleme lösen,***
 
 ***Entscheidungen treffen)***
 
-**Allgemeine Aufgaben und Anforderungen** ***(z. B. tägliche***
+**Allgemeine Aufgaben und Anforderungen *(z. B. tägliche***
 
 ***Routine durchführen, mit Belastungen, Krisen sowie Stress umgehen)***
 
-**Kommunikation** ***(z. B. Konversation betreiben, Mitteilungen schreiben,***
+**Kommunikation *(z. B. Konversation betreiben, Mitteilungen schreiben,***
 
 ***Kommunikationsgeräte benutzen können)***
 
@@ -98,7 +92,7 @@ nein
 
 **Der/die Patient/in verfügt über ausreichende physische und psychische Belastbarkeit**
 
-III. Angaben zur Rehabilitationsfähigkeit
+### III. Angaben zur Rehabilitationsfähigkeit
 
 Sonstiges
 
@@ -106,7 +100,7 @@ Sonstiges
 
 BMI
 
-Fehl-/  Mangelernährung
+Fehl-/ Mangelernährung
 
 PRF.NR.
 

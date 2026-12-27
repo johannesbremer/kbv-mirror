@@ -1,50 +1,50 @@
-\| Krankenkasse bzw. Kostenträger | | |
-\| Name, Vorname des Versicherten | | |
-| Kostenträgerkennung | Versicherten-Nr. | |
-|---|---|---|
-| **Betriebsstätten-Nr.** | **Arzt-Nr.** | |
+Krankenkasse bzw. Kostenträger
 
-**geb. am**
+Name, Vorname des Versicherten
 
-**Status**
+Kostenträgerkennung Versicherten-Nr.
 
-**Datum**
+Status
 
-**Zum Nachweis gegenüber der Krankenkasse** **(Beantragung von Mutterschaftsgeld) bescheinige ich,** **dass die oben bezeichnete Versicherte** **voraussichtlich entbinden wird am**
+Betriebsstätten-Nr.
 
-**Die Bescheinigung erteile ich auf Grund der** **von mir vorgenommenen Untersuchung am**
+Arzt-Nr.
 
-**Ggf. besondere Feststellungen**
+Datum
 
-***Vor der Weitergabe des Vordrucks an die Krankenkasse von der Versicherten auszufüllen.*** **Name, Vorname**
+Zum Nachweis gegenüber der Krankenkasse (Beantragung von Mutterschaftsgeld) bescheinige ich, dass die oben bezeichnete Versicherte voraussichtlich entbinden wird am
 
-**PLZ**
+Die Bescheinigung erteile ich auf Grund der von mir vorgenommenen Untersuchung am
 
-**Wohnort**
+Ggf. besondere Feststellungen
 
-**Straße, Haus-Nr.**
+***Vor der Weitergabe des Vordrucks an die Krankenkasse von der Versicherten auszufüllen.*** Name, Vorname
 
-**Kontoinhaber**
+PLZ
 
-**IBAN**
+Wohnort
 
-**Geldinstitut**
+Kontoinhaber
 
-**Angaben zum Beschäftigungsverhältnis** **Ich bin derzeit**
+IBAN
 
-**beschäftigt, bei** **Anschrift des Arbeitgebers**
+Geldinstitut
 
-**selbständig**
+**Angaben zum Beschäftigungsverhältnis** Ich bin derzeit
 
-**arbeitslos**
+beschäftigt, bei Anschrift des Arbeitgebers
 
-**Erklärung:** **Änderungen meiner Angaben teile ich der Krankenkasse umgehend mit.** **Sofern sich der mutmaßliche Entbindungstermin verschiebt, informiere ich** **meine Krankenkasse und meinen Arbeitgeber bzw. die Agentur für Arbeit.**
+selbständig
 
-**Datum**
+arbeitslos
 
-**Künstlerin / Publizistin**
+Künstlerin / Publizistin
 
-**Der Barcode enthält keine auf dem Formular nicht lesbaren Daten.**
+Der Barcode enthält keine auf dem Formular nicht lesbaren Daten.
+
+**Erklärung:** Änderungen meiner Angaben teile ich der Krankenkasse umgehend mit. Sofern sich der mutmaßliche Entbindungstermin verschiebt, informiere ich meine Krankenkasse und meinen Arbeitgeber bzw. die Agentur für Arbeit.
+
+Datum
 
 **Zeugnis über den**
 
@@ -52,16 +52,18 @@
 
 **mutmaßlichen Tag** **der Entbindung**
 
-**Ausfertigung für die Krankenkasse**
+**Ausfertigung für die Krankenkasse** geb. am
 
-**Vertragsarztstempel / Unterschrift des Arztes**
+Vertragsarztstempel / Unterschrift des Arztes
 
-**Geburtsdatum**
+Geburtsdatum
 
-**BIC**
+Straße, Haus-Nr.
 
-**gekündigt / befristet zum**
+BIC
 
-**Unterschrift der Versicherten**
+gekündigt / befristet zum
 
-**PRF.NR.** **Muster 3a/E (10.2014)**
+Unterschrift der Versicherten
+
+PRF.NR. Muster 3a/E (10.2014)

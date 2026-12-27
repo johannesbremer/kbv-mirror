@@ -4,191 +4,35 @@
 
 #### Datenstand: 31.12.2025
 
-**Id Praxissoftware**
-
-280 **CGM MEDISTAR BLACK PRO**
-
-112 **TURBOMED**
-
-254 **ORBIS®**
-
-216 **x.isynet**
-
-462 **medatixx**
-
-457 **tomedo**
-
-210 **Medical Office**
-
-203 **ALBIS**
-
-243 **x.concept**
-
-252 **CGM M1 PRO**
-
-498 **T2med**
-
-226 **CGM MEDICO**
-
-244 **QUINCY WIN**
-
-**Anbieter**
-
-**Installationen 4.Q.2025 Installationen 3.Q.2025 Differenz**
-
-CompuGroup Medical Deutschland AG 1.643
-
-1.670
-
--27
-
-CompuGroup Medical Deutschland AG 748
-
-751
-
--3
-
-Dedalus HealthCare GmbH 576
-
-569
-
-7
-
-medatixx GmbH & Co. KG 463
-
-471
-
--8
-
-medatixx GmbH & Co. KG 422
-
-408
-
-14
-
-Zollsoft GmbH 407
-
-397
-
-10
-
-INDAMED EDV-Entwicklung und Vertrieb GmbH 380 368
-
-12
-
-CompuGroup Medical Deutschland AG 303
-
-306
-
--3
-
-medatixx GmbH & Co. KG 296
-
-303
-
--7
-
-CompuGroup Medical Deutschland AG 274
-
-277
-
--3
-
-T2med GmbH & Co. KG 268
-
-256
-
-12
-
-CGM Clinical Europe GmbH 192
-
-192
-
-0
-
-Frey ADV GmbH 159
-
-162
-
--3
+| Id | Praxissoftware | Anbieter | Installationen 4.Q.2025 | Installationen 3.Q.2025 | Differenz |
+|---|---|---|---|---|---|
+| 280 | **CGM MEDISTAR BLACK PRO** | CompuGroup Medical Deutschland AG | 1.643 | 1.670 | -27 |
+| 112 | **TURBOMED** | CompuGroup Medical Deutschland AG | 748 | 751 | -3 |
+| 254 | **ORBIS®** | Dedalus HealthCare GmbH | 576 | 569 | 7 |
+| 216 | **x.isynet** | medatixx GmbH & Co. KG | 463 | 471 | -8 |
+| 462 | **medatixx** | medatixx GmbH & Co. KG | 422 | 408 | 14 |
+| 457 | **tomedo** | Zollsoft GmbH | 407 | 397 | 10 |
+| 210 | **Medical Office** | INDAMED EDV-Entwicklung und Vertrieb GmbH | 380 | 368 | 12 |
+| 203 | **ALBIS** | CompuGroup Medical Deutschland AG | 303 | 306 | -3 |
+| 243 | **x.concept** | medatixx GmbH & Co. KG | 296 | 303 | -7 |
+| 252 | **CGM M1 PRO** | CompuGroup Medical Deutschland AG | 274 | 277 | -3 |
+| 498 | **T2med** | T2med GmbH & Co. KG | 268 | 256 | 12 |
+| 226 | **CGM MEDICO** | CGM Clinical Europe GmbH | 192 | 192 | 0 |
+| 244 | **QUINCY WIN** | Frey ADV GmbH | 159 | 162 | -3 |
 
 1
 
 
 ---
 
-**Id Praxissoftware**
+| Id | Praxissoftware | Anbieter | Installationen 4.Q.2025 | Installationen 3.Q.2025 | Differenz |
+|---|---|---|---|---|---|
+| 343 | **SAP Ambulatory Care Management** | SAP SE | 151 | 150 | 1 |
+| 314 | **IMedOne** | Deutsche Telekom Clinical Solutions GmbH | 145 | 141 | 4 |
+| 086 | **DURIA** | Duria eG | 133 | 133 | 0 |
+| 266 | **x.comfort** | medatixx GmbH & Co. KG | 128 | 132 | -4 |
+| 135 | **EL - Elaphe Longissima** | medatixx GmbH & Co. KG | 125 | 130 | -5 |
+| 083 | **PegaMed** | PEGA Elektronik GmbH | 95 | 94 | 1 |
+| 015 | **MEDYS** | MEDYS GmbH | 84 | 86 | -2 |
 
-343 **SAP Ambulatory Care Management**
-
-314 **IMedOne**
-
-086 **DURIA**
-
-266 **x.comfort**
-
-135 **EL - Elaphe Longissima**
-
-083 **PegaMed**
-
-015 **MEDYS**
-
-**Anbieter**
-
-SAP SE
-
-Deutsche Telekom Clinical Solutions GmbH
-
-Duria eG
-
-medatixx GmbH & Co. KG
-
-medatixx GmbH & Co. KG
-
-PEGA Elektronik GmbH
-
-MEDYS GmbH 2
-
-**Installationen 4.Q.2025 Installationen 3.Q.2025 Differenz**
-
-151
-
-150
-
-1
-
-145
-
-141
-
-4
-
-133
-
-133
-
-0
-
-128
-
-132
-
--4
-
-125
-
-130
-
--5
-
-95
-
-94
-
-1
-
-84
-
-86
-
--2
+2

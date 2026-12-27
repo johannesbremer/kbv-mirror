@@ -14,53 +14,53 @@ PRF.NR.
 
 Unterschrift der Patientin / des Patienten
 
-подпис на пациентката пациента
+подпис на пациентката/пациента
 
-**T** **T** **M M** **J** **J**
+**T T M M J J**
 
-**Bitte vollständig und leserlich ausfüllen.** **Моля** **попълнете** **изцяло** **и** **четливо**
+**Bitte vollständig und leserlich ausfüllen. Моля попълнете изцяло и четливо.**
 
 Ich bestätige, dass ich nicht zum Zwecke der Behandlung nach Deutschland eingereist bin.
 
-Потвърждавам че влизането ми в Германия не е с цел лечение
+Потвърждавам, че влизането ми в Германия не е с цел лечение.
 
 **Ich bestätige die Richtigkeit meiner Angaben**
 
-**Потвърждавам** **верността** **на** **дадените** **от** **мен** **данни**
+**Потвърждавам верността на дадените от мен данни**
 
 **Durchreise**
 
-**транзитно** **преминаване**
+**транзитно преминаване**
 
 **Gewählte aushelfende deutsche Krankenkasse**
 
-**Избрана** **изпълняваща** **германска** **здравноосигурителна** **каса**
+**Избрана изпълняваща германска здравноосигурителна каса**
 
 **Name, Vorname der Patientin / des Patienten**
 
-**Фамилно** **име собствено** **име** **на** **пациентката на** **пациента**
+**Фамилно име, собствено име на пациентката / на пациента**
 
-PLZ, Ort / пощенски код населено място
+PLZ, Ort / пощенски код, населено място
 
-Straße, Hausnummer / улица номер
+Straße, Hausnummer / улица, номер
 
 Land / държава
 
 **Anschrift im Heimatstaat**
 
-**Адрес** **в** **държавата** **по** **произход**
+**Адрес в държавата по произход**
 
-PLZ, Ort / пощенски код населено място
+PLZ, Ort / пощенски код, населено място
 
-Straße, Hausnummer / улица номер
+Straße, Hausnummer / улица, номер
 
-c/o (Hotel, Familie etc.) / на адреса на хотел семейство и т н
+c/o (Hotel, Familie etc.) / на адреса на (хотел, семейство и т.н.)
 
-Tel.-Nr./E-Mail / тел имейл
+Tel.-Nr./E-Mail / тел. №/имейл
 
 **Vorübergehende Aufenthaltsadresse in Deutschland**
 
-**Временен** **адрес** **на** **пребиваване** **в** **Германия**
+**Временен адрес на пребиваване в Германия**
 
 oder
 
@@ -68,13 +68,13 @@ oder
 
 Datum / Дата
 
-на лице осигурено в страна от ЕС или ЕИП в Швейцария или Обединеното кралство което представя
+на лице осигурено в страна от ЕС или ЕИП, в Швейцария или Обединеното кралство, което представя
 
-**Европейска** **здравноосигурителна** **карта ЕЗОК Global Health Insurance Card (GHIC)** или **Удостоверение** **за**
+**Европейска здравноосигурителна карта (ЕЗОК), Global Health Insurance Card (GHIC)** или **Удостоверение за**
 
-**временно** **заместване УВЗ**
+**временно заместване (УВЗ).**
 
-**T** **T** **M M** **J** **J**
+**T T M M J J**
 
 ### Bulgarisch
 
@@ -82,7 +82,7 @@ Datum / Дата
 
 **Geburtsdatum**
 
-**Дата** **на** **раждане**
+**Дата на раждане**
 
 weiblich
 
@@ -110,17 +110,19 @@ Reisepass
 
 Nr.
 
+№
+
 der im EU- bzw. EWR-Ausland, in der Schweiz oder im Vereinigten Königreich versicherten Person, die eine
 
-**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische**  **Ersatzbescheinigung (PEB)** vorlegt.
+**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische** **Ersatzbescheinigung (PEB)** vorlegt.
 
 ***Ab hier von der Praxis auszufüllen.***
 
 **Name der behandelnden Ärztin / des behandelnden Arztes**
 
-**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen**  **Ausweisdokuments geprüft.**
+**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen** **Ausweisdokuments geprüft.**
 
-***Hinweis an die Praxis: Das Original dieser Erklärung sowie***   ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die***  ***gewählte deutsche Krankenkasse senden.*** ***Die Stempelung der***   ***Kopie des Anspruchnachweises ist nicht erforderlich.***
+***Hinweis an die Praxis: Das Original dieser Erklärung sowie***  ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die*** ***gewählte deutsche Krankenkasse senden. Die Stempelung der***  ***Kopie des Anspruchnachweises ist nicht erforderlich.***
 
 Datum
 
@@ -141,7 +143,7 @@ Unterschrift der Patientin / des Patienten
 
 *patientens underskrift*
 
-**T** **T** **M M** **J** **J**
+**T T M M J J**
 
 ***Bitte vollständig und leserlich ausfüllen. Udfyldes fuldstændigt og let læseligt.***
 
@@ -201,15 +203,15 @@ Datum / *dato*
 
 der im EU- bzw. EWR-Ausland, in der Schweiz oder im Vereinigten Königreich versicherten Person, die eine
 
-**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische**  **Ersatzbescheinigung (PEB)** vorlegt.
+**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische** **Ersatzbescheinigung (PEB)** vorlegt.
 
-*for en person, der er forsikret i et EU- eller EØS-land, i Schweiz eller i Det Forenede Kongerige, og som forelægger et*  ***europæisk sygesikringskort (EHIC)****, et* ***Global Health Insurance Card (GHIC)**** eller et* ***provisorisk erstatningsbevis (PEB)***
+*for en person, der er forsikret i et EU- eller EØS-land, i Schweiz eller i Det Forenede Kongerige, og som forelægger et* ***europæisk sygesikringskort (EHIC)****, et **Global Health Insurance Card (GHIC)** eller et **provisorisk erstatningsbevis (PEB)**.*
 
-**T** **T** **M M** **J** **J**
+**T T M M J J**
 
 ### Dänisch
 
-**Geschlecht /** ***køn***
+**Geschlecht / *køn***
 
 **Geburtsdatum**
 
@@ -247,9 +249,9 @@ Nr.
 
 **Name der behandelnden Ärztin / des behandelnden Arztes**
 
-**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen**  **Ausweisdokuments geprüft.**
+**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen** **Ausweisdokuments geprüft.**
 
-***Hinweis an die Praxis: Das Original dieser Erklärung sowie***   ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die***  ***gewählte deutsche Krankenkasse senden.*** ***Die Stempelung der***   ***Kopie des Anspruchnachweises ist nicht erforderlich.***
+***Hinweis an die Praxis: Das Original dieser Erklärung sowie***  ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die*** ***gewählte deutsche Krankenkasse senden. Die Stempelung der***  ***Kopie des Anspruchnachweises ist nicht erforderlich.***
 
 Datum
 
@@ -302,7 +304,7 @@ in Deutschland aufzuhalten.
 
 ***Surname and forename of the patient***
 
-**Geschlecht /** ***Sex***
+**Geschlecht / *Sex***
 
 **Geburtsdatum**
 
@@ -318,7 +320,7 @@ Land / *Country*
 
 ***Address in home country***
 
-**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen**  **Ausweisdokuments geprüft.**
+**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen** **Ausweisdokuments geprüft.**
 
 PLZ, Ort / *Postcode, city*
 
@@ -356,15 +358,15 @@ Datum / *Date*
 
 der im EU- bzw. EWR-Ausland, in der Schweiz oder im Vereinigten Königreich versicherten Person, die eine
 
-**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische**  **Ersatzbescheinigung (PEB)** vorlegt.
+**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische** **Ersatzbescheinigung (PEB)** vorlegt.
 
 *on the part of the person insured in another EU or EEA country, in Switzerland or in the United Kingdom submitting a*
 
-***European Health Insurance Card (EHIC)****, a* ***Global Health Insurance Card (GHIC)*** *or a* ***Provisional Replacement***
+***European Health Insurance Card (EHIC)****, a **Global Health Insurance Card (GHIC)** or a **Provisional Replacement***
 
-***Certificate (PRC)***
+***Certificate (PRC)****.*
 
-***Hinweis an die Praxis: Das Original dieser Erklärung sowie***   ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die***  ***gewählte deutsche Krankenkasse senden.*** ***Die Stempelung der***   ***Kopie des Anspruchnachweises ist nicht erforderlich.***
+***Hinweis an die Praxis: Das Original dieser Erklärung sowie***  ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die*** ***gewählte deutsche Krankenkasse senden. Die Stempelung der***  ***Kopie des Anspruchnachweises ist nicht erforderlich.***
 
 Datum
 
@@ -431,7 +433,7 @@ in Deutschland aufzuhalten.
 
 ***Patsiendi perekonnanimi ja eesnimi***
 
-**Geschlecht /** ***Sugu***
+**Geschlecht / *Sugu***
 
 **Geburtsdatum**
 
@@ -447,7 +449,7 @@ Land / *Riik*
 
 ***Aadress koduriigis***
 
-**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen**  **Ausweisdokuments geprüft.**
+**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen** **Ausweisdokuments geprüft.**
 
 PLZ, Ort / *Postiindeks, asula*
 
@@ -485,11 +487,11 @@ Datum / *Kuupäev*
 
 der im EU- bzw. EWR-Ausland, in der Schweiz oder im Vereinigten Königreich versicherten Person, die eine
 
-**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische**  **Ersatzbescheinigung (PEB)** vorlegt.
+**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische** **Ersatzbescheinigung (PEB)** vorlegt.
 
-*Kinnitaja on teises ELi või EMP riigis, Šveitsis või Ühendkuningriigis kindlustatud isik, kes esitab* ***Euroopa ravikindlustuskaardi***  ***(EHIC) ülemaailmse ravikindlustuskaardi (GHIC)**** või* ***ajutise asendussertifikaadi (PRC)***
+*Kinnitaja on teises ELi või EMP riigis, Šveitsis või Ühendkuningriigis kindlustatud isik, kes esitab **Euroopa ravikindlustuskaardi*** ***(EHIC)****, **ülemaailmse ravikindlustuskaardi (GHIC)** või **ajutise asendussertifikaadi (PRC)**.*
 
-***Hinweis an die Praxis: Das Original dieser Erklärung sowie***   ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die***  ***gewählte deutsche Krankenkasse senden.*** ***Die Stempelung der***   ***Kopie des Anspruchnachweises ist nicht erforderlich.***
+***Hinweis an die Praxis: Das Original dieser Erklärung sowie***  ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die*** ***gewählte deutsche Krankenkasse senden. Die Stempelung der***  ***Kopie des Anspruchnachweises ist nicht erforderlich.***
 
 Datum
 
@@ -558,7 +560,7 @@ in Deutschland aufzuhalten.
 
 ***Potilaan sukunimi ja etunimi***
 
-**Geschlecht /** ***Sukupuoli***
+**Geschlecht / *Sukupuoli***
 
 **Geburtsdatum**
 
@@ -574,7 +576,7 @@ Land / *Valtio*
 
 ***Osoite kotimaassa***
 
-**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen**  **Ausweisdokuments geprüft.**
+**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen** **Ausweisdokuments geprüft.**
 
 PLZ, Ort / *Postinumero, kaupunki*
 
@@ -612,13 +614,13 @@ Datum / *Päiväys*
 
 der im EU- bzw. EWR-Ausland, in der Schweiz oder im Vereinigten Königreich versicherten Person, die eine
 
-**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische**  **Ersatzbescheinigung (PEB)** vorlegt.
+**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische** **Ersatzbescheinigung (PEB)** vorlegt.
 
 *jonka antaa muussa EU:n tai ETA:n jäsenvaltiossa, Sveitsissä tai Yhdistyneessä kuningaskunnassa vakuutettu henkilö,*
 
-*joka esittää* ***Eurooppalaisen sairausvakuutuskortin (EHIC) Maailmanlaajuisen sairaanhoitokortin (GHIC)*** *tai* ***Väliaikaisen***  ***korvaustodistuksen (PRC)***
+*joka esittää **Eurooppalaisen sairausvakuutuskortin (EHIC)**, **Maailmanlaajuisen sairaanhoitokortin (GHIC)** tai **Väliaikaisen*** ***korvaustodistuksen (PRC)****.*
 
-***Hinweis an die Praxis: Das Original dieser Erklärung sowie***   ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die***  ***gewählte deutsche Krankenkasse senden.*** ***Die Stempelung der***   ***Kopie des Anspruchnachweises ist nicht erforderlich.***
+***Hinweis an die Praxis: Das Original dieser Erklärung sowie***  ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die*** ***gewählte deutsche Krankenkasse senden. Die Stempelung der***  ***Kopie des Anspruchnachweises ist nicht erforderlich.***
 
 Datum
 
@@ -653,7 +655,7 @@ Unterschrift der Patientin / des Patienten
 
 *Signature du/de la patient(e)*
 
-**T** **T** **M M** **J** **J**
+**T T M M J J**
 
 ***Bitte vollständig und leserlich ausfüllen. Veuillez remplir entièrement et lisiblement.***
 
@@ -711,17 +713,17 @@ oder
 
 Datum / *Date*
 
-*de la personne assurée dans un pays de l’UE, de l‘EEE, en Suisse ou au Royaume-Uni qui présente une* ***carte européenne***  ***d’assurance maladie (CEAM)****, une* ***Global Health Insurance Card (GHIC)**** ou un* ***certificat provisoire de remplacement***  ***(CPR)***
+*de la personne assurée dans un pays de l’UE, de l‘EEE, en Suisse ou au Royaume-Uni qui présente une **carte européenne*** ***d’assurance maladie (CEAM)****, une **Global Health Insurance Card (GHIC)** ou un **certificat provisoire de remplacement*** ***(CPR)****.*
 
-**T** **T** **M M** **J** **J**
+**T T M M J J**
 
 ### Französisch
 
 der im EU- bzw. EWR-Ausland, in der Schweiz oder im Vereinigten Königreich versicherten Person, die eine
 
-**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische**  **Ersatzbescheinigung (PEB)** vorlegt.
+**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische** **Ersatzbescheinigung (PEB)** vorlegt.
 
-**Geschlecht /** ***sexe***
+**Geschlecht / *sexe***
 
 **Geburtsdatum**
 
@@ -759,9 +761,9 @@ Nr.
 
 **Name der behandelnden Ärztin / des behandelnden Arztes**
 
-**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen**  **Ausweisdokuments geprüft.**
+**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen** **Ausweisdokuments geprüft.**
 
-***Hinweis an die Praxis: Das Original dieser Erklärung sowie***   ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die***  ***gewählte deutsche Krankenkasse senden.*** ***Die Stempelung der***   ***Kopie des Anspruchnachweises ist nicht erforderlich.***
+***Hinweis an die Praxis: Das Original dieser Erklärung sowie***  ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die*** ***gewählte deutsche Krankenkasse senden. Die Stempelung der***  ***Kopie des Anspruchnachweises ist nicht erforderlich.***
 
 Datum
 
@@ -778,7 +780,7 @@ Ich beabsichtige, mich bis zum
 
 in Deutschland aufzuhalten.
 
-*Σκοπεύω* *να* *μείνω* *στη* *Γερμανία* *μέχρι* *τις*
+*Σκοπεύω να μείνω στη Γερμανία μέχρι τις*
 
 ## Patientenerklärung Europäische Krankenversicherung
 
@@ -786,53 +788,53 @@ in Deutschland aufzuhalten.
 
 Unterschrift der Patientin / des Patienten
 
-*Υπογραφή* *της* *ασθενούς του* *ασθενούς*
+*Υπογραφή της ασθενούς / του ασθενούς*
 
-**T** **T** **M M** **J** **J**
+**T T M M J J**
 
-***Bitte vollständig und leserlich ausfüllen.*** ***Παρακαλώ*** ***συμπληρώστε*** ***το*** ***έντυπο*** ***ευανάγνωστα*** ***και*** ***πλήρως***
+***Bitte vollständig und leserlich ausfüllen. Παρακαλώ συμπληρώστε το έντυπο ευανάγνωστα και πλήρως.***
 
 Ich bestätige, dass ich nicht zum Zwecke der Behandlung nach Deutschland eingereist bin.
 
-*Βεβαιώνω* *ότι* *δεν* *ταξίδεψα* *στη* *Γερμανία* *με* *σκοπό* *τη* *θεραπευτική* *αγωγή*
+*Βεβαιώνω ότι δεν ταξίδεψα στη Γερμανία με σκοπό τη θεραπευτική αγωγή.*
 
 **Ich bestätige die Richtigkeit meiner Angaben**
 
-***Βεβαιώνω*** ***ότι*** ***τα*** ***στοιχεία*** ***που*** ***δήλωσα*** ***είναι*** ***ορθά***
+***Βεβαιώνω ότι τα στοιχεία που δήλωσα είναι ορθά***
 
 **Durchreise**
 
-***Διέλευση*** ***από*** ***τη*** ***χώρα***
+***Διέλευση από τη χώρα***
 
 **Gewählte aushelfende deutsche Krankenkasse**
 
-***Επιλεχθέν*** ***γερμανικό*** ***επικουρικό*** ***ταμείο*** ***ασφάλισης*** ***ασθένειας***
+***Επιλεχθέν γερμανικό επικουρικό ταμείο ασφάλισης ασθένειας***
 
 **Name, Vorname der Patientin / des Patienten**
 
-***Επώνυμο όνομα*** ***του της*** ***ασθενούς***
+***Επώνυμο, όνομα του/της ασθενούς***
 
-PLZ, Ort / *Τ Κ πόλη*
+PLZ, Ort / *Τ.Κ., πόλη*
 
-Straße, Hausnummer / *Οδός αριθμός*
+Straße, Hausnummer / *Οδός, αριθμός*
 
 Land / *Χώρα*
 
 **Anschrift im Heimatstaat**
 
-***Διεύθυνση*** ***στην*** ***χώρα*** ***προέλευσης***
+***Διεύθυνση στην χώρα προέλευσης***
 
-PLZ, Ort / *Τ Κ πόλη*
+PLZ, Ort / *Τ.Κ., πόλη*
 
-Straße, Hausnummer / *Οδός αριθμός*
+Straße, Hausnummer / *Οδός, αριθμός*
 
-c/o (Hotel, Familie etc.) / *c/o(Ξενοδοχείο οικογένεια* *κ ά*
+c/o (Hotel, Familie etc.) / *c/o(Ξενοδοχείο, οικογένεια κ.ά..)*
 
-Tel.-Nr./E-Mail / *Αρ τηλ e-mail*
+Tel.-Nr./E-Mail / *Αρ.τηλ./e-mail*
 
 **Vorübergehende Aufenthaltsadresse in Deutschland**
 
-***Προσωρινή*** ***διεύθυνση*** ***διαμονής*** ***στη*** ***Γερμανία***
+***Προσωρινή διεύθυνση διαμονής στη Γερμανία***
 
 oder
 
@@ -840,21 +842,21 @@ oder
 
 Datum / *Ημερομηνία*
 
-*ασφαλισμένου ασφαλισμένης* *σε* *άλλη* *χώρα* *της* *ΕΕ* *ή* *του* *ΕΟΧ στην* *Ελβετία* *ή* *στο* *Ηνωμένο* *Βασίλειο προσκομίζοντας*  ***Ευρωπαϊκή*** ***Κάρτα*** ***Ασφάλισης*** ***Ασθένειας ΕΚΑΑ Παγκόσμια*** ***Κάρτα*** ***Ασφάλισης*** ***Ασθένειας GHIC*** *ή* ***Πιστοποιητικό***  ***Προσωρινής*** ***Αντικατάστασης ΠΠΑ***
+*ασφαλισμένου/ασφαλισμένης σε άλλη χώρα της ΕΕ ή του ΕΟΧ, στην Ελβετία ή στο Ηνωμένο Βασίλειο, προσκομίζοντας* ***Ευρωπαϊκή Κάρτα Ασφάλισης Ασθένειας (ΕΚΑΑ)****, **Παγκόσμια Κάρτα Ασφάλισης Ασθένειας (GHIC)** ή **Πιστοποιητικό*** ***Προσωρινής Αντικατάστασης (ΠΠΑ)****.*
 
-**T** **T** **M M** **J** **J**
+**T T M M J J**
 
 ### Griechisch
 
 der im EU- bzw. EWR-Ausland, in der Schweiz oder im Vereinigten Königreich versicherten Person, die eine
 
-**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische**  **Ersatzbescheinigung (PEB)** vorlegt.
+**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische** **Ersatzbescheinigung (PEB)** vorlegt.
 
-**Geschlecht /** ***Φύλλο***
+**Geschlecht / *Φύλλο***
 
 **Geburtsdatum**
 
-***Ημερομηνία*** ***γέννησης***
+***Ημερομηνία γέννησης***
 
 weiblich
 
@@ -874,7 +876,7 @@ männlich
 
 Personalausweis
 
-*αστυνομικής* *ταυτότητας*
+*αστυνομικής ταυτότητας*
 
 Reisepass
 
@@ -882,15 +884,15 @@ Reisepass
 
 Nr.
 
-*Αρ*
+*Αρ.*
 
 ***Ab hier von der Praxis auszufüllen.***
 
 **Name der behandelnden Ärztin / des behandelnden Arztes**
 
-**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen**  **Ausweisdokuments geprüft.**
+**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen** **Ausweisdokuments geprüft.**
 
-***Hinweis an die Praxis: Das Original dieser Erklärung sowie***   ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die***  ***gewählte deutsche Krankenkasse senden.*** ***Die Stempelung der***   ***Kopie des Anspruchnachweises ist nicht erforderlich.***
+***Hinweis an die Praxis: Das Original dieser Erklärung sowie***  ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die*** ***gewählte deutsche Krankenkasse senden. Die Stempelung der***  ***Kopie des Anspruchnachweises ist nicht erforderlich.***
 
 Datum
 
@@ -911,7 +913,7 @@ Unterschrift der Patientin / des Patienten
 
 *Firma della / del paziente*
 
-**T** **T** **M M** **J** **J**
+**T T M M J J**
 
 ***Bitte vollständig und leserlich ausfüllen. Si prega di compilare il modul interamente e in modo leggibile.***
 
@@ -969,17 +971,17 @@ oder
 
 Datum / *Data*
 
-*della persona assicurata in un altro paese dell’UE o del SEE, in Svizzera o nel Regno Unito, che presenta la* ***Tessera Europea***  ***di Assicurazione Malattia (TEAM)****, la* ***Global Health Insurance Card (GHIC)**** o il* ***Certificato Sostitutivo Provvisorio (CSP)***
+*della persona assicurata in un altro paese dell’UE o del SEE, in Svizzera o nel Regno Unito, che presenta la **Tessera Europea*** ***di Assicurazione Malattia (TEAM)****, la **Global Health Insurance Card (GHIC)** o il **Certificato Sostitutivo Provvisorio (CSP)**.*
 
-**T** **T** **M M** **J** **J**
+**T T M M J J**
 
 ### Italienisch
 
 der im EU- bzw. EWR-Ausland, in der Schweiz oder im Vereinigten Königreich versicherten Person, die eine
 
-**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische**  **Ersatzbescheinigung (PEB)** vorlegt.
+**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische** **Ersatzbescheinigung (PEB)** vorlegt.
 
-**Geschlecht /** ***Sesso***
+**Geschlecht / *Sesso***
 
 **Geburtsdatum**
 
@@ -1017,9 +1019,9 @@ Nr.
 
 **Name der behandelnden Ärztin / des behandelnden Arztes**
 
-**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen**  **Ausweisdokuments geprüft.**
+**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen** **Ausweisdokuments geprüft.**
 
-***Hinweis an die Praxis: Das Original dieser Erklärung sowie***   ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die***  ***gewählte deutsche Krankenkasse senden.*** ***Die Stempelung der***   ***Kopie des Anspruchnachweises ist nicht erforderlich.***
+***Hinweis an die Praxis: Das Original dieser Erklärung sowie***  ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die*** ***gewählte deutsche Krankenkasse senden. Die Stempelung der***  ***Kopie des Anspruchnachweises ist nicht erforderlich.***
 
 Datum
 
@@ -1046,9 +1048,9 @@ Unterschrift der Patientin / des Patienten
 
 *Potpis pacijentkinje / pacijenta*
 
-**T** **T** **M M** **J** **J**
+**T T M M J J**
 
-***Bitte vollständig und leserlich ausfüllen.*** ***Molimo da potpuno ispunite tiskanicu čitkim slovima***
+***Bitte vollständig und leserlich ausfüllen. Molimo da potpuno ispunite tiskanicu čitkim slovima.***
 
 Ich bestätige, dass ich nicht zum Zwecke der Behandlung nach Deutschland eingereist bin.
 
@@ -1098,17 +1100,17 @@ oder
 
 Datum / *datum*
 
-*osobe osigurane u drugim državama EZ, odnosno EGP, u Švicarskoj ili u Ujedinjenom Kraljevstvu, koja prilaže* ***Karticu***  ***Europskog zdravstvenog osiguranja (EHIC)****, tzv.* ***Global Health Insurance Card (GHIC)**** ili* ***Privremeno uvjerenje kao***  ***nadomestak***
+*osobe osigurane u drugim državama EZ, odnosno EGP, u Švicarskoj ili u Ujedinjenom Kraljevstvu, koja prilaže **Karticu*** ***Europskog zdravstvenog osiguranja (EHIC)****, tzv. **Global Health Insurance Card (GHIC)** ili **Privremeno uvjerenje kao*** ***nadomestak****.*
 
-**T** **T** **M M** **J** **J**
+**T T M M J J**
 
 ### Kroatisch
 
 der im EU- bzw. EWR-Ausland, in der Schweiz oder im Vereinigten Königreich versicherten Person, die eine
 
-**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische**  **Ersatzbescheinigung (PEB)** vorlegt.
+**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische** **Ersatzbescheinigung (PEB)** vorlegt.
 
-**Geschlecht /** ***spol***
+**Geschlecht / *spol***
 
 **Geburtsdatum**
 
@@ -1146,9 +1148,9 @@ Nr.
 
 **Name der behandelnden Ärztin / des behandelnden Arztes**
 
-**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen**  **Ausweisdokuments geprüft.**
+**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen** **Ausweisdokuments geprüft.**
 
-***Hinweis an die Praxis: Das Original dieser Erklärung sowie***   ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die***  ***gewählte deutsche Krankenkasse senden.*** ***Die Stempelung der***   ***Kopie des Anspruchnachweises ist nicht erforderlich.***
+***Hinweis an die Praxis: Das Original dieser Erklärung sowie***  ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die*** ***gewählte deutsche Krankenkasse senden. Die Stempelung der***  ***Kopie des Anspruchnachweises ist nicht erforderlich.***
 
 Datum
 
@@ -1203,7 +1205,7 @@ in Deutschland aufzuhalten.
 
 ***Pacienta/-es vārds un uzvārds***
 
-**Geschlecht /** ***Dzimums***
+**Geschlecht / *Dzimums***
 
 **Geburtsdatum**
 
@@ -1219,7 +1221,7 @@ Land / *Valsts*
 
 ***Adrese izcelsmes valstī***
 
-**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen**  **Ausweisdokuments geprüft.**
+**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen** **Ausweisdokuments geprüft.**
 
 PLZ, Ort / *Pasta indekss, vieta*
 
@@ -1257,11 +1259,11 @@ Datum / *Datums*
 
 der im EU- bzw. EWR-Ausland, in der Schweiz oder im Vereinigten Königreich versicherten Person, die eine
 
-**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische**  **Ersatzbescheinigung (PEB)** vorlegt.
+**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische** **Ersatzbescheinigung (PEB)** vorlegt.
 
-*kuru iesniedz kādā citā ES vai EEK dalībvalstī, Šveicē vai Apvienotajā Karalistē apdrošināta persona, kura izrāda* ***Eiropas***  ***veselības apdrošināšanas karti (EVAK) Global Health Insurance Card (GHIC)**** vai* ***Pagaidu aizstājējsertifikātu (PAS)***
+*kuru iesniedz kādā citā ES vai EEK dalībvalstī, Šveicē vai Apvienotajā Karalistē apdrošināta persona, kura izrāda **Eiropas*** ***veselības apdrošināšanas karti (EVAK)****, **Global Health Insurance Card (GHIC)** vai **Pagaidu aizstājējsertifikātu (PAS)**.*
 
-***Hinweis an die Praxis: Das Original dieser Erklärung sowie***   ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die***  ***gewählte deutsche Krankenkasse senden.*** ***Die Stempelung der***   ***Kopie des Anspruchnachweises ist nicht erforderlich.***
+***Hinweis an die Praxis: Das Original dieser Erklärung sowie***  ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die*** ***gewählte deutsche Krankenkasse senden. Die Stempelung der***  ***Kopie des Anspruchnachweises ist nicht erforderlich.***
 
 Datum
 
@@ -1328,7 +1330,7 @@ in Deutschland aufzuhalten.
 
 ***Pacientės/paciento pavardė, vardas***
 
-**Geschlecht /** ***Lytis***
+**Geschlecht / *Lytis***
 
 **Geburtsdatum**
 
@@ -1344,7 +1346,7 @@ Land / *Valstybė*
 
 ***Adresas gimtojoje valstybėje***
 
-**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen**  **Ausweisdokuments geprüft.**
+**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen** **Ausweisdokuments geprüft.**
 
 PLZ, Ort / *Pašto kodas, vietovė*
 
@@ -1382,11 +1384,11 @@ Datum / *Data*
 
 der im EU- bzw. EWR-Ausland, in der Schweiz oder im Vereinigten Königreich versicherten Person, die eine
 
-**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische**  **Ersatzbescheinigung (PEB)** vorlegt.
+**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische** **Ersatzbescheinigung (PEB)** vorlegt.
 
-*ES ar EEE užsienio šalyje, Šveicarijoje ar Jungtinėje Karalystėje apdraustas asmuo, pateikęs* ***Europos sveikatos draudimo***  ***kortelę (ESDK) Global Health Insurance Card (GHIC)**** arba* ***Laikinąjį pakaitinį sertifikatą (LPK)***
+*ES ar EEE užsienio šalyje, Šveicarijoje ar Jungtinėje Karalystėje apdraustas asmuo, pateikęs **Europos sveikatos draudimo*** ***kortelę (ESDK)****, **Global Health Insurance Card (GHIC)** arba **Laikinąjį pakaitinį sertifikatą (LPK)**.*
 
-***Hinweis an die Praxis: Das Original dieser Erklärung sowie***   ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die***  ***gewählte deutsche Krankenkasse senden.*** ***Die Stempelung der***   ***Kopie des Anspruchnachweises ist nicht erforderlich.***
+***Hinweis an die Praxis: Das Original dieser Erklärung sowie***  ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die*** ***gewählte deutsche Krankenkasse senden. Die Stempelung der***  ***Kopie des Anspruchnachweises ist nicht erforderlich.***
 
 Datum
 
@@ -1421,7 +1423,7 @@ Unterschrift der Patientin / des Patienten
 
 *Handtekening van de patiënt*
 
-**T** **T** **M M** **J** **J**
+**T T M M J J**
 
 ***Bitte vollständig und leserlich ausfüllen. s.v.p. volledig en leesbaar invullen***
 
@@ -1467,7 +1469,7 @@ PLZ, Ort / *Postcode, plaats*
 
 Straße, Hausnummer / *Straat, huisnummer*
 
-c/o (Hotel, Familie etc.) /* p.a. (hotel, familie etc.)*
+c/o (Hotel, Familie etc.) / *p.a. (hotel, familie etc.)*
 
 Tel.-Nr./E-Mail / *Tel.nr./e-mail*
 
@@ -1481,17 +1483,17 @@ oder
 
 Datum / *Datum*
 
-*van een persoon die verzekerd is in een ander land van de Europese Unie, de Europese Economische Ruimte, Zwitserland of*  *het Verenigd Koninkrijk en een Europese gezondheidskaart (EHIC), een Global Health Insurance Card (GHIC) of een voorlopig*  *vervangend ziekteverzekeringsbewijs overlegt.*
+*van een persoon die verzekerd is in een ander land van de Europese Unie, de Europese Economische Ruimte, Zwitserland of* *het Verenigd Koninkrijk en een Europese gezondheidskaart (EHIC), een Global Health Insurance Card (GHIC) of een voorlopig* *vervangend ziekteverzekeringsbewijs overlegt.*
 
-**T** **T** **M M** **J** **J**
+**T T M M J J**
 
 ### Niederländisch
 
 der im EU- bzw. EWR-Ausland, in der Schweiz oder im Vereinigten Königreich versicherten Person, die eine
 
-**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische**  **Ersatzbescheinigung (PEB)** vorlegt.
+**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische** **Ersatzbescheinigung (PEB)** vorlegt.
 
-**Geschlecht /** ***Geslacht***
+**Geschlecht / *Geslacht***
 
 **Geburtsdatum**
 
@@ -1529,9 +1531,9 @@ Nr.
 
 **Name der behandelnden Ärztin / des behandelnden Arztes**
 
-**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen**  **Ausweisdokuments geprüft.**
+**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen** **Ausweisdokuments geprüft.**
 
-***Hinweis an die Praxis: Das Original dieser Erklärung sowie***   ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die***  ***gewählte deutsche Krankenkasse senden.*** ***Die Stempelung der***   ***Kopie des Anspruchnachweises ist nicht erforderlich.***
+***Hinweis an die Praxis: Das Original dieser Erklärung sowie***  ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die*** ***gewählte deutsche Krankenkasse senden. Die Stempelung der***  ***Kopie des Anspruchnachweises ist nicht erforderlich.***
 
 Datum
 
@@ -1558,9 +1560,9 @@ Unterschrift der Patientin / des Patienten
 
 *podpis pacjentki / pacjenta*
 
-**T** **T** **M M** **J** **J**
+**T T M M J J**
 
-***Bitte vollständig und leserlich ausfüllen.*** ***Proszę wypełnić formularz w sposób pełny i czytelny.***
+***Bitte vollständig und leserlich ausfüllen. Proszę wypełnić formularz w sposób pełny i czytelny.***
 
 Ich bestätige, dass ich nicht zum Zwecke der Behandlung nach Deutschland eingereist bin.
 
@@ -1610,17 +1612,17 @@ oder
 
 Datum / *Data*
 
-*posiadającego ubezpieczenie w innym państwie UE, EOG, Szwajcarii lub Zjednoczonym Królestwie, legitymującego się*  ***Europejską Kartą Ubezpieczenia Zdrowotnego (EKUZ) Global Health Insurance Card (GHIC)**** lub* ***Certyfikatem***  ***Zastępczym***
+*posiadającego ubezpieczenie w innym państwie UE, EOG, Szwajcarii lub Zjednoczonym Królestwie, legitymującego się* ***Europejską Kartą Ubezpieczenia Zdrowotnego (EKUZ)****, **Global Health Insurance Card (GHIC)** lub **Certyfikatem*** ***Zastępczym***
 
-**T** **T** **M M** **J** **J**
+**T T M M J J**
 
 ### Polnisch
 
 der im EU- bzw. EWR-Ausland, in der Schweiz oder im Vereinigten Königreich versicherten Person, die eine
 
-**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische**  **Ersatzbescheinigung (PEB)** vorlegt.
+**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische** **Ersatzbescheinigung (PEB)** vorlegt.
 
-**Geschlecht /** ***Płeć***
+**Geschlecht / *Płeć***
 
 **Geburtsdatum**
 
@@ -1658,9 +1660,9 @@ Nr.
 
 **Name der behandelnden Ärztin / des behandelnden Arztes**
 
-**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen**  **Ausweisdokuments geprüft.**
+**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen** **Ausweisdokuments geprüft.**
 
-***Hinweis an die Praxis: Das Original dieser Erklärung sowie***   ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die***  ***gewählte deutsche Krankenkasse senden.*** ***Die Stempelung der***   ***Kopie des Anspruchnachweises ist nicht erforderlich.***
+***Hinweis an die Praxis: Das Original dieser Erklärung sowie***  ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die*** ***gewählte deutsche Krankenkasse senden. Die Stempelung der***  ***Kopie des Anspruchnachweises ist nicht erforderlich.***
 
 Datum
 
@@ -1713,7 +1715,7 @@ in Deutschland aufzuhalten.
 
 ***Apelido e nome próprio do/da doente***
 
-**Geschlecht /** ***Sexo***
+**Geschlecht / *Sexo***
 
 **Geburtsdatum**
 
@@ -1729,7 +1731,7 @@ Land / *País*
 
 ***Morada no país de origem***
 
-**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen**  **Ausweisdokuments geprüft.**
+**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen** **Ausweisdokuments geprüft.**
 
 PLZ, Ort / *CP, localidade*
 
@@ -1767,13 +1769,13 @@ Datum / *Data*
 
 der im EU- bzw. EWR-Ausland, in der Schweiz oder im Vereinigten Königreich versicherten Person, die eine
 
-**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische**  **Ersatzbescheinigung (PEB)** vorlegt.
+**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische** **Ersatzbescheinigung (PEB)** vorlegt.
 
-*da pessoa segurada num país estrangeiro da UE ou do EEE, na Suíça ou no Reino Unido, que apresenta um* ***Cartão***
+*da pessoa segurada num país estrangeiro da UE ou do EEE, na Suíça ou no Reino Unido, que apresenta um **Cartão***
 
-***Europeu de Seguro de Doença (CESD)****, um* ***Global Health Insurance Card (GHIC)**** ou um* ***Certificado Provisório de***  ***Substituição (CPS)***
+***Europeu de Seguro de Doença (CESD)****, um **Global Health Insurance Card (GHIC)** ou um **Certificado Provisório de*** ***Substituição (CPS)****.*
 
-***Hinweis an die Praxis: Das Original dieser Erklärung sowie***   ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die***  ***gewählte deutsche Krankenkasse senden.*** ***Die Stempelung der***   ***Kopie des Anspruchnachweises ist nicht erforderlich.***
+***Hinweis an die Praxis: Das Original dieser Erklärung sowie***  ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die*** ***gewählte deutsche Krankenkasse senden. Die Stempelung der***  ***Kopie des Anspruchnachweises ist nicht erforderlich.***
 
 Datum
 
@@ -1814,9 +1816,9 @@ Unterschrift der Patientin / des Patienten
 
 *Semnătura pacientei / pacientului*
 
-**T** **T** **M M** **J** **J**
+**T T M M J J**
 
-***Bitte vollständig und leserlich ausfüllen.*** ***A se completa în întregime şi în mod lizibil.***
+***Bitte vollständig und leserlich ausfüllen. A se completa în întregime şi în mod lizibil.***
 
 Ich bestätige, dass ich nicht zum Zwecke der Behandlung nach Deutschland eingereist bin.
 
@@ -1854,7 +1856,7 @@ Straße, Hausnummer / *Stradă, număr*
 
 c/o (Hotel, Familie etc.) / *c/o (hotel, familia etc.)*
 
-Tel.-Nr./E-Mail /* Telefon, e-mail*
+Tel.-Nr./E-Mail / *Telefon, e-mail*
 
 **Vorübergehende Aufenthaltsadresse in Deutschland**
 
@@ -1866,17 +1868,17 @@ oder
 
 Datum / *dată*
 
-*a persoanei asigurate în UE, SEE, în Elveția sau în Regatul Unit, care posedă un* ***Card european de asigurări sociale de***  ***sănătate (CEASS)****, un* ***Global Health Insurance Card (GHIC)**** sau un* ***Certificat provizoriu de înlocuire a CEASS***
+*a persoanei asigurate în UE, SEE, în Elveția sau în Regatul Unit, care posedă un **Card european de asigurări sociale de*** ***sănătate (CEASS)****, un **Global Health Insurance Card (GHIC)** sau un **Certificat provizoriu de înlocuire a CEASS**.*
 
-**T** **T** **M M** **J** **J**
+**T T M M J J**
 
 ### Rumänisch
 
 der im EU- bzw. EWR-Ausland, in der Schweiz oder im Vereinigten Königreich versicherten Person, die eine
 
-**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische**  **Ersatzbescheinigung (PEB)** vorlegt.
+**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische** **Ersatzbescheinigung (PEB)** vorlegt.
 
-**Geschlecht /** ***Sex***
+**Geschlecht / *Sex***
 
 **Geburtsdatum**
 
@@ -1914,9 +1916,9 @@ Nr.
 
 **Name der behandelnden Ärztin / des behandelnden Arztes**
 
-**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen**  **Ausweisdokuments geprüft.**
+**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen** **Ausweisdokuments geprüft.**
 
-***Hinweis an die Praxis: Das Original dieser Erklärung sowie***   ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die***  ***gewählte deutsche Krankenkasse senden.*** ***Die Stempelung der***   ***Kopie des Anspruchnachweises ist nicht erforderlich.***
+***Hinweis an die Praxis: Das Original dieser Erklärung sowie***  ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die*** ***gewählte deutsche Krankenkasse senden. Die Stempelung der***  ***Kopie des Anspruchnachweises ist nicht erforderlich.***
 
 Datum
 
@@ -1971,7 +1973,7 @@ in Deutschland aufzuhalten.
 
 ***Patientens efternamn och förnamn***
 
-**Geschlecht /** ***Kön***
+**Geschlecht / *Kön***
 
 **Geburtsdatum**
 
@@ -1987,7 +1989,7 @@ Land / *Land*
 
 ***Adress i hemlandet***
 
-**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen**  **Ausweisdokuments geprüft.**
+**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen** **Ausweisdokuments geprüft.**
 
 PLZ, Ort / *Postnummer, ort*
 
@@ -2025,11 +2027,11 @@ Datum / *Datum*
 
 der im EU- bzw. EWR-Ausland, in der Schweiz oder im Vereinigten Königreich versicherten Person, die eine
 
-**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische**  **Ersatzbescheinigung (PEB)** vorlegt.
+**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische** **Ersatzbescheinigung (PEB)** vorlegt.
 
-*för person som är försäkrad i ett annat EU- eller EES-land, i Schweiz eller i Förenade kungariket och uppvisar ett* ***europeiskt***  ***sjukförsäkringskort (EU-kort)****, ett* ***Global Health Insurance Card (GHIC)**** eller* ***ett provisorskt intyg (PI)***
+*för person som är försäkrad i ett annat EU- eller EES-land, i Schweiz eller i Förenade kungariket och uppvisar ett **europeiskt*** ***sjukförsäkringskort (EU-kort)****, ett **Global Health Insurance Card (GHIC)** eller **ett provisorskt intyg (PI)**.*
 
-***Hinweis an die Praxis: Das Original dieser Erklärung sowie***   ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die***  ***gewählte deutsche Krankenkasse senden.*** ***Die Stempelung der***   ***Kopie des Anspruchnachweises ist nicht erforderlich.***
+***Hinweis an die Praxis: Das Original dieser Erklärung sowie***  ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die*** ***gewählte deutsche Krankenkasse senden. Die Stempelung der***  ***Kopie des Anspruchnachweises ist nicht erforderlich.***
 
 Datum
 
@@ -2096,7 +2098,7 @@ in Deutschland aufzuhalten.
 
 ***Priezvisko a meno pacienta***
 
-**Geschlecht /** ***Pohlavie***
+**Geschlecht / *Pohlavie***
 
 **Geburtsdatum**
 
@@ -2112,7 +2114,7 @@ Land / *Krajina*
 
 ***Adresa v domovskej krajine***
 
-**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen**  **Ausweisdokuments geprüft.**
+**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen** **Ausweisdokuments geprüft.**
 
 PLZ, Ort / *PSČ, mesto*
 
@@ -2146,17 +2148,17 @@ männlich
 
 *muž*
 
-Datum / * Dátum*
+Datum / *Dátum*
 
 der im EU- bzw. EWR-Ausland, in der Schweiz oder im Vereinigten Königreich versicherten Person, die eine
 
-**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische**  **Ersatzbescheinigung (PEB)** vorlegt.
+**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische** **Ersatzbescheinigung (PEB)** vorlegt.
 
-*osoba poistená v inej krajine EÚ alebo EHP, vo Švajčiarsku alebo v Spojenom kráľovstve, ktorá je držiteľom* ***európskeho***
+*osoba poistená v inej krajine EÚ alebo EHP, vo Švajčiarsku alebo v Spojenom kráľovstve, ktorá je držiteľom **európskeho***
 
-***preukazu zdravotného poistenia (EHIC) Global Health Insurance Card (GHIC)**** alebo* ***dočasného náhradného potvrdenia***
+***preukazu zdravotného poistenia (EHIC)****, **Global Health Insurance Card (GHIC)** alebo **dočasného náhradného potvrdenia**.*
 
-***Hinweis an die Praxis: Das Original dieser Erklärung sowie***   ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die***  ***gewählte deutsche Krankenkasse senden.*** ***Die Stempelung der***   ***Kopie des Anspruchnachweises ist nicht erforderlich.***
+***Hinweis an die Praxis: Das Original dieser Erklärung sowie***  ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die*** ***gewählte deutsche Krankenkasse senden. Die Stempelung der***  ***Kopie des Anspruchnachweises ist nicht erforderlich.***
 
 Datum
 
@@ -2174,7 +2176,7 @@ Reisepass
 
 Nr.
 
-*Č*
+*Č.*
 
 
 ---
@@ -2223,7 +2225,7 @@ in Deutschland aufzuhalten.
 
 ***Priimek, ime pacientke/pacienta***
 
-**Geschlecht /** ***Spol***
+**Geschlecht / *Spol***
 
 **Geburtsdatum**
 
@@ -2239,7 +2241,7 @@ Land / *Država*
 
 ***Naslov v domovini***
 
-**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen**  **Ausweisdokuments geprüft.**
+**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen** **Ausweisdokuments geprüft.**
 
 PLZ, Ort / *Poštna št., kraj*
 
@@ -2277,11 +2279,11 @@ Datum / *Datum*
 
 der im EU- bzw. EWR-Ausland, in der Schweiz oder im Vereinigten Königreich versicherten Person, die eine
 
-**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische**  **Ersatzbescheinigung (PEB)** vorlegt.
+**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische** **Ersatzbescheinigung (PEB)** vorlegt.
 
-*oseb, zavarovanih v drugi državi EU ali EGP, v Švici ali Združenem kraljestvu, ki predložijo* ***evropsko kartico zdravstvenega***  ***zavarovanja (EHIC) Global Health Insurance Card (GHIC)**** ali* ***začasno nadomestno potrdilo***
+*oseb, zavarovanih v drugi državi EU ali EGP, v Švici ali Združenem kraljestvu, ki predložijo **evropsko kartico zdravstvenega*** ***zavarovanja (EHIC)****, **Global Health Insurance Card (GHIC)** ali **začasno nadomestno potrdilo**.*
 
-***Hinweis an die Praxis: Das Original dieser Erklärung sowie***   ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die***  ***gewählte deutsche Krankenkasse senden.*** ***Die Stempelung der***   ***Kopie des Anspruchnachweises ist nicht erforderlich.***
+***Hinweis an die Praxis: Das Original dieser Erklärung sowie***  ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die*** ***gewählte deutsche Krankenkasse senden. Die Stempelung der***  ***Kopie des Anspruchnachweises ist nicht erforderlich.***
 
 Datum
 
@@ -2316,7 +2318,7 @@ Unterschrift der Patientin / des Patienten
 
 *Firma del/de la paciente*
 
-**T** **T** **M M** **J** **J**
+**T T M M J J**
 
 ***Bitte vollständig und leserlich ausfüllen. Por favor, rellene por completo y de forma legible.***
 
@@ -2376,13 +2378,13 @@ oder
 
 Datum / *Fecha*
 
-*de la persona asegurada en la UE, en países del EEE, en Suiza o en el Reino Unido que presenta una* ***Tarjeta Sanitaria***  ***Europea (TSE)****, una tarjeta**** Global Health Insurance Card (GHIC)**** o un* ***Certificado Provisional Sustitutorio (CPS)***
+*de la persona asegurada en la UE, en países del EEE, en Suiza o en el Reino Unido que presenta una **Tarjeta Sanitaria*** ***Europea (TSE)****, una tarjeta **Global Health Insurance Card (GHIC)** o un **Certificado Provisional Sustitutorio (CPS)**.*
 
-**T** **T** **M M** **J** **J**
+**T T M M J J**
 
 ### Spanisch
 
-**Geschlecht /** ***sexo***
+**Geschlecht / *sexo***
 
 **Geburtsdatum**
 
@@ -2406,7 +2408,7 @@ männlich
 
 der im EU- bzw. EWR-Ausland, in der Schweiz oder im Vereinigten Königreich versicherten Person, die eine
 
-**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische**  **Ersatzbescheinigung (PEB)** vorlegt.
+**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische** **Ersatzbescheinigung (PEB)** vorlegt.
 
 Personalausweis
 
@@ -2424,9 +2426,9 @@ Nr.
 
 **Name der behandelnden Ärztin / des behandelnden Arztes**
 
-**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen**  **Ausweisdokuments geprüft.**
+**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen** **Ausweisdokuments geprüft.**
 
-***Hinweis an die Praxis: Das Original dieser Erklärung sowie***   ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die***  ***gewählte deutsche Krankenkasse senden.*** ***Die Stempelung der***   ***Kopie des Anspruchnachweises ist nicht erforderlich.***
+***Hinweis an die Praxis: Das Original dieser Erklärung sowie***  ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die*** ***gewählte deutsche Krankenkasse senden. Die Stempelung der***  ***Kopie des Anspruchnachweises ist nicht erforderlich.***
 
 Datum
 
@@ -2453,9 +2455,9 @@ Unterschrift der Patientin / des Patienten
 
 *Podpis pacientky / pacienta*
 
-**T** **T** **M M** **J** **J**
+**T T M M J J**
 
-***Bitte vollständig und leserlich ausfüllen.*** ***Prosíme o úplné a čitelné vyplnění údajů.***
+***Bitte vollständig und leserlich ausfüllen. Prosíme o úplné a čitelné vyplnění údajů.***
 
 Ich bestätige, dass ich nicht zum Zwecke der Behandlung nach Deutschland eingereist bin.
 
@@ -2479,7 +2481,7 @@ Ich bestätige, dass ich nicht zum Zwecke der Behandlung nach Deutschland einger
 
 PLZ, Ort / *PSČ, obec*
 
-Straße, Hausnummer / *ulice, popisné č*
+Straße, Hausnummer / *ulice, popisné č.*
 
 Land / *stát*
 
@@ -2489,11 +2491,11 @@ Land / *stát*
 
 PLZ, Ort / *PSČ, obec*
 
-Straße, Hausnummer / *ulice, popisné č*
+Straße, Hausnummer / *ulice, popisné č.*
 
 c/o (Hotel, Familie etc.) / *c/o (hotel, rodina, atd.)*
 
-Tel.-Nr./E-Mail /* tel. č.:/e-mail*
+Tel.-Nr./E-Mail / *tel. č.:/e-mail*
 
 **Vorübergehende Aufenthaltsadresse in Deutschland**
 
@@ -2505,13 +2507,13 @@ oder
 
 Datum / *Datum*
 
-*osoba, která je pojištěna v některém ze členských států EU, resp. EHP, ve Švýcarsku nebo Spojeném království a je držitelem*  ***Evropského průkazu zdravotního pojištění (EHIC) Global Health Insurance Card (GHIC)**** nebo* ***Potvrzení dočasně***  ***nahrazujícího Evropský průkaz zdravotního pojištění***
+*osoba, která je pojištěna v některém ze členských států EU, resp. EHP, ve Švýcarsku nebo Spojeném království a je držitelem* ***Evropského průkazu zdravotního pojištění (EHIC)****, **Global Health Insurance Card (GHIC)** nebo **Potvrzení dočasně*** ***nahrazujícího Evropský průkaz zdravotního pojištění****.*
 
-**T** **T** **M M** **J** **J**
+**T T M M J J**
 
 ### Tschechisch
 
-**Geschlecht /** ***pohlaví***
+**Geschlecht / *pohlaví***
 
 **Geburtsdatum**
 
@@ -2535,7 +2537,7 @@ männlich
 
 der im EU- bzw. EWR-Ausland, in der Schweiz oder im Vereinigten Königreich versicherten Person, die eine
 
-**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische**  **Ersatzbescheinigung (PEB)** vorlegt.
+**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische** **Ersatzbescheinigung (PEB)** vorlegt.
 
 Personalausweis
 
@@ -2547,15 +2549,15 @@ Reisepass
 
 Nr.
 
-*č*
+*č.:*
 
 ***Ab hier von der Praxis auszufüllen.***
 
 **Name der behandelnden Ärztin / des behandelnden Arztes**
 
-**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen**  **Ausweisdokuments geprüft.**
+**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen** **Ausweisdokuments geprüft.**
 
-***Hinweis an die Praxis: Das Original dieser Erklärung sowie***   ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die***  ***gewählte deutsche Krankenkasse senden.*** ***Die Stempelung der***   ***Kopie des Anspruchnachweises ist nicht erforderlich.***
+***Hinweis an die Praxis: Das Original dieser Erklärung sowie***  ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die*** ***gewählte deutsche Krankenkasse senden. Die Stempelung der***  ***Kopie des Anspruchnachweises ist nicht erforderlich.***
 
 Datum
 
@@ -2582,9 +2584,9 @@ Unterschrift der Patientin / des Patienten
 
 *a beteg aláírása*
 
-**T** **T** **M M** **J** **J**
+**T T M M J J**
 
-***Bitte vollständig und leserlich ausfüllen.*** ***Kérjük hiánytalanul és olvashatóan töltse ki.***
+***Bitte vollständig und leserlich ausfüllen. Kérjük hiánytalanul és olvashatóan töltse ki.***
 
 Ich bestätige, dass ich nicht zum Zwecke der Behandlung nach Deutschland eingereist bin.
 
@@ -2622,7 +2624,7 @@ Straße, Hausnummer / *utca, házszám*
 
 c/o (Hotel, Familie etc.) / *c/o (szálloda, család, stb.)*
 
-Tel.-Nr./E-Mail /* telefonszám, E-mail*
+Tel.-Nr./E-Mail / *telefonszám, E-mail*
 
 **Vorübergehende Aufenthaltsadresse in Deutschland**
 
@@ -2634,13 +2636,13 @@ oder
 
 Datum / *Dátum*
 
-*az Európai Unió, illetve az EGT más országában, Svájcban vagy az Egyesült Királyságban biztosított személy részére, aki ren* *delkezik* ***Európai Egészségbiztosítási Kártyával (EHIC) Global Health Insurance Card-dal (GHIC)**** vagy**** ideiglenes***  ***helyettesítő igazolással***
+*az Európai Unió, illetve az EGT más országában, Svájcban vagy az Egyesült Királyságban biztosított személy részére, aki rendelkezik **Európai Egészségbiztosítási Kártyával (EHIC)**, **Global Health Insurance Card-dal (GHIC)** vagy **ideiglenes*** ***helyettesítő igazolással****.*
 
-**T** **T** **M M** **J** **J**
+**T T M M J J**
 
 ### Ungarisch
 
-**Geschlecht /** ***Neme***
+**Geschlecht / *Neme***
 
 **Geburtsdatum**
 
@@ -2664,7 +2666,7 @@ männlich
 
 der im EU- bzw. EWR-Ausland, in der Schweiz oder im Vereinigten Königreich versicherten Person, die eine
 
-**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische**  **Ersatzbescheinigung (PEB)** vorlegt.
+**Europäische Krankenversicherungskarte (EHIC)**, eine **Global Health Insurance Card (GHIC)** oder eine **Provisorische** **Ersatzbescheinigung (PEB)** vorlegt.
 
 Personalausweis
 
@@ -2682,9 +2684,9 @@ Nr.
 
 **Name der behandelnden Ärztin / des behandelnden Arztes**
 
-**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen**  **Ausweisdokuments geprüft.**
+**Die Identität der Patientin / des Patienten wurde anhand eines offiziellen** **Ausweisdokuments geprüft.**
 
-***Hinweis an die Praxis: Das Original dieser Erklärung sowie***   ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die***  ***gewählte deutsche Krankenkasse senden.*** ***Die Stempelung der***   ***Kopie des Anspruchnachweises ist nicht erforderlich.***
+***Hinweis an die Praxis: Das Original dieser Erklärung sowie***  ***eine Kopie der EHIC, GHIC bzw. PEB bitte unverzüglich an die*** ***gewählte deutsche Krankenkasse senden. Die Stempelung der***  ***Kopie des Anspruchnachweises ist nicht erforderlich.***
 
 Datum
 

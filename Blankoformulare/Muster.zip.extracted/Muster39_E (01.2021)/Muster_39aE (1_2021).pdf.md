@@ -40,13 +40,9 @@ Gynäkologische OP,
 
 Strahlen- oder Chemotherapie des Genitales
 
-Primär-
+Primär- screening
 
-screening
-
-Abklärungs-
-
-diagnostik
+Abklärungs- diagnostik
 
 Zytologie
 
@@ -152,7 +148,7 @@ nach Östrogenbehandlung
 
 **Bemerkungen**
 
-**Erläuterungen** ***ggf. gyn. Befunde (Vulva, Vagina, Portio);***
+**Erläuterungen *ggf. gyn. Befunde (Vulva, Vagina, Portio);***
 
 ***Diagnosen; sonstige Anmerkungen***
 

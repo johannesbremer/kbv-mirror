@@ -1,73 +1,71 @@
-**Krankenkasse bzw. Kostenträger**
+Krankenkasse bzw. Kostenträger
 
-**Name, Vorname des Versicherten**
+Name, Vorname des Versicherten
 
-**Kostenträgerkennung Versicherten-Nr.**
+Kostenträgerkennung Versicherten-Nr.
 
-**Betriebsstätten-Nr.**
+Betriebsstätten-Nr.
 
-**Arzt-Nr.**
+Arzt-Nr.
 
-**Datum**
+Therapieziele (Nah- und Fernziele definieren)
 
-**Therapieziele (Nah- und Fernziele definieren)**
+Verordnete und empfohlene Maßnahmen, deren Inanspruchnahme zu koordinieren ist
+
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+7.
+
+8.
+
+9.
+
+**Durchführung der soziotherapeutischen Maßnahmen**
+
+Art der Maßnahmen
 
 **27**
 
 ## Soziotherapeutischer Betreuungsplan
 
-**gem. § 37a SGB V** **geb. am**
+**gem. § 37a SGB V** geb. am
 
 ***(als Anlage zur Verordnung und zur***
 
 #### Weiterleitung an die Krankenkasse)
 
-**Status**
+Status
 
-**IK des Leistungserbringers**
+Datum
 
-**Verordnete und empfohlene Maßnahmen, deren Inanspruchnahme zu koordinieren ist**
+IK des Leistungserbringers
 
-**1.**
+Frequenz pro Woche / Monat Zeitraum
 
-**2.**
-
-**3.**
-
-**4.**
-
-**5.**
-
-**6.**
-
-**7.**
-
-**8.**
-
-**9.**
-
-**Durchführung der soziotherapeutischen Maßnahmen**
-
-**Frequenz pro Woche / Monat**
-
-**Art der Maßnahmen**
-
-**Zeitraum**
-
-**Ausstellungsdatum**
+Ausstellungsdatum
 
 Original bitte zusammen mit der Verordnung der Krankenkasse vorlegen
 
-**Vertragsarztstempel / Unterschrift des Arztes**
+Vertragsarztstempel / Unterschrift des Arztes
 
-**Der Barcode enthält keine auf dem Formular nicht lesbaren Daten.**
+Der Barcode enthält keine auf dem Formular nicht lesbaren Daten.
 
-**Datum**
+Datum
 
-**Datum**
+Datum
 
-**Muster 27a/E (10.2014) PRF.NR.**
+Muster 27a/E (10.2014) PRF.NR.
 
-**Unterschrift des Therapeuten**
+Unterschrift des Therapeuten
 
-**Unterschrift des Patienten**
+Unterschrift des Patienten

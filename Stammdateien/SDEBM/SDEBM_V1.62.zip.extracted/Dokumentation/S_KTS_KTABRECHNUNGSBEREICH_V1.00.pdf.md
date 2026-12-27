@@ -6,15 +6,21 @@
 
 **Version:**
 
-**gültig** **ab:**
+**gültig ab:**
 
-**Code** 00 01 02 03 04 05 06 07 08
-
-| 09 | Schwangerschaftsabbruch |
+| Code | Bezeichnung |
 |---|---|
+| 00 | Primärabrechnung |
+| 01 | Sozialversicherungsabkommen |
+| 02 | Bundesversorgungsgesetz |
+| 03 | Bundesentschädigungsgesetz |
+| 04 | Grenzgänger |
+| 05 | Rheinschiffer |
+| 06 | Sozialhilfeträger |
+| 07 | Bundesvertriebenengesetz |
+| 08 | Asylstelle |
+| 09 | Schwangerschaftsabbruch |
 | 11 | Wohnausländer |
-
-Schlüsseltabelle: S_KTS_KTABRECHNUNGSBEREICH
 
 **1.2.276.0.76.5.239**
 
@@ -22,4 +28,4 @@ Schlüsseltabelle: S_KTS_KTABRECHNUNGSBEREICH
 
 **12.02.2003**
 
-**Bezeichnung** Primärabrechnung Sozialversicherungsabkommen Bundesversorgungsgesetz Bundesentschädigungsgesetz Grenzgänger Rheinschiffer Sozialhilfeträger Bundesvertriebenengesetz Asylstelle 1
+Schlüsseltabelle: S_KTS_KTABRECHNUNGSBEREICH 1
